@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "verify",
+    "/Users/hahoangloc/Working/JCAT/core-engine/cfg/src",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/before-3.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788425714.113632,
+  "durationSeconds": 0.18424701690673828,
+  "exitCode": 0,
+  "timedOut": false
+}

@@ -1,0 +1,2 @@
+// text only
+/* nothing executable */

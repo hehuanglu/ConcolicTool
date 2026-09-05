@@ -1,0 +1,20 @@
+{
+  "runId": "legacy-mock-static",
+  "caseId": "mock-static",
+  "artifactHashes": {
+    "core-engine/cfg/src/main/java/data/clonedProject/MockStatic.java": "4bdf11ed28bfce53975ef1879c6bbfddc3c1cab840916c547e38a4a137dc97d0",
+    "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.class": "c7a3f82b52b97bfe9c30224d2946a276a92aafb327308571b11ea2d58ed1b274",
+    "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java": "a4030c36096995fe08856f6a6e4c840c0d056d8d519054fba76d6d564a1eee9d",
+    "core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "captureStatus": "FRESH_WORKSPACE_FINAL_ARTIFACTS_ONLY",
+  "missing": [
+    "per-path constraints",
+    "per-path models",
+    "typed values",
+    "oracle-approved replay"
+  ],
+  "processExitCode": 0,
+  "semanticStatus": "NOT_CERTIFIED",
+  "note": "Files belong to this invocation; intermediate path overwrites inside legacy are not reconstructed. Exit zero is not stage success."
+}

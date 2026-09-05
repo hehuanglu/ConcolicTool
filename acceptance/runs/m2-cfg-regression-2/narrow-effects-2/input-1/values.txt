@@ -1,0 +1,3 @@
+x:int/INT32=128
+returnType=int
+outcome=65537

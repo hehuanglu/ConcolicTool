@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-validation/m2-cfg-green-1-seal.json",
+  "sha256": "a3915081827a57cdd030b59268c6143796304dbc90852cb213e3f6c10ef32fd2",
+  "files": 126
+}

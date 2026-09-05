@@ -1,0 +1,2 @@
+scope=if,ternary,short-circuit;constant-controls-excluded;not-full-coverage
+src/main/java/BranchControls.java:46	src/main/java/BranchControls.java	204	3

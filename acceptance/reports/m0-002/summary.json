@@ -1,0 +1,480 @@
+{
+  "sourceRun": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002",
+  "candidateCases": 17,
+  "candidatePass": 17,
+  "oracleReview": "PENDING_USER_REVIEW",
+  "legacyInvocations": 18,
+  "cases": [
+    {
+      "run": "legacy-array-index",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 6.342915058135986,
+      "diagnostics": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-list-get-size",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 4.646725177764893,
+      "diagnostics": [
+        {
+          "file": "legacy-list-get-size/process/stdout.txt",
+          "line": 37,
+          "text": "java.lang.NumberFormatException: For input string: \"new int{0}\""
+        },
+        {
+          "file": "legacy-list-get-size/process/stdout.txt",
+          "line": 38,
+          "text": "\tat java.lang.NumberFormatException.forInputString(NumberFormatException.java:65) ~[?:?]"
+        },
+        {
+          "file": "legacy-list-get-size/process/stdout.txt",
+          "line": 59,
+          "text": "java.lang.NumberFormatException: For input string: \"new int{0}\""
+        },
+        {
+          "file": "legacy-list-get-size/process/stdout.txt",
+          "line": 60,
+          "text": "\tat java.lang.NumberFormatException.forInputString(NumberFormatException.java:65) ~[?:?]"
+        },
+        {
+          "file": "legacy-list-get-size/process/stdout.txt",
+          "line": 76,
+          "text": "java.lang.NumberFormatException: For input string: \"new int{0}\""
+        },
+        {
+          "file": "legacy-list-get-size/process/stdout.txt",
+          "line": 77,
+          "text": "\tat java.lang.NumberFormatException.forInputString(NumberFormatException.java:65) ~[?:?]"
+        },
+        {
+          "file": "legacy-list-get-size/process/stdout.txt",
+          "line": 93,
+          "text": "java.lang.NumberFormatException: For input string: \"new int{0}\""
+        },
+        {
+          "file": "legacy-list-get-size/process/stdout.txt",
+          "line": 94,
+          "text": "\tat java.lang.NumberFormatException.forInputString(NumberFormatException.java:65) ~[?:?]"
+        },
+        {
+          "file": "legacy-list-get-size/process/stdout.txt",
+          "line": 110,
+          "text": "java.lang.NumberFormatException: For input string: \"new int{0}\""
+        },
+        {
+          "file": "legacy-list-get-size/process/stdout.txt",
+          "line": 111,
+          "text": "\tat java.lang.NumberFormatException.forInputString(NumberFormatException.java:65) ~[?:?]"
+        },
+        {
+          "file": "legacy-list-get-size/process/stdout.txt",
+          "line": 127,
+          "text": "java.lang.NumberFormatException: For input string: \"new int{0}\""
+        },
+        {
+          "file": "legacy-list-get-size/process/stdout.txt",
+          "line": 128,
+          "text": "\tat java.lang.NumberFormatException.forInputString(NumberFormatException.java:65) ~[?:?]"
+        }
+      ],
+      "stages": {
+        "process": "FAIL",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-logical-assignment",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 12.230496168136597,
+      "diagnostics": [
+        {
+          "file": "legacy-logical-assignment/process/stdout.txt",
+          "line": 173,
+          "text": "16:16:36.316 [main] ERROR core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs - Lỗi nghiêm trọng làm dừng quá trình Test: Không compile được class instrumented: data.clonedProject.LogicalAssignment"
+        },
+        {
+          "file": "legacy-logical-assignment/process/stdout.txt",
+          "line": 174,
+          "text": "java.lang.RuntimeException: Không compile được class instrumented: data.clonedProject.LogicalAssignment"
+        },
+        {
+          "file": "legacy-logical-assignment/process/stdout.txt",
+          "line": 181,
+          "text": "Caused by: java.lang.RuntimeException: Compile thất bại với exit code: 1"
+        },
+        {
+          "file": "legacy-logical-assignment/process/stderr.txt",
+          "line": 1,
+          "text": "java.lang.RuntimeException: Compilation failed"
+        },
+        {
+          "file": "legacy-logical-assignment/process/stderr.txt",
+          "line": 7,
+          "text": "java.lang.RuntimeException: Compilation failed"
+        },
+        {
+          "file": "legacy-logical-assignment/process/stderr.txt",
+          "line": 14,
+          "text": "java.lang.RuntimeException: Compilation failed"
+        },
+        {
+          "file": "legacy-logical-assignment/process/stderr.txt",
+          "line": 21,
+          "text": "java.lang.RuntimeException: Compilation failed"
+        },
+        {
+          "file": "legacy-logical-assignment/process/stderr.txt",
+          "line": 28,
+          "text": "java.lang.RuntimeException: Compilation failed"
+        },
+        {
+          "file": "legacy-logical-assignment/process/stderr.txt",
+          "line": 35,
+          "text": "java.lang.RuntimeException: Compilation failed"
+        },
+        {
+          "file": "legacy-logical-assignment/process/stderr.txt",
+          "line": 42,
+          "text": "java.lang.RuntimeException: Compilation failed"
+        },
+        {
+          "file": "legacy-logical-assignment/process/stderr.txt",
+          "line": 49,
+          "text": "java.lang.RuntimeException: Compilation failed"
+        },
+        {
+          "file": "legacy-logical-assignment/process/stderr.txt",
+          "line": 56,
+          "text": "java.lang.RuntimeException: Compilation failed"
+        },
+        {
+          "file": "legacy-logical-assignment/process/stderr.txt",
+          "line": 63,
+          "text": "java.lang.RuntimeException: Compilation failed"
+        },
+        {
+          "file": "legacy-logical-assignment/process/stderr.txt",
+          "line": 70,
+          "text": "java.lang.RuntimeException: Compilation failed"
+        }
+      ],
+      "stages": {
+        "process": "FAIL",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-loop-enhanced-for",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 4.792841911315918,
+      "diagnostics": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-loop-for-while",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 3.691929817199707,
+      "diagnostics": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-mock-object-return",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 2.8827147483825684,
+      "diagnostics": [
+        {
+          "file": "legacy-mock-object-return/process/stdout.txt",
+          "line": 49,
+          "text": "16:16:42.712 [main] ERROR core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs - Lỗi nghiêm trọng làm dừng quá trình Test: Không compile được class instrumented: data.clonedProject.MockObjectReturn"
+        },
+        {
+          "file": "legacy-mock-object-return/process/stdout.txt",
+          "line": 50,
+          "text": "java.lang.RuntimeException: Không compile được class instrumented: data.clonedProject.MockObjectReturn"
+        },
+        {
+          "file": "legacy-mock-object-return/process/stdout.txt",
+          "line": 57,
+          "text": "Caused by: java.lang.RuntimeException: Compile thất bại với exit code: 1"
+        },
+        {
+          "file": "legacy-mock-object-return/process/stderr.txt",
+          "line": 1,
+          "text": "java.lang.RuntimeException: Compilation failed"
+        }
+      ],
+      "stages": {
+        "process": "FAIL",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-mock-static",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 3.5220351219177246,
+      "diagnostics": [
+        {
+          "file": "legacy-mock-static/process/stdout.txt",
+          "line": 32,
+          "text": "16:16:39.822 [main] ERROR core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs - Lỗi nghiêm trọng làm dừng quá trình Test: Không compile được class instrumented: data.clonedProject.MockStatic"
+        },
+        {
+          "file": "legacy-mock-static/process/stdout.txt",
+          "line": 33,
+          "text": "java.lang.RuntimeException: Không compile được class instrumented: data.clonedProject.MockStatic"
+        },
+        {
+          "file": "legacy-mock-static/process/stdout.txt",
+          "line": 40,
+          "text": "Caused by: java.lang.RuntimeException: Compile thất bại với exit code: 1"
+        },
+        {
+          "file": "legacy-mock-static/process/stderr.txt",
+          "line": 1,
+          "text": "java.lang.RuntimeException: Compilation failed"
+        }
+      ],
+      "stages": {
+        "process": "FAIL",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-nested-source-root",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 3.1854248046875,
+      "diagnostics": [
+        {
+          "file": "legacy-nested-source-root/process/stdout.txt",
+          "line": 35,
+          "text": "16:16:49.422 [main] ERROR core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs - Lỗi nghiêm trọng làm dừng quá trình Test: Không compile được class instrumented: data.clonedProject.app.feature.NestedSourceRoot"
+        },
+        {
+          "file": "legacy-nested-source-root/process/stdout.txt",
+          "line": 36,
+          "text": "java.lang.RuntimeException: Không compile được class instrumented: data.clonedProject.app.feature.NestedSourceRoot"
+        },
+        {
+          "file": "legacy-nested-source-root/process/stdout.txt",
+          "line": 43,
+          "text": "Caused by: java.lang.RuntimeException: Compile thất bại với exit code: 1"
+        },
+        {
+          "file": "legacy-nested-source-root/process/stderr.txt",
+          "line": 1,
+          "text": "java.lang.RuntimeException: Compilation failed"
+        }
+      ],
+      "stages": {
+        "process": "FAIL",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-object-alias-shadow",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 3.787769079208374,
+      "diagnostics": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-object-field-basic",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 3.558896780014038,
+      "diagnostics": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-package-basic",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 3.4816179275512695,
+      "diagnostics": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-primitive-basic",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 5.702833890914917,
+      "diagnostics": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-primitive-overflow",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 3.6469850540161133,
+      "diagnostics": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-repeated-primitive-basic",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 5.529851913452148,
+      "diagnostics": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-repeated-primitive-basic-repeat",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 5.375612735748291,
+      "diagnostics": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-string-basic",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 5.218232870101929,
+      "diagnostics": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-string-substring",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 6.152486801147461,
+      "diagnostics": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    },
+    {
+      "run": "legacy-ternary-return",
+      "exitCode": 0,
+      "timeout": false,
+      "durationSeconds": 4.553624153137207,
+      "diagnostics": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "UNVERIFIED",
+        "materialization": "UNVERIFIED",
+        "driver": "UNVERIFIED",
+        "oracle": "NOT_RUN"
+      },
+      "semanticStatus": "NOT_CERTIFIED"
+    }
+  ],
+  "preservation": {
+    "passed": true,
+    "changed": []
+  },
+  "milestone": "M0_INCOMPLETE",
+  "semanticStatus": "NOT_CERTIFIED"
+}

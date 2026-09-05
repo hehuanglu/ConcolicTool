@@ -1,0 +1,13 @@
+{
+  "command": [
+    "java",
+    "-cp",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-array-index/classes",
+    "OracleCandidate"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-array-index",
+  "startedEpoch": 1788425647.300818,
+  "durationSeconds": 0.19254207611083984,
+  "exitCode": 0,
+  "timedOut": false
+}

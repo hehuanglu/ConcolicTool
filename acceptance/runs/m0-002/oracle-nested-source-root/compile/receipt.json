@@ -1,0 +1,19 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/oracle-nested-source-root/classes",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/oracle-nested-source-root/project/src/main/java/app/feature/NestedSourceRoot.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/oracle-nested-source-root/project/src/main/java/app/shared/Helper.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/oracle-nested-source-root/OracleCandidate.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/oracle-nested-source-root",
+  "startedEpoch": 1788426921.2583349,
+  "durationSeconds": 0.5076711177825928,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

@@ -1,0 +1,3 @@
+src/main/java/PrimitiveOverflow.java:12/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/PrimitiveOverflow.java:15/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/PrimitiveOverflow.java:20/cfg/BRANCH/return/edge/RETURN/0

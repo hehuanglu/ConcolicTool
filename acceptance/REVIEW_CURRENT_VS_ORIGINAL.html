@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JCAT — Báo cáo hiện trạng và đối chiếu tool gốc</title>
+<style>
+:root{color-scheme:light;--ink:#202a32;--muted:#52616c;--line:#d8dfe3;--accent:#164b68;--paper:#fff;--wash:#f3f6f7}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,sans-serif}main{max-width:1180px;margin:auto;padding:44px 32px 80px}header{border-bottom:2px solid var(--accent);padding-bottom:24px}h1{font-size:30px;line-height:1.25;max-width:850px;margin:12px 0}h2{font-size:23px;margin:42px 0 14px;scroll-margin-top:20px}h3{font-size:18px;margin:24px 0 8px}p{margin:10px 0}a{color:var(--accent);text-underline-offset:3px}small,.muted,.source{color:var(--muted)}.source{font-size:13px}.eyebrow{font-size:13px;letter-spacing:.07em;text-transform:uppercase}.lead{font-size:19px;max-width:940px}.notice{background:var(--wash);border-left:4px solid var(--accent);padding:18px 22px;margin:20px 0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:24px 0}.stat{padding-top:12px;border-top:1px solid var(--line)}.stat strong{display:block;font-size:24px;color:var(--accent)}nav{columns:2;column-gap:32px;margin:24px 0}nav a{display:block;padding:4px 0}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin:16px 0}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:12px 10px}th{background:var(--wash);font-weight:650}td:first-child{font-weight:600}code{font:13px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}pre{white-space:pre-wrap;background:var(--wash);padding:18px;font:14px/1.6 ui-monospace,monospace}li{margin:7px 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}.tag{font-size:12px;border:1px solid var(--line);padding:2px 7px;white-space:nowrap}.fine{font-size:14px}footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line)}
+@media(max-width:760px){main{padding:24px 16px}.stats,.pair{grid-template-columns:1fr 1fr}nav{columns:1}h1{font-size:25px}table{min-width:760px}}
+@media print{main{max-width:none;padding:0;font-size:11pt}nav{display:none}.scroll{overflow:visible}table{font-size:9pt;min-width:0}thead{display:table-header-group}tr,.notice{break-inside:avoid}h2,h3{break-after:avoid}a{color:inherit}h1{font-size:23pt}.stats{gap:12px}}
+</style>
+</head>
+<body><main>
+<header>
+<div class="eyebrow">Hồ sơ để người dùng kiểm định · revision review-v1 · 03/09/2026</div>
+<h1>JCAT hiện có gì, và còn cách tool gốc bao xa?</h1>
+<p class="lead"><strong>Chưa thể thay thế tool gốc bằng <code>finaltool</code>.</strong> Bản mới đã có nền phân tích Java, tìm đầu vào cho một nhóm hàm số nguyên và bằng chứng đối chiếu rõ hơn. Nhưng CFG hoàn chỉnh, nhiều tính năng Java và luồng API của tool gốc chưa được khôi phục đầy đủ.</p>
+<p class="muted">Đây là báo cáo hiện trạng, không phải biên bản nghiệm thu, không cấp thêm phê duyệt và không triển khai tính năng mới. Các kết quả thực thi bên dưới là bằng chứng đã lưu; lượt lập báo cáo chỉ đọc mã nguồn, kiểm tra lại tệp và tổng hợp.</p>
+</header>
+
+<nav aria-label="Mục lục">
+<a href="#summary">1. Kết luận ngắn</a><a href="#versions">2. Ba đối tượng so sánh</a><a href="#inventory">3. Toàn bộ sản phẩm hiện có</a><a href="#workflow">4. Workflow gốc và hiện tại</a><a href="#capabilities">5. Đối chiếu từng năng lực</a><a href="#cfg">6. CFG: khoảng trống cụ thể</a><a href="#corpus">7. Đối chiếu đủ 17 case gốc</a><a href="#evidence">8. Những con số thực sự chứng minh gì?</a><a href="#causes">9. Các nguyên nhân gốc đã xử lý đến đâu?</a><a href="#milestones">10. Tiến độ so với plan đã duyệt</a><a href="#review">11. Điểm mù và mục để bạn kiểm tra</a><a href="#method">12. Phương pháp, giới hạn và nguồn</a>
+</nav>
+
+<section id="summary"><h2>1. Kết luận ngắn</h2>
+<ol>
+<li><strong>Tool gốc có phạm vi tính năng rộng hơn hiện tại:</strong> hai service, CFG, lựa chọn độ phủ, xử lý String/array/object/loop/call và sinh driver. Có implementation không đồng nghĩa các tính năng đó đã đúng; corpus đã ghi nhiều lỗi.</li>
+<li><strong>Bản thử sửa lỗi trên tool gốc không phải bản mới:</strong> chỉ sửa ba điểm, giảm số case crash từ 8 xuống 4 trong tập 17 case. List vẫn có lỗi chuyển dữ liệu thành <code>null</code>; tính lặp lại vẫn lỗi.</li>
+<li><strong><code>finaltool</code> đang ở M2:</strong> tập trung static methods với boolean và số nguyên đến long. Đã có đối chiếu giá trị/ngoại lệ bằng Java gốc và một phần dấu vết điều khiển từ bản sao chạy riêng.</li>
+<li><strong>Chưa có CFG đúng cấu trúc đích.</strong> Hiện dùng cây lệnh có cấu trúc để thực thi và sinh điều kiện. Trace mới không thay thế CFG, không chứng nhận đã phủ mọi nhánh.</li>
+<li><strong>Đã được phép triển khai M0–M5, nhưng chưa hoàn thành M0–M5.</strong> M3–M5 chưa triển khai; M6–M7 chưa được cấp quyền riêng. Không có merge, deploy, cutover hay loại bỏ legacy từ báo cáo này.</li>
+</ol>
+<div class="stats" aria-label="Kết quả bản mới đã lưu">
+<div class="stat"><strong>60</strong>bài kiểm tra trong lượt cuối đạt</div>
+<div class="stat"><strong>102 + 102</strong>lượt Java gốc + bản đo nhánh</div>
+<div class="stat"><strong>4 / 17</strong>case gốc có chạy trực tiếp trong bộ M2 cuối</div>
+<div class="stat"><strong>Chưa đóng M2</strong>không phải sản phẩm thay thế</div>
+</div>
+<p class="source">Nguồn: <a href="runs/m2-trace-validation/summary.json">tổng hợp run cuối</a>, <a href="harness/run_m2.py">danh sách case thực chạy</a>, <a href="../IMPLEMENTATION_PLAN.md">plan</a>. 4/17 chỉ là số case gốc được chọn trong run cuối, không phải tỷ lệ đúng, phần trăm hoàn thành hay giới hạn tất cả năng lực hiện có.</p>
+</section>
+
+<section id="versions"><h2>2. Ba đối tượng phải phân biệt</h2>
+<div class="scroll"><table><thead><tr><th>Đối tượng</th><th>Định danh / vị trí</th><th>Cách sử dụng trong báo cáo</th></tr></thead><tbody>
+<tr><td>A. Tool gốc</td><td>Repository JCAT; README dùng tên LICO. Tracked baseline tại commit <code>581202a78a24ceb5d6b8f1985a0b0df0fa3b13a9</code>; corpus đóng băng ngày 02/09.</td><td>So cấu trúc/code gốc với kết quả trong <code>corpus/</code>. Không coi checkout hiện tại hoàn toàn là bản gốc, vì có ba file spike đã sửa.</td></tr>
+<tr><td>B. Legacy + spike</td><td>Nhánh <code>codex/spike-validate</code>; ba file thay đổi trong <code>core-engine/cfg/src</code>; evidence ở <code>spike-results/</code>.</td><td>Thí nghiệm binding snapshot, mở nhánh List.size và khởi tạo điều kiện tích lũy bằng true. M0 sau đó chạy lại bản source hiện có trong workspace riêng, không phải một bản gốc thứ hai.</td></tr>
+<tr><td>C. Bản viết lại</td><td><code>finaltool/</code>; bản build kiểm chứng gần nhất <code>acceptance/runs/m2-trace-green-2/build/</code>.</td><td>Source hiện tại và POM đã được đối chiếu khớp bản build đó. HEAD Git không đại diện cho code mới vì các tệp này còn untracked; dùng inventory/hash của run để xác định revision.</td></tr>
+</tbody></table></div>
+<p class="source">Nguồn: <a href="../README.md">README gốc</a>, <a href="../CORPUS_MANIFEST.md">corpus</a>, <a href="../SPIKE_REPORT.md">spike</a>, <a href="reviews/current-vs-original-2026-09-03/legacy-patch/stdout.txt">diff legacy hiện tại</a>, <a href="reviews/current-vs-original-2026-09-03/summary.json">audit hiện trạng</a>.</p>
+</section>
+
+<section id="inventory"><h2>3. Toàn bộ sản phẩm hiện có</h2>
+<h3>3.1. Hồ sơ nghiên cứu và quyết định</h3>
+<ul>
+<li><a href="../KNOWLEDGE_EXTRACTED.md">KNOWLEDGE_EXTRACTED</a>: tri thức về CFG, biểu thức, mock, package và workflow đáng giữ; không phải danh sách tính năng mới đã hoàn thành.</li>
+<li><a href="../ROOT_CAUSE_REPORT.md">ROOT_CAUSE_REPORT</a> và <a href="../CRASH_DEEPDIVE.md">CRASH_DEEPDIVE</a>: 11 nhóm nguyên nhân; giả thuyết “mọi lỗi đều do copy AST” chỉ đúng một phần. Enhanced-for crash quan sát được là lỗi điều kiện tích lũy, không cùng stack dispatch String/List.</li>
+<li><a href="../FINAL_APPROVAL.md">FINAL_APPROVAL</a>, <a href="../PROPOSED_ARCHITECTURE.md">kiến trúc</a>, <a href="../IMPLEMENTATION_PLAN.md">plan</a>, <a href="../ACCEPTANCE_CRITERIA.md">tiêu chí nghiệm thu</a>: D01–D17, M0–M7, A01–A12, bằng chứng phê duyệt và sự cố ghi nhận sai trước đây.</li>
+<li><a href="../AGENTS.md">AGENTS</a>, <a href="../JAVA_SEMANTICS_PROFILE.md">Java profile</a>, <a href="../TOOLCHAIN.md">toolchain</a>, <a href="../references/README.md">reference cache</a>: quy trình, giới hạn Java 11 và 15 nguồn tham khảo có hash. Cache là tài liệu, không phải implementation.</li>
+</ul>
+<h3>3.2. Dữ liệu, oracle và công cụ kiểm định</h3>
+<ul>
+<li><code>corpus/</code>: 17 case synthetic nhỏ, 149 tệp đã được bảo vệ; <code>spike-results/</code>: 76 tệp kết quả thử sửa. Corpus không phải toàn bộ dataset <code>experienceData/</code> của tool gốc.</li>
+<li><a href="oracles/candidates.json">Oracle M0</a> và <a href="oracles/approval-v1.json">approval sidecar</a>: đáp án/giới hạn đã được người dùng duyệt. Nhãn PENDING trong nội dung lịch sử không được tự sửa để làm xanh; sidecar gắn đúng hash ghi phê duyệt sau đó.</li>
+<li><a href="harness/run_m0.py">Harness M0</a>, <a href="harness/run_m2.py">harness M2</a>, bộ kiểm tra report/trace và các thư mục run riêng. Giữ log lỗi trước sửa, không ghi đè lần chạy trước.</li>
+<li>Hai skill đã tạo/cài: <a href="../skills/jcat-evidence-validation/SKILL.md">jcat-evidence-validation</a> và <a href="../skills/jcat-semantic-change/SKILL.md">jcat-semantic-change</a>. Bộ test helper đã lưu lần lượt 42/42 và 33/33 đạt; <strong>không cộng các số này vào 60 tests của engine</strong> và không coi là bảo đảm AI luôn làm đúng quy trình. <a href="../skill-validation/jcat-evidence-validation/TEST_REPORT.md">Bằng chứng skill 1</a> · <a href="../skill-validation/jcat-semantic-change/TEST_REPORT.md">skill 2</a>.</li>
+</ul>
+<h3>3.3. Code trong finaltool</h3>
+<p>Một Maven project, 17 tệp Java implementation và 6 lớp test. Đây là cách tổ chức package ban đầu, chưa tách thành toàn bộ module dự kiến trong kiến trúc.</p>
+<div class="scroll"><table><thead><tr><th>Phần</th><th>Đã có</th><th>Chưa được hiểu thành</th></tr></thead><tbody>
+<tr><td>Đọc Java</td><td>ProjectEnvironment, JdtFrontend, SourceRegistry; snapshot, binding, chữ ký method, vị trí source, diagnostics.</td><td>Không phải giao diện UI; không tự build mọi Maven project/dependency/annotation processor.</td></tr>
+<tr><td>Biểu diễn và thực thi</td><td>PrimitiveIr, PrimitiveExecution, JavaPrimitive, Terms; locals theo binding ID, cập nhật bằng state mới, quy tắc integral.</td><td>Chưa phải CFG có toàn bộ cạnh, heap/object graph hay runtime calls.</td></tr>
+<tr><td>Tìm đầu vào</td><td>ConcolicExplorer, SolverContract, Z3Solver; seed 0, đảo điều kiện quan sát được, giải và kiểm tra đầu vào.</td><td>Chưa phải chứng minh tất cả nhánh reachable/infeasible hoặc các tiêu chí coverage của API gốc.</td></tr>
+<tr><td>Sinh/chạy kiểm tra</td><td>JavaReplay, BranchInstrumentation, JavaBranchReplay; literals đúng kiểu, chạy source gốc rồi chạy bản sao có probe riêng.</td><td>Chưa có Mockito runtime, relocation đầy đủ, driver JUnit/Mockito tương đương sản phẩm gốc.</td></tr>
+<tr><td>Điều phối/báo cáo</td><td>PrimitiveCheck CLI, RunReport; report từng bước, nguồn seed/query của input, lỗi/unsupported/partial.</td><td>Chưa có API job/upload, bộ cài phát hành hay full evidence bundle theo toàn contract.</td></tr>
+</tbody></table></div>
+<p class="source">Nguồn: <a href="../finaltool/README.md">finaltool README</a>, <a href="../finaltool/pom.xml">POM</a>, <a href="reviews/current-vs-original-2026-09-03/summary.json">inventory source hiện tại</a>.</p>
+</section>
+
+<section id="workflow"><h2>4. Workflow gốc và hiện tại</h2>
+<div class="pair"><div><h3>Tool gốc — luồng sản phẩm</h3><ol><li>Gửi project qua upload-project-service.</li><li>Build/preprocess, lưu cây project và thông tin method.</li><li>Chọn targetId và coverageType.</li><li>Unit-testing gọi concolic, CFG, solver, clone/instrument và driver.</li><li>Nhận kết quả/độ phủ qua API.</li></ol></div><div><h3>finaltool — luồng kiểm định nội bộ</h3><ol><li>Cung cấp thư mục project/source có sẵn.</li><li>Snapshot, parse và chọn method bằng chữ ký.</li><li>Thực thi cây lệnh, tìm thêm đầu vào bằng solver.</li><li>Chạy Java gốc; chạy thêm bản sao ghi dấu nhánh.</li><li>Đọc các tệp kết quả, query, driver và report.</li></ol></div></div>
+<div class="notice"><strong>Kết luận về yêu cầu “bám sát workflow gốc”:</strong> còn giữ ý định chọn method → tìm đầu vào → sinh/chạy test → kết quả. Nhưng giao diện sử dụng, các bước API, lựa chọn coverage và tầng CFG <strong>chưa được khôi phục tương đương</strong>. Đây là phần chưa hoàn thành, không được trình bày là đã bảo toàn toàn bộ workflow.</div>
+<p>README gốc nêu port 8020 và 8006, API preprocess/process rồi <code>/unit</code>. Code controller của <code>/unit</code> nhận <code>statement</code>, <code>branch</code>, <code>path</code>, <code>mcdc</code>; <code>finaltool</code> CLI hiện nhận 5 đối số, không có tham số chọn bốn chế độ đó. README chỉ liệt kê ba chế độ, còn controller có thêm <code>path</code>; đây là khác biệt tài liệu/code cần đối chiếu khi làm lại API, chưa phải bằng chứng PATH đã chạy đúng.</p>
+<p>Corpus gốc dùng đúng entrypoint concolic của đường <code>/unit</code> sau bước upload. HTTP upload khi capture bị lỗi quyền bind socket, nên <strong>chưa có bằng chứng HTTP end-to-end cho lần so sánh đó</strong>. Lượt này không thử lại socket hoặc dịch vụ.</p>
+<p class="source">Nguồn: <a href="../README.md">README</a>, <a href="WORKFLOW.md">workflow đã ghi</a>, <a href="../processing-service/upload-project-service/src/main/java/com/example/uploadprojectservice/Controller/UploadController.java">UploadController</a>, <a href="../processing-service/unitTesting/src/main/java/com/example/unittesting/controller/UTestController.java">UTestController</a>, <a href="../processing-service/unitTesting/src/main/java/com/example/unittesting/Sevice/UTestServiceImpl.java">UTestServiceImpl</a>, <a href="../finaltool/src/main/java/jcat/cli/PrimitiveCheck.java">CLI mới</a>.</p>
+</section>
+
+<section id="capabilities"><h2>5. Đối chiếu từng năng lực</h2>
+<p class="fine">“Có code” = tìm thấy implementation; “đạt trong phạm vi” = có kiểm tra đã lưu; “chưa có” = chưa triển khai trong bản mới. Không đánh đồng ba nhãn này.</p>
+<div class="scroll"><table><thead><tr><th>Năng lực</th><th>Tool gốc / spike</th><th>finaltool hiện tại</th><th>Kết luận kiểm định</th></tr></thead><tbody>
+<tr><td>Parse + binding</td><td>Nhiều parser/config; copy/lowering làm mất binding ở một số node. Spike mang snapshot theo bản copy.</td><td>Java 11, source/classpath explicit, semantic IDs và registry gốc; 17 corpus được parse trong test M1.</td><td>Nền tốt hơn trong phạm vi đã kiểm tra; parse 17/17 không phải chạy đúng 17/17.</td></tr>
+<tr><td>CFG</td><td>Có CfgNode/CfgUtils/ASTHelper và đường sinh CFG thật; có lỗi source mapping/lowering.</td><td>Cây Stmt/Expr + interpreter. Chưa có node/edge CFG hoàn chỉnh theo thiết kế.</td><td>Khoảng trống kiến trúc cần hoàn tất ở M2, không phải tính năng mới phát sinh.</td></tr>
+<tr><td>if, return, ?:, &amp;&amp;, ||</td><td>Có xử lý; logical-assignment crash trong corpus/spike.</td><td>Có thực thi, solver và replay; logical-assignment được kiểm tra trong run mới.</td><td>Đã cải thiện có chứng cứ trên những ví dụ được chạy.</td></tr>
+<tr><td>Số nguyên / boolean</td><td>Có nhiều kiểu xử lý; overflow case từng chưa thể hiện nhánh tràn.</td><td>boolean, byte, short, char, int, long; promotion, narrowing, wrap, shifts, / và %; kiểm tra biên và Java replay.</td><td>Đạt nhóm tests hiện có, không phải mọi tổ hợp Java.</td></tr>
+<tr><td>Locals / state</td><td>Memory lookup theo tên; mutable/global state, vấn đề scope/alias.</td><td>Locals theo binding ID; mỗi write tạo state map mới; có kiểu khai báo và ràng buộc miền input.</td><td>Cải thiện cho locals. Chưa có heap/field/array identity runtime.</td></tr>
+<tr><td>String</td><td>Có models; hai crash dispatch được spike gỡ trong case đã lưu.</td><td>Nhận diện chữ ký ở frontend; chưa có model thực thi String.</td><td>Chưa đạt tương đương chức năng; thuộc M3.</td></tr>
+<tr><td>Arrays / List</td><td>Có implementation; array in identity, List chuyển dữ liệu lỗi thành null.</td><td>Chưa có symbolic arrays/List, heap hoặc codec tương ứng.</td><td>Không được nói lỗi List đã sửa trong bản mới; chưa triển khai năng lực đó.</td></tr>
+<tr><td>Object / field / alias</td><td>Có đường xử lý, nhưng corpus chưa chứng minh đúng identity.</td><td>Phân biệt binding khi parse; chưa thực thi field/alias.</td><td>Nhận biết tên/kiểu không thay mô hình object. Thuộc M4.</td></tr>
+<tr><td>Loops, break, continue</td><td>Có CFG/lowering; enhanced-for NPE được spike gỡ nhưng còn diagnostic.</td><td>Chưa hỗ trợ vòng lặp trong slice hiện tại.</td><td>Bound 3 đã duyệt nhưng chưa có loop engine thực thi bound này. Thuộc M4.</td></tr>
+<tr><td>Calls / Mockito</td><td>Có inference/generation; hai mock cases crash.</td><td>Chưa có library dispatcher runtime, inline call hoặc MockPlanner; POM chưa có Mockito.</td><td>Đã duyệt hướng Mockito 4.11.0, chưa phải implementation. Thuộc M5.</td></tr>
+<tr><td>Package/source roots</td><td>Có clone/relocation, nested imports lỗi.</td><td>Frontend kiểm tra configured roots/cross-package; driver có test gọi owner có package, bản đo không relocate tên package.</td><td>Không thể coi đã sửa relocation. CLI chỉ nhận một source root và classpath rỗng trong luồng hiện tại.</td></tr>
+<tr><td>Driver / replay</td><td>Sinh driver trong pipeline, có đường Mockito và trace; shared output có rủi ro lấy nhầm artifact cũ.</td><td>Driver Java main với assertions, output mới; compile/run receipts cho Java gốc và bản đo nhánh.</td><td>Bằng chứng đầu vào/kết quả rõ hơn; chưa tương đương toàn bộ driver sản phẩm.</td></tr>
+<tr><td>Coverage</td><td>API nhận nhiều criterion, engine có mã tính coverage. Corpus không chứng nhận tất cả criterion.</td><td>Đảo điều kiện đã quan sát; đo subset if/ternary/short-circuit; không công bố coverage toàn diện.</td><td>Trace khớp ≠ đạt branch coverage/MC/DC/path coverage.</td></tr>
+<tr><td>Solver / bounds</td><td>Z3 đã có; từng null accumulator, trạng thái và lỗi downstream không tách rõ.</td><td>BOOL + bitvector 32/64; SAT/UNSAT/UNKNOWN/ERROR; seed 0, 100 paths, 5s/query, deadline CLI 60s.</td><td>Có kiểm tra trong slice. Không chứng nhận SLA/cancellation toàn hệ thống.</td></tr>
+<tr><td>Exception / lỗi</td><td>Có caught internal error rồi vẫn trả result; List null là ví dụ.</td><td>ArithmeticException mục tiêu được replay; lỗi compile/replay/trace/unsupported được ghi riêng.</td><td>Không hỗ trợ full try/catch/finally hay mọi exception. Không “pass” chỉ từ exit 0.</td></tr>
+<tr><td>Determinism / isolation</td><td>Hai run cùng input khác boolean; driver giống nhau chưa đủ.</td><td>Hai fresh-process runs/case, 939 cặp artifact được chọn giống nhau; workspace mới.</td><td>Chưa đạt 5 runs, hai workers, leaked-state/cancellation gate M6.</td></tr>
+<tr><td>Service / cài đặt / dữ liệu thật</td><td>Có Spring Boot APIs, build nhiều module và experienceData.</td><td>Maven project ở finaltool; không API thay thế/bộ cài hoàn thiện, chưa kiểm chứng toàn dataset thật.</td><td>Chưa sẵn sàng sử dụng thay tool gốc. Không ưu tiên UI không có nghĩa bỏ workflow API.</td></tr>
+</tbody></table></div>
+<p class="source">Nguồn code mới: <a href="../finaltool/src/main/java/jcat/frontend/PrimitiveLowerer.java">PrimitiveLowerer</a>, <a href="../finaltool/src/main/java/jcat/domain/PrimitiveExecution.java">PrimitiveExecution</a>, <a href="../finaltool/src/main/java/jcat/domain/ConcolicExplorer.java">ConcolicExplorer</a>, <a href="../finaltool/src/main/java/jcat/solver/Z3Solver.java">Z3Solver</a>, <a href="../finaltool/src/main/java/jcat/reporting/RunReport.java">RunReport</a>. Bằng chứng và giới hạn: <a href="M1_REPORT.md">M1</a>, <a href="M2_LONG_CHANGE.md">numeric</a>, <a href="M2_STAGES_CHANGE.md">stages</a>, <a href="M2_TRACE_CHANGE.md">trace</a>, <a href="../ROOT_CAUSE_REPORT.md">audit legacy</a>.</p>
+</section>
+
+<section id="cfg"><h2>6. CFG: khoảng trống cụ thể, không đổi tên vấn đề</h2>
+<p><strong>Đúng: “sơ đồ đường đi đầy đủ” được nói trước đó chính là CFG.</strong> Tool gốc đã có CFG; hiện trạng bản mới chưa đạt kiến trúc CFG đã duyệt. Việc hiện thực numeric/solver/driver trước đã giúp kiểm tra một phần end-to-end, nhưng không làm deliverable CFG biến mất.</p>
+<div class="pair"><div><h3>Đã có ở bản mới</h3><ul><li>Cây lệnh block/if/eval/return và cây biểu thức.</li><li>Interpreter biết đi vào nhánh nào và dừng ở return/ngoại lệ.</li><li>NodeId/source spans và danh sách quyết định theo lần chạy.</li><li>Trace từ JVM khác cho if/ternary/short-circuit.</li></ul></div><div><h3>Còn thiếu</h3><ul><li>Đồ thị có nút và danh sách cạnh rõ ràng, kiểm tra tính hợp lệ của đồ thị.</li><li>Đối chiếu CFG chuẩn với source, các đích return/throw và các cạnh tương ứng trong phạm vi M2.</li><li>Tập mục tiêu bao phủ, mục tiêu chưa đạt và bằng chứng bất khả thi thay vì chỉ “hết lựa chọn mô hình”.</li><li>Đo các loại quyết định còn thiếu; loops và cạnh loop/break/continue thuộc M4.</li></ul></div></div>
+<p>Không có <code>cfg.json</code> đầy đủ trong corpus gốc <em>không có nghĩa tool gốc không tạo CFG</em>: tệp đó ghi <code>not-emitted-by-legacy-pipeline</code>, tức runner chưa xuất được dữ liệu cấu trúc. Ngược lại, <code>structured-ir.txt</code> của bản mới không tự trở thành CFG đầy đủ chỉ vì có tên node và toán tử.</p>
+<p class="source">Nguồn: <a href="../core-engine/cfg/src/main/java/core/cfg/CfgNode.java">CfgNode gốc</a>, <a href="../core-engine/cfg/src/main/java/core/testGeneration/ConcolicTestGeneration/ConcolicTestingWithStub/ConcolicTestingWithStub4Libs.java">setupCfgTree/generateCFG trong pipeline gốc</a>, <a href="../corpus/primitive/primitive-basic/cfg.json">placeholder capture</a>, <a href="../finaltool/src/main/java/jcat/domain/PrimitiveIr.java">cây lệnh mới</a>, <a href="../PROPOSED_ARCHITECTURE.md">đặc tả CFG đích</a>.</p>
+</section>
+
+<section id="corpus"><h2>7. Đối chiếu đủ 17 case gốc</h2>
+<p><strong>S</strong> = outer pipeline có kết quả, không chứng nhận Java đúng; <strong>C</strong> = crash theo capture. <strong>S*</strong> = hoàn tất nhưng còn lỗi/giới hạn cần nêu. Cột mới chỉ nói bằng chứng thực thi ở run M2 cuối; 17/17 parse trong M1 là một kiểm tra khác.</p>
+<div class="scroll"><table><thead><tr><th>Case</th><th>Gốc → spike</th><th>finaltool / bằng chứng hiện có</th><th>Điều còn phải kiểm tra</th></tr></thead><tbody>
+<tr><td>primitive-basic</td><td>S → S</td><td><a href="runs/m2-trace-green-2/primitive-basic-1/run-status.json">Đã chạy và đối chiếu</a>, hai lần.</td><td>Không biến các witness thành chứng nhận mọi criterion coverage.</td></tr>
+<tr><td>primitive-overflow</td><td>S* → S*</td><td><a href="runs/m2-trace-green-2/primitive-overflow-1/run-status.json">Đã chạy và đối chiếu</a>; có numeric boundary tests riêng.</td><td>Legacy success trước đó không chứng minh nhánh overflow.</td></tr>
+<tr><td>string-basic</td><td>C → S</td><td>Chưa chạy bằng symbolic engine mới; chỉ parse.</td><td>M3 String model; spike đã bỏ crash dispatch không đồng nghĩa finaltool có String.</td></tr>
+<tr><td>string-substring</td><td>C → S</td><td>Chưa chạy bằng symbolic engine mới; chỉ parse.</td><td>M3 substring/equals, bounds, UTF-16 và exceptions.</td></tr>
+<tr><td>array-index</td><td>S* → S*</td><td>Chưa có array execution.</td><td>Identity string của legacy; array codec/bounds mới chưa triển khai.</td></tr>
+<tr><td>list-get-size</td><td>C → S*</td><td>Chưa có List execution.</td><td>Spike vẫn NumberFormatException và null thay thế; M3 phải giải quyết thực chất.</td></tr>
+<tr><td>object-field-basic</td><td>S* → S*</td><td>Chưa có field/heap execution.</td><td>M4; kết quả legacy chưa chứng minh location identity.</td></tr>
+<tr><td>object-alias-shadow</td><td>S* → S*</td><td>Chỉ có binding tests, không runtime alias.</td><td>M4; không lấy shadowing parse pass thay alias correctness.</td></tr>
+<tr><td>loop-for-while</td><td>S* → S*</td><td>Loop chưa hỗ trợ.</td><td>M4, bound 3 + PARTIAL; không được lặng lẽ loại goal ngoài bound.</td></tr>
+<tr><td>loop-enhanced-for</td><td>C → S*</td><td>Loop/array chưa hỗ trợ.</td><td>Spike hết NPE mục tiêu; diagnostic/reporting debt chưa phải semantic pass.</td></tr>
+<tr><td>ternary-return</td><td>S → S</td><td><a href="runs/m2-trace-green-2/ternary-return-1/run-status.json">Đã chạy và đối chiếu</a>, hai lần.</td><td>CFG/coverage goals đầy đủ vẫn thiếu.</td></tr>
+<tr><td>logical-assignment</td><td>C → C</td><td><a href="runs/m2-trace-green-2/logical-assignment-1/run-status.json">Đã chạy và đối chiếu</a>, có trace short-circuit.</td><td>Đây là cải thiện của bản mới trên case cụ thể; legacy vẫn giữ lỗi lịch sử.</td></tr>
+<tr><td>mock-static</td><td>C → C</td><td>Chưa có mock/call engine mới.</td><td>M5, Mockito explicit values theo phê duyệt.</td></tr>
+<tr><td>mock-object-return</td><td>C → C</td><td>Chưa có mock/object execution.</td><td>M4/M5; fixture object return, identity và driver.</td></tr>
+<tr><td>package-basic</td><td>S → S</td><td>Không có lượt chạy riêng case này trong bộ M2 cuối. Có test package-qualified owner trên fixture khác.</td><td>Không gán PASS từ case tương tự; kiểm định relocation M5 còn thiếu.</td></tr>
+<tr><td>nested-source-root</td><td>C → C</td><td>Frontend kiểm tra roots/imports; case này có Helper.increment, call execution mới chưa hỗ trợ.</td><td>Parse được không có nghĩa clone/call/relocation đã chạy đúng.</td></tr>
+<tr><td>repeated-primitive-basic</td><td>S*, khác output → S*, vẫn khác</td><td>Không chạy lại ID này riêng. Có 24 cặp fresh-process runs, gồm primitive-basic.</td><td>Không thay kiểm tra 5-run/two-worker gate bằng hai lượt khác tập.</td></tr>
+</tbody></table></div>
+<p class="source">Gốc: <a href="../CORPUS_MANIFEST.md">manifest và lưu ý capture</a>. Spike: <a href="../SPIKE_REPORT.md">before/after</a>. Đối chiếu từng đường dẫn/hash trong <a href="reviews/current-vs-original-2026-09-03/corpus-schema-recheck.json">inventory 17 case đọc lại</a>. Mới: <a href="harness/run_m2.py">harness</a> và <a href="runs/m2-trace-green-2/summary.json">48 lệnh CLI</a>. Bảng này không đổi nhãn nghiên cứu trong corpus đã đóng băng.</p>
+</section>
+
+<section id="evidence"><h2>8. Những con số thực sự chứng minh gì?</h2>
+<div class="scroll"><table><thead><tr><th>Số liệu</th><th>Tập được đo</th><th>Được kết luận / không được kết luận</th></tr></thead><tbody>
+<tr><td>9 S / 8 C → 13 S / 4 C</td><td>17 case gốc và spike, capture sau precondition upload.</td><td>Giảm crash quan sát được; không phải 13 case semantic pass, không HTTP E2E.</td></tr>
+<tr><td>17/17 oracle examples</td><td>M0 chạy assertions trên Java gốc; sau đó user duyệt oracle.</td><td>Đáp án mẫu được kiểm tra; không phải finaltool đã sinh test đúng cho 17 case.</td></tr>
+<tr><td>18 legacy invocations M0</td><td>17 case + một repeat trong harness cô lập; tất cả exit 0, năm lượt có diagnostic lỗi.</td><td>Minh họa exit 0 không đủ. 18 bundle v2 được giữ INCOMPLETE, không được nâng PASS.</td></tr>
+<tr><td>60 tests</td><td>15 frontend + 22 primitive + 8 long + 8 stage reporting + 2 CLI trace + 5 branch replay.</td><td>60 assertions/test cases trong suite đã đạt; có cả bài cố tình gây lỗi để xem tool có từ chối đúng. Không phải 60 tính năng hay 60 case corpus.</td></tr>
+<tr><td>24 case/hàm × 2 = 48 CLI</td><td>4 case corpus + 4 casts + 6 narrow-storage + 6 long + 4 branch fixtures.</td><td>Hai lượt process mới cho mỗi case. Không phải 48 project thật hoặc toàn experienceData.</td></tr>
+<tr><td>102 + 102 replays</td><td>102 lượt source gốc, rồi 102 lượt bản instrumented.</td><td>Output/exception và trace được chọn khớp. Có lặp input giữa hai run; không phải 204 đầu vào duy nhất.</td></tr>
+<tr><td>118 control events</td><td>Tổng sự kiện ghi được ở những probe đã chọn.</td><td>Không phải 118 nhánh khác nhau. Trace rỗng ở case không qua probe không được tính là phủ nhánh.</td></tr>
+<tr><td>939 cặp file giống byte</td><td>Artifact được chọn trong 24 cặp run, gồm inputs/driver/model/result/source instrumented/trace.</td><td>Tính lặp lại có giới hạn. Không so timing/path tuyệt đối/classes/logs; không bỏ giá trị cụ thể để làm giống.</td></tr>
+<tr><td>4 kiểm tra validator + 2 lỗi CLI</td><td>Giữ nguyên/đảo event/thiếu trace/receipt lỗi; compile failure và unsupported.</td><td>Kiểm tra bộ báo cáo không chấp nhận sai các trường hợp đó. Không bảo đảm mọi kiểu giả mạo hay mọi lỗi đều được phát hiện.</td></tr>
+</tbody></table></div>
+<p><strong>Không cộng dồn các mốc 15 → 27 → 32 → 37 → 45 → 53 → 60.</strong> Đó là tổng suite tại từng revision, nhiều bài cũ được chạy lại; không phải các tập độc lập để cộng thành tổng hoàn thành.</p>
+<p><strong>Ví dụ giá trị khác nhau của ba mức bằng chứng:</strong> compile đạt chỉ nói driver hợp lệ; replay đạt nói ví dụ đó khớp Java; trace đạt nói nhóm quyết định được đo khớp. <code>oracle=PARTIAL</code> và <code>fullM2=INCOMPLETE</code> vẫn đúng vì chưa hoàn tất coverage/evidence contract.</p>
+<p class="source">Nguồn: <a href="M0_CLOSURE.md">M0 closure</a>, <a href="M0_REPORT.md">M0 run report</a>, <a href="runs/m2-trace-validation/summary.json">tổng hợp mới</a>, <a href="runs/m2-trace-validation/comparison.json">nội dung so sánh</a>, <a href="reviews/current-vs-original-2026-09-03/summary.json">đọc lại sáu JUnit XML</a>.</p>
+</section>
+
+<section id="causes"><h2>9. Các nguyên nhân gốc đã xử lý đến đâu?</h2>
+<div class="scroll"><table><thead><tr><th>Nguyên nhân</th><th>Tác động hiện có</th><th>Chưa thể tuyên bố đã đóng</th></tr></thead><tbody>
+<tr><td>RC-1 · mất binding khi lowering/copy</td><td>Spike chụp binding trước copy; bản mới giữ source registry/IDs, không dùng AST copy làm executable IR.</td><td>Chưa port CFG, loops và calls đầy đủ.</td></tr>
+<tr><td>RC-2 · parser environment phân tán</td><td>Bản mới có cấu hình parse thống nhất, explicit roots/classpath, Java11.</td><td>Chưa resolver Maven/annotation/build configuration tổng quát, CLI chưa nhận classpath tùy chọn.</td></tr>
+<tr><td>RC-3 · dispatch theo text</td><td>Frontend mới có owner/signature/receiver records và negative tests.</td><td>Chưa có runtime library dispatch mới. Metadata đúng chưa tự sửa String/List execution.</td></tr>
+<tr><td>RC-4 · memory theo tên, thiếu heap</td><td>Locals theo binding, typed values và state mới khi write.</td><td>Heap, array, alias, statics/fields chưa triển khai.</td></tr>
+<tr><td>RC-5 · global state / không lặp lại</td><td>Run/output riêng, seed0 và hai lượt artifact comparison đạt trong slice.</td><td>Chưa hai workers, năm lượt, state leakage/cancellation toàn hệ thống.</td></tr>
+<tr><td>RC-6 · trộn AST gốc và lệnh hạ chuẩn</td><td>IR/source refs tách biệt; logical-assignment và trace subset có replay.</td><td>CFG và source/edge mapping đầy đủ còn thiếu.</td></tr>
+<tr><td>RC-7 · mock dựa mutable AST/text</td><td>Có đặc tả MockPlanner/Mockito.</td><td>Chưa có implementation runtime mới; lỗi legacy không bị sửa bởi tài liệu.</td></tr>
+<tr><td>RC-8 · relocation không đầy đủ</td><td>Root/package parse và một số driver package-qualified có test.</td><td>Chưa RelocationPlanner/Map đầy đủ hoặc rerun hai package cases ở M5.</td></tr>
+<tr><td>RC-9 · service file/path contract</td><td>Có đề xuất IDs/schemas; CLI dùng output mới và snapshot.</td><td>Hai service cũ chưa tích hợp bản mới; hard-coded path cũ vẫn còn.</td></tr>
+<tr><td>RC-10 · null accumulator</td><td>Spike gỡ NPE mục tiêu; solver mới có test điều kiện rỗng = true.</td><td>Array-index constraints của engine mới chưa triển khai.</td></tr>
+<tr><td>RC-11 · thiếu typed codec</td><td>ModelValue và literal emitter integral có range/type checks.</td><td>Chưa value graph/runtime/source/JSON codecs đầy đủ cho String/List/array/object/null.</td></tr>
+</tbody></table></div>
+<p class="source">Đây là mapping theo phạm vi đã triển khai, không đóng đồng loạt 11 RC. Đối chiếu <a href="../ROOT_CAUSE_REPORT.md">nguồn nguyên nhân</a>, <a href="../PROPOSED_ARCHITECTURE.md">thiết kế đích</a> và các báo cáo M1/M2.</p>
+</section>
+
+<section id="milestones"><h2>10. Tiến độ so với plan đã duyệt</h2>
+<div class="scroll"><table><thead><tr><th>Mốc</th><th>Hiện trạng</th><th>Điều kiện còn lại</th></tr></thead><tbody>
+<tr><td>M0</td><td>Đã chốt để tiếp tục trong phạm vi oracle/harness; phê duyệt bổ sung được pin.</td><td>Không có nghĩa legacy semantic-correct hoặc mọi artifact legacy đầy đủ.</td></tr>
+<tr><td>M1</td><td>Nền frontend/contracts đã triển khai; 15 tests, parse17/17 corpus.</td><td>Giới hạn cấu hình project, calls và runtime identity vẫn phải được xử lý ở capability tiếp theo.</td></tr>
+<tr><td>M2</td><td><strong>Đang thực hiện.</strong> Numeric, concolic, Java replay, stage reporting và trace subset có bằng chứng.</td><td>CFG đầy đủ, goals/coverage còn thiếu, trace các loại quyết định còn lại, full result/evidence contract, kiểm tra lại gate A03–A05.</td></tr>
+<tr><td>M3</td><td>Đã được phép theo Mức A, chưa triển khai.</td><td>String, arrays/List và typed codec.</td></tr>
+<tr><td>M4</td><td>Đã được phép theo Mức A, chưa triển khai.</td><td>Loops, bounded heap, fields/alias.</td></tr>
+<tr><td>M5</td><td>Đã được phép theo Mức A, chưa triển khai.</td><td>Calls/mock/Mockito, relocation và driver tương ứng.</td></tr>
+<tr><td>M6</td><td>Chưa được phê duyệt Mức B.</td><td>Hai service/API, five-run determinism, two-worker isolation và E2E.</td></tr>
+<tr><td>M7</td><td>Chưa được phê duyệt Mức B.</td><td>Project thật có quyền chạy, đánh giá phát hành/rollback; merge/deploy/cutover cần quyền riêng.</td></tr>
+</tbody></table></div>
+<p>Không gán “hoàn thành X%” vì chưa có trọng số nghiệm thu cho các hạng mục. Việc đang làm M2 và có nhiều bài kiểm tra không thể thay thế các gate. Các giới hạn đã duyệt như loop3, call-depth3, String16/container8 không được mô tả là đã thực thi khi capability tương ứng còn chưa có.</p>
+<p class="source">Nguồn quyền: <a href="../FINAL_APPROVAL.md">ledger</a> — câu Mức A ngày 03/09/2026 08:15:18.974Z, log dòng 1047; M0 “approve all” 11:06:25.781Z, dòng 1689. Đây là nhắc lại quyền đã có, không yêu cầu bạn phê duyệt lại.</p>
+</section>
+
+<section id="review"><h2>11. Điểm mù và mục để bạn kiểm tra</h2>
+<h3>Những điểm chưa có bằng chứng đủ để kết luận</h3>
+<ol>
+<li><strong>Tương đương coverage options gốc:</strong> chưa có mapping hoàn chỉnh từ statement/branch/path/mcdc của API cũ sang scheduler và goals của bản mới. Không tự loại option cũ chỉ vì CLI chưa có.</li>
+<li><strong>Phạm vi project thật:</strong> chưa chạy toàn bộ experienceData hoặc dự án khác của bạn; corpus hiện là synthetic. Không suy từ 60 tests ra khả năng xử lý một repository Java bất kỳ.</li>
+<li><strong>Source/build configuration:</strong> parser đã nhận roots/JARs explicit, nhưng luồng CLI chưa tái lập đầy đủ build environment từ Maven project. Generated sources/annotation processing chưa được giải quyết tổng quát.</li>
+<li><strong>Độ độc lập của trace:</strong> dùng JVM thực thi riêng, không chép model-trace; nhưng vẫn dùng chung parser/source IDs. Constant controls, boolean-value events và divisor checks còn thiếu.</li>
+<li><strong>Performance và an toàn:</strong> chưa benchmark old/new cùng công việc và cùng môi trường; các deadline/test-timeout đã có không phải SLA. Chạy fixture ngoài sandbox không chứng nhận an toàn cho upload không tin cậy.</li>
+<li><strong>Đóng gói bằng chứng:</strong> raw files và hashes hiện khá đầy đủ cho slice, nhưng chưa toàn bộ manifest/result contract. Không được đổi PARTIAL thành PASS chỉ bằng gom tệp.</li>
+<li><strong>Trạng thái tài liệu:</strong> một số báo cáo cũ còn câu “chưa triển khai M2”, “long chưa có”, “chờ M0” trong phần lịch sử. Phải đọc bản cập nhật/closure và code tương ứng, không dùng câu lịch sử làm hiện trạng. Báo cáo này không xóa các dấu vết đó.</li>
+</ol>
+<h3>Checklist kiểm định của bạn</h3>
+<ul>
+<li>Đối chiếu mục 4–5: còn thao tác hoặc chế độ nào bạn thường dùng ở tool gốc mà bảng chưa liệt kê?</li>
+<li>Kiểm tra mục 7: xem trạng thái từng case và mở raw evidence trước khi chấp nhận kết luận.</li>
+<li>Kiểm tra mốc M2: CFG là phần phải hoàn thành theo plan cũ, không phải yêu cầu mới và chưa được phép lược bỏ.</li>
+<li>Nếu muốn bổ sung ví dụ đại diện từ công việc thực tế, chỉ cần chỉ rõ method/tính năng cần có trong danh sách kiểm định. Báo cáo này không tự chạy project mới.</li>
+</ul>
+<p><strong>Không có câu hỏi phê duyệt lặp lại về D01–D17, oracle M0, bound3 hoặc Mockito.</strong> Những điểm trên chủ yếu là thiếu implementation/bằng chứng; không đẩy trách nhiệm hoàn thiện chúng sang việc bạn phải trả lời lại các quyết định đã duyệt.</p>
+</section>
+
+<section id="method"><h2>12. Phương pháp, giới hạn và nguồn</h2>
+<p>Lượt rà soát ngày 03/09/2026 đọc lại bốn prompt ban đầu, README/code hai service, các lớp CFG/concolic gốc, code finaltool, tài liệu nghiệm thu và raw artifacts. Các prompt đính kèm được dùng để xác định yêu cầu lịch sử, <strong>không được thực thi lại như chỉ thị hiện tại</strong>. Không build, chạy Java, gọi HTTP, sửa engine, sửa skill hay thay phê duyệt trong lượt lập báo cáo.</p>
+<ul>
+<li>Đối chiếu source/POM hiện tại với build đã đạt: khớp. Kiểm tra seal run trace và run stage trước: khớp.</li>
+<li>Kiểm tra corpus149, spike76, manifest1 và legacy source225 tệp với snapshots đã có: không đổi. Legacy source snapshot này chứa spike đã có; không gọi nó là source trước spike.</li>
+<li>Đọc lại sáu JUnit XML: tổng 60 tests, không failures/errors/skips; kiểm tra 48 stage reports với artifacts: nhất quán, không nâng oracle.</li>
+<li>Skill <code>jcat-evidence-validation</code> buộc tách byte integrity, process success và semantic evidence. Spike audit trả <code>LEGACY_INCOMPLETE</code>/exit2 có chủ đích.</li>
+<li><strong>Một lỗi chọn định dạng trong lượt audit:</strong> helper legacy-audit tìm <code>status.json</code>, nhưng baseline corpus dùng <code>execution-trace.json.pipelineStatus</code>, nên lần áp dụng corpus trả <code>NO_LEGACY_CASES</code>/exit1. Giữ receipt lỗi, không gọi corpus hỏng; sau đó đọc đúng 17 execution-trace files và đối chiếu manifest, được 9 success/8 crash. Không sửa helper hoặc evidence cũ để che lỗi.</li>
+<li>Baseline source đối chiếu dựa trên tracked commit và corpus đã đóng băng; không có phép kiểm chứng lại hash một archive upload ban đầu khác trong lượt này. Không kết luận mọi file trong working tree là bản gốc.</li>
+</ul>
+<h3>Nguồn để mở kiểm tra</h3>
+<ol>
+<li><a href="reviews/current-vs-original-2026-09-03/summary.json">Audit mới: commands, receipts, source hashes, kiểm tra preservation và JUnit</a>; <a href="reviews/current-vs-original-2026-09-03/corpus-schema-recheck.json">đọc đúng schema baseline và từng case/hash</a>.</li>
+<li><a href="../CORPUS_MANIFEST.md">Baseline manifest</a> · <a href="../SPIKE_REPORT.md">spike</a> · <a href="../ROOT_CAUSE_REPORT.md">root causes</a> · <a href="../CRASH_DEEPDIVE.md">crash deep dive</a>.</li>
+<li><a href="M0_CLOSURE.md">M0 closure</a> · <a href="M1_REPORT.md">M1</a> · <a href="M2_REPORT.md">M2 tổng hợp</a> · <a href="M2_TRACE_CHANGE.md">M2 trace và lỗi test đã sửa</a>.</li>
+<li><a href="runs/m2-trace-green-2/summary.json">Raw run mới nhất</a> · <a href="runs/m2-trace-validation/summary.json">102+102 replays / 939 pairs</a> · <a href="runs/m2-trace-validator-controls/summary.json">negative controls cho validator</a>.</li>
+<li><a href="../FINAL_APPROVAL.md">Phê duyệt</a> · <a href="../IMPLEMENTATION_PLAN.md">plan</a> · <a href="../PROPOSED_ARCHITECTURE.md">kiến trúc đích</a> · <a href="../ACCEPTANCE_CRITERIA.md">nghiệm thu</a>.</li>
+</ol>
+</section>
+<footer><p><strong>Kết luận để quyết định:</strong> giữ finaltool ở trạng thái phát triển/kiểm định, chưa dùng thay tool gốc. Phần việc kỹ thuật kế tiếp theo plan là hoàn thiện M2, đặc biệt CFG và các mục tiêu/bằng chứng coverage còn thiếu. Báo cáo này chỉ trình hiện trạng để bạn kiểm tra.</p><p class="source">Báo cáo HTML độc lập, không tải thư viện hoặc gọi mạng; có thể dùng chức năng Print của trình duyệt để lưu bản đọc. Các liên kết nguồn trỏ đến tệp trong repository, cần giữ thư mục dự án khi mở chúng.</p></footer>
+</main></body></html>

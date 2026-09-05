@@ -1,0 +1,8 @@
+{
+  "command": "python3 -B skills/jcat-evidence-validation/scripts/evidence.py snapshot corpus --output skill-validation/jcat-evidence-validation/baseline-before.json",
+  "chunk_id": "992a02",
+  "wall_time_seconds": 0.000003,
+  "exit_code": 0,
+  "original_token_count": 64,
+  "output": "{\n  \"check\": \"snapshot\",\n  \"verdict\": \"CAPTURED\",\n  \"output\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/baseline-before.json\",\n  \"sha256\": \"4ca21754020122fb7f38fbfcea02d6c1e5b6bd5bcdc779e5e61e63cb8991996a\",\n  \"files\": 149\n}\n"
+}

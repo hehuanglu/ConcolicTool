@@ -1,0 +1,8 @@
+--- /Users/hahoangloc/Working/JCAT/spike-results/determinism/repeated-primitive-basic/trace-1.txt	2026-09-02 22:17:02
++++ /Users/hahoangloc/Working/JCAT/spike-results/determinism/repeated-primitive-basic/trace-2.txt	2026-09-02 22:17:07
+@@ -1,2 +1,2 @@
+ !enabled===false===true===1---end---x > 10===true===false===2---end---return 1;
+-===false===false===2---end---0.70675===1
+\ No newline at end of file
++===false===false===2---end---1.117083===1
+\ No newline at end of file

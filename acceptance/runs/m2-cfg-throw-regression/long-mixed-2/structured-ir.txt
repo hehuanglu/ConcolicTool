@@ -1,0 +1,6 @@
+STMT src/main/java/LongExpressions.java:31 block
+STMT src/main/java/LongExpressions.java:32 return
+EXPR src/main/java/LongExpressions.java:33 INT64 +  0 storage=long
+EXPR src/main/java/LongExpressions.java:34 INT32 variable LLongExpressions;.mixed(IJ)J#x#0#0 0 storage=int
+EXPR src/main/java/LongExpressions.java:35 INT32 literal  1 storage=int
+EXPR src/main/java/LongExpressions.java:36 INT64 variable LLongExpressions;.mixed(IJ)J#y#0#1 0 storage=long

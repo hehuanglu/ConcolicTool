@@ -1,0 +1,11 @@
+src/main/java/NarrowingExpressions.java:13/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/NarrowingExpressions.java:15/cfg/BRANCH/ternary-condition
+src/main/java/NarrowingExpressions.java:16
+src/main/java/NarrowingExpressions.java:17
+src/main/java/NarrowingExpressions.java:19
+src/main/java/NarrowingExpressions.java:20
+src/main/java/NarrowingExpressions.java:14/expression-value/0/cfg/BRANCH/return
+src/main/java/NarrowingExpressions.java:21
+src/main/java/NarrowingExpressions.java:13/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/NarrowingExpressions.java:16/boolean-value/0=true:(BOOL < [(INT32 cast:byte [(INT32 var:LNarrowingExpressions;.byteBranch(I)I#x#0#0)]), (INT32 const:0)])
+src/main/java/NarrowingExpressions.java:15=true:(BOOL < [(INT32 cast:byte [(INT32 var:LNarrowingExpressions;.byteBranch(I)I#x#0#0)]), (INT32 const:0)])

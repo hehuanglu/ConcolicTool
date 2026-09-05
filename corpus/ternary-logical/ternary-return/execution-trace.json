@@ -1,0 +1,6 @@
+{
+  "pipelineStatus": "success",
+  "exitCode": 0,
+  "durationSeconds": 4,
+  "rawTrace": "x > 0===false===true===0---end---return -x;\n===false===false===0---end---0.584875===0"
+}

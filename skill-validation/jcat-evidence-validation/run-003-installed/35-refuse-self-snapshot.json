@@ -1,0 +1,19 @@
+{
+  "name": "refuse-self-snapshot",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/.codex/skills/jcat-evidence-validation/scripts/evidence.py",
+    "snapshot",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-003-installed/protected",
+    "--output",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-003-installed/protected/snapshot.json"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "SNAPSHOT_INSIDE_BASELINE",
+  "exitCode": 1,
+  "stdout": "{\n  \"check\": \"snapshot\",\n  \"verdict\": \"INVALID\",\n  \"error\": \"SNAPSHOT_INSIDE_BASELINE\",\n  \"errorType\": \"Invalid\"\n}\n",
+  "stderr": "",
+  "passed": true,
+  "timestamp": "2026-09-03T08:26:38.987797+00:00"
+}

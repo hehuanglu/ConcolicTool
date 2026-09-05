@@ -1,0 +1,17 @@
+{
+  "name": "legacy-caught-error",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "legacy-audit",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-002/legacy"
+  ],
+  "expectedExit": 2,
+  "expectedToken": "L\u1ed7i \u00e9p ki\u1ec3u d\u1eef li\u1ec7u t\u1eeb Z3",
+  "exitCode": 2,
+  "stdout": "{\n  \"check\": \"legacy\",\n  \"verdict\": \"LEGACY_INCOMPLETE\",\n  \"cases\": [\n    {\n      \"caseId\": \"synthetic-legacy\",\n      \"declaredStatus\": \"success\",\n      \"statusFile\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-002/legacy/status.json\",\n      \"statusSha256\": \"448bee207b7639fbf06ee563ace19a4c32eb485144644fc4508c4cc4bbe36370\",\n      \"logFile\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-002/legacy/run-log.txt\",\n      \"logSha256\": \"41ce2bf4c91063a13dd56181163dc9f63364415af389bbd5ca0c660e703652b1\",\n      \"observedMarkers\": [\n        {\n          \"line\": 1,\n          \"marker\": \"L\u1ed7i \u00e9p ki\u1ec3u d\u1eef li\u1ec7u t\u1eeb Z3\"\n        }\n      ],\n      \"resultLines\": [\n        {\n          \"line\": 2,\n          \"text\": \"CORPUS_RESULT=[null]\"\n        }\n      ]\n    }\n  ],\n  \"semanticCorrectness\": \"NOT_CERTIFIED\",\n  \"freshness\": \"NOT_VERIFIED\"\n}\n",
+  "stderr": "",
+  "passed": true,
+  "timestamp": "2026-09-03T08:24:08.568031+00:00"
+}

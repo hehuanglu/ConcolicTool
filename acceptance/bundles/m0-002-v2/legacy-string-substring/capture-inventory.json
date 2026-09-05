@@ -1,0 +1,33 @@
+{
+  "files": [
+    {
+      "path": "captured/5-TestData.txt",
+      "originalPath": "core-engine/cfg/src/main/java/data/TestData.txt",
+      "sha256": "68a383831107399ddb66b5a9466b22fe75b9c43097c3bb8963c59997ebbb9759",
+      "bytes": 11,
+      "status": "CAPTURED"
+    },
+    {
+      "path": "captured/8-StringSubstring.java",
+      "originalPath": "core-engine/cfg/src/main/java/data/clonedProject/StringSubstring.java",
+      "sha256": "d77b9408fd882a1e5edfa106804372397da058f318af4c3de9a585f02492a04f",
+      "bytes": 2115,
+      "status": "CAPTURED"
+    },
+    {
+      "path": "captured/10-TestDriver.java",
+      "originalPath": "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java",
+      "sha256": "a342e208add5a0c57e5cde75f42ac037e03dd7e37d57c46869d311b592022d38",
+      "bytes": 1841,
+      "status": "CAPTURED"
+    },
+    {
+      "path": "captured/12-runTestDriverData.txt",
+      "originalPath": "core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt",
+      "sha256": "8a1875e7d160457d6a906f39a3c9962b48d89753cfd9c371abfa0bef2e8af85f",
+      "bytes": 133,
+      "status": "CAPTURED"
+    }
+  ],
+  "note": "Empty raw files retained on disk and hashed here, not supplied as valid stage artifacts."
+}

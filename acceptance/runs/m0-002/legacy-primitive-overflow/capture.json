@@ -1,0 +1,22 @@
+{
+  "runId": "legacy-primitive-overflow",
+  "caseId": "primitive-overflow",
+  "artifactHashes": {
+    "core-engine/cfg/src/main/java/data/clonedProject/PrimitiveOverflow.class": "b2007471b20f34f9c133277d61aaac9937eef47102770e76eb29227667e21e92",
+    "core-engine/cfg/src/main/java/data/clonedProject/PrimitiveOverflow.java": "a3ea0dbb3011126e20a0ed3f36a68d232dff8ac08bd28077d9f6432ce5c3335c",
+    "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.class": "c543f8406225613f287dad6cf845d7319621511f87df44210848bd25604e2f50",
+    "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java": "f564fb0637a3d07d924b3b82a71f00a4acaa6f43c8575591cc82796fb8448661",
+    "core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt": "1fa4f118e0b38ecc25ee5120ea52e2e619d890fd4ce08e21a8e4de298c94bbb4",
+    "core-engine/cfg/target/classes/data/clonedProject/PrimitiveOverflow.class": "b2007471b20f34f9c133277d61aaac9937eef47102770e76eb29227667e21e92"
+  },
+  "captureStatus": "FRESH_WORKSPACE_FINAL_ARTIFACTS_ONLY",
+  "missing": [
+    "per-path constraints",
+    "per-path models",
+    "typed values",
+    "oracle-approved replay"
+  ],
+  "processExitCode": 0,
+  "semanticStatus": "NOT_CERTIFIED",
+  "note": "Files belong to this invocation; intermediate path overwrites inside legacy are not reconstructed. Exit zero is not stage success."
+}

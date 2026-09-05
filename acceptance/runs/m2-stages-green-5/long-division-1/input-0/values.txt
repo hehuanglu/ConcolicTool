@@ -1,0 +1,3 @@
+x:long/INT64=0
+returnType=long
+outcome=java.lang.ArithmeticException

@@ -1,0 +1,62 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< org.jcat:finaltool >-------------------------
+[INFO] Building finaltool 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finaltool ---
+[INFO] skip non existing resourceDirectory /Users/hahoangloc/Working/JCAT/finaltool/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finaltool ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 19 source files with javac [debug release 11] to target/classes
+[INFO] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/frontend/JdtFrontend.java: Some input files use or override a deprecated API.
+[INFO] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/frontend/JdtFrontend.java: Recompile with -Xlint:deprecation for details.
+[INFO] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/solver/Z3Solver.java: /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/solver/Z3Solver.java uses unchecked or unsafe operations.
+[INFO] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/solver/Z3Solver.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ finaltool ---
+[INFO] skip non existing resourceDirectory /Users/hahoangloc/Working/JCAT/finaltool/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ finaltool ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 7 source files with javac [debug release 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ finaltool ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running jcat.domain.CfgTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.703 s <<< FAILURE! - in jcat.domain.CfgTest
+[ERROR] labeledBreakAndContinueUseNamedLexicalTargets(jcat.domain.CfgTest)  Time elapsed: 0.674 s  <<< ERROR!
+java.lang.IllegalArgumentException: UNSUPPORTED_M2: LabeledStatement @ 64
+	at jcat.domain.CfgTest.lower(CfgTest.java:26)
+	at jcat.domain.CfgTest.labeledBreakAndContinueUseNamedLexicalTargets(CfgTest.java:176)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR]   CfgTest.labeledBreakAndContinueUseNamedLexicalTargets:176->lower:26 » IllegalArgument
+[INFO] 
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.200 s
+[INFO] Finished at: 2026-09-04T15:42:33+07:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.22.2:test (default-test) on project finaltool: There are test failures.
+[ERROR] 
+[ERROR] Please refer to /Users/hahoangloc/Working/JCAT/finaltool/target/surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

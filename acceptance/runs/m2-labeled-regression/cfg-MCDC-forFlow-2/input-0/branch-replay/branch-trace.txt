@@ -1,0 +1,7 @@
+src/main/java/CfgControls.java:351=true
+src/main/java/CfgControls.java:359/mcdc-condition/0=false
+src/main/java/CfgControls.java:351=true
+src/main/java/CfgControls.java:359/mcdc-condition/0=true
+src/main/java/CfgControls.java:351=true
+src/main/java/CfgControls.java:359/mcdc-condition/0=false
+src/main/java/CfgControls.java:351=false

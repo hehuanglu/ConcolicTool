@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-validation/run-seal.json",
+  "sha256": "679c11c41f82152967ab1e3d22717fce90e1ee55a96cc3f701c223963770a104",
+  "files": 11216
+}

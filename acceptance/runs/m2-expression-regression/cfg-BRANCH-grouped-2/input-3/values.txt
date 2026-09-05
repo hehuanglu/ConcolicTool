@@ -1,0 +1,3 @@
+x:int/INT32=-2
+returnType=int
+outcome=19

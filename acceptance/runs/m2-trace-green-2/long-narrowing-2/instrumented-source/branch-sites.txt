@@ -1,0 +1,2 @@
+scope=if,ternary,short-circuit;constant-controls-excluded;not-full-coverage
+src/main/java/LongExpressions.java:83	src/main/java/LongExpressions.java	456	5

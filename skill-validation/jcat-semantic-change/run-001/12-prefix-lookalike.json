@@ -1,0 +1,16 @@
+{
+  "name": "prefix-lookalike",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-001/prefix-lookalike"
+  ],
+  "expectedExit": 0,
+  "expectedToken": "NO_DIRECT_REFERENCES_FOUND",
+  "passed": true,
+  "exitCode": 0,
+  "stdout": "{\n  \"verdict\": \"NO_DIRECT_REFERENCES_FOUND\",\n  \"files\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-001/prefix-lookalike/Example.java\",\n      \"sha256\": \"2205f741fec40b07382d65ac6ddb35e966b00c59541f137f680ce1ca9423957e\"\n    }\n  ],\n  \"violations\": [],\n  \"inconclusive\": [],\n  \"semanticCorrectness\": \"NOT_CERTIFIED\",\n  \"transitiveDependencies\": \"NOT_CHECKED\"\n}\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:34:07.807775+00:00"
+}

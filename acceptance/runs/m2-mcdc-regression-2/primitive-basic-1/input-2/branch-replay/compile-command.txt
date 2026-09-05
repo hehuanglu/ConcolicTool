@@ -1,0 +1,9 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-2/primitive-basic-1/input-2/branch-replay/classes
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-2/primitive-basic-1/instrumented-source/PrimitiveBasic.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-2/primitive-basic-1/instrumented-source/__jcat_trace_aa9505e420667dc3/Recorder.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-2/primitive-basic-1/input-2/branch-replay/JcatReplay.java

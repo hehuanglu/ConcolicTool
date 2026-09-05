@@ -1,0 +1,18 @@
+{
+  "checks": [
+    {
+      "run": "unchanged",
+      "mode": "BRANCH",
+      "nodes": 13,
+      "edges": 13,
+      "inputs": 5,
+      "switchDispatchWitnesses": 5,
+      "goals": 3,
+      "witnessedGoals": 3,
+      "mcdcWitnesses": 0,
+      "status": "CONSISTENT_NOT_CERTIFIED"
+    }
+  ],
+  "errors": [],
+  "scope": "Saved CFG, selected Java control events, and observed masking MC/DC witness pairs; not full CFG or infeasibility certification"
+}

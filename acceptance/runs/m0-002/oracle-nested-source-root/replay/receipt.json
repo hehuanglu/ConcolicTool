@@ -1,0 +1,14 @@
+{
+  "command": [
+    "java",
+    "-cp",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/oracle-nested-source-root/classes",
+    "OracleCandidate"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/oracle-nested-source-root",
+  "startedEpoch": 1788426921.7665548,
+  "durationSeconds": 0.07479023933410645,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

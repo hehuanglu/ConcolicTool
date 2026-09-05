@@ -1,0 +1,17 @@
+src/main/java/CfgControls.java:196/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/CfgControls.java:197/cfg/BRANCH/if
+src/main/java/CfgControls.java:198
+src/main/java/CfgControls.java:199
+src/main/java/CfgControls.java:200
+src/main/java/CfgControls.java:201
+src/main/java/CfgControls.java:202
+src/main/java/CfgControls.java:203
+src/main/java/CfgControls.java:204
+src/main/java/CfgControls.java:205/cfg/BRANCH/return
+src/main/java/CfgControls.java:206
+src/main/java/CfgControls.java:196/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/CfgControls.java:199/boolean-value/0=true:(BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)])
+src/main/java/CfgControls.java:198/short-circuit/1=true:(BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)])
+src/main/java/CfgControls.java:202/boolean-value/0=true:(BOOL < [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:10)])
+src/main/java/CfgControls.java:198/boolean-value/0=true:(BOOL < [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:10)])
+src/main/java/CfgControls.java:197=true:(BOOL < [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:10)])

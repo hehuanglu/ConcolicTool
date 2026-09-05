@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-long-green-seal.json",
+  "sha256": "62741dd66e19938496296cb71b6274579141a944fa32fa1381f52f40808a01e5",
+  "files": 2258
+}

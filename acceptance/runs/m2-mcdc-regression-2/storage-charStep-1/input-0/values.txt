@@ -1,0 +1,3 @@
+x:char/INT32=0
+returnType=char
+outcome=65535

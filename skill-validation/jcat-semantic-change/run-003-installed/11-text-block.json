@@ -1,0 +1,16 @@
+{
+  "name": "text-block",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/.codex/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/text-block"
+  ],
+  "expectedExit": 0,
+  "expectedToken": "NO_DIRECT_REFERENCES_FOUND",
+  "passed": true,
+  "exitCode": 0,
+  "stdout": "{\n  \"verdict\": \"NO_DIRECT_REFERENCES_FOUND\",\n  \"files\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/text-block/Example.java\",\n      \"sha256\": \"92334d6b72c4ad83958a9ebfb3b5dca82a97b922eb80dbd7293233466ba0697b\"\n    }\n  ],\n  \"violations\": [],\n  \"inconclusive\": [],\n  \"semanticCorrectness\": \"NOT_CERTIFIED\",\n  \"transitiveDependencies\": \"NOT_CHECKED\"\n}\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:37:37.893512+00:00"
+}

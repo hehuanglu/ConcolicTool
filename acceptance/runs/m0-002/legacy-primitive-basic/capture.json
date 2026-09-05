@@ -1,0 +1,23 @@
+{
+  "runId": "legacy-primitive-basic",
+  "caseId": "primitive-basic",
+  "artifactHashes": {
+    "core-engine/cfg/src/main/java/data/TestData.txt": "f8dab321a195e53b630631408b23d037d74a9557567ba46b6ee651c6fefa3676",
+    "core-engine/cfg/src/main/java/data/clonedProject/PrimitiveBasic.class": "c99b396f5b0614058918266adc66d011025a2266c0bc970ab0312be9fb4c5fef",
+    "core-engine/cfg/src/main/java/data/clonedProject/PrimitiveBasic.java": "9ba37ea52fb60c83a9f3db4d441f1ec6315619d742fa54b0273ef4443f7aad2a",
+    "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.class": "d06a424b48dd7f625b358078d2c4ef1c8909bc92176ecef81c3a3e5e3adb33df",
+    "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java": "5f6d9af0d1f3610cb08ae34061bb675ff7f7a3bfcce2f33e1338b02f3bc2a813",
+    "core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt": "85d61dcdb91b3e37fad39b794b8734843689fc67b7126bf003024875578ed603",
+    "core-engine/cfg/target/classes/data/clonedProject/PrimitiveBasic.class": "c99b396f5b0614058918266adc66d011025a2266c0bc970ab0312be9fb4c5fef"
+  },
+  "captureStatus": "FRESH_WORKSPACE_FINAL_ARTIFACTS_ONLY",
+  "missing": [
+    "per-path constraints",
+    "per-path models",
+    "typed values",
+    "oracle-approved replay"
+  ],
+  "processExitCode": 0,
+  "semanticStatus": "NOT_CERTIFIED",
+  "note": "Files belong to this invocation; intermediate path overwrites inside legacy are not reconstructed. Exit zero is not stage success."
+}

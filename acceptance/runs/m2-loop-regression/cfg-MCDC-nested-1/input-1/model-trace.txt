@@ -1,0 +1,26 @@
+src/main/java/CfgControls.java:217/cfg-entry/0/cfg/MCDC/entry
+src/main/java/CfgControls.java:220/cfg/MCDC/eval
+src/main/java/CfgControls.java:220
+src/main/java/CfgControls.java:222
+src/main/java/CfgControls.java:223/cfg/MCDC/switch
+src/main/java/CfgControls.java:224
+src/main/java/CfgControls.java:225/cfg/MCDC/case
+src/main/java/CfgControls.java:227/cfg/MCDC/switch
+src/main/java/CfgControls.java:228
+src/main/java/CfgControls.java:229
+src/main/java/CfgControls.java:230
+src/main/java/CfgControls.java:231/cfg/MCDC/case
+src/main/java/CfgControls.java:233/cfg/MCDC/eval
+src/main/java/CfgControls.java:234
+src/main/java/CfgControls.java:236
+src/main/java/CfgControls.java:237/cfg/MCDC/break
+src/main/java/CfgControls.java:241/cfg/MCDC/eval
+src/main/java/CfgControls.java:242
+src/main/java/CfgControls.java:244/cfg/MCDC/break
+src/main/java/CfgControls.java:248/cfg/MCDC/return
+src/main/java/CfgControls.java:249
+src/main/java/CfgControls.java:217/cfg-exit/0/cfg/MCDC/exit
+src/main/java/CfgControls.java:223/switch-case/0=true:(BOOL == [(INT32 var:LCfgControls;.nested(I)I#x#0#0), (INT32 const:1)])
+src/main/java/CfgControls.java:223/switch-case/1=false:(BOOL & [(BOOL const:1), (BOOL ! [(BOOL == [(INT32 var:LCfgControls;.nested(I)I#x#0#0), (INT32 const:1)])])])
+src/main/java/CfgControls.java:227/switch-case/0=true:(BOOL == [(INT32 + [(INT32 var:LCfgControls;.nested(I)I#x#0#0), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/CfgControls.java:227/switch-case/1=false:(BOOL & [(BOOL const:1), (BOOL ! [(BOOL == [(INT32 + [(INT32 var:LCfgControls;.nested(I)I#x#0#0), (INT32 const:1)]), (INT32 const:2)])])])

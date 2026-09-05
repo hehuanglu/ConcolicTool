@@ -1,0 +1,6 @@
+{
+  "pipelineStatus": "success",
+  "exitCode": 0,
+  "durationSeconds": 3,
+  "rawTrace": "int y=x + 1;\n===false===false===1---end---y < x===false===true===2---end---return 0;\n===false===false===2---end---0.638084===0"
+}

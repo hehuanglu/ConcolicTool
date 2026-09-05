@@ -1,0 +1,9 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression/storage-byteBranch-2/input-1/branch-replay/classes
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression/storage-byteBranch-2/instrumented-source/NarrowStorage.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression/storage-byteBranch-2/instrumented-source/__jcat_trace_ccbbe5799ee1cd5e/Recorder.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression/storage-byteBranch-2/input-1/branch-replay/JcatReplay.java

@@ -1,0 +1,4 @@
+/Users/hahoangloc/Working/JCAT/acceptance/runs/harness-tests-001/second/Broken.java:1: error: ';' expected
+public class Broken { syntax error }
+                                  ^
+1 error

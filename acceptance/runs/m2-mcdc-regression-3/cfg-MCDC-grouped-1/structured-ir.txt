@@ -1,0 +1,23 @@
+STMT src/main/java/CfgControls.java:83 block
+STMT src/main/java/CfgControls.java:84 block
+STMT src/main/java/CfgControls.java:86 eval
+EXPR src/main/java/CfgControls.java:86 INT32 assign LCfgControls;.grouped(I)I#r 0 storage=int
+EXPR src/main/java/CfgControls.java:88 INT32 literal  0 storage=int
+STMT src/main/java/CfgControls.java:89 switch
+EXPR src/main/java/CfgControls.java:90 INT32 post++ LCfgControls;.grouped(I)I#x#0#0 0 storage=int
+STMT src/main/java/CfgControls.java:92 case
+EXPR src/main/java/CfgControls.java:93 INT32 literal  1 storage=int
+STMT src/main/java/CfgControls.java:94 case
+EXPR src/main/java/CfgControls.java:95 INT32 literal  2 storage=int
+STMT src/main/java/CfgControls.java:96 eval
+EXPR src/main/java/CfgControls.java:97 INT32 assign LCfgControls;.grouped(I)I#r 0 storage=int
+EXPR src/main/java/CfgControls.java:99 INT32 literal  10 storage=int
+STMT src/main/java/CfgControls.java:100 break
+STMT src/main/java/CfgControls.java:101 case
+STMT src/main/java/CfgControls.java:102 eval
+EXPR src/main/java/CfgControls.java:103 INT32 assign LCfgControls;.grouped(I)I#r 0 storage=int
+EXPR src/main/java/CfgControls.java:105 INT32 literal  20 storage=int
+STMT src/main/java/CfgControls.java:106 return
+EXPR src/main/java/CfgControls.java:107 INT32 +  0 storage=int
+EXPR src/main/java/CfgControls.java:108 INT32 variable LCfgControls;.grouped(I)I#r 0 storage=int
+EXPR src/main/java/CfgControls.java:109 INT32 variable LCfgControls;.grouped(I)I#x#0#0 0 storage=int

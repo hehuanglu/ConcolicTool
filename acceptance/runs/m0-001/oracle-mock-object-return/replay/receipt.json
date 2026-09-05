@@ -1,0 +1,13 @@
+{
+  "command": [
+    "java",
+    "-cp",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-mock-object-return/classes",
+    "OracleCandidate"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-mock-object-return",
+  "startedEpoch": 1788425654.088449,
+  "durationSeconds": 0.07142186164855957,
+  "exitCode": 0,
+  "timedOut": false
+}

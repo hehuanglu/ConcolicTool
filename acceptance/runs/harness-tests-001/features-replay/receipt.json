@@ -1,0 +1,14 @@
+{
+  "command": [
+    "java",
+    "-cp",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/harness-tests-001/feature-classes",
+    "FeatureCandidates"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/harness-tests-001",
+  "startedEpoch": 1788426908.823595,
+  "durationSeconds": 0.12230491638183594,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

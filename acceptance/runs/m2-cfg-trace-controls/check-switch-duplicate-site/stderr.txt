@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/hahoangloc/Working/JCAT/acceptance/harness/validate_stage_reports.py", line 70, in <module>
+    results=[validate(path) for path in paths]
+             ~~~~~~~~^^^^^^
+  File "/Users/hahoangloc/Working/JCAT/acceptance/harness/validate_stage_reports.py", line 55, in validate
+    require(parts[1] not in alternatives and parts[1] not in ids,'duplicate switch event')
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hahoangloc/Working/JCAT/acceptance/harness/validate_stage_reports.py", line 7, in require
+    if not condition: raise ValueError(message)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: duplicate switch event

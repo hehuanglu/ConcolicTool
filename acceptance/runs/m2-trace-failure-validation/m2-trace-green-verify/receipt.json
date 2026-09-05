@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "verify",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-green",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-green-seal.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788441295.3463979,
+  "durationSeconds": 0.13311529159545898,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

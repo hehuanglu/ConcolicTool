@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-3/build/src/main/java/jcat/domain"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788438741.8513658,
+  "durationSeconds": 1.406886339187622,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

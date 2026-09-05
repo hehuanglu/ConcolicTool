@@ -1,0 +1,24 @@
+src/main/java/LogicalAssignment.java:15/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/LogicalAssignment.java:21/cfg/BRANCH/condition
+src/main/java/LogicalAssignment.java:21
+src/main/java/LogicalAssignment.java:22
+src/main/java/LogicalAssignment.java:23
+src/main/java/LogicalAssignment.java:24/cfg/BRANCH/condition
+src/main/java/LogicalAssignment.java:24
+src/main/java/LogicalAssignment.java:26
+src/main/java/LogicalAssignment.java:27
+src/main/java/LogicalAssignment.java:28
+src/main/java/LogicalAssignment.java:29
+src/main/java/LogicalAssignment.java:18/expression-logical-true/0/cfg/BRANCH/eval
+src/main/java/LogicalAssignment.java:18
+src/main/java/LogicalAssignment.java:20/logical-result-true/0
+src/main/java/LogicalAssignment.java:30/cfg/BRANCH/return
+src/main/java/LogicalAssignment.java:31
+src/main/java/LogicalAssignment.java:15/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/LogicalAssignment.java:21/boolean-value/0=true:(BOOL != [(INT32 var:LLogicalAssignment;.check(II)Z#x#0#0), (INT32 const:0)])
+src/main/java/LogicalAssignment.java:21/mcdc-condition/0=true:(BOOL != [(INT32 var:LLogicalAssignment;.check(II)Z#x#0#0), (INT32 const:0)])
+src/main/java/LogicalAssignment.java:26/operator/1/divisor-nonzero/0=true:(BOOL != [(INT32 var:LLogicalAssignment;.check(II)Z#x#0#0), (INT32 const:0)])
+src/main/java/LogicalAssignment.java:24/boolean-value/0=true:(BOOL > [(INT32 / [(INT32 const:10), (INT32 var:LLogicalAssignment;.check(II)Z#x#0#0)]), (INT32 var:LLogicalAssignment;.check(II)Z#y#0#1)])
+src/main/java/LogicalAssignment.java:24/mcdc-condition/0=true:(BOOL > [(INT32 / [(INT32 const:10), (INT32 var:LLogicalAssignment;.check(II)Z#x#0#0)]), (INT32 var:LLogicalAssignment;.check(II)Z#y#0#1)])
+src/main/java/LogicalAssignment.java:18/boolean-value/0=true:(BOOL const:1)
+src/main/java/LogicalAssignment.java:31/boolean-value/0=true:(BOOL const:1)

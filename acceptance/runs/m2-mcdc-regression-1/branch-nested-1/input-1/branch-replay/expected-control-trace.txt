@@ -1,0 +1,4 @@
+src/main/java/BranchControls.java:101/short-circuit/1=true
+src/main/java/BranchControls.java:100/short-circuit/1=true
+src/main/java/BranchControls.java:98=true
+src/main/java/BranchControls.java:114=true

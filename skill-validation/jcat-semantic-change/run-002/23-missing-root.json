@@ -1,0 +1,16 @@
+{
+  "name": "missing-root",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-002/missing"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "MISSING_DOMAIN_ROOT",
+  "passed": true,
+  "exitCode": 1,
+  "stdout": "{\n  \"verdict\": \"INVALID\",\n  \"error\": \"MISSING_DOMAIN_ROOT:/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-002/missing\"\n}\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:34:42.608967+00:00"
+}

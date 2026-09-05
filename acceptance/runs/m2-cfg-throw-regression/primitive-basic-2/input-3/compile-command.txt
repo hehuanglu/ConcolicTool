@@ -1,0 +1,8 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-regression/primitive-basic-2/input-3/classes
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-regression/primitive-basic-2/snapshot/src/main/java/PrimitiveBasic.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-regression/primitive-basic-2/input-3/JcatReplay.java

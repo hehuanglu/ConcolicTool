@@ -1,0 +1,16 @@
+{
+  "name": "nested-file",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/.codex/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/nested"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "FORBIDDEN_DOMAIN_REFERENCE",
+  "passed": true,
+  "exitCode": 1,
+  "stdout": "{\n  \"verdict\": \"VIOLATION\",\n  \"files\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/nested/Clean.java\",\n      \"sha256\": \"1ce90d6a0779a15e1a6b94d1865ce8bf1caeb6be24b20346b11e2a753ae9b889\"\n    },\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/nested/a/Bad.java\",\n      \"sha256\": \"c584b4088421db95e07b36430d3678bfbc50244a5e82afd8f169fe4ffa1bfbd0\"\n    }\n  ],\n  \"violations\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/nested/a/Bad.java\",\n      \"line\": 1,\n      \"reference\": \"com.microsoft.z3\",\n      \"code\": \"FORBIDDEN_DOMAIN_REFERENCE\"\n    }\n  ],\n  \"inconclusive\": [],\n  \"semanticCorrectness\": \"NOT_CERTIFIED\",\n  \"transitiveDependencies\": \"NOT_CHECKED\"\n}\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:37:38.794376+00:00"
+}

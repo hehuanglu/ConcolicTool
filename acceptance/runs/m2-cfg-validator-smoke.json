@@ -1,0 +1,17 @@
+{
+  "checks": [
+    {
+      "run": "primitive-basic-1",
+      "mode": "BRANCH",
+      "nodes": 5,
+      "edges": 5,
+      "inputs": 4,
+      "switchDispatchWitnesses": 0,
+      "goals": 2,
+      "witnessedGoals": 2,
+      "status": "CONSISTENT_NOT_CERTIFIED"
+    }
+  ],
+  "errors": [],
+  "scope": "Saved CFG and selected Java control events; not MC/DC pairs or full CFG certification"
+}

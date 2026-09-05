@@ -1,0 +1,17 @@
+{
+  "name": "missing-legacy-log",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "legacy-audit",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-001/legacy"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "MISSING_ARTIFACT",
+  "exitCode": 1,
+  "stdout": "{\n  \"check\": \"legacy-audit\",\n  \"verdict\": \"INVALID\",\n  \"error\": \"MISSING_ARTIFACT:run-log.txt\",\n  \"errorType\": \"Invalid\"\n}\n",
+  "stderr": "",
+  "passed": true,
+  "timestamp": "2026-09-03T08:23:32.962683+00:00"
+}

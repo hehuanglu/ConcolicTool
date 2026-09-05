@@ -1,0 +1,96 @@
+{
+  "checks": [
+    {
+      "bundle": "legacy-array-index",
+      "exitCode": 2,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-list-get-size",
+      "exitCode": 2,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-logical-assignment",
+      "exitCode": 1,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-loop-enhanced-for",
+      "exitCode": 2,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-loop-for-while",
+      "exitCode": 2,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-mock-object-return",
+      "exitCode": 1,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-mock-static",
+      "exitCode": 1,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-nested-source-root",
+      "exitCode": 1,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-object-alias-shadow",
+      "exitCode": 2,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-object-field-basic",
+      "exitCode": 2,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-package-basic",
+      "exitCode": 2,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-primitive-basic",
+      "exitCode": 2,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-primitive-overflow",
+      "exitCode": 2,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-repeated-primitive-basic",
+      "exitCode": 2,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-repeated-primitive-basic-repeat",
+      "exitCode": 2,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-string-basic",
+      "exitCode": 2,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-string-substring",
+      "exitCode": 2,
+      "expected": 2
+    },
+    {
+      "bundle": "legacy-ternary-return",
+      "exitCode": 2,
+      "expected": 2
+    }
+  ],
+  "expectedIncomplete": 14,
+  "semanticStatus": "NOT_CERTIFIED"
+}

@@ -1,0 +1,2 @@
+scope=if,ternary,short-circuit;constant-controls-excluded;not-full-coverage
+src/main/java/TernaryReturn.java:14	src/main/java/TernaryReturn.java	74	5

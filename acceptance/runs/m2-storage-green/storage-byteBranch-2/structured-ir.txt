@@ -1,0 +1,15 @@
+STMT src/main/java/NarrowStorage.java:36 block
+STMT src/main/java/NarrowStorage.java:37 if
+EXPR src/main/java/NarrowStorage.java:38 BOOL >  0 storage=boolean
+EXPR src/main/java/NarrowStorage.java:39 INT32 variable LNarrowStorage;.byteBranch(B)I#x#0#0 0 storage=int
+EXPR src/main/java/NarrowStorage.java:40 INT32 literal  127 storage=int
+STMT src/main/java/NarrowStorage.java:41 return
+EXPR src/main/java/NarrowStorage.java:42 INT32 literal  9 storage=int
+STMT src/main/java/NarrowStorage.java:37/else.empty/0 block
+STMT src/main/java/NarrowStorage.java:43 return
+EXPR src/main/java/NarrowStorage.java:44 INT32 ?:  0 storage=int
+EXPR src/main/java/NarrowStorage.java:45 BOOL <  0 storage=boolean
+EXPR src/main/java/NarrowStorage.java:46 INT32 pre++ LNarrowStorage;.byteBranch(B)I#x#0#0 0 storage=byte
+EXPR src/main/java/NarrowStorage.java:48 INT32 literal  0 storage=int
+EXPR src/main/java/NarrowStorage.java:49 INT32 literal  1 storage=int
+EXPR src/main/java/NarrowStorage.java:50 INT32 literal  0 storage=int

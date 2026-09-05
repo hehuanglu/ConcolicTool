@@ -1,0 +1,18 @@
+{
+  "checks": [
+    {
+      "run": "cfg-MCDC-mcdcPair-1",
+      "mode": "MCDC",
+      "nodes": 6,
+      "edges": 7,
+      "inputs": 4,
+      "switchDispatchWitnesses": 0,
+      "goals": 4,
+      "witnessedGoals": 4,
+      "mcdcWitnesses": 2,
+      "status": "CONSISTENT_NOT_CERTIFIED"
+    }
+  ],
+  "errors": [],
+  "scope": "Saved CFG and selected Java control events; not MC/DC pairs or full CFG certification"
+}

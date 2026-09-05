@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/tools/cache_plan_references.py",
+    "verify",
+    "/Users/hahoangloc/Working/JCAT/references/cache/2026-09-03-v3"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788442557.855007,
+  "durationSeconds": 0.12724518775939941,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

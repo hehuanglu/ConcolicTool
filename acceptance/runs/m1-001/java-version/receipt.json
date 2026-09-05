@@ -1,0 +1,12 @@
+{
+  "command": [
+    "java",
+    "-version"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788434032.001962,
+  "durationSeconds": 0.19220209121704102,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

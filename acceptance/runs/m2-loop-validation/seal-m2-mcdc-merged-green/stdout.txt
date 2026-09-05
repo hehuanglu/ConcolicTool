@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-validation/m2-mcdc-merged-green-seal.json",
+  "sha256": "a4395fe326abd25b1d64f427d144abb32a809bd6522e80618a60fd6e1bb6acdc",
+  "files": 2
+}

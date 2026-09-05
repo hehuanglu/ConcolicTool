@@ -1,0 +1,1 @@
+synthetic execution receipt: process exit=0

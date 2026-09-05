@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "validate",
+    "/Users/hahoangloc/Working/JCAT/acceptance/bundles/m0-002/legacy-nested-source-root/manifest.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788427474.4166641,
+  "durationSeconds": 0.08752679824829102,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

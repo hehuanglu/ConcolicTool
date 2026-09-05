@@ -1,0 +1,33 @@
+{
+  "verdict": "NO_DIRECT_REFERENCES_FOUND",
+  "files": [
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-casts-red/build/src/main/java/jcat/domain/ConcolicExplorer.java",
+      "sha256": "91fa7f2140599ff321cced2103d9b38c1bbdecc1fa49a4dd113a09bb0026f90c"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-casts-red/build/src/main/java/jcat/domain/PrimitiveExecution.java",
+      "sha256": "82fb9ccd207a2478e00368cf4586f36febf0427df54fcc8e3eee86bf663e36e2"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-casts-red/build/src/main/java/jcat/domain/PrimitiveIr.java",
+      "sha256": "f83e9aa98e3ae2beab2473181703293636bc5e4575b2ffd5c92c7b004a502944"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-casts-red/build/src/main/java/jcat/domain/Semantics.java",
+      "sha256": "5624aaa74e891efbdf15f1bbe81291b5b185f62f65f06200bad54c5d9aee6cd6"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-casts-red/build/src/main/java/jcat/domain/SolverContract.java",
+      "sha256": "176c97b0ffec812ee881318fff39b426e1d9e59847e0969393118564822a790e"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-casts-red/build/src/main/java/jcat/domain/Terms.java",
+      "sha256": "866beddd9d779bd134a67eb79a14d9d62216b0c91f6f70cccd5dc06dc8aef53a"
+    }
+  ],
+  "violations": [],
+  "inconclusive": [],
+  "semanticCorrectness": "NOT_CERTIFIED",
+  "transitiveDependencies": "NOT_CHECKED"
+}

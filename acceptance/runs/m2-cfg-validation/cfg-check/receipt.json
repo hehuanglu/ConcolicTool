@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/acceptance/harness/validate_cfg_run.py",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-regression-2",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-validation/cfg.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788454579.918773,
+  "durationSeconds": 0.14350485801696777,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

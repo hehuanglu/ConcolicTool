@@ -1,0 +1,18 @@
+{
+  "name": "semantic-difference",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "compare",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-002/valid/manifest.json",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-002/second/manifest.json"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "CANONICAL_DIFFERENCE",
+  "exitCode": 1,
+  "stdout": "{\n  \"check\": \"compare\",\n  \"verdict\": \"INVALID\",\n  \"error\": \"CANONICAL_DIFFERENCE\",\n  \"errorType\": \"Invalid\"\n}\n",
+  "stderr": "",
+  "passed": true,
+  "timestamp": "2026-09-03T08:24:08.016221+00:00"
+}

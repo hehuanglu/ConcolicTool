@@ -1,0 +1,2 @@
+x:INT32=1
+outcome=1

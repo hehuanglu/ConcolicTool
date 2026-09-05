@@ -1,0 +1,1 @@
+public class UnsupportedReference {public static int f(int x){String s=null;switch(s){case "a":return 1;default:return 2;}}}

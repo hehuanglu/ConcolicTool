@@ -1,0 +1,27 @@
+src/main/java/BranchControls.java:13
+src/main/java/BranchControls.java:14
+src/main/java/BranchControls.java:16
+src/main/java/BranchControls.java:16
+src/main/java/BranchControls.java:18
+src/main/java/BranchControls.java:19
+src/main/java/BranchControls.java:20
+src/main/java/BranchControls.java:21
+src/main/java/BranchControls.java:22
+src/main/java/BranchControls.java:23
+src/main/java/BranchControls.java:24
+src/main/java/BranchControls.java:25
+src/main/java/BranchControls.java:26
+src/main/java/BranchControls.java:28
+src/main/java/BranchControls.java:29
+src/main/java/BranchControls.java:30
+src/main/java/BranchControls.java:32
+src/main/java/BranchControls.java:33
+src/main/java/BranchControls.java:34
+src/main/java/BranchControls.java:22/boolean-value/0=true:(BOOL != [(INT32 var:LBranchControls;.effects(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BranchControls.java:21/short-circuit/1=true:(BOOL != [(INT32 var:LBranchControls;.effects(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BranchControls.java:25/boolean-value/0=true:(BOOL > [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:0)])
+src/main/java/BranchControls.java:21/boolean-value/0=true:(BOOL > [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:0)])
+src/main/java/BranchControls.java:20/short-circuit/1=true:(BOOL > [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:0)])
+src/main/java/BranchControls.java:29/boolean-value/0=true:(BOOL > [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:0)])
+src/main/java/BranchControls.java:20/boolean-value/0=true:(BOOL > [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:0)])
+src/main/java/BranchControls.java:19=true:(BOOL > [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:0)])

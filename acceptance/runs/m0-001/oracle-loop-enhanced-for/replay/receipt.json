@@ -1,0 +1,13 @@
+{
+  "command": [
+    "java",
+    "-cp",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-loop-enhanced-for/classes",
+    "OracleCandidate"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-loop-enhanced-for",
+  "startedEpoch": 1788425651.3638248,
+  "durationSeconds": 0.1761760711669922,
+  "exitCode": 0,
+  "timedOut": false
+}

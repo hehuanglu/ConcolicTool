@@ -1,0 +1,21 @@
+{
+  "runId": "legacy-list-get-size",
+  "caseId": "list-get-size",
+  "artifactHashes": {
+    "core-engine/cfg/src/main/java/data/TestData.txt": "13937d62dd439437e145bb2f1a3681d9888c16d0495f64a5d1274c73db6b1c50",
+    "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java": "e886ff8f2163dea428ea9e714e974ccc1c27d977fd82b7c6cd0005ad78d74b6c",
+    "core-engine/cfg/src/main/java/data/clonedProject/data/clonedProject/ArrayIndex.java": "220d80cc76ce347ecfe2cbc88df42656979dd078159d65ee7aa8ffcfa6a543eb",
+    "core-engine/cfg/src/main/java/data/clonedProject/data/clonedProject/TestDriver.java": "9c7470f1665f8463e41db19c17b3b57ada259e239e6674d156bf5fb62082fede",
+    "core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "captureStatus": "FRESH_WORKSPACE_FINAL_ARTIFACTS_ONLY",
+  "missing": [
+    "per-path constraints",
+    "per-path models",
+    "typed values",
+    "oracle-approved replay"
+  ],
+  "processExitCode": 0,
+  "semanticStatus": "NOT_CERTIFIED",
+  "note": "Files belong to this invocation; intermediate path overwrites inside legacy are not reconstructed. Exit zero is not stage success."
+}

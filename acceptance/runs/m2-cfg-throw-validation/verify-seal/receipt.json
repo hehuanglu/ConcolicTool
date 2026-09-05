@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "verify",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-regression",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-validation/run-seal.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788506023.908146,
+  "durationSeconds": 1.0440089702606201,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

@@ -1,0 +1,5 @@
+src/main/java/BranchControls.java:91/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/BranchControls.java:94/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/BranchControls.java:98/cfg/BRANCH/ternary-condition/edge/TRUE/0
+src/main/java/BranchControls.java:114/cfg/BRANCH/ternary-condition/edge/FALSE/1
+src/main/java/BranchControls.java:97/expression-value/1/cfg/BRANCH/return/edge/RETURN/0

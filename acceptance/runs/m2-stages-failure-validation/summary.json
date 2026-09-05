@@ -1,0 +1,76 @@
+{
+  "checks": [
+    {
+      "run": "m2-stages-red",
+      "operation": "snapshot",
+      "exitCode": 0
+    },
+    {
+      "run": "m2-stages-red",
+      "operation": "verify",
+      "exitCode": 0
+    },
+    {
+      "run": "m2-stages-red-focused",
+      "operation": "snapshot",
+      "exitCode": 0
+    },
+    {
+      "run": "m2-stages-red-focused",
+      "operation": "verify",
+      "exitCode": 0
+    },
+    {
+      "run": "m2-stages-green",
+      "operation": "snapshot",
+      "exitCode": 0
+    },
+    {
+      "run": "m2-stages-green",
+      "operation": "verify",
+      "exitCode": 0
+    },
+    {
+      "run": "m2-stages-green-2",
+      "operation": "snapshot",
+      "exitCode": 0
+    },
+    {
+      "run": "m2-stages-green-2",
+      "operation": "verify",
+      "exitCode": 0
+    },
+    {
+      "run": "m2-stages-green-3",
+      "operation": "snapshot",
+      "exitCode": 0
+    },
+    {
+      "run": "m2-stages-green-3",
+      "operation": "verify",
+      "exitCode": 0
+    },
+    {
+      "run": "m2-stages-green-4",
+      "operation": "snapshot",
+      "exitCode": 0
+    },
+    {
+      "run": "m2-stages-green-4",
+      "operation": "verify",
+      "exitCode": 0
+    },
+    {
+      "run": "m2-stages-focused-recheck",
+      "operation": "snapshot",
+      "exitCode": 0
+    },
+    {
+      "run": "m2-stages-focused-recheck",
+      "operation": "verify",
+      "exitCode": 0
+    }
+  ],
+  "validatorSha256": "988d5233714d4936ff92e3b217c722b25b19317f9c89383d157ba8266a0f0478",
+  "scope": "Integrity only, not semantic certification"
+}

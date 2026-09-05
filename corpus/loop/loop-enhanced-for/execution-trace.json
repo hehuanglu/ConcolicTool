@@ -1,0 +1,6 @@
+{
+  "pipelineStatus": "crash",
+  "exitCode": 0,
+  "durationSeconds": 4,
+  "rawTrace": "int total=0;\n===false===false===1---end---0.756===java.lang.NullPointerException"
+}

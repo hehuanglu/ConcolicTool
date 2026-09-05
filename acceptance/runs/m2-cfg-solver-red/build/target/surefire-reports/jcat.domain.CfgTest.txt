@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: jcat.domain.CfgTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 1.727 s <<< FAILURE! - in jcat.domain.CfgTest
+solverCanExploreAllSwitchAlternatives(jcat.domain.CfgTest)  Time elapsed: 1.677 s  <<< ERROR!
+java.lang.IllegalStateException: SOLVER_ERROR: java.lang.IllegalArgumentException: UNSUPPORTED_OPERATOR: &&
+	at jcat.domain.CfgTest.solverCanExploreAllSwitchAlternatives(CfgTest.java:135)
+

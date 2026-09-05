@@ -1,0 +1,20 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-cp",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m1-001/domain-classes",
+    "-d",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m1-001/domain-classes",
+    "/Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/domain/Semantics.java",
+    "/Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/domain/SolverContract.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788434036.8389919,
+  "durationSeconds": 0.8585860729217529,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

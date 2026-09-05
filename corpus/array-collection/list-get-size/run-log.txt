@@ -1,0 +1,47 @@
+[Z3][DEBUG] ===== START Z3 NATIVE LOADER =====
+[Z3][DEBUG] os.name = Mac OS X
+[Z3][DEBUG] os.arch = aarch64
+[Z3][DEBUG] user.dir = /Users/hahoangloc/Working/JCAT
+[Z3][DEBUG] z3.native.dir property = /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Z3_NATIVE_DIR env = null
+[Z3][DEBUG] Resolving Z3 bin directory...
+[Z3][DEBUG] Checking -Dz3.native.dir: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][OK] Valid Z3 bin dir from system property: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][OK] Resolved Z3 bin directory: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Loading native libraries from: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Trying System.load: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3.dylib
+[Z3][OK] Loaded native library: libz3.dylib
+[Z3][DEBUG] Trying System.load: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3java.dylib
+[Z3][OK] Loaded native library: libz3java.dylib
+[Z3][OK] Z3 native libraries loaded successfully from: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] ===== END Z3 NATIVE LOADER: SUCCESS =====
+Running ConcolicTestingWithStub4Libs...
+retFuncList.count = 1
+javac -d core-engine/cfg/target/classes core-engine/cfg/src/main/java/data/clonedProject/*.java 
+error: file not found: core-engine/cfg/src/main/java/data/clonedProject/*.java
+Usage: javac <options> <source files>
+use --help for a list of possible options
+Process exited with code = 2
+
+[COMPILE LOG] warning: Implicitly compiled files were not subject to annotation processing.
+[COMPILE LOG]   Use -proc:none to disable annotation processing or -implicit to specify a policy for implicit compilation.
+[COMPILE LOG] 1 warning
+Bool Node được phủ: values.size() == 0 -> false
+ Phát hiện Parameter là Collection: values
+node 1: values.size() == 0
+21:35:57.403 [main] ERROR core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs - HỆ THỐNG CRASH SAU KHI GIẢI PATH: Method invocation has no method namesize
+java.lang.RuntimeException: Method invocation has no method namesize
+	at core.ast.Expression.Method.MethodInvocationNode.executeMethodInvocation(MethodInvocationNode.java:104) ~[classes/:?]
+	at core.ast.Expression.ExpressionNode.executeExpression(ExpressionNode.java:42) ~[classes/:?]
+	at core.ast.Expression.OperationExpression.InfixExpressionNode.executeInfixExpression(InfixExpressionNode.java:319) ~[classes/:?]
+	at core.ast.Expression.OperationExpression.OperationExpressionNode.executeOperationExpression(OperationExpressionNode.java:199) ~[classes/:?]
+	at core.ast.Expression.ExpressionNode.executeExpression(ExpressionNode.java:21) ~[classes/:?]
+	at core.symbolicExecution.Rewrite.reStm(Rewrite.java:16) ~[classes/:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.execute(SymbolicExecutionRewrite.java:545) ~[classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:912) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [jcat-corpus-runner/:?]
+Dữ liệu thô: 
+Bool Node được phủ: values.size() == 0 -> true
+CORPUS_RESULT=[[[8, 8, 8, 8, 8, 8, 8, 8, 8, 8]], [[]]]

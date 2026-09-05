@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "path": "captured/7-LoopForWhile.java",
+      "originalPath": "core-engine/cfg/src/main/java/data/clonedProject/LoopForWhile.java",
+      "sha256": "80ab0e17b81bc136119529ca7173c29cf92072ca9498c9b8e9b524839055a4e5",
+      "bytes": 2181,
+      "status": "CAPTURED"
+    },
+    {
+      "path": "captured/9-TestDriver.java",
+      "originalPath": "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java",
+      "sha256": "626655b30a7740a17021f361ccdbe065a57963ce33e0066ceeaf7537e47e3d1a",
+      "bytes": 1830,
+      "status": "CAPTURED"
+    },
+    {
+      "path": "captured/11-runTestDriverData.txt",
+      "originalPath": "core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt",
+      "sha256": "59effae3141caa4f2952515846371975c9f7ae18c493c0215fb0678c27622b92",
+      "bytes": 1645,
+      "status": "CAPTURED"
+    }
+  ],
+  "note": "Empty raw files retained on disk and hashed here, not supplied as valid stage artifacts."
+}

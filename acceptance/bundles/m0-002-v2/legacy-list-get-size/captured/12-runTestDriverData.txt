@@ -1,0 +1,1 @@
+0.302542===java.lang.NullPointerException

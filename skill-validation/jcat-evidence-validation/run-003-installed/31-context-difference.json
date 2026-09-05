@@ -1,0 +1,18 @@
+{
+  "name": "context-difference",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/.codex/skills/jcat-evidence-validation/scripts/evidence.py",
+    "compare",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-003-installed/valid/manifest.json",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-003-installed/second/manifest.json"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "COMPARISON_CONTEXT_MISMATCH",
+  "exitCode": 1,
+  "stdout": "{\n  \"check\": \"compare\",\n  \"verdict\": \"INVALID\",\n  \"error\": \"COMPARISON_CONTEXT_MISMATCH\",\n  \"errorType\": \"Invalid\"\n}\n",
+  "stderr": "",
+  "passed": true,
+  "timestamp": "2026-09-03T08:26:38.733209+00:00"
+}

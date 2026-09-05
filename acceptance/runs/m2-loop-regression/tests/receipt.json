@@ -1,0 +1,19 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-f",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/build/pom.xml",
+    "test",
+    "dependency:build-classpath",
+    "-Dmdep.outputFile=/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/classpath.txt",
+    "-Djcat.corpus=/Users/hahoangloc/Working/JCAT/corpus",
+    "-Djcat.native=/Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788509971.998892,
+  "durationSeconds": 137.7808859348297,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

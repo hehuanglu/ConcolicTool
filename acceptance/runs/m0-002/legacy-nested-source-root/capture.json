@@ -1,0 +1,20 @@
+{
+  "runId": "legacy-nested-source-root",
+  "caseId": "nested-source-root",
+  "artifactHashes": {
+    "core-engine/cfg/src/main/java/data/clonedProject/app/feature/NestedSourceRoot.java": "e85db57888afe888dfe4733cbd1e760c5bb36403204f1174a13f44ad7669734c",
+    "core-engine/cfg/src/main/java/data/clonedProject/app/feature/TestDriver.java": "fcda3d96959e2d2cd323364fcd633607b6d087f8fcba0fbb233c7b3a1d829cfc",
+    "core-engine/cfg/src/main/java/data/clonedProject/app/shared/Helper.java": "1bcf545840e970294d6210f97863304e5f6698ab15573fef84c8bce25c9d1908",
+    "core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "captureStatus": "FRESH_WORKSPACE_FINAL_ARTIFACTS_ONLY",
+  "missing": [
+    "per-path constraints",
+    "per-path models",
+    "typed values",
+    "oracle-approved replay"
+  ],
+  "processExitCode": 0,
+  "semanticStatus": "NOT_CERTIFIED",
+  "note": "Files belong to this invocation; intermediate path overwrites inside legacy are not reconstructed. Exit zero is not stage success."
+}

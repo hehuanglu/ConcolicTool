@@ -1,0 +1,13 @@
+{
+  "command": [
+    "git",
+    "diff",
+    "--binary"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788511837.860673,
+  "durationSeconds": 0.03794097900390625,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

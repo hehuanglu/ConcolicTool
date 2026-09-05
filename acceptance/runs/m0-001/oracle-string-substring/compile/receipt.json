@@ -1,0 +1,17 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-string-substring/classes",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-string-substring/project/src/main/java/StringSubstring.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-string-substring/OracleCandidate.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-string-substring",
+  "startedEpoch": 1788425645.9475,
+  "durationSeconds": 0.6111471652984619,
+  "exitCode": 0,
+  "timedOut": false
+}

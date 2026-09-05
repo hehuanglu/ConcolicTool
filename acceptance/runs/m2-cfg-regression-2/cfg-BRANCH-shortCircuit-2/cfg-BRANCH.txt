@@ -1,0 +1,16 @@
+coverage=BRANCH
+scope=statement-cfg;expressions-are-trees;mcdc-pairs-not-certified
+entry=src/main/java/CfgControls.java:142/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/CfgControls.java:142/cfg-exit/0/cfg/BRANCH/exit
+NODE	src/main/java/CfgControls.java:142/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/CfgControls.java	695	91	src/main/java/CfgControls.java:142	cfg-entry
+EDGE	src/main/java/CfgControls.java:142/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/CfgControls.java:142/cfg-entry/0/cfg/BRANCH/entry	src/main/java/CfgControls.java:145/cfg/BRANCH/eval	NORMAL	null	goal=false
+NODE	src/main/java/CfgControls.java:142/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/CfgControls.java	695	91	src/main/java/CfgControls.java:142	cfg-exit
+NODE	src/main/java/CfgControls.java:145/cfg/BRANCH/eval	EVAL	src/main/java/CfgControls.java	709	3	src/main/java/CfgControls.java:145	source
+EDGE	src/main/java/CfgControls.java:145/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/CfgControls.java:145/cfg/BRANCH/eval	src/main/java/CfgControls.java:148/cfg/BRANCH/if	NORMAL	null	goal=false
+NODE	src/main/java/CfgControls.java:148/cfg/BRANCH/if	DECISION	src/main/java/CfgControls.java	722	40	src/main/java/CfgControls.java:148	source
+EDGE	src/main/java/CfgControls.java:148/cfg/BRANCH/if/edge/TRUE/0	src/main/java/CfgControls.java:148/cfg/BRANCH/if	src/main/java/CfgControls.java:164/cfg/BRANCH/return	TRUE	null	goal=true
+EDGE	src/main/java/CfgControls.java:148/cfg/BRANCH/if/edge/FALSE/1	src/main/java/CfgControls.java:148/cfg/BRANCH/if	src/main/java/CfgControls.java:168/cfg/BRANCH/return	FALSE	null	goal=true
+NODE	src/main/java/CfgControls.java:164/cfg/BRANCH/return	RETURN	src/main/java/CfgControls.java	750	12	src/main/java/CfgControls.java:164	source
+EDGE	src/main/java/CfgControls.java:164/cfg/BRANCH/return/edge/RETURN/0	src/main/java/CfgControls.java:164/cfg/BRANCH/return	src/main/java/CfgControls.java:142/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false
+NODE	src/main/java/CfgControls.java:168/cfg/BRANCH/return	RETURN	src/main/java/CfgControls.java	771	9	src/main/java/CfgControls.java:168	source
+EDGE	src/main/java/CfgControls.java:168/cfg/BRANCH/return/edge/RETURN/0	src/main/java/CfgControls.java:168/cfg/BRANCH/return	src/main/java/CfgControls.java:142/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false

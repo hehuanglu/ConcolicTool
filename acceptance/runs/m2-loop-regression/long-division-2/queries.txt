@@ -1,0 +1,2 @@
+[(BOOL ! [(BOOL ! [(BOOL != [(INT64 var:LLongExpressions;.division(J)J#x#0#0), (INT64 const:0)])])])] => SAT 
+[(BOOL ! [(BOOL != [(INT64 var:LLongExpressions;.division(J)J#x#0#0), (INT64 const:0)])])] => SAT 

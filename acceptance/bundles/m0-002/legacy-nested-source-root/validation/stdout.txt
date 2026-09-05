@@ -1,0 +1,6 @@
+{
+  "check": "validate",
+  "verdict": "INVALID",
+  "error": "EMPTY_ARTIFACT:legacyCapture13",
+  "errorType": "Invalid"
+}

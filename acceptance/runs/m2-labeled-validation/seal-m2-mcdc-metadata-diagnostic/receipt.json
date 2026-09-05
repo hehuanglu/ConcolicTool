@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "snapshot",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-metadata-diagnostic",
+    "--output",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-validation/m2-mcdc-metadata-diagnostic-seal.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788512451.464035,
+  "durationSeconds": 0.07569003105163574,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

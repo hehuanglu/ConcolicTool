@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/acceptance/harness/validate_stage_reports.py",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-1/cfg-MCDC-mcdcPair-1",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-metadata-diagnostic/report.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788459871.7525198,
+  "durationSeconds": 0.07606720924377441,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

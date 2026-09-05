@@ -1,0 +1,9 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-regression/cfg-BRANCH-selectorException-1/input-3/branch-replay/classes
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-regression/cfg-BRANCH-selectorException-1/instrumented-source/CfgControls.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-regression/cfg-BRANCH-selectorException-1/instrumented-source/__jcat_trace_249d466c033a9046/Recorder.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-regression/cfg-BRANCH-selectorException-1/input-3/branch-replay/JcatReplay.java

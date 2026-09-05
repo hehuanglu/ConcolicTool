@@ -1,0 +1,6 @@
+{
+  "quote": "synthetic",
+  "location": "fixture:1",
+  "timestamp": "test",
+  "oracleSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+}

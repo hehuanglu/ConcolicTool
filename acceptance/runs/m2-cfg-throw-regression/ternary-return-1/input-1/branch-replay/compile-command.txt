@@ -1,0 +1,9 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-regression/ternary-return-1/input-1/branch-replay/classes
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-regression/ternary-return-1/instrumented-source/TernaryReturn.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-regression/ternary-return-1/instrumented-source/__jcat_trace_48cfc858583364ba/Recorder.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-regression/ternary-return-1/input-1/branch-replay/JcatReplay.java

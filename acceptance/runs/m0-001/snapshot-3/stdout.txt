@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/before-3.json",
+  "sha256": "04bac088ff4c2f2856c5c6e046567ebde873331874fff260c52cc4b1e90f08cd",
+  "files": 225
+}

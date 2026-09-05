@@ -1,0 +1,23 @@
+{
+  "runId": "legacy-string-basic",
+  "caseId": "string-basic",
+  "artifactHashes": {
+    "core-engine/cfg/src/main/java/data/TestData.txt": "0d76692e15ed1181ca892a2060c28c2e113fadc271709373f6a82c08342e259f",
+    "core-engine/cfg/src/main/java/data/clonedProject/StringBasic.class": "e07b10237126d743e8005ff549b7331a761fb1026996b270df01e5d7f48e30e0",
+    "core-engine/cfg/src/main/java/data/clonedProject/StringBasic.java": "2effe85fc405c02965b4cc26759bf14505814bc10ba8075a4f1059319d1353bf",
+    "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.class": "992c6c72a8bf131238845cee8bdbf2a57559e1bd9d482ca45e9f40a39ffb2584",
+    "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java": "f84f983ad9dc8b991e2f48e50d560222d0cc1b2f5bb4420a8600102bdbb8693b",
+    "core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt": "f1bd49552b934d2758f0331dd3a53b4715789acc28a4e8e615a9fdd252e2460f",
+    "core-engine/cfg/target/classes/data/clonedProject/StringBasic.class": "e07b10237126d743e8005ff549b7331a761fb1026996b270df01e5d7f48e30e0"
+  },
+  "captureStatus": "FRESH_WORKSPACE_FINAL_ARTIFACTS_ONLY",
+  "missing": [
+    "per-path constraints",
+    "per-path models",
+    "typed values",
+    "oracle-approved replay"
+  ],
+  "processExitCode": 0,
+  "semanticStatus": "NOT_CERTIFIED",
+  "note": "Files belong to this invocation; intermediate path overwrites inside legacy are not reconstructed. Exit zero is not stage success."
+}

@@ -1,0 +1,14 @@
+coverage=BRANCH
+scope=statement-cfg;expressions-are-trees;mcdc-pairs-not-certified
+entry=src/main/java/PrimitiveBasic.java:15/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/PrimitiveBasic.java:15/cfg-exit/0/cfg/BRANCH/exit
+NODE	src/main/java/PrimitiveBasic.java:15/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/PrimitiveBasic.java	85	71	src/main/java/PrimitiveBasic.java:15	cfg-entry
+EDGE	src/main/java/PrimitiveBasic.java:15/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/PrimitiveBasic.java:15/cfg-entry/0/cfg/BRANCH/entry	src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if	NORMAL	null	goal=false
+NODE	src/main/java/PrimitiveBasic.java:15/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/PrimitiveBasic.java	85	71	src/main/java/PrimitiveBasic.java:15	cfg-exit
+NODE	src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if	DECISION	src/main/java/PrimitiveBasic.java	95	23	src/main/java/PrimitiveBasic.java:16	source
+EDGE	src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if/edge/TRUE/0	src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if	src/main/java/PrimitiveBasic.java:19/cfg/BRANCH/return	TRUE	null	goal=true
+EDGE	src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if/edge/FALSE/1	src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if	src/main/java/PrimitiveBasic.java:21/cfg/BRANCH/return	FALSE	null	goal=true
+NODE	src/main/java/PrimitiveBasic.java:19/cfg/BRANCH/return	RETURN	src/main/java/PrimitiveBasic.java	109	9	src/main/java/PrimitiveBasic.java:19	source
+EDGE	src/main/java/PrimitiveBasic.java:19/cfg/BRANCH/return/edge/RETURN/0	src/main/java/PrimitiveBasic.java:19/cfg/BRANCH/return	src/main/java/PrimitiveBasic.java:15/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false
+NODE	src/main/java/PrimitiveBasic.java:21/cfg/BRANCH/return	RETURN	src/main/java/PrimitiveBasic.java	127	23	src/main/java/PrimitiveBasic.java:21	source
+EDGE	src/main/java/PrimitiveBasic.java:21/cfg/BRANCH/return/edge/RETURN/0	src/main/java/PrimitiveBasic.java:21/cfg/BRANCH/return	src/main/java/PrimitiveBasic.java:15/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false

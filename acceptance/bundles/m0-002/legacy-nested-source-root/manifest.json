@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "runId": "legacy-nested-source-root",
+  "caseId": "nested-source-root",
+  "artifacts": {
+    "source": {
+      "path": "source.json",
+      "sha256": "3ee8213f23f37141bb60ce5065df90fba2f29bb4831e731c430b77b706bde357",
+      "runId": "legacy-nested-source-root"
+    },
+    "config": {
+      "path": "config.json",
+      "sha256": "fe3d610f5237b7fdd07dab99d4a6e43de16ee55714a6160f98bcd7824505ed1c",
+      "runId": "legacy-nested-source-root"
+    },
+    "oracleSpec": {
+      "path": "oracle.json",
+      "sha256": "cdc8145b63bb09f777f3d845b9b49877d379ed361a4303f5220f5ee42c7cba28",
+      "runId": "legacy-nested-source-root"
+    },
+    "toolchain": {
+      "path": "toolchain.json",
+      "sha256": "25a71603627e16265cfc7ac3628b6da205f9acdd2d136a61b5442694851b45a3",
+      "runId": "legacy-nested-source-root"
+    },
+    "log": {
+      "path": "log.txt",
+      "sha256": "a6ba5763889715d91e5cf09e75284819971f2a68c50c750d967267c47e8eb82c",
+      "runId": "legacy-nested-source-root"
+    },
+    "receipt": {
+      "path": "receipt.json",
+      "sha256": "a8a598f48702b2e596f8378a5bd80dcbf2fc195ae70776a5ae403e46a3638412",
+      "runId": "legacy-nested-source-root"
+    },
+    "sourceFile0": {
+      "path": "project/src/main/java/app/feature/NestedSourceRoot.java",
+      "sha256": "548e0ab60e89e36a648f74a3a272f6476e7ac868f2b8c76f6e91b2a3505cbcaf",
+      "runId": "legacy-nested-source-root"
+    },
+    "sourceFile1": {
+      "path": "project/src/main/java/app/shared/Helper.java",
+      "sha256": "ce1f7de7fb87266d8ec00dfce6b9b3615448dfcfbddc564a042f9ef2d7aff3f9",
+      "runId": "legacy-nested-source-root"
+    },
+    "legacyCapture8": {
+      "path": "captured/8-NestedSourceRoot.java",
+      "sha256": "e85db57888afe888dfe4733cbd1e760c5bb36403204f1174a13f44ad7669734c",
+      "runId": "legacy-nested-source-root"
+    },
+    "legacyCapture9": {
+      "path": "captured/9-TestDriver.java",
+      "sha256": "fcda3d96959e2d2cd323364fcd633607b6d087f8fcba0fbb233c7b3a1d829cfc",
+      "runId": "legacy-nested-source-root"
+    },
+    "legacyCapture11": {
+      "path": "captured/11-Helper.java",
+      "sha256": "1bcf545840e970294d6210f97863304e5f6698ab15573fef84c8bce25c9d1908",
+      "runId": "legacy-nested-source-root"
+    },
+    "legacyCapture13": {
+      "path": "captured/13-runTestDriverData.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "runId": "legacy-nested-source-root"
+    }
+  },
+  "stages": {
+    "process": "FAIL",
+    "solver": "PARTIAL",
+    "materialization": "PARTIAL",
+    "driver": "PARTIAL",
+    "oracle": "NOT_RUN"
+  }
+}

@@ -1,0 +1,19 @@
+int total=0;
+===false===false===1---end---int i=0===false===false===2---end---i < n===true===false===2---end---total+=i;
+===false===false===2---end---i++===false===false===2---end---i < n===true===false===2---end---total+=i;
+===false===false===2---end---i++===false===false===2---end---i < n===true===false===2---end---total+=i;
+===false===false===2---end---i++===false===false===2---end---i < n===true===false===2---end---total+=i;
+===false===false===2---end---i++===false===false===2---end---i < n===true===false===2---end---total+=i;
+===false===false===2---end---i++===false===false===2---end---i < n===true===false===2---end---total+=i;
+===false===false===2---end---i++===false===false===2---end---i < n===true===false===2---end---total+=i;
+===false===false===2---end---i++===false===false===2---end---i < n===true===false===2---end---total+=i;
+===false===false===2---end---i++===false===false===2---end---i < n===false===true===2---end---total > 20===true===false===3---end---total--;
+===false===false===3---end---total > 20===true===false===3---end---total--;
+===false===false===3---end---total > 20===true===false===3---end---total--;
+===false===false===3---end---total > 20===true===false===3---end---total--;
+===false===false===3---end---total > 20===true===false===3---end---total--;
+===false===false===3---end---total > 20===true===false===3---end---total--;
+===false===false===3---end---total > 20===true===false===3---end---total--;
+===false===false===3---end---total > 20===true===false===3---end---total--;
+===false===false===3---end---total > 20===false===true===3---end---return total;
+===false===false===4---end---3.133667===20

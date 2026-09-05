@@ -1,0 +1,17 @@
+{
+  "name": "bad-schema",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/.codex/skills/jcat-evidence-validation/scripts/evidence.py",
+    "validate",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-003-installed/bad-schema/manifest.json"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "UNSUPPORTED_SCHEMA",
+  "exitCode": 1,
+  "stdout": "{\n  \"check\": \"validate\",\n  \"verdict\": \"INVALID\",\n  \"error\": \"UNSUPPORTED_SCHEMA\",\n  \"errorType\": \"Invalid\"\n}\n",
+  "stderr": "",
+  "passed": true,
+  "timestamp": "2026-09-03T08:26:37.027638+00:00"
+}

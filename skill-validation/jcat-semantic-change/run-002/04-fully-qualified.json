@@ -1,0 +1,16 @@
+{
+  "name": "fully-qualified",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-002/fully-qualified"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "FORBIDDEN_DOMAIN_REFERENCE",
+  "passed": true,
+  "exitCode": 1,
+  "stdout": "{\n  \"verdict\": \"VIOLATION\",\n  \"files\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-002/fully-qualified/Example.java\",\n      \"sha256\": \"ab61c7a4fc816429727794a41573721db419abf9d22e22aa0a6ce72a8042f1c7\"\n    }\n  ],\n  \"violations\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-002/fully-qualified/Example.java\",\n      \"line\": 1,\n      \"reference\": \"org.eclipse.jdt\",\n      \"code\": \"FORBIDDEN_DOMAIN_REFERENCE\"\n    }\n  ],\n  \"inconclusive\": [],\n  \"semanticCorrectness\": \"NOT_CERTIFIED\",\n  \"transitiveDependencies\": \"NOT_CHECKED\"\n}\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:34:41.348286+00:00"
+}

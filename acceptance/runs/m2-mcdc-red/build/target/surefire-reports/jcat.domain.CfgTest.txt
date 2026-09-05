@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: jcat.domain.CfgTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.044 s <<< FAILURE! - in jcat.domain.CfgTest
+mcdcReportRequiresIndependentConditionPairs(jcat.domain.CfgTest)  Time elapsed: 0.017 s  <<< ERROR!
+java.lang.ClassNotFoundException: jcat.domain.McDcReport
+	at jcat.domain.CfgTest.mcdcReportRequiresIndependentConditionPairs(CfgTest.java:143)
+

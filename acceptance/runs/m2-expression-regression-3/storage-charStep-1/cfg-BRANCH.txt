@@ -1,0 +1,13 @@
+coverage=BRANCH
+scope=statement-cfg;root-ternary-logical-control;remaining-expressions-are-trees;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/NarrowStorage.java:74/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/NarrowStorage.java:74/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=src/main/java/NarrowStorage.java:74/cfg-throw/0/cfg/BRANCH/throw
+NODE	src/main/java/NarrowStorage.java:74/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/NarrowStorage.java	476	18	src/main/java/NarrowStorage.java:74	cfg-entry
+EDGE	src/main/java/NarrowStorage.java:74/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/NarrowStorage.java:74/cfg-entry/0/cfg/BRANCH/entry	src/main/java/NarrowStorage.java:75/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NarrowStorage.java:74/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/NarrowStorage.java	476	18	src/main/java/NarrowStorage.java:74	cfg-exit
+NODE	src/main/java/NarrowStorage.java:74/cfg-throw/0/cfg/BRANCH/throw	THROW	src/main/java/NarrowStorage.java	476	18	src/main/java/NarrowStorage.java:74	cfg-throw
+NODE	src/main/java/NarrowStorage.java:75/cfg/BRANCH/eval	EVAL	src/main/java/NarrowStorage.java	478	4	src/main/java/NarrowStorage.java:75	source
+EDGE	src/main/java/NarrowStorage.java:75/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/NarrowStorage.java:75/cfg/BRANCH/eval	src/main/java/NarrowStorage.java:78/cfg/BRANCH/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NarrowStorage.java:78/cfg/BRANCH/return	RETURN	src/main/java/NarrowStorage.java	483	9	src/main/java/NarrowStorage.java:78	source
+EDGE	src/main/java/NarrowStorage.java:78/cfg/BRANCH/return/edge/RETURN/0	src/main/java/NarrowStorage.java:78/cfg/BRANCH/return	src/main/java/NarrowStorage.java:74/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null

@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-validation/run-seal.json",
+  "sha256": "851143492ff09787c8aa1664b2d3d636053101290d10ab3ee7d42cdb43a218d6",
+  "files": 10218
+}

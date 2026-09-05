@@ -1,0 +1,18 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-f",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-red/build/pom.xml",
+    "test",
+    "-Djcat.corpus=/Users/hahoangloc/Working/JCAT/corpus",
+    "-Djcat.native=/Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+    "-Dtest=CfgTest#mcdcReportRequiresIndependentConditionPairs"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788458948.736525,
+  "durationSeconds": 4.449145793914795,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

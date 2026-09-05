@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-validation/run-seal.json",
+  "sha256": "f60a7bc8443f912385ccdf09d22a02c21a6fc5f580ce4af180427bedaa34d39c",
+  "files": 10228
+}

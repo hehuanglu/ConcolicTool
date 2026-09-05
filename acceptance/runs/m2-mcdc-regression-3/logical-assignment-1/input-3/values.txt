@@ -1,0 +1,4 @@
+x:int/INT32=562036736
+y:int/INT32=0
+returnType=boolean
+outcome=0

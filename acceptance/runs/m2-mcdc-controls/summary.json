@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "control": "unchanged",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "control": "fake-witness",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "control": "wrong-pair",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "control": "drop-condition",
+      "exitCode": 1,
+      "passed": true
+    }
+  ],
+  "scope": "Disposable corruptions; not observed product failures",
+  "harnessSha256": "8e048a7e8ea922fb5a488ca5ff2f5a250ae7b80335e341d80373f2141c562a5e"
+}

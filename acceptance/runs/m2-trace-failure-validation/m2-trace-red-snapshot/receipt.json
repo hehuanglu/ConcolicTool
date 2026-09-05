@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "snapshot",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red",
+    "--output",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red-seal.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788441294.8021572,
+  "durationSeconds": 0.13860392570495605,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

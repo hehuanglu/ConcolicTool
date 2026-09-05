@@ -1,0 +1,4 @@
+{
+  "kind": "synthetic-validator-test",
+  "notAnEngineRun": true
+}

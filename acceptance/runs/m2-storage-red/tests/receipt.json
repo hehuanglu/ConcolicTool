@@ -1,0 +1,19 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-f",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-storage-red/build/pom.xml",
+    "test",
+    "dependency:build-classpath",
+    "-Dmdep.outputFile=/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-storage-red/classpath.txt",
+    "-Djcat.corpus=/Users/hahoangloc/Working/JCAT/corpus",
+    "-Djcat.native=/Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788436591.497715,
+  "durationSeconds": 25.35828709602356,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

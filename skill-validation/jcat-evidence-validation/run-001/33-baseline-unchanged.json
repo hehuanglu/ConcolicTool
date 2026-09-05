@@ -1,0 +1,18 @@
+{
+  "name": "baseline-unchanged",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "verify",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-001/protected",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-001/before.json"
+  ],
+  "expectedExit": 0,
+  "expectedToken": "UNCHANGED",
+  "exitCode": 0,
+  "stdout": "{\n  \"check\": \"baseline\",\n  \"verdict\": \"UNCHANGED\",\n  \"files\": 1,\n  \"snapshotSha256\": \"d9da0a9d7be8e0edf77d964d151a1ef0ea77d01c7dc1cf51d1a93c59b42a1629\"\n}\n",
+  "stderr": "",
+  "passed": true,
+  "timestamp": "2026-09-03T08:23:32.589403+00:00"
+}

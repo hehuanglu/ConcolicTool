@@ -1,0 +1,15 @@
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/driver/JavaReplay.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/domain/Terms.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/domain/SolverContract.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/frontend/PrimitiveLowerer.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/domain/PrimitiveExecution.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/cli/PrimitiveCheck.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/frontend/JdtFrontend.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/domain/ConcolicExplorer.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/frontend/SourceRegistry.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/frontend/ProjectEnvironment.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/domain/Semantics.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/domain/JavaPrimitive.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/solver/Z3Solver.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/reporting/RunReport.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red/build/src/main/java/jcat/domain/PrimitiveIr.java

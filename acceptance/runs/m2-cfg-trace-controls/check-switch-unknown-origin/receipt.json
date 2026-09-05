@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/acceptance/harness/validate_stage_reports.py",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-trace-controls/switch-unknown-origin",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-trace-controls/switch-unknown-origin.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788454364.654433,
+  "durationSeconds": 0.24562501907348633,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

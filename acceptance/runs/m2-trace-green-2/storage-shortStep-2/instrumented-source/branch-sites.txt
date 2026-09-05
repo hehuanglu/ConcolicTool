@@ -1,0 +1,1 @@
+scope=if,ternary,short-circuit;constant-controls-excluded;not-full-coverage

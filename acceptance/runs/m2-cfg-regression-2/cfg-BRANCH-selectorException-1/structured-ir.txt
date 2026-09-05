@@ -1,0 +1,12 @@
+STMT src/main/java/CfgControls.java:237 block
+STMT src/main/java/CfgControls.java:238 switch
+EXPR src/main/java/CfgControls.java:239 INT32 /  0 storage=int
+EXPR src/main/java/CfgControls.java:240 INT32 literal  10 storage=int
+EXPR src/main/java/CfgControls.java:241 INT32 variable LCfgControls;.selectorException(I)I#x#0#0 0 storage=int
+STMT src/main/java/CfgControls.java:242 case
+EXPR src/main/java/CfgControls.java:243 INT32 literal  1 storage=int
+STMT src/main/java/CfgControls.java:244 return
+EXPR src/main/java/CfgControls.java:245 INT32 literal  1 storage=int
+STMT src/main/java/CfgControls.java:246 case
+STMT src/main/java/CfgControls.java:247 return
+EXPR src/main/java/CfgControls.java:248 INT32 literal  2 storage=int

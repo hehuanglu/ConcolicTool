@@ -1,0 +1,12 @@
+src/main/java/CfgControls.java:217/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/CfgControls.java:220/cfg/BRANCH/eval
+src/main/java/CfgControls.java:220
+src/main/java/CfgControls.java:222
+src/main/java/CfgControls.java:223/cfg/BRANCH/switch
+src/main/java/CfgControls.java:224
+src/main/java/CfgControls.java:245/cfg/BRANCH/case
+src/main/java/CfgControls.java:246/cfg/BRANCH/return
+src/main/java/CfgControls.java:247
+src/main/java/CfgControls.java:217/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/CfgControls.java:223/switch-case/0=false:(BOOL == [(INT32 var:LCfgControls;.nested(I)I#x#0#0), (INT32 const:1)])
+src/main/java/CfgControls.java:223/switch-case/1=true:(BOOL & [(BOOL const:1), (BOOL ! [(BOOL == [(INT32 var:LCfgControls;.nested(I)I#x#0#0), (INT32 const:1)])])])

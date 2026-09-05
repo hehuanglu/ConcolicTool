@@ -1,0 +1,2 @@
+src/main/java/NarrowStorage.java:136/short-circuit/1=false
+src/main/java/NarrowStorage.java:144=false

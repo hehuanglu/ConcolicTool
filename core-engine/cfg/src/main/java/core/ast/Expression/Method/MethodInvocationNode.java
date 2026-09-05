@@ -9,6 +9,7 @@ import core.ast.Expression.Literal.NumberLiteral.NumberLiteralNode;
 import core.ast.Expression.Name.SimpleNameNode;
 import core.ast.Expression.OperationExpression.OperationExpressionNode;
 import core.ast.VariableDeclaration.SingleVariableDeclarationNode;
+import core.cfg.utils.ASTHelper;
 import core.symbolicExecution.MemoryModel;
 import core.symbolicExecution.SymbolicExecutionRewrite;
 import core.testDriver.TestDriverUtils;
@@ -66,7 +67,11 @@ public class MethodInvocationNode extends ExpressionNode {
         String methodName = methodInvocation.getName().toString();
 
         if (methodInvocation.getExpression() != null) { // method invocation in the same class
-            String className = methodInvocation.getExpression().toString();
+            ASTHelper.BindingSnapshot snapshot =
+                    (ASTHelper.BindingSnapshot) methodInvocation.getProperty(ASTHelper.BINDING_SNAPSHOT_PROPERTY);
+            String className = snapshot != null && snapshot.getDeclaringTypeQualifiedName() != null
+                    ? snapshot.getDeclaringTypeQualifiedName()
+                    : methodInvocation.getExpression().toString();
 
             IMethodBinding methodBinding = methodInvocation.resolveMethodBinding();
             if (methodBinding != null) {
@@ -89,7 +94,7 @@ public class MethodInvocationNode extends ExpressionNode {
                 return StringBuilderMethodAdapter.executeStringBuilderMethodNode(methodInvocation, memoryModel);
             }
 
-            if (methodName.equals("get")) {
+            if (methodName.equals("get") || methodName.equals("size")) {
                 List<AstNode> arguments = new ArrayList<>();
                 for (Object arg : methodInvocation.arguments()) {
                     arguments.add(ExpressionNode.executeExpression((Expression) arg, memoryModel));

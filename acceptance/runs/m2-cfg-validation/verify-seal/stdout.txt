@@ -1,0 +1,6 @@
+{
+  "check": "baseline",
+  "verdict": "UNCHANGED",
+  "files": 9483,
+  "snapshotSha256": "d0d0e077c24fac13fc414476a1f2232cc647e96506a2087abb5c9449f4ea080c"
+}

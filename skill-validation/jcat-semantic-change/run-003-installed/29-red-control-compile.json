@@ -1,0 +1,19 @@
+{
+  "name": "red-control-compile",
+  "command": [
+    "/Library/Java/JavaVirtualMachines/jdk-11.0.27.jdk/Contents/Home/bin/javac",
+    "--release",
+    "11",
+    "-d",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/red-control/classes",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/red-control/OracleMain.java",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/red-control/Candidate.java"
+  ],
+  "expectedExit": 0,
+  "expectedToken": "",
+  "passed": true,
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:37:39.806007+00:00"
+}

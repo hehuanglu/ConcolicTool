@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "path": "captured/7-PrimitiveOverflow.java",
+      "originalPath": "core-engine/cfg/src/main/java/data/clonedProject/PrimitiveOverflow.java",
+      "sha256": "a3ea0dbb3011126e20a0ed3f36a68d232dff8ac08bd28077d9f6432ce5c3335c",
+      "bytes": 1995,
+      "status": "CAPTURED"
+    },
+    {
+      "path": "captured/9-TestDriver.java",
+      "originalPath": "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java",
+      "sha256": "f564fb0637a3d07d924b3b82a71f00a4acaa6f43c8575591cc82796fb8448661",
+      "bytes": 1840,
+      "status": "CAPTURED"
+    },
+    {
+      "path": "captured/11-runTestDriverData.txt",
+      "originalPath": "core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt",
+      "sha256": "1fa4f118e0b38ecc25ee5120ea52e2e619d890fd4ce08e21a8e4de298c94bbb4",
+      "bytes": 126,
+      "status": "CAPTURED"
+    }
+  ],
+  "note": "Empty raw files retained on disk and hashed here, not supplied as valid stage artifacts."
+}

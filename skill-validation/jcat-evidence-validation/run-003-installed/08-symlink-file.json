@@ -1,0 +1,17 @@
+{
+  "name": "symlink-file",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/.codex/skills/jcat-evidence-validation/scripts/evidence.py",
+    "validate",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-003-installed/symlink-file/manifest.json"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "SYMLINK_ARTIFACT",
+  "exitCode": 1,
+  "stdout": "{\n  \"check\": \"validate\",\n  \"verdict\": \"INVALID\",\n  \"error\": \"SYMLINK_ARTIFACT:log.txt\",\n  \"errorType\": \"Invalid\"\n}\n",
+  "stderr": "",
+  "passed": true,
+  "timestamp": "2026-09-03T08:26:36.903876+00:00"
+}

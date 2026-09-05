@@ -1,0 +1,8 @@
+jcat/frontend/JdtFrontendTest.class
+jcat/domain/BranchReplayTest.class
+jcat/cli/BranchTraceTest.class
+jcat/domain/PrimitiveSliceTest$1.class
+jcat/cli/StageReportingTest.class
+jcat/domain/PrimitiveSliceTest.class
+jcat/domain/LongSliceTest.class
+jcat/domain/CfgTest.class

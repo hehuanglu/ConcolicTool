@@ -1,0 +1,17 @@
+{
+  "name": "nonfinite-json",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "validate",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-002/nonfinite.json"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "NONFINITE_JSON",
+  "exitCode": 1,
+  "stdout": "{\n  \"check\": \"validate\",\n  \"verdict\": \"INVALID\",\n  \"error\": \"NONFINITE_JSON:NaN\",\n  \"errorType\": \"Invalid\"\n}\n",
+  "stderr": "",
+  "passed": true,
+  "timestamp": "2026-09-03T08:24:07.678627+00:00"
+}

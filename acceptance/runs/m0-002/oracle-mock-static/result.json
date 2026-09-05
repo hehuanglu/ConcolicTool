@@ -1,0 +1,8 @@
+{
+  "caseId": "mock-static",
+  "oracleSha256": "cdc8145b63bb09f777f3d845b9b49877d379ed361a4303f5220f5ee42c7cba28",
+  "runnerSha256": "754871330958d92a91b9f7b714b8d6148ff4b91594db44956bee883542f45a0b",
+  "candidatePass": true,
+  "reviewStatus": "PENDING_USER_REVIEW",
+  "coverageStatus": "NOT_MEASURED"
+}

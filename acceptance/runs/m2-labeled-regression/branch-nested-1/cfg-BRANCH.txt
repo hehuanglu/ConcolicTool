@@ -1,0 +1,25 @@
+coverage=BRANCH
+scope=statement-cfg;while-do-for;labeled-break-continue;root-ternary-logical-control;remaining-expressions-are-trees;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/BranchControls.java:91/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/BranchControls.java:91/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=src/main/java/BranchControls.java:91/cfg-throw/0/cfg/BRANCH/throw
+NODE	src/main/java/BranchControls.java:114/cfg/BRANCH/ternary-condition	DECISION	src/main/java/BranchControls.java	461	8	src/main/java/BranchControls.java:114	source
+EDGE	src/main/java/BranchControls.java:114/cfg/BRANCH/ternary-condition/edge/TRUE/0	src/main/java/BranchControls.java:114/cfg/BRANCH/ternary-condition	src/main/java/BranchControls.java:97/expression-value/0/cfg/BRANCH/return	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/BranchControls.java:114/cfg/BRANCH/ternary-condition/edge/FALSE/1	src/main/java/BranchControls.java:114/cfg/BRANCH/ternary-condition	src/main/java/BranchControls.java:97/expression-value/1/cfg/BRANCH/return	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/BranchControls.java:91/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/BranchControls.java	418	56	src/main/java/BranchControls.java:91	cfg-entry
+EDGE	src/main/java/BranchControls.java:91/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/BranchControls.java:91/cfg-entry/0/cfg/BRANCH/entry	src/main/java/BranchControls.java:94/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BranchControls.java:91/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/BranchControls.java	418	56	src/main/java/BranchControls.java:91	cfg-exit
+NODE	src/main/java/BranchControls.java:91/cfg-throw/0/cfg/BRANCH/throw	THROW	src/main/java/BranchControls.java	418	56	src/main/java/BranchControls.java:91	cfg-throw
+NODE	src/main/java/BranchControls.java:94/cfg/BRANCH/eval	EVAL	src/main/java/BranchControls.java	423	3	src/main/java/BranchControls.java:94	source
+EDGE	src/main/java/BranchControls.java:94/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/BranchControls.java:94/cfg/BRANCH/eval	src/main/java/BranchControls.java:98/cfg/BRANCH/ternary-condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BranchControls.java:97/expression-value/0/cfg/BRANCH/return	RETURN	src/main/java/BranchControls.java	427	46	src/main/java/BranchControls.java:97	expression-value
+EDGE	src/main/java/BranchControls.java:97/expression-value/0/cfg/BRANCH/return/edge/RETURN/0	src/main/java/BranchControls.java:97/expression-value/0/cfg/BRANCH/return	src/main/java/BranchControls.java:91/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BranchControls.java:97/expression-value/1/cfg/BRANCH/return	RETURN	src/main/java/BranchControls.java	427	46	src/main/java/BranchControls.java:97	expression-value
+EDGE	src/main/java/BranchControls.java:97/expression-value/1/cfg/BRANCH/return/edge/RETURN/0	src/main/java/BranchControls.java:97/expression-value/1/cfg/BRANCH/return	src/main/java/BranchControls.java:91/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BranchControls.java:97/expression-value/2/cfg/BRANCH/return	RETURN	src/main/java/BranchControls.java	427	46	src/main/java/BranchControls.java:97	expression-value
+EDGE	src/main/java/BranchControls.java:97/expression-value/2/cfg/BRANCH/return/edge/RETURN/0	src/main/java/BranchControls.java:97/expression-value/2/cfg/BRANCH/return	src/main/java/BranchControls.java:91/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BranchControls.java:98/cfg/BRANCH/ternary-condition	DECISION	src/main/java/BranchControls.java	434	38	src/main/java/BranchControls.java:98	source
+EDGE	src/main/java/BranchControls.java:98/cfg/BRANCH/ternary-condition/edge/TRUE/0	src/main/java/BranchControls.java:98/cfg/BRANCH/ternary-condition	src/main/java/BranchControls.java:114/cfg/BRANCH/ternary-condition	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/BranchControls.java:98/cfg/BRANCH/ternary-condition/edge/FALSE/1	src/main/java/BranchControls.java:98/cfg/BRANCH/ternary-condition	src/main/java/BranchControls.java:97/expression-value/2/cfg/BRANCH/return	FALSE	null	goal=true	decisionOutcome=false
+DECISION_GROUP	src/main/java/BranchControls.java:114/expression-decision	src/main/java/BranchControls.java:97/expression-value/0/cfg/BRANCH/return	src/main/java/BranchControls.java:97/expression-value/1/cfg/BRANCH/return	src/main/java/BranchControls.java:114/cfg/BRANCH/ternary-condition
+DECISION_GROUP	src/main/java/BranchControls.java:98/expression-decision	src/main/java/BranchControls.java:114/cfg/BRANCH/ternary-condition	src/main/java/BranchControls.java:97/expression-value/2/cfg/BRANCH/return	src/main/java/BranchControls.java:98/cfg/BRANCH/ternary-condition

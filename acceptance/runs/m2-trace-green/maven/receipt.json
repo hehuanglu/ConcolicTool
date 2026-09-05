@@ -1,0 +1,12 @@
+{
+  "command": [
+    "mvn",
+    "-version"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788440943.909197,
+  "durationSeconds": 1.1076500415802002,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

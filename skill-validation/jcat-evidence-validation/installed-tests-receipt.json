@@ -1,0 +1,8 @@
+{
+  "command": "python3 -B /Users/hahoangloc/.codex/skills/jcat-evidence-validation/scripts/test_evidence.py --output skill-validation/jcat-evidence-validation/run-003-installed",
+  "chunk_id": "af84ca",
+  "wall_time_seconds": 3.04751175,
+  "exit_code": 0,
+  "original_token_count": 215,
+  "output": "PASS valid-contract\nPASS tampered-content\nPASS missing-artifact\nPASS missing-role\nPASS stale-run\nPASS absolute-path\nPASS traversal\nPASS backslash\nPASS symlink-file\nPASS empty-log\nPASS bad-schema\nPASS bad-stages\nPASS missing-stage\nPASS unknown-status\nPASS invalid-artifact-object\nPASS bad-hash\nPASS shared-file\nPASS caught-error-pass\nPASS review-missing-quote\nPASS review-wrong-oracle\nPASS replay-wrong-run\nPASS partial-is-not-pass\nPASS malformed-json\nPASS duplicate-json\nPASS nonfinite-json\nPASS symlink-bundle\nPASS matching-runs\nPASS same-run-twice\nPASS one-run-only\nPASS partial-comparison\nPASS semantic-difference\nPASS context-difference\nPASS snapshot\nPASS baseline-unchanged\nPASS refuse-overwrite\nPASS refuse-self-snapshot\nPASS baseline-modified\nPASS baseline-added\nPASS baseline-deleted\nPASS empty-legacy\nPASS missing-legacy-log\nPASS legacy-caught-error\n"
+}

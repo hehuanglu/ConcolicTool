@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "root": "/Users/hahoangloc/Working/JCAT/finaltool/src",
+  "files": {
+    "main/java/jcat/domain/Semantics.java": "5624aaa74e891efbdf15f1bbe81291b5b185f62f65f06200bad54c5d9aee6cd6",
+    "main/java/jcat/domain/SolverContract.java": "1e1a24bcedbb40dc74ed538c00eec9adb45d48a53ac6ef244d68294623b412cb",
+    "main/java/jcat/frontend/JdtFrontend.java": "d0a9873b07902253b2008d21f93eea0218c0593e455c35a8e4746f20b8dbb7a3",
+    "main/java/jcat/frontend/ProjectEnvironment.java": "47fa68473192b630920cf88ebf8309f314d54f1dcbcd0b6a90590db2a015336a",
+    "main/java/jcat/frontend/SourceRegistry.java": "9a376dfcfc4f9a36360d30de1a5f12049dc823d48e7ad8befdf926b06f496840",
+    "test/java/jcat/frontend/JdtFrontendTest.java": "6aabeaebc16c198e6151889b835a502f360c2020de395ebf358284780991d3ab"
+  }
+}

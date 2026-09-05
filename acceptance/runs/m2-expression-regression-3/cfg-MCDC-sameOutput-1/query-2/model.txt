@@ -1,0 +1,2 @@
+(define-fun |LCfgControls;.sameOutput(I)I#x#0#0| () (_ BitVec 32)
+  #xfffffffe)

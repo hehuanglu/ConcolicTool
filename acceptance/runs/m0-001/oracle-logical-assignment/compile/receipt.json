@@ -1,0 +1,17 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-logical-assignment/classes",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-logical-assignment/project/src/main/java/LogicalAssignment.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-logical-assignment/OracleCandidate.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-logical-assignment",
+  "startedEpoch": 1788425652.323413,
+  "durationSeconds": 0.5029289722442627,
+  "exitCode": 0,
+  "timedOut": false
+}

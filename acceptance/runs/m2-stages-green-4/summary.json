@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "label": "java",
+      "exitCode": 0
+    },
+    {
+      "label": "maven",
+      "exitCode": 0
+    },
+    {
+      "label": "git-diff",
+      "exitCode": 0
+    },
+    {
+      "label": "tests",
+      "exitCode": 1
+    },
+    {
+      "label": "domain-compile",
+      "exitCode": 0
+    },
+    {
+      "label": "domain-scan",
+      "exitCode": 0
+    },
+    {
+      "label": "preserve-corpus",
+      "exitCode": 0
+    },
+    {
+      "label": "preserve-spike",
+      "exitCode": 0
+    },
+    {
+      "label": "preserve-manifest",
+      "exitCode": 0
+    },
+    {
+      "label": "preserve-legacy",
+      "exitCode": 0
+    }
+  ],
+  "harnessSha256": "f1e4488f362d2e5ef6d249b15dabc74282e249f071343de148d809be3d8d3026",
+  "fullM2": "INCOMPLETE"
+}

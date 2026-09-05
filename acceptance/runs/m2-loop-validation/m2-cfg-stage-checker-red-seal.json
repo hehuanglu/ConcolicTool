@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "root": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-stage-checker-red",
+  "files": {
+    "check/launch.json": "2f38b35a748781babd6fb0fa162633ffa5f92f833881276483e5f34222fcc443",
+    "check/receipt.json": "3cd6dd211ed00444955972854b48bff9a150114f69119d2f64261bd8a355a99a",
+    "check/stderr.txt": "726e2d19cbd2e3b727e08eb3198bdcd6c8b111f27e41cdd7fcf1a86598b54109",
+    "check/stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checker-hash.json": "0d4687828589e3e5180c5e1fe7c731a352a12632794836fa53ac370ca907ad93"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "verify",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-merged-red",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-validation-3/m2-mcdc-merged-red-seal.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788508317.117434,
+  "durationSeconds": 0.07429099082946777,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

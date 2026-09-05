@@ -1,0 +1,16 @@
+coverage=BRANCH
+scope=statement-cfg;expressions-are-trees;mcdc-pairs-not-certified
+entry=src/main/java/BranchControls.java:13/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/BranchControls.java:13/cfg-exit/0/cfg/BRANCH/exit
+NODE	src/main/java/BranchControls.java:13/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/BranchControls.java	73	86	src/main/java/BranchControls.java:13	cfg-entry
+EDGE	src/main/java/BranchControls.java:13/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/BranchControls.java:13/cfg-entry/0/cfg/BRANCH/entry	src/main/java/BranchControls.java:16/cfg/BRANCH/eval	NORMAL	null	goal=false
+NODE	src/main/java/BranchControls.java:13/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/BranchControls.java	73	86	src/main/java/BranchControls.java:13	cfg-exit
+NODE	src/main/java/BranchControls.java:16/cfg/BRANCH/eval	EVAL	src/main/java/BranchControls.java	87	3	src/main/java/BranchControls.java:16	source
+EDGE	src/main/java/BranchControls.java:16/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/BranchControls.java:16/cfg/BRANCH/eval	src/main/java/BranchControls.java:19/cfg/BRANCH/if	NORMAL	null	goal=false
+NODE	src/main/java/BranchControls.java:19/cfg/BRANCH/if	DECISION	src/main/java/BranchControls.java	100	35	src/main/java/BranchControls.java:19	source
+EDGE	src/main/java/BranchControls.java:19/cfg/BRANCH/if/edge/TRUE/0	src/main/java/BranchControls.java:19/cfg/BRANCH/if	src/main/java/BranchControls.java:33/cfg/BRANCH/return	TRUE	null	goal=true
+EDGE	src/main/java/BranchControls.java:19/cfg/BRANCH/if/edge/FALSE/1	src/main/java/BranchControls.java:19/cfg/BRANCH/if	src/main/java/BranchControls.java:35/cfg/BRANCH/return	FALSE	null	goal=true
+NODE	src/main/java/BranchControls.java:33/cfg/BRANCH/return	RETURN	src/main/java/BranchControls.java	126	9	src/main/java/BranchControls.java:33	source
+EDGE	src/main/java/BranchControls.java:33/cfg/BRANCH/return/edge/RETURN/0	src/main/java/BranchControls.java:33/cfg/BRANCH/return	src/main/java/BranchControls.java:13/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false
+NODE	src/main/java/BranchControls.java:35/cfg/BRANCH/return	RETURN	src/main/java/BranchControls.java	144	9	src/main/java/BranchControls.java:35	source
+EDGE	src/main/java/BranchControls.java:35/cfg/BRANCH/return/edge/RETURN/0	src/main/java/BranchControls.java:35/cfg/BRANCH/return	src/main/java/BranchControls.java:13/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false

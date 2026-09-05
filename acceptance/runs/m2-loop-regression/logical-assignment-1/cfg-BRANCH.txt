@@ -1,0 +1,23 @@
+coverage=BRANCH
+scope=statement-cfg;while-do-for;root-ternary-logical-control;remaining-expressions-are-trees;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/LogicalAssignment.java:15/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/LogicalAssignment.java:15/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=src/main/java/LogicalAssignment.java:15/cfg-throw/0/cfg/BRANCH/throw
+NODE	src/main/java/LogicalAssignment.java:15/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/LogicalAssignment.java	79	83	src/main/java/LogicalAssignment.java:15	cfg-entry
+EDGE	src/main/java/LogicalAssignment.java:15/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/LogicalAssignment.java:15/cfg-entry/0/cfg/BRANCH/entry	src/main/java/LogicalAssignment.java:21/cfg/BRANCH/condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/LogicalAssignment.java:15/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/LogicalAssignment.java	79	83	src/main/java/LogicalAssignment.java:15	cfg-exit
+NODE	src/main/java/LogicalAssignment.java:15/cfg-throw/0/cfg/BRANCH/throw	THROW	src/main/java/LogicalAssignment.java	79	83	src/main/java/LogicalAssignment.java:15	cfg-throw
+NODE	src/main/java/LogicalAssignment.java:18/expression-logical-false/1/cfg/BRANCH/eval	EVAL	src/main/java/LogicalAssignment.java	97	33	src/main/java/LogicalAssignment.java:18	expression-logical-false
+EDGE	src/main/java/LogicalAssignment.java:18/expression-logical-false/1/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/LogicalAssignment.java:18/expression-logical-false/1/cfg/BRANCH/eval	src/main/java/LogicalAssignment.java:30/cfg/BRANCH/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/LogicalAssignment.java:18/expression-logical-true/0/cfg/BRANCH/eval	EVAL	src/main/java/LogicalAssignment.java	97	33	src/main/java/LogicalAssignment.java:18	expression-logical-true
+EDGE	src/main/java/LogicalAssignment.java:18/expression-logical-true/0/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/LogicalAssignment.java:18/expression-logical-true/0/cfg/BRANCH/eval	src/main/java/LogicalAssignment.java:30/cfg/BRANCH/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/LogicalAssignment.java:21/cfg/BRANCH/condition	DECISION	src/main/java/LogicalAssignment.java	108	6	src/main/java/LogicalAssignment.java:21	source
+EDGE	src/main/java/LogicalAssignment.java:21/cfg/BRANCH/condition/edge/TRUE/0	src/main/java/LogicalAssignment.java:21/cfg/BRANCH/condition	src/main/java/LogicalAssignment.java:24/cfg/BRANCH/condition	TRUE	null	goal=true	decisionOutcome=null
+EDGE	src/main/java/LogicalAssignment.java:21/cfg/BRANCH/condition/edge/FALSE/1	src/main/java/LogicalAssignment.java:21/cfg/BRANCH/condition	src/main/java/LogicalAssignment.java:18/expression-logical-false/1/cfg/BRANCH/eval	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/LogicalAssignment.java:24/cfg/BRANCH/condition	DECISION	src/main/java/LogicalAssignment.java	118	12	src/main/java/LogicalAssignment.java:24	source
+EDGE	src/main/java/LogicalAssignment.java:24/cfg/BRANCH/condition/edge/TRUE/0	src/main/java/LogicalAssignment.java:24/cfg/BRANCH/condition	src/main/java/LogicalAssignment.java:18/expression-logical-true/0/cfg/BRANCH/eval	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/LogicalAssignment.java:24/cfg/BRANCH/condition/edge/FALSE/1	src/main/java/LogicalAssignment.java:24/cfg/BRANCH/condition	src/main/java/LogicalAssignment.java:18/expression-logical-false/1/cfg/BRANCH/eval	FALSE	null	goal=true	decisionOutcome=false
+EDGE	src/main/java/LogicalAssignment.java:24/cfg/BRANCH/condition/edge/THROW/2	src/main/java/LogicalAssignment.java:24/cfg/BRANCH/condition	src/main/java/LogicalAssignment.java:15/cfg-throw/0/cfg/BRANCH/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	src/main/java/LogicalAssignment.java:30/cfg/BRANCH/return	RETURN	src/main/java/LogicalAssignment.java	140	16	src/main/java/LogicalAssignment.java:30	source
+EDGE	src/main/java/LogicalAssignment.java:30/cfg/BRANCH/return/edge/RETURN/0	src/main/java/LogicalAssignment.java:30/cfg/BRANCH/return	src/main/java/LogicalAssignment.java:15/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/LogicalAssignment.java:20/expression-decision	src/main/java/LogicalAssignment.java:18/expression-logical-true/0/cfg/BRANCH/eval	src/main/java/LogicalAssignment.java:18/expression-logical-false/1/cfg/BRANCH/eval	src/main/java/LogicalAssignment.java:21/cfg/BRANCH/condition,src/main/java/LogicalAssignment.java:24/cfg/BRANCH/condition

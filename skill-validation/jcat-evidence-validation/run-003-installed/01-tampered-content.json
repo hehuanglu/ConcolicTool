@@ -1,0 +1,17 @@
+{
+  "name": "tampered-content",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/.codex/skills/jcat-evidence-validation/scripts/evidence.py",
+    "validate",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-003-installed/tampered-content/manifest.json"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "HASH_MISMATCH",
+  "exitCode": 1,
+  "stdout": "{\n  \"check\": \"validate\",\n  \"verdict\": \"INVALID\",\n  \"error\": \"HASH_MISMATCH:model\",\n  \"errorType\": \"Invalid\"\n}\n",
+  "stderr": "",
+  "passed": true,
+  "timestamp": "2026-09-03T08:26:36.366026+00:00"
+}

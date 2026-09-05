@@ -1,0 +1,11 @@
+test_command_cannot_overwrite (__main__.HarnessTests.test_command_cannot_overwrite) ... ok
+test_corpus_inventory_complete (__main__.HarnessTests.test_corpus_inventory_complete) ... ok
+test_feature_candidates_compile_replay (__main__.HarnessTests.test_feature_candidates_compile_replay) ... ok
+test_success_then_compile_failure_has_no_stale_driver (__main__.HarnessTests.test_success_then_compile_failure_has_no_stale_driver) ... ok
+test_timeout_not_success (__main__.HarnessTests.test_timeout_not_success) ... ok
+test_wrong_overflow_oracle_is_rejected (__main__.HarnessTests.test_wrong_overflow_oracle_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.870s
+
+OK

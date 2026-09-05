@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-validation/m2-mcdc-controls-seal.json",
+  "sha256": "0f568a592c281b551185fd158627c0fbd6621984f492431ead03a3f242ad64bd",
+  "files": 557
+}

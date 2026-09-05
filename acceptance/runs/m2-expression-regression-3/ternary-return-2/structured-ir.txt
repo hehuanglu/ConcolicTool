@@ -1,0 +1,9 @@
+STMT src/main/java/TernaryReturn.java:12 block
+STMT src/main/java/TernaryReturn.java:13 return
+EXPR src/main/java/TernaryReturn.java:14 INT32 ?:  0 storage=int
+EXPR src/main/java/TernaryReturn.java:15 BOOL >  0 storage=boolean
+EXPR src/main/java/TernaryReturn.java:16 INT32 variable LTernaryReturn;.choose(I)I#x#0#0 0 storage=int
+EXPR src/main/java/TernaryReturn.java:17 INT32 literal  0 storage=int
+EXPR src/main/java/TernaryReturn.java:18 INT32 variable LTernaryReturn;.choose(I)I#x#0#0 0 storage=int
+EXPR src/main/java/TernaryReturn.java:19 INT32 unary-  0 storage=int
+EXPR src/main/java/TernaryReturn.java:20 INT32 variable LTernaryReturn;.choose(I)I#x#0#0 0 storage=int

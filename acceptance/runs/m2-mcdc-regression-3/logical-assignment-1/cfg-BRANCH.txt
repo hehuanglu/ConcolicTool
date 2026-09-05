@@ -1,0 +1,11 @@
+coverage=BRANCH
+scope=statement-cfg;expressions-are-trees;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/LogicalAssignment.java:15/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/LogicalAssignment.java:15/cfg-exit/0/cfg/BRANCH/exit
+NODE	src/main/java/LogicalAssignment.java:15/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/LogicalAssignment.java	79	83	src/main/java/LogicalAssignment.java:15	cfg-entry
+EDGE	src/main/java/LogicalAssignment.java:15/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/LogicalAssignment.java:15/cfg-entry/0/cfg/BRANCH/entry	src/main/java/LogicalAssignment.java:18/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/LogicalAssignment.java:15/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/LogicalAssignment.java	79	83	src/main/java/LogicalAssignment.java:15	cfg-exit
+NODE	src/main/java/LogicalAssignment.java:18/cfg/BRANCH/eval	EVAL	src/main/java/LogicalAssignment.java	97	33	src/main/java/LogicalAssignment.java:18	source
+EDGE	src/main/java/LogicalAssignment.java:18/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/LogicalAssignment.java:18/cfg/BRANCH/eval	src/main/java/LogicalAssignment.java:30/cfg/BRANCH/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/LogicalAssignment.java:30/cfg/BRANCH/return	RETURN	src/main/java/LogicalAssignment.java	140	16	src/main/java/LogicalAssignment.java:30	source
+EDGE	src/main/java/LogicalAssignment.java:30/cfg/BRANCH/return/edge/RETURN/0	src/main/java/LogicalAssignment.java:30/cfg/BRANCH/return	src/main/java/LogicalAssignment.java:15/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null

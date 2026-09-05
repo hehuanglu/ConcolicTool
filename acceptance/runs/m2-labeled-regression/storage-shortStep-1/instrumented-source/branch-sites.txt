@@ -1,0 +1,1 @@
+scope=if,ternary,short-circuit,switch-selector;coverage=BRANCH;constant-controls-excluded;not-full-coverage

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "root": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-green-3",
+  "files": {
+    "STATUS.txt": "d726d82b38caf8f79263a43a4f2b0a2a2b7152beb45bf8e776f36ffe150c77e9",
+    "exit-code.txt": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "test.log": "29f843a66531b3b2403eabb6a3b96314b32edc0985ec072501c605bd312dd97d"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "runId": "legacy-object-field-basic",
+  "caseId": "object-field-basic",
+  "artifactHashes": {
+    "core-engine/cfg/src/main/java/data/clonedProject/ObjectFieldBasic.class": "2bf4a080037ca5b7b49764c77fc3c0ffccfd208bb48eddca72738fa6a4952a67",
+    "core-engine/cfg/src/main/java/data/clonedProject/ObjectFieldBasic.java": "c875070f9443968790d8c3799b1f50a4a481dae3178ba8fac277c3b7a2789941",
+    "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.class": "8b21f11892bc7a635ee30e36f72af1519bc79128f23d37a659c358c224751b89",
+    "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java": "13deeccb8955cf87b5928cf545545ddeb89a87fc2afc2cf024dcb6d88963bc9b",
+    "core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt": "448304495540329f12ea473ad3ce9b3c59280439d2fcc8e4c3daaee25167c1c9",
+    "core-engine/cfg/target/classes/data/clonedProject/ObjectFieldBasic.class": "2bf4a080037ca5b7b49764c77fc3c0ffccfd208bb48eddca72738fa6a4952a67"
+  },
+  "captureStatus": "FRESH_WORKSPACE_FINAL_ARTIFACTS_ONLY",
+  "missing": [
+    "per-path constraints",
+    "per-path models",
+    "typed values",
+    "oracle-approved replay"
+  ],
+  "processExitCode": 0,
+  "semanticStatus": "NOT_CERTIFIED",
+  "note": "Files belong to this invocation; intermediate path overwrites inside legacy are not reconstructed. Exit zero is not stage success."
+}

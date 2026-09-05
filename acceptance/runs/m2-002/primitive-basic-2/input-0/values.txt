@@ -1,0 +1,3 @@
+x:INT32=0
+enabled:BOOL=0
+outcome=0

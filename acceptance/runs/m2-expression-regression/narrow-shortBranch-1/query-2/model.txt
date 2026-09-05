@@ -1,0 +1,2 @@
+(define-fun |LNarrowingExpressions;.shortBranch(I)I#x#0#0| () (_ BitVec 32)
+  #x00000000)

@@ -1,0 +1,10 @@
+{
+  "checks": [],
+  "errors": [
+    {
+      "run": "wrong-edge-path",
+      "error": "AssertionError()"
+    }
+  ],
+  "scope": "Saved CFG, selected Java control events, and observed masking MC/DC witness pairs; not full CFG or infeasibility certification"
+}

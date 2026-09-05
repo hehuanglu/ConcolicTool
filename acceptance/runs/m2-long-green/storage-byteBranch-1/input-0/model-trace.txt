@@ -1,0 +1,16 @@
+src/main/java/NarrowStorage.java:36
+src/main/java/NarrowStorage.java:37
+src/main/java/NarrowStorage.java:38
+src/main/java/NarrowStorage.java:39
+src/main/java/NarrowStorage.java:40
+src/main/java/NarrowStorage.java:37/else.empty/0
+src/main/java/NarrowStorage.java:43
+src/main/java/NarrowStorage.java:44
+src/main/java/NarrowStorage.java:45
+src/main/java/NarrowStorage.java:46
+src/main/java/NarrowStorage.java:48
+src/main/java/NarrowStorage.java:50
+src/main/java/NarrowStorage.java:38/boolean-value/0=false:(BOOL > [(INT32 var:LNarrowStorage;.byteBranch(B)I#x#0#0), (INT32 const:127)])
+src/main/java/NarrowStorage.java:37=false:(BOOL > [(INT32 var:LNarrowStorage;.byteBranch(B)I#x#0#0), (INT32 const:127)])
+src/main/java/NarrowStorage.java:45/boolean-value/0=false:(BOOL < [(INT32 cast:byte [(INT32 + [(INT32 var:LNarrowStorage;.byteBranch(B)I#x#0#0), (INT32 const:1)])]), (INT32 const:0)])
+src/main/java/NarrowStorage.java:44=false:(BOOL < [(INT32 cast:byte [(INT32 + [(INT32 var:LNarrowStorage;.byteBranch(B)I#x#0#0), (INT32 const:1)])]), (INT32 const:0)])

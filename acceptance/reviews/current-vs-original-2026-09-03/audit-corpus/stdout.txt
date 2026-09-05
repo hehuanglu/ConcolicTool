@@ -1,0 +1,6 @@
+{
+  "check": "legacy-audit",
+  "verdict": "INVALID",
+  "error": "NO_LEGACY_CASES",
+  "errorType": "Invalid"
+}

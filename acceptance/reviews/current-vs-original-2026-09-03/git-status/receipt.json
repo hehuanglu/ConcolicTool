@@ -1,0 +1,13 @@
+{
+  "command": [
+    "git",
+    "status",
+    "--short"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788442556.110204,
+  "durationSeconds": 0.04076790809631348,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

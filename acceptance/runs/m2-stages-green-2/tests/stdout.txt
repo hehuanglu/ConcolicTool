@@ -1,0 +1,159 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< org.jcat:finaltool >-------------------------
+[INFO] Building finaltool 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finaltool ---
+[INFO] skip non existing resourceDirectory /Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-2/build/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finaltool ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 15 source files with javac [debug release 11] to target/classes
+[INFO] /Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-2/build/src/main/java/jcat/frontend/SourceRegistry.java: Some input files use or override a deprecated API.
+[INFO] /Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-2/build/src/main/java/jcat/frontend/SourceRegistry.java: Recompile with -Xlint:deprecation for details.
+[INFO] /Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-2/build/src/main/java/jcat/solver/Z3Solver.java: /Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-2/build/src/main/java/jcat/solver/Z3Solver.java uses unchecked or unsafe operations.
+[INFO] /Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-2/build/src/main/java/jcat/solver/Z3Solver.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ finaltool ---
+[INFO] skip non existing resourceDirectory /Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-2/build/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ finaltool ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 4 source files with javac [debug release 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ finaltool ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running jcat.frontend.JdtFrontendTest
+SNAPSHOT 1a4b93e49fc456ea8384e156d6e8d62e266cba0d6277e65c2380f7153ddedc1f
+ArrayIndex#read([II)I
+CORPUS_FRONTEND_PASS array-index
+SNAPSHOT a00f1b979432244517cdcb4b79e316b968f05ee3e5564da49179f7bc2d4068c7
+ListGetSize#first(Ljava/util/List;)I
+CALL src/main/java/ListGetSize.java:26 java.util.List#size()I INTERFACE receiver=LListGetSize;.first(Ljava/util/List<Ljava/lang/Integer;>;)I#values#0#0
+CALL src/main/java/ListGetSize.java:32 java.util.List#get(I)Ljava/lang/Object; INTERFACE receiver=LListGetSize;.first(Ljava/util/List<Ljava/lang/Integer;>;)I#values#0#0
+CORPUS_FRONTEND_PASS list-get-size
+SNAPSHOT 852a0c4484d3cc08250d1a8b9b8da84277f4cf03aa3289591001dcd12224d5bb
+RepeatedPrimitiveBasic#classify(IZ)I
+CORPUS_FRONTEND_PASS repeated-primitive-basic
+SNAPSHOT aaad3ab9b85b77f865a6428b1edccb61c93018ff016fcdf7d362404ac2e45e7c
+LoopEnhancedFor#sum([I)I
+CORPUS_FRONTEND_PASS loop-enhanced-for
+SNAPSHOT 61cd022fc6dd17280e5f606b1edd71b75969f8d26ccf3af0c741165ca8c7edb1
+LoopForWhile#sum(I)I
+CORPUS_FRONTEND_PASS loop-for-while
+SNAPSHOT 4e3e200d57d7f892791106c392f5b765085e705d33fa23b703b8334e54b9b32b
+ExternalFactory#create(I)LResult;
+MockObjectReturn#calculate(I)I
+Result#Result(I)V
+CALL src/main/java/MockObjectReturn.java:15 ExternalFactory#create(I)LResult; STATIC receiver=static
+CORPUS_FRONTEND_PASS mock-object-return
+SNAPSHOT cdf725ba6a341a72cd854a4063dcd652731b1dacb531890aa045bad0d5262f13
+ExternalApi#score(I)I
+MockStatic#calculate(I)I
+CALL src/main/java/MockStatic.java:15 ExternalApi#score(I)I STATIC receiver=static
+CORPUS_FRONTEND_PASS mock-static
+SNAPSHOT 6aec8310ca15896279ea68677402bb8ff02e6eb09fbbf82d3b1ceedef1382a96
+ObjectAliasShadow#update(I)I
+CORPUS_FRONTEND_PASS object-alias-shadow
+SNAPSHOT 1493b491a43607045e466b597dbb008bcee5c512629b7ba8d7ed032d364fa454
+ObjectFieldBasic#read(I)I
+CORPUS_FRONTEND_PASS object-field-basic
+SNAPSHOT 0361e3062a58d3a8fbd723fe6c0fc2ffc3b492b9f79e93bd9c8e15706aeee419
+app.feature.NestedSourceRoot#apply(I)I
+app.shared.Helper#Helper()V
+app.shared.Helper#increment(I)I
+CALL src/main/java/app/feature/NestedSourceRoot.java:24 app.shared.Helper#increment(I)I STATIC receiver=static
+CORPUS_FRONTEND_PASS nested-source-root
+SNAPSHOT 54bfacc121197274b60e9a00ecfbc4fc36133d7f84f2ed8e3544c204427ac144
+alpha.beta.PackageBasic#identity(I)I
+CORPUS_FRONTEND_PASS package-basic
+SNAPSHOT aa9505e420667dc34821512c3ed6f821aeb2ea154273d3c81c08cc82d79c87bc
+PrimitiveBasic#classify(IZ)I
+CORPUS_FRONTEND_PASS primitive-basic
+SNAPSHOT 145557d2169bf7e2332016164fabd1d5f256b59bd56bc47572c008a3354c0e46
+PrimitiveOverflow#overflow(I)I
+CORPUS_FRONTEND_PASS primitive-overflow
+SNAPSHOT cff76a0f529f6fca6d64d43aeb89573c802e7eeb39da50747920503595ceeac8
+StringBasic#inspect(Ljava/lang/String;)Z
+CALL src/main/java/StringBasic.java:17 java.lang.String#length()I VIRTUAL receiver=LStringBasic;.inspect(Ljava/lang/String;)Z#s#0#0
+CALL src/main/java/StringBasic.java:22 java.lang.String#charAt(I)C VIRTUAL receiver=LStringBasic;.inspect(Ljava/lang/String;)Z#s#0#0
+CORPUS_FRONTEND_PASS string-basic
+SNAPSHOT 33c33b9ad78084a7b094928e78caa2eada4ec24121a1882c94f07da9955f0d0d
+StringSubstring#slice(Ljava/lang/String;)Z
+CALL src/main/java/StringSubstring.java:17 java.lang.String#length()I VIRTUAL receiver=LStringSubstring;.slice(Ljava/lang/String;)Z#s#0#0
+CALL src/main/java/StringSubstring.java:21 java.lang.String#equals(Ljava/lang/Object;)Z VIRTUAL receiver=
+CALL src/main/java/StringSubstring.java:22 java.lang.String#substring(II)Ljava/lang/String; VIRTUAL receiver=LStringSubstring;.slice(Ljava/lang/String;)Z#s#0#0
+CORPUS_FRONTEND_PASS string-substring
+SNAPSHOT e39c53a4ea6a47e432dcb83c3ed816597ce1c2277713e1927a98705b3b25750c
+LogicalAssignment#check(II)Z
+CORPUS_FRONTEND_PASS logical-assignment
+SNAPSHOT 48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84
+TernaryReturn#choose(I)I
+CORPUS_FRONTEND_PASS ternary-return
+SNAPSHOT 87892e4bc41fdb21035d12011d9b4d57b3dac79603b52636a29e21e557e38294
+Sample#f(Ljava/lang/String;)Z
+CALL src/main/java/Sample.java:14 java.lang.String#length()I VIRTUAL receiver=LSample;.f(Ljava/lang/String;)Z#s#0#0
+CALL src/main/java/Sample.java:18 java.lang.String#equals(Ljava/lang/Object;)Z VIRTUAL receiver=
+CALL src/main/java/Sample.java:19 java.lang.String#substring(II)Ljava/lang/String; VIRTUAL receiver=LSample;.f(Ljava/lang/String;)Z#s#0#0
+SNAPSHOT 8f6e2d7b4e6895a694d929d5752d7c393182bcdd5e55f89ba6f9e2f71b6ad6d4
+Sample#f(I)I
+Sample#f(J)I
+Sample#g()I
+CALL src/main/java/Sample.java:29 Sample#f(I)I STATIC receiver=static
+CALL src/main/java/Sample.java:32 Sample#f(J)I STATIC receiver=static
+SNAPSHOT d723fea9ad32b5c6059d25e0864feeb00052d45540b5b0c7492c52b9ae604266
+Sample#f()I
+Sample#g()I
+UNSUPPORTED_IMPLICIT_RECEIVER: Sample#f()I
+SNAPSHOT 06ccb59a7c8bc75019f70bf7917c6db6a277671f9da9e84b649034cdac4669ed
+Sample#f(I)I
+SNAPSHOT 6d56be4aca1883b1f222a79a01039cf199180b864843be6592405f24e46aa73b
+Sample#f(Ljava/lang/String;)I
+CALL src/main/java/Sample.java:12 java.lang.String#length()I VIRTUAL receiver=LSample;.f(Ljava/lang/String;)I#s#0#0
+SNAPSHOT 6d56be4aca1883b1f222a79a01039cf199180b864843be6592405f24e46aa73b
+Sample#f(Ljava/lang/String;)I
+CALL src/main/java/Sample.java:12 java.lang.String#length()I VIRTUAL receiver=LSample;.f(Ljava/lang/String;)I#s#0#0
+SNAPSHOT a0c6048c2a3dc1981f2f6c1fa21e05835de890e0baace43ec86b3cb50192a495
+Sample#f(Ljava/lang/String;)I
+CALL src/main/java/Sample.java:13 java.lang.String#length()I VIRTUAL receiver=LSample;.f(Ljava/lang/String;)I#s#0#0
+SNAPSHOT 724a95342599049b7e8bb5ab808604f015ea308e87dbad1481f10e2b1ec12a3a
+JAVA_COMPILE_ERROR: src/main/java/Sample.java:1: Missing cannot be resolved to a type
+UNRESOLVED_METHOD: No complete binding
+UNRESOLVED_INVOCATION: No complete binding
+SNAPSHOT db5b2d604ef14e67f5dcd9d2344b89673fe2cdf21596916ff10c593cd32e6386
+Sample#f(Ljava/lang/String;)I
+CALL src/main/java/Sample.java:12 java.lang.String#length()I VIRTUAL receiver=
+CALL src/main/java/Sample.java:13 java.lang.String#substring(II)Ljava/lang/String; VIRTUAL receiver=LSample;.f(Ljava/lang/String;)I#s#0#0
+SNAPSHOT 938e0768041be92363ef1211230344becc764c24cb8a24dc8870a24e8bedf0d9
+app.Sample#f()I
+shared.Helper#value()I
+CALL nested/src/main/java/app/Sample.java:14 shared.Helper#value()I STATIC receiver=static
+SNAPSHOT d9e7880907438f62da83eecfe5f0f2d7ad6e4912f74d8bf964fd05f231931737
+Other#get(I)I
+Other#size()I
+Sample#f(Ljava/util/List;Ljava/util/List;LOther;)I
+CALL src/main/java/Sample.java:50 java.util.List#size()I INTERFACE receiver=LSample;.f(Ljava/util/List<Ljava/lang/Integer;>;Ljava/util/List<Ljava/lang/Integer;>;LOther;)I#a#0#0
+CALL src/main/java/Sample.java:53 java.util.List#size()I INTERFACE receiver=LSample;.f(Ljava/util/List<Ljava/lang/Integer;>;Ljava/util/List<Ljava/lang/Integer;>;LOther;)I#b#0#1
+CALL src/main/java/Sample.java:56 Other#size()I VIRTUAL receiver=LSample;.f(Ljava/util/List<Ljava/lang/Integer;>;Ljava/util/List<Ljava/lang/Integer;>;LOther;)I#other#0#2
+CALL src/main/java/Sample.java:59 java.util.List#get(I)Ljava/lang/Object; INTERFACE receiver=LSample;.f(Ljava/util/List<Ljava/lang/Integer;>;Ljava/util/List<Ljava/lang/Integer;>;LOther;)I#a#0#0
+CALL src/main/java/Sample.java:63 Other#get(I)I VIRTUAL receiver=LSample;.f(Ljava/util/List<Ljava/lang/Integer;>;Ljava/util/List<Ljava/lang/Integer;>;LOther;)I#other#0#2
+SNAPSHOT 3b0a2870e6bb4df709f9d5601d253fda52cbd0fcfe4d348399c7ee755b9ce83f
+Parent#f()I
+Sample#g(LChild;)I
+CALL src/main/java/Sample.java:24 Parent#f()I VIRTUAL receiver=LSample;.g(LChild;)I#c#0#0
+SNAPSHOT c818640403247f12f2f61fd43b4a6dd5c66d4e992178916e8ad61349da4834f2
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.45 s - in jcat.frontend.JdtFrontendTest
+[INFO] Running jcat.cli.StageReportingTest
+REPLAYS=1 PARTIAL=false
+REPLAYS=1 PARTIAL=true
+[ERROR] Tests run: 8, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 35.824 s <<< FAILURE! - in jcat.cli.StageReportingTest
+[ERROR] solverInputsLinkToActualQuery(jcat.cli.StageReportingTest)  Time elapsed: 20.756 s  <<< ERROR!
+java.lang.RuntimeException: Operation not permitted
+	at jcat.cli.StageReportingTest.solverInputsLinkToActualQuery(StageReportingTest.java:27)
+
+[INFO] Running jcat.domain.PrimitiveSliceTest

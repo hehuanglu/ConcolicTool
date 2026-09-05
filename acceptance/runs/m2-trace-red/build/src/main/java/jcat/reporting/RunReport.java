@@ -1,0 +1,113 @@
+package jcat.reporting;
+
+import java.util.*;
+import jcat.domain.SolverContract;
+import jcat.driver.JavaReplay;
+
+/** Worker-local evidence accumulator. Output replay is never a coverage certificate. */
+public final class RunReport {
+    public enum Verdict { NOT_RUN, PASS, FAIL, PARTIAL, UNSUPPORTED }
+    private final List<Map<String,Object>> queries=new ArrayList<>(), inputs=new ArrayList<>();
+    private final List<String> diagnostics=new ArrayList<>();
+    private final String method;
+    private final int maxPaths;
+    private Map<String,Object> current;
+    private String activeStage="";
+    private boolean solverOpening,solverFailed;
+    private Verdict process=Verdict.NOT_RUN;
+    private String exploration="NOT_COMPLETED";
+    public RunReport(String method) {this(method,100);}
+    public RunReport(String method,int maxPaths) {this.method=Objects.requireNonNull(method);this.maxPaths=maxPaths;}
+    public void solverOpening() {solverOpening=true;}
+    public void solverReady() {solverOpening=false;}
+    public void query(int id,SolverContract.Result result) {
+        if(id!=queries.size())throw new IllegalArgumentException("QUERY_ORDER");
+        Map<String,Object> query=new LinkedHashMap<>();query.put("id","query-"+id);
+        query.put("status",result.status.name());query.put("diagnostic",result.diagnostic);queries.add(query);
+    }
+    public void startInput(int id,int queryId,String outcome) {
+        if(current!=null || id!=inputs.size())throw new IllegalStateException("INPUT_ORDER");
+        if(queryId>=0 && (queryId>=queries.size() || !queries.get(queryId).get("status").equals("SAT")))throw new IllegalArgumentException("INPUT_WITHOUT_SAT_PRODUCER");
+        current=new LinkedHashMap<>();current.put("id","input-"+id);current.put("producer",queryId<0?"seed":"query-"+queryId);
+        current.put("outcome",outcome);current.put("process",Verdict.NOT_RUN);current.put("solver",queryId<0?Verdict.NOT_RUN:Verdict.PASS);
+        current.put("materialization",Verdict.NOT_RUN);current.put("compile",Verdict.NOT_RUN);current.put("replay",Verdict.NOT_RUN);
+        inputs.add(current);
+    }
+    public void stage(JavaReplay.Stage stage,boolean complete) {
+        if(current==null)throw new IllegalStateException("STAGE_WITHOUT_INPUT");
+        String name=stage.name().toLowerCase(Locale.ROOT);
+        if(complete) {
+            if(!activeStage.equals(name))throw new IllegalStateException("STAGE_ORDER");
+            current.put(name,Verdict.PASS);activeStage="";
+        } else {
+            if(!activeStage.isEmpty() || current.get(name)!=Verdict.NOT_RUN)throw new IllegalStateException("STAGE_ORDER");
+            activeStage=name;current.put(name,Verdict.PARTIAL);
+        }
+    }
+    public void inputComplete() {
+        if(current==null || current.get("replay")!=Verdict.PASS)throw new IllegalStateException("INPUT_NOT_REPLAYED");
+        current.put("process",Verdict.PASS);current=null;activeStage="";
+    }
+    public void complete(boolean partial) {
+        if(current!=null)throw new IllegalStateException("UNFINISHED_INPUT");
+        process=Verdict.PASS;exploration=partial?"PARTIAL":"EXHAUSTED_MODEL_ALTERNATIVES";
+    }
+    public void failed(Throwable failure) {
+        String message=String.valueOf(failure.getMessage());diagnostics.add(failure.getClass().getName()+": "+message);
+        process=message.startsWith("UNSUPPORTED_")?Verdict.UNSUPPORTED:Verdict.FAIL;
+        if(solverOpening)solverFailed=true;
+        if(current!=null) {
+            current.put("process",Verdict.FAIL);
+            if(!activeStage.isEmpty())current.put(activeStage,Verdict.FAIL);
+        }
+    }
+    private Verdict solver() {
+        if(solverFailed || queries.stream().anyMatch(q -> q.get("status").equals("ERROR")))return Verdict.FAIL;
+        if(queries.stream().anyMatch(q -> q.get("status").equals("UNKNOWN")))return Verdict.PARTIAL;
+        return queries.isEmpty()?Verdict.NOT_RUN:Verdict.PASS;
+    }
+    private Verdict driver(Map<String,Object> input) {
+        Verdict compile=(Verdict)input.get("compile"),replay=(Verdict)input.get("replay");
+        if(compile==Verdict.FAIL || replay==Verdict.FAIL)return Verdict.FAIL;
+        if(replay==Verdict.PASS)return Verdict.PASS;
+        return compile==Verdict.NOT_RUN?Verdict.NOT_RUN:Verdict.PARTIAL;
+    }
+    private Verdict oracle(Map<String,Object> input) {
+        Verdict replay=(Verdict)input.get("replay");
+        return replay==Verdict.FAIL?Verdict.FAIL:replay==Verdict.PASS?Verdict.PARTIAL:Verdict.NOT_RUN;
+    }
+    private Verdict aggregate(String field) {
+        if(inputs.isEmpty())return Verdict.NOT_RUN;
+        List<Object> values=new ArrayList<>();
+        for(Map<String,Object> input:inputs)values.add(field.equals("driver")?driver(input):field.equals("oracle")?oracle(input):input.get(field));
+        if(values.contains(Verdict.FAIL))return Verdict.FAIL;
+        if(values.stream().allMatch(v -> v==Verdict.NOT_RUN))return Verdict.NOT_RUN;
+        return values.stream().allMatch(v -> v==Verdict.PASS)?Verdict.PASS:Verdict.PARTIAL;
+    }
+    public String json() {
+        Map<String,Object> root=new LinkedHashMap<>(),stages=new LinkedHashMap<>();
+        root.put("schemaVersion",1);root.put("schema","jcat-m2-stage-report");root.put("method",method);
+        root.put("pathLimit",maxPaths);root.put("jobBudgetMillis",60000);root.put("queryBudgetMillis",5000);root.put("seed",0);
+        root.put("fullM2","INCOMPLETE");root.put("originalBranchTrace","NOT_PRODUCED");root.put("exploration",exploration);
+        stages.put("process",process);stages.put("solver",solver());stages.put("materialization",aggregate("materialization"));
+        stages.put("driver",aggregate("driver"));stages.put("oracle",aggregate("oracle"));root.put("stages",stages);
+        List<Map<String,Object>> paths=new ArrayList<>();
+        for(Map<String,Object> input:inputs) {Map<String,Object> copy=new LinkedHashMap<>(input);copy.put("driver",driver(input));copy.put("oracle",oracle(input));paths.add(copy);}
+        root.put("queries",queries);root.put("inputs",paths);root.put("diagnostics",diagnostics);
+        return encode(root)+"\n";
+    }
+    private static String encode(Object value) {
+        if(value instanceof Map) {
+            List<String> parts=new ArrayList<>();for(Map.Entry<?,?> e:((Map<?,?>)value).entrySet())parts.add(encode(e.getKey().toString())+":"+encode(e.getValue()));
+            return "{"+String.join(",",parts)+"}";
+        }
+        if(value instanceof List) {List<String> parts=new ArrayList<>();for(Object item:(List<?>)value)parts.add(encode(item));return "["+String.join(",",parts)+"]";}
+        if(value instanceof Number || value instanceof Boolean)return value.toString();
+        StringBuilder text=new StringBuilder("\"");
+        for(char c:value.toString().toCharArray()) {
+            if(c=='"' || c=='\\')text.append('\\').append(c);
+            else if(c<32)text.append(String.format(Locale.ROOT,"\\u%04x",(int)c));else text.append(c);
+        }
+        return text.append('"').toString();
+    }
+}

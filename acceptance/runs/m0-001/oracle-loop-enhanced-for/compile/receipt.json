@@ -1,0 +1,17 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-loop-enhanced-for/classes",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-loop-enhanced-for/project/src/main/java/LoopEnhancedFor.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-loop-enhanced-for/OracleCandidate.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-loop-enhanced-for",
+  "startedEpoch": 1788425650.381004,
+  "durationSeconds": 0.9815700054168701,
+  "exitCode": 0,
+  "timedOut": false
+}

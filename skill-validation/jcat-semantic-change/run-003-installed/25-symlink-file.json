@@ -1,0 +1,16 @@
+{
+  "name": "symlink-file",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/.codex/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/symlink-file"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "SYMLINK_PATH",
+  "passed": true,
+  "exitCode": 1,
+  "stdout": "{\n  \"verdict\": \"INVALID\",\n  \"error\": \"SYMLINK_PATH:/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/symlink-file/Example.java\"\n}\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:37:38.746811+00:00"
+}

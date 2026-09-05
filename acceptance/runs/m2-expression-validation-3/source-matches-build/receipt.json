@@ -1,0 +1,14 @@
+{
+  "command": [
+    "diff",
+    "-qr",
+    "/Users/hahoangloc/Working/JCAT/finaltool/src",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression-3/build/src"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788508306.802654,
+  "durationSeconds": 0.023386001586914062,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

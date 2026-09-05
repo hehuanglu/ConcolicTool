@@ -1,0 +1,79 @@
+{
+  "check": "bundle",
+  "verdict": "INCOMPLETE",
+  "manifest": "/Users/hahoangloc/Working/JCAT/acceptance/bundles/m0-002-v2/legacy-logical-assignment/manifest.json",
+  "manifestSha256": "1f0c4c9f5379c38bb8500cf6be146cc1ad17605f6ab803356021480d634878d9",
+  "runId": "legacy-logical-assignment",
+  "caseId": "logical-assignment",
+  "stages": {
+    "process": "FAIL",
+    "solver": "PARTIAL",
+    "materialization": "PARTIAL",
+    "driver": "PARTIAL",
+    "oracle": "NOT_RUN"
+  },
+  "hashes": {
+    "source": "b7c56a8c43f5201fc6eabe24768bb1d2824589632b7e58a6fb643d6455c4f5a6",
+    "config": "fe3d610f5237b7fdd07dab99d4a6e43de16ee55714a6160f98bcd7824505ed1c",
+    "oracleSpec": "cdc8145b63bb09f777f3d845b9b49877d379ed361a4303f5220f5ee42c7cba28",
+    "toolchain": "25a71603627e16265cfc7ac3628b6da205f9acdd2d136a61b5442694851b45a3",
+    "log": "7d60cc7c327a50ffc7ad37f99eeb95bd1b22b3b4d14a1be94b4c6244da332f5a",
+    "receipt": "9daefd6247e6149998c1082155c9468dc1cb820f51eeae5180a848ee5ce0027e",
+    "sourceFile0": "156567abd854cbe85f0813444ccd8f15b6925b88445e1d2d165d7ed85fc96b0b",
+    "legacyCapture5": "c7b4ea6821495a8eb0ebc912a385717bcbc0fde124e8f92195d96e25455db0af",
+    "legacyCapture7": "a35144604cf637c89bd1da3904ab9dd1844b6e3e163b4ace4588140cfedd2aec",
+    "legacyCapture9": "6fd2d0491e7cb3c68b1e8b42d834c4c742bc9ed33f58be2071d7438951d35a3c",
+    "captureInventory": "62d18ec4388b28b893270165f1f28efa68ca32baa74adf1e7391161eb538fbd2"
+  },
+  "observedMarkers": [
+    {
+      "line": 174,
+      "marker": "Lỗi nghiêm trọng làm dừng quá trình Test"
+    },
+    {
+      "line": 188,
+      "marker": "Compilation failed"
+    },
+    {
+      "line": 194,
+      "marker": "Compilation failed"
+    },
+    {
+      "line": 201,
+      "marker": "Compilation failed"
+    },
+    {
+      "line": 208,
+      "marker": "Compilation failed"
+    },
+    {
+      "line": 215,
+      "marker": "Compilation failed"
+    },
+    {
+      "line": 222,
+      "marker": "Compilation failed"
+    },
+    {
+      "line": 229,
+      "marker": "Compilation failed"
+    },
+    {
+      "line": 236,
+      "marker": "Compilation failed"
+    },
+    {
+      "line": 243,
+      "marker": "Compilation failed"
+    },
+    {
+      "line": 250,
+      "marker": "Compilation failed"
+    },
+    {
+      "line": 257,
+      "marker": "Compilation failed"
+    }
+  ],
+  "semanticCorrectness": "NOT_CERTIFIED"
+}

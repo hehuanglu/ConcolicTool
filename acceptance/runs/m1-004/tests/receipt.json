@@ -1,0 +1,16 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-f",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m1-004/build/pom.xml",
+    "test",
+    "-Djcat.corpus=/Users/hahoangloc/Working/JCAT/corpus"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788434185.461518,
+  "durationSeconds": 6.899637937545776,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

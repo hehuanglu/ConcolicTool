@@ -1,0 +1,17 @@
+{
+  "name": "duplicate-json",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/.codex/skills/jcat-evidence-validation/scripts/evidence.py",
+    "validate",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-003-installed/duplicate.json"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "DUPLICATE_JSON_KEY",
+  "exitCode": 1,
+  "stdout": "{\n  \"check\": \"validate\",\n  \"verdict\": \"INVALID\",\n  \"error\": \"DUPLICATE_JSON_KEY:schemaVersion\",\n  \"errorType\": \"Invalid\"\n}\n",
+  "stderr": "",
+  "passed": true,
+  "timestamp": "2026-09-03T08:26:38.081107+00:00"
+}

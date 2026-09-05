@@ -1,0 +1,164 @@
+{
+  "source": "execution-trace.json.pipelineStatus, not status.json",
+  "counts": {
+    "success": 9,
+    "crash": 8
+  },
+  "cases": [
+    {
+      "case": "array-index",
+      "baseline": "success",
+      "baselinePath": "corpus/array-collection/array-index/execution-trace.json",
+      "baselineSha256": "b5fa994bb70aa08add531be39c5712335c24d0024e649de397d5d5e2a9f6c1e3",
+      "spike": "success",
+      "spikePath": "spike-results/array-collection/array-index/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "list-get-size",
+      "baseline": "crash",
+      "baselinePath": "corpus/array-collection/list-get-size/execution-trace.json",
+      "baselineSha256": "4b12ebd5b0d4be10613276f3ae4f8de6d4fbfe0a6088677f04dbf155bfe82a06",
+      "spike": "success",
+      "spikePath": "spike-results/array-collection/list-get-size/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "repeated-primitive-basic",
+      "baseline": "success",
+      "baselinePath": "corpus/determinism/repeated-primitive-basic/execution-trace.json",
+      "baselineSha256": "ecec6745b560f8f9a53dce97bb1084f9ce66e269f27ac4fdf470e8ac9896d8f3",
+      "spike": "success",
+      "spikePath": "spike-results/determinism/repeated-primitive-basic/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "loop-enhanced-for",
+      "baseline": "crash",
+      "baselinePath": "corpus/loop/loop-enhanced-for/execution-trace.json",
+      "baselineSha256": "97fe11d8089e8d6100ae58f60ac3baccbe7f1db4e3226bcbab1b3fd9c973b886",
+      "spike": "success",
+      "spikePath": "spike-results/loop/loop-enhanced-for/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "loop-for-while",
+      "baseline": "success",
+      "baselinePath": "corpus/loop/loop-for-while/execution-trace.json",
+      "baselineSha256": "2920586aa28f6dff873ad221b235b8add850a29e38da94a32189c03636103b47",
+      "spike": "success",
+      "spikePath": "spike-results/loop/loop-for-while/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "mock-object-return",
+      "baseline": "crash",
+      "baselinePath": "corpus/mock-boundary/mock-object-return/execution-trace.json",
+      "baselineSha256": "e643cc7e88d0f2542256b1ad79c91f01c24d5105f935ba3c04c9d330f55a3213",
+      "spike": "crash",
+      "spikePath": "spike-results/mock-boundary/mock-object-return/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "mock-static",
+      "baseline": "crash",
+      "baselinePath": "corpus/mock-boundary/mock-static/execution-trace.json",
+      "baselineSha256": "8eed63d9dc7ffffcc7f36caee4f644e7bfa293f1def61871edcfcae1aa0f77c9",
+      "spike": "crash",
+      "spikePath": "spike-results/mock-boundary/mock-static/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "object-alias-shadow",
+      "baseline": "success",
+      "baselinePath": "corpus/object-field/object-alias-shadow/execution-trace.json",
+      "baselineSha256": "7c4837eab93891cdf69c20e284b65af5eb568721f569af463be0f19d8317685f",
+      "spike": "success",
+      "spikePath": "spike-results/object-field/object-alias-shadow/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "object-field-basic",
+      "baseline": "success",
+      "baselinePath": "corpus/object-field/object-field-basic/execution-trace.json",
+      "baselineSha256": "6f9d0e9c02cd38b4e7d82426fb948c7e54b048d242386bc101d44cbcd7710ebb",
+      "spike": "success",
+      "spikePath": "spike-results/object-field/object-field-basic/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "nested-source-root",
+      "baseline": "crash",
+      "baselinePath": "corpus/package-relocation/nested-source-root/execution-trace.json",
+      "baselineSha256": "8eed63d9dc7ffffcc7f36caee4f644e7bfa293f1def61871edcfcae1aa0f77c9",
+      "spike": "crash",
+      "spikePath": "spike-results/package-relocation/nested-source-root/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "package-basic",
+      "baseline": "success",
+      "baselinePath": "corpus/package-relocation/package-basic/execution-trace.json",
+      "baselineSha256": "eb595ce9d95324af6ac2f1ef73de2b7d3d9090e7c51d4cf9d55b275213643683",
+      "spike": "success",
+      "spikePath": "spike-results/package-relocation/package-basic/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "primitive-basic",
+      "baseline": "success",
+      "baselinePath": "corpus/primitive/primitive-basic/execution-trace.json",
+      "baselineSha256": "e1b0d684d33fdc2aa4c537c2906b895428ea06f5e4eb5167fe9c47d0e7a9b278",
+      "spike": "success",
+      "spikePath": "spike-results/primitive/primitive-basic/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "primitive-overflow",
+      "baseline": "success",
+      "baselinePath": "corpus/primitive/primitive-overflow/execution-trace.json",
+      "baselineSha256": "fd61e761d700a01555448fd240de13bab920dcc9d424a76d61c2f715328076fc",
+      "spike": "success",
+      "spikePath": "spike-results/primitive/primitive-overflow/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "string-basic",
+      "baseline": "crash",
+      "baselinePath": "corpus/string/string-basic/execution-trace.json",
+      "baselineSha256": "eebd31634f7cffe2f1d85aae0ffcea4087ba1483845bf03356e380b0b4549103",
+      "spike": "success",
+      "spikePath": "spike-results/string/string-basic/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "string-substring",
+      "baseline": "crash",
+      "baselinePath": "corpus/string/string-substring/execution-trace.json",
+      "baselineSha256": "ffb3de118997a377f9c83e809b02d36ad241176cde256fedf30725748f8ea74a",
+      "spike": "success",
+      "spikePath": "spike-results/string/string-substring/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "logical-assignment",
+      "baseline": "crash",
+      "baselinePath": "corpus/ternary-logical/logical-assignment/execution-trace.json",
+      "baselineSha256": "08ddcb2d0caa7f9734eff31b42d44b6ebadea591a50fb7828529eb67730de476",
+      "spike": "crash",
+      "spikePath": "spike-results/ternary-logical/logical-assignment/status.json",
+      "hasLog": true
+    },
+    {
+      "case": "ternary-return",
+      "baseline": "success",
+      "baselinePath": "corpus/ternary-logical/ternary-return/execution-trace.json",
+      "baselineSha256": "c54f8170a9d63aeea17fc3519b3718425eac75c0be2adce6a0d410f4c886e2dd",
+      "spike": "success",
+      "spikePath": "spike-results/ternary-logical/ternary-return/status.json",
+      "hasLog": true
+    }
+  ],
+  "earlierCheck": "audit-corpus returned NO_LEGACY_CASES because that helper expects status.json; not evidence of missing corpus or byte corruption",
+  "limitations": "Saved declarations plus logs, not semantic certification; 9 success includes nondeterministic case"
+}

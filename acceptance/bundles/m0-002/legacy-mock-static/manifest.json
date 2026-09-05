@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "runId": "legacy-mock-static",
+  "caseId": "mock-static",
+  "artifacts": {
+    "source": {
+      "path": "source.json",
+      "sha256": "c87c622f2724d0ff63507e5b7442ce8a4efce3db5e75cdcea61a5cf4eb51a214",
+      "runId": "legacy-mock-static"
+    },
+    "config": {
+      "path": "config.json",
+      "sha256": "fe3d610f5237b7fdd07dab99d4a6e43de16ee55714a6160f98bcd7824505ed1c",
+      "runId": "legacy-mock-static"
+    },
+    "oracleSpec": {
+      "path": "oracle.json",
+      "sha256": "cdc8145b63bb09f777f3d845b9b49877d379ed361a4303f5220f5ee42c7cba28",
+      "runId": "legacy-mock-static"
+    },
+    "toolchain": {
+      "path": "toolchain.json",
+      "sha256": "25a71603627e16265cfc7ac3628b6da205f9acdd2d136a61b5442694851b45a3",
+      "runId": "legacy-mock-static"
+    },
+    "log": {
+      "path": "log.txt",
+      "sha256": "e1a21f729a51828bcb81af8ad92e82a70ab8b4021b49cc7496079bc9cfb8a428",
+      "runId": "legacy-mock-static"
+    },
+    "receipt": {
+      "path": "receipt.json",
+      "sha256": "d2bb6c2c18477e3da79d56f7b720c91d42364590e14463f65f1106dcf4cf1dbc",
+      "runId": "legacy-mock-static"
+    },
+    "sourceFile0": {
+      "path": "project/src/main/java/MockStatic.java",
+      "sha256": "c8c8d4b3f857b8457f7a5e207d12071963721f3025b6c3f5a37b77cdcb6cc254",
+      "runId": "legacy-mock-static"
+    },
+    "legacyCapture6": {
+      "path": "captured/6-MockStatic.java",
+      "sha256": "4bdf11ed28bfce53975ef1879c6bbfddc3c1cab840916c547e38a4a137dc97d0",
+      "runId": "legacy-mock-static"
+    },
+    "legacyCapture8": {
+      "path": "captured/8-TestDriver.java",
+      "sha256": "a4030c36096995fe08856f6a6e4c840c0d056d8d519054fba76d6d564a1eee9d",
+      "runId": "legacy-mock-static"
+    },
+    "legacyCapture10": {
+      "path": "captured/10-runTestDriverData.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "runId": "legacy-mock-static"
+    }
+  },
+  "stages": {
+    "process": "FAIL",
+    "solver": "PARTIAL",
+    "materialization": "PARTIAL",
+    "driver": "PARTIAL",
+    "oracle": "NOT_RUN"
+  }
+}

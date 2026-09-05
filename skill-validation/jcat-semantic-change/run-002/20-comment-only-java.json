@@ -1,0 +1,16 @@
+{
+  "name": "comment-only-java",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-002/comment-only-java"
+  ],
+  "expectedExit": 2,
+  "expectedToken": "EMPTY_JAVA_SOURCE",
+  "passed": true,
+  "exitCode": 2,
+  "stdout": "{\n  \"verdict\": \"INCONCLUSIVE\",\n  \"files\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-002/comment-only-java/Example.java\",\n      \"sha256\": \"ad642549e58942a7ee4cbab460a340317e187953f9f54ee5f191ad5c8c0fe776\"\n    }\n  ],\n  \"violations\": [],\n  \"inconclusive\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-002/comment-only-java/Example.java\",\n      \"code\": \"EMPTY_JAVA_SOURCE\"\n    }\n  ],\n  \"semanticCorrectness\": \"NOT_CERTIFIED\",\n  \"transitiveDependencies\": \"NOT_CHECKED\"\n}\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:34:42.462962+00:00"
+}

@@ -1,0 +1,18 @@
+src/main/java/CfgControls.java:83/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/CfgControls.java:86/cfg/BRANCH/eval
+src/main/java/CfgControls.java:86
+src/main/java/CfgControls.java:88
+src/main/java/CfgControls.java:89/cfg/BRANCH/switch
+src/main/java/CfgControls.java:90
+src/main/java/CfgControls.java:101/cfg/BRANCH/case
+src/main/java/CfgControls.java:102/cfg/BRANCH/eval
+src/main/java/CfgControls.java:103
+src/main/java/CfgControls.java:105
+src/main/java/CfgControls.java:106/cfg/BRANCH/return
+src/main/java/CfgControls.java:107
+src/main/java/CfgControls.java:108
+src/main/java/CfgControls.java:109
+src/main/java/CfgControls.java:83/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/CfgControls.java:89/switch-case/0=false:(BOOL == [(INT32 var:LCfgControls;.grouped(I)I#x#0#0), (INT32 const:1)])
+src/main/java/CfgControls.java:89/switch-case/1=false:(BOOL == [(INT32 var:LCfgControls;.grouped(I)I#x#0#0), (INT32 const:2)])
+src/main/java/CfgControls.java:89/switch-case/2=true:(BOOL && [(BOOL && [(BOOL const:1), (BOOL ! [(BOOL == [(INT32 var:LCfgControls;.grouped(I)I#x#0#0), (INT32 const:1)])])]), (BOOL ! [(BOOL == [(INT32 var:LCfgControls;.grouped(I)I#x#0#0), (INT32 const:2)])])])

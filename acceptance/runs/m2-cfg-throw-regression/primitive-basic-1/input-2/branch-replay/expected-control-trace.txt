@@ -1,0 +1,2 @@
+src/main/java/PrimitiveBasic.java:16=false
+src/main/java/PrimitiveBasic.java:22=true

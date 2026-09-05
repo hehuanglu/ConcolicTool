@@ -1,0 +1,8 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-3/cfg-MCDC-fallThrough-1/input-1/classes
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-3/cfg-MCDC-fallThrough-1/snapshot/src/main/java/CfgControls.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-3/cfg-MCDC-fallThrough-1/input-1/JcatReplay.java

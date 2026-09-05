@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "control": "null-local",
+      "exitCode": 1,
+      "stages": {
+        "process": "UNSUPPORTED",
+        "solver": "NOT_RUN",
+        "materialization": "NOT_RUN",
+        "driver": "NOT_RUN",
+        "oracle": "NOT_RUN"
+      },
+      "passed": true
+    },
+    {
+      "control": "string-switch",
+      "exitCode": 1,
+      "stages": {
+        "process": "UNSUPPORTED",
+        "solver": "NOT_RUN",
+        "materialization": "NOT_RUN",
+        "driver": "NOT_RUN",
+        "oracle": "NOT_RUN"
+      },
+      "passed": true
+    }
+  ],
+  "harnessSha256": "0c1248e5e796c17d53bc1665c231ad6035e3ff6b687c0034e0dd03144bf7bc19",
+  "scope": "Expected UNSUPPORTED before execution, not Java NullPointerException support"
+}

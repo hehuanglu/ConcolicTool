@@ -1,0 +1,16 @@
+{
+  "name": "whitespace-java",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-002/whitespace-java"
+  ],
+  "expectedExit": 2,
+  "expectedToken": "EMPTY_JAVA_SOURCE",
+  "passed": true,
+  "exitCode": 2,
+  "stdout": "{\n  \"verdict\": \"INCONCLUSIVE\",\n  \"files\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-002/whitespace-java/Example.java\",\n      \"sha256\": \"9b8318187072010f3081af0de6d1c356f4695d1b5a5e1778629153663acad751\"\n    }\n  ],\n  \"violations\": [],\n  \"inconclusive\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-002/whitespace-java/Example.java\",\n      \"code\": \"EMPTY_JAVA_SOURCE\"\n    }\n  ],\n  \"semanticCorrectness\": \"NOT_CERTIFIED\",\n  \"transitiveDependencies\": \"NOT_CHECKED\"\n}\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:34:42.405566+00:00"
+}

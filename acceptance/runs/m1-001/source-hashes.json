@@ -1,0 +1,8 @@
+{
+  "src/main/java/jcat/domain/Semantics.java": "ae3e0d06e6378115ca9819c278e264dea8225312e292d39627f08eb5058d5a98",
+  "src/main/java/jcat/domain/SolverContract.java": "1e1a24bcedbb40dc74ed538c00eec9adb45d48a53ac6ef244d68294623b412cb",
+  "src/main/java/jcat/frontend/JdtFrontend.java": "997f02b1e73b51c8ebbe56187bd6979386b02b7440dd32ad1058abb1e60e5196",
+  "src/main/java/jcat/frontend/ProjectEnvironment.java": "47fa68473192b630920cf88ebf8309f314d54f1dcbcd0b6a90590db2a015336a",
+  "src/main/java/jcat/frontend/SourceRegistry.java": "9a376dfcfc4f9a36360d30de1a5f12049dc823d48e7ad8befdf926b06f496840",
+  "src/test/java/jcat/frontend/JdtFrontendTest.java": "7c994baae1d731316d006d612abfd13ee67d951a8f300e63f98220a5327d2c5b"
+}

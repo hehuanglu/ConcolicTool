@@ -1,0 +1,9 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-regression/cfg-BRANCH-defaults-1/input-2/branch-replay/classes
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-regression/cfg-BRANCH-defaults-1/instrumented-source/CfgControls.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-regression/cfg-BRANCH-defaults-1/instrumented-source/__jcat_trace_f1efc503b14dad32/Recorder.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-regression/cfg-BRANCH-defaults-1/input-2/branch-replay/JcatReplay.java

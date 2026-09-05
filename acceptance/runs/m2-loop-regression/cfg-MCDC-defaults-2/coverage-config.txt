@@ -1,0 +1,6 @@
+coverage=MCDC
+scope=statement-CFG;while-do-for;root-ternary-logical-control;remaining-expression-trees
+loopBound=3
+mcdcPolicy=MASKING_SHORT_CIRCUIT
+mcdcProof=OBSERVED_PAIRS_NOT_INFEASIBILITY
+noMatchWithoutDefault=EXECUTION_ONLY

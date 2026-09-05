@@ -1,0 +1,13 @@
+{
+  "command": [
+    "cmp",
+    "/Users/hahoangloc/Working/JCAT/finaltool/pom.xml",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-regression-2/build/pom.xml"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788454580.0796502,
+  "durationSeconds": 0.007471799850463867,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

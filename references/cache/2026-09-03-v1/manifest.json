@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "file": "jls-3.html",
+      "source_url": "https://docs.oracle.com/javase/specs/jls/se11/html/jls-3.html",
+      "version": "Java SE 11",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.975618+00:00"
+    },
+    {
+      "file": "jls-4.html",
+      "source_url": "https://docs.oracle.com/javase/specs/jls/se11/html/jls-4.html",
+      "version": "Java SE 11",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.975719+00:00"
+    },
+    {
+      "file": "jls-5.html",
+      "source_url": "https://docs.oracle.com/javase/specs/jls/se11/html/jls-5.html",
+      "version": "Java SE 11",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.975438+00:00"
+    },
+    {
+      "file": "jls-6.html",
+      "source_url": "https://docs.oracle.com/javase/specs/jls/se11/html/jls-6.html",
+      "version": "Java SE 11",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.975213+00:00"
+    },
+    {
+      "file": "jls-10.html",
+      "source_url": "https://docs.oracle.com/javase/specs/jls/se11/html/jls-10.html",
+      "version": "Java SE 11",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.975531+00:00"
+    },
+    {
+      "file": "jls-11.html",
+      "source_url": "https://docs.oracle.com/javase/specs/jls/se11/html/jls-11.html",
+      "version": "Java SE 11",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.975971+00:00"
+    },
+    {
+      "file": "jls-14.html",
+      "source_url": "https://docs.oracle.com/javase/specs/jls/se11/html/jls-14.html",
+      "version": "Java SE 11",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.975902+00:00"
+    },
+    {
+      "file": "jls-15.html",
+      "source_url": "https://docs.oracle.com/javase/specs/jls/se11/html/jls-15.html",
+      "version": "Java SE 11",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.975810+00:00"
+    },
+    {
+      "file": "String.html",
+      "source_url": "https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html",
+      "version": "Java SE 11",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.976036+00:00"
+    },
+    {
+      "file": "List.html",
+      "source_url": "https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/List.html",
+      "version": "Java SE 11",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.976103+00:00"
+    },
+    {
+      "file": "Integer.html",
+      "source_url": "https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Integer.html",
+      "version": "Java SE 11",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.976208+00:00"
+    },
+    {
+      "file": "jdt-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/org/eclipse/jdt/org.eclipse.jdt.core/3.33.0/org.eclipse.jdt.core-3.33.0-sources.jar",
+      "version": "JDT 3.33.0",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.976182+00:00"
+    },
+    {
+      "file": "mockito-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/org/mockito/mockito-core/4.11.0/mockito-core-4.11.0-sources.jar",
+      "version": "Mockito 4.11.0",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.976247+00:00"
+    },
+    {
+      "file": "z3-Context.java",
+      "source_url": "https://raw.githubusercontent.com/Z3Prover/z3/z3-4.16.0/src/api/java/Context.java",
+      "version": "Z3 4.16.0",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.976309+00:00"
+    },
+    {
+      "file": "z3-Model.java",
+      "source_url": "https://raw.githubusercontent.com/Z3Prover/z3/z3-4.16.0/src/api/java/Model.java",
+      "version": "Z3 4.16.0",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "retrieved_at_utc": "2026-09-03T08:45:17.976332+00:00"
+    }
+  ]
+}

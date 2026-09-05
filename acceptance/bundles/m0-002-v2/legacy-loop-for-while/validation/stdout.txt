@@ -1,0 +1,30 @@
+{
+  "check": "bundle",
+  "verdict": "INCOMPLETE",
+  "manifest": "/Users/hahoangloc/Working/JCAT/acceptance/bundles/m0-002-v2/legacy-loop-for-while/manifest.json",
+  "manifestSha256": "5eb589d3ae9e4cae2d84f2b3d1f9d38a5dee78f4d889a48d6cd3cea5d8ee2c52",
+  "runId": "legacy-loop-for-while",
+  "caseId": "loop-for-while",
+  "stages": {
+    "process": "PASS",
+    "solver": "PARTIAL",
+    "materialization": "PARTIAL",
+    "driver": "PARTIAL",
+    "oracle": "NOT_RUN"
+  },
+  "hashes": {
+    "source": "f2ad4428db97e57ce75bd1f38d2674a1a600939cc7054e121a13b85c80956f0b",
+    "config": "fe3d610f5237b7fdd07dab99d4a6e43de16ee55714a6160f98bcd7824505ed1c",
+    "oracleSpec": "cdc8145b63bb09f777f3d845b9b49877d379ed361a4303f5220f5ee42c7cba28",
+    "toolchain": "25a71603627e16265cfc7ac3628b6da205f9acdd2d136a61b5442694851b45a3",
+    "log": "475a60bdf7dff55d8eb9e51434574ee2778cbd324487ba2d14e08a009fd1962e",
+    "receipt": "15f6b70a2ca17ba3da9c33e5fdf59bc42941467d1916ae299ff3974fac869771",
+    "sourceFile0": "c204dee5b16ccc2b61e2f31c1c1e3d85482078fa9cbaf487125baa2c65384977",
+    "legacyCapture7": "80ab0e17b81bc136119529ca7173c29cf92072ca9498c9b8e9b524839055a4e5",
+    "legacyCapture9": "626655b30a7740a17021f361ccdbe065a57963ce33e0066ceeaf7537e47e3d1a",
+    "legacyCapture11": "59effae3141caa4f2952515846371975c9f7ae18c493c0215fb0678c27622b92",
+    "captureInventory": "5cf24fb71efff7ec211433086180cc1e0519106d0bcf510330bba5c882ef62e7"
+  },
+  "observedMarkers": [],
+  "semanticCorrectness": "NOT_CERTIFIED"
+}

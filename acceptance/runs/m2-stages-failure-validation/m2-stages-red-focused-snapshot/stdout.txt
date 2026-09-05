@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-red-focused-seal.json",
+  "sha256": "912c59b56a367d63591ae64f9f90fd02b1b719c21b2835aca48828b54fd64410",
+  "files": 5
+}

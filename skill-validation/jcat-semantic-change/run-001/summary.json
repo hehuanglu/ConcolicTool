@@ -1,0 +1,145 @@
+{
+  "syntheticTestsOnly": true,
+  "checkerSha256": "254a3f2d6e826643e20e4b0d19ec0ddbe8cee73c13d3de174663265bc88effb8",
+  "testScriptSha256": "f824fd8f89c8eccae4d670ef4e9c08e461c7eacc65edd26ddcf9d335fad5871c",
+  "tests": [
+    {
+      "name": "clean-domain",
+      "passed": true
+    },
+    {
+      "name": "jdt-import",
+      "passed": true
+    },
+    {
+      "name": "z3-import",
+      "passed": true
+    },
+    {
+      "name": "static-import",
+      "passed": true
+    },
+    {
+      "name": "fully-qualified",
+      "passed": true
+    },
+    {
+      "name": "spaced-reference",
+      "passed": true
+    },
+    {
+      "name": "comment-between-tokens",
+      "passed": true
+    },
+    {
+      "name": "line-comment",
+      "passed": true
+    },
+    {
+      "name": "block-comment",
+      "passed": true
+    },
+    {
+      "name": "string-literal",
+      "passed": true
+    },
+    {
+      "name": "escaped-quote",
+      "passed": true
+    },
+    {
+      "name": "text-block",
+      "passed": true
+    },
+    {
+      "name": "prefix-lookalike",
+      "passed": true
+    },
+    {
+      "name": "correct-line",
+      "passed": true
+    },
+    {
+      "name": "unterminated-comment",
+      "passed": true
+    },
+    {
+      "name": "unterminated-string",
+      "passed": true
+    },
+    {
+      "name": "unterminated-textblock",
+      "passed": true
+    },
+    {
+      "name": "unicode-escape",
+      "passed": true
+    },
+    {
+      "name": "empty-java",
+      "passed": false
+    },
+    {
+      "name": "empty-root",
+      "passed": true
+    },
+    {
+      "name": "empty-second-root",
+      "passed": false
+    },
+    {
+      "name": "missing-root",
+      "passed": true
+    },
+    {
+      "name": "symlink-root",
+      "passed": true
+    },
+    {
+      "name": "symlink-file",
+      "passed": true
+    },
+    {
+      "name": "nested-file",
+      "passed": true
+    },
+    {
+      "name": "java-version",
+      "passed": true
+    },
+    {
+      "name": "javac-version",
+      "passed": true
+    },
+    {
+      "name": "red-control-compile",
+      "passed": true
+    },
+    {
+      "name": "red-control-replay",
+      "passed": true
+    },
+    {
+      "name": "green-example-compile",
+      "passed": true
+    },
+    {
+      "name": "green-example-replay",
+      "passed": true
+    }
+  ],
+  "javaSources": [
+    {
+      "run": "red-control",
+      "oracleSha256": "b35d1988315b2e774162ec87088d7606c88e74f0cb1f3fdb1b3615ef3f32f582",
+      "candidateSha256": "7c51586ada265235bd913062335835e45ed43da69876728953fd9d1ab1d139e9"
+    },
+    {
+      "run": "green-example",
+      "oracleSha256": "b35d1988315b2e774162ec87088d7606c88e74f0cb1f3fdb1b3615ef3f32f582",
+      "candidateSha256": "2941fcabaac0638ed14785048ccd78e918f0c4c21f7e9370b60abb5ebbb7383f"
+    }
+  ],
+  "passed": 29,
+  "total": 31
+}

@@ -1,0 +1,33 @@
+{
+  "files": [
+    {
+      "path": "captured/8-NestedSourceRoot.java",
+      "originalPath": "core-engine/cfg/src/main/java/data/clonedProject/app/feature/NestedSourceRoot.java",
+      "sha256": "e85db57888afe888dfe4733cbd1e760c5bb36403204f1174a13f44ad7669734c",
+      "bytes": 1672,
+      "status": "CAPTURED"
+    },
+    {
+      "path": "captured/9-TestDriver.java",
+      "originalPath": "core-engine/cfg/src/main/java/data/clonedProject/app/feature/TestDriver.java",
+      "sha256": "fcda3d96959e2d2cd323364fcd633607b6d087f8fcba0fbb233c7b3a1d829cfc",
+      "bytes": 1848,
+      "status": "CAPTURED"
+    },
+    {
+      "path": "captured/11-Helper.java",
+      "originalPath": "core-engine/cfg/src/main/java/data/clonedProject/app/shared/Helper.java",
+      "sha256": "1bcf545840e970294d6210f97863304e5f6698ab15573fef84c8bce25c9d1908",
+      "bytes": 151,
+      "status": "CAPTURED"
+    },
+    {
+      "path": "captured/13-runTestDriverData.txt",
+      "originalPath": "core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "status": "EMPTY_NOT_USABLE"
+    }
+  ],
+  "note": "Empty raw files retained on disk and hashed here, not supplied as valid stage artifacts."
+}

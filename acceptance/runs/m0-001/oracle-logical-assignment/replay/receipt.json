@@ -1,0 +1,13 @@
+{
+  "command": [
+    "java",
+    "-cp",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-logical-assignment/classes",
+    "OracleCandidate"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-logical-assignment",
+  "startedEpoch": 1788425652.826968,
+  "durationSeconds": 0.07434916496276855,
+  "exitCode": 0,
+  "timedOut": false
+}

@@ -1,0 +1,171 @@
+{
+  "timestamp_utc": "2026-09-03T08:49:03.670087+00:00",
+  "checks": [
+    {
+      "label": "cache integrity",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-B",
+        "/Users/hahoangloc/Working/JCAT/tools/cache_plan_references.py",
+        "verify",
+        "/Users/hahoangloc/Working/JCAT/references/cache/2026-09-03-v3"
+      ],
+      "expected_exit": 0,
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"sources\": 15, \"scope\": \"byte integrity only\"}\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "label": "protected corpus",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-B",
+        "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+        "verify",
+        "/Users/hahoangloc/Working/JCAT/corpus",
+        "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/baseline-before.json"
+      ],
+      "expected_exit": 0,
+      "exit_code": 0,
+      "stdout": "{\n  \"check\": \"baseline\",\n  \"verdict\": \"UNCHANGED\",\n  \"files\": 149,\n  \"snapshotSha256\": \"4ca21754020122fb7f38fbfcea02d6c1e5b6bd5bcdc779e5e61e63cb8991996a\"\n}\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "label": "protected spike-results",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-B",
+        "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+        "verify",
+        "/Users/hahoangloc/Working/JCAT/spike-results",
+        "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/spike-before.json"
+      ],
+      "expected_exit": 0,
+      "exit_code": 0,
+      "stdout": "{\n  \"check\": \"baseline\",\n  \"verdict\": \"UNCHANGED\",\n  \"files\": 76,\n  \"snapshotSha256\": \"a7c0998fb3cc2f6d44a1abe1a2e19cab6e51d626e7ae5ae3eb32358d83ea203d\"\n}\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "label": "protected CORPUS_MANIFEST.md",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-B",
+        "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+        "verify",
+        "/Users/hahoangloc/Working/JCAT/CORPUS_MANIFEST.md",
+        "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/manifest-before.json"
+      ],
+      "expected_exit": 0,
+      "exit_code": 0,
+      "stdout": "{\n  \"check\": \"baseline\",\n  \"verdict\": \"UNCHANGED\",\n  \"files\": 1,\n  \"snapshotSha256\": \"7acaf60f9a4dac3ed67e1d8b8754cddd77496fc695b686b4bd9f0c4d689832ff\"\n}\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "label": "valid synthetic fixture",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-B",
+        "/Users/hahoangloc/Working/JCAT/tools/cache_plan_references.py",
+        "verify",
+        "/var/folders/75/6_tyjkx53z18r176lxlb7xv80000gn/T/jcat-cache-check-g6s8lrf4"
+      ],
+      "expected_exit": 0,
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"sources\": 1, \"scope\": \"byte integrity only\"}\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "label": "reject tamper",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-B",
+        "/Users/hahoangloc/Working/JCAT/tools/cache_plan_references.py",
+        "verify",
+        "/var/folders/75/6_tyjkx53z18r176lxlb7xv80000gn/T/jcat-cache-check-g6s8lrf4"
+      ],
+      "expected_exit": 1,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/Users/hahoangloc/Working/JCAT/tools/cache_plan_references.py\", line 74, in <module>\n    verify(args.directory)\n    ~~~~~~^^^^^^^^^^^^^^^^\n  File \"/Users/hahoangloc/Working/JCAT/tools/cache_plan_references.py\", line 64, in verify\n    raise ValueError(f\"Hash/size mismatch: {record['file']}\")\nValueError: Hash/size mismatch: fixture.txt\n",
+      "passed": true
+    },
+    {
+      "label": "reject missing",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-B",
+        "/Users/hahoangloc/Working/JCAT/tools/cache_plan_references.py",
+        "verify",
+        "/var/folders/75/6_tyjkx53z18r176lxlb7xv80000gn/T/jcat-cache-check-g6s8lrf4"
+      ],
+      "expected_exit": 1,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/Users/hahoangloc/Working/JCAT/tools/cache_plan_references.py\", line 74, in <module>\n    verify(args.directory)\n    ~~~~~~^^^^^^^^^^^^^^^^\n  File \"/Users/hahoangloc/Working/JCAT/tools/cache_plan_references.py\", line 62, in verify\n    data = path.read_bytes()\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_abc.py\", line 625, in read_bytes\n    with self.open(mode='rb') as f:\n         ~~~~~~~~~^^^^^^^^^^^\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py\", line 537, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/var/folders/75/6_tyjkx53z18r176lxlb7xv80000gn/T/jcat-cache-check-g6s8lrf4/fixture.txt'\n",
+      "passed": true
+    },
+    {
+      "label": "reject empty",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-B",
+        "/Users/hahoangloc/Working/JCAT/tools/cache_plan_references.py",
+        "verify",
+        "/var/folders/75/6_tyjkx53z18r176lxlb7xv80000gn/T/jcat-cache-check-g6s8lrf4"
+      ],
+      "expected_exit": 1,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/Users/hahoangloc/Working/JCAT/tools/cache_plan_references.py\", line 74, in <module>\n    verify(args.directory)\n    ~~~~~~^^^^^^^^^^^^^^^^\n  File \"/Users/hahoangloc/Working/JCAT/tools/cache_plan_references.py\", line 55, in verify\n    raise ValueError('Empty manifest')\nValueError: Empty manifest\n",
+      "passed": true
+    },
+    {
+      "label": "reject overwrite",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-B",
+        "/Users/hahoangloc/Working/JCAT/tools/cache_plan_references.py",
+        "fetch",
+        "/var/folders/75/6_tyjkx53z18r176lxlb7xv80000gn/T/jcat-cache-check-g6s8lrf4"
+      ],
+      "expected_exit": 1,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/Users/hahoangloc/Working/JCAT/tools/cache_plan_references.py\", line 76, in <module>\n    args.directory.mkdir(parents=True, exist_ok=False)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py\", line 722, in mkdir\n    os.mkdir(self, mode)\n    ~~~~~~~~^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: '/var/folders/75/6_tyjkx53z18r176lxlb7xv80000gn/T/jcat-cache-check-g6s8lrf4'\n",
+      "passed": true
+    }
+  ],
+  "files": [
+    {
+      "path": "tools/cache_plan_references.py",
+      "sha256": "1d8ff4a3800f4b1fb831f41668ba3a24a06f0c095501d2479bed023846cbf5fe"
+    },
+    {
+      "path": "tools/validate_plan_cache.py",
+      "sha256": "bb9cc0cee6a4d50f2ad7fb0fcfe852e84631d3fd8ba91053d32c8ef563cd9f6b"
+    },
+    {
+      "path": "core-engine/cfg/pom.xml",
+      "sha256": "4437198864ef1e1b78da306d1e86f0eb2db373a5b38f0d09a5b820d17def202c"
+    },
+    {
+      "path": "processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3java.dylib",
+      "sha256": "fecc8c48ee6e6ae1fde11b21fad7b50cacebd10ddb1e397d2d57d7dc9643e014"
+    },
+    {
+      "path": "processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3.dylib",
+      "sha256": "752e7241ea570da619daf1fd4e5974c2638f5e83a2c19977ac2aa622bcc139c2"
+    },
+    {
+      "path": "processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/com.microsoft.z3.jar",
+      "sha256": "7cae02802e29e4a523433f629f27a19dd4fb1c9b2ec1255fc46100f623e3841d"
+    }
+  ],
+  "semantic_status": "NOT_CERTIFIED",
+  "engine_run": false
+}

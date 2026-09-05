@@ -1,0 +1,19 @@
+src/main/java/BranchControls.java:62/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/BranchControls.java:66/cfg/BRANCH/eval
+src/main/java/BranchControls.java:66
+src/main/java/BranchControls.java:68
+src/main/java/BranchControls.java:71/cfg/BRANCH/eval
+src/main/java/BranchControls.java:71
+src/main/java/BranchControls.java:73
+src/main/java/BranchControls.java:74
+src/main/java/BranchControls.java:75
+src/main/java/BranchControls.java:77/cfg/BRANCH/if
+src/main/java/BranchControls.java:78
+src/main/java/BranchControls.java:79/cfg/BRANCH/return
+src/main/java/BranchControls.java:80
+src/main/java/BranchControls.java:62/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/BranchControls.java:66/boolean-value/0=true:(BOOL const:1)
+src/main/java/BranchControls.java:74/boolean-value/0=true:(BOOL const:1)
+src/main/java/BranchControls.java:73=true:(BOOL const:1)
+src/main/java/BranchControls.java:78/boolean-value/0=true:(BOOL const:1)
+src/main/java/BranchControls.java:77=true:(BOOL const:1)

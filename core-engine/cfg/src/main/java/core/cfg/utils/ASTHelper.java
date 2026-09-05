@@ -15,6 +15,32 @@ import org.eclipse.text.edits.TextEdit;
 import java.util.*;
 
 public class ASTHelper {
+    public static final String BINDING_SNAPSHOT_PROPERTY = "jcat.bindingSnapshot";
+
+    public static final class BindingSnapshot {
+        private final String declaringTypeQualifiedName;
+        private final String methodName;
+        private final String methodSignatureKey;
+
+        private BindingSnapshot(String declaringTypeQualifiedName, String methodName, String methodSignatureKey) {
+            this.declaringTypeQualifiedName = declaringTypeQualifiedName;
+            this.methodName = methodName;
+            this.methodSignatureKey = methodSignatureKey;
+        }
+
+        public String getDeclaringTypeQualifiedName() {
+            return declaringTypeQualifiedName;
+        }
+
+        public String getMethodName() {
+            return methodName;
+        }
+
+        public String getMethodSignatureKey() {
+            return methodSignatureKey;
+        }
+    }
+
     public enum Coverage {
         STATEMENT,
         BRANCH,
@@ -46,6 +72,79 @@ public class ASTHelper {
     private static Stack<CfgNode> conditionNodeStack = new Stack<>(); // for continue statements
     private static CfgEndBlockNode endCfgNode = null; // for return statements
     public static Map<ASTNode, ASTNode> syntheticToOriginalMap = new HashMap<>(); // tạo map để lưu trữ node gốc khi chuyển đổi mã nguồn
+
+    @SuppressWarnings("unchecked")
+    private static <T extends ASTNode> T copySubtreeWithBindingSnapshots(AST ast, T original) {
+        List<BindingSnapshot> snapshots = new ArrayList<>();
+        original.accept(new ASTVisitor() {
+            @Override
+            public boolean visit(MethodInvocation node) {
+                IMethodBinding binding = node.resolveMethodBinding();
+                String declaringType = binding != null && binding.getDeclaringClass() != null
+                        ? binding.getDeclaringClass().getQualifiedName() : null;
+                snapshots.add(new BindingSnapshot(
+                        declaringType,
+                        node.getName().getIdentifier(),
+                        binding != null ? binding.getMethodDeclaration().getKey() : null));
+                return true;
+            }
+
+            @Override
+            public boolean visit(SimpleName node) {
+                snapshots.add(snapshotName(node.resolveBinding()));
+                return true;
+            }
+
+            @Override
+            public boolean visit(QualifiedName node) {
+                snapshots.add(snapshotName(node.resolveBinding()));
+                return true;
+            }
+
+            private BindingSnapshot snapshotName(IBinding binding) {
+                String declaringType = null;
+                String signatureKey = binding != null ? binding.getKey() : null;
+                if (binding instanceof IVariableBinding) {
+                    IVariableBinding variable = (IVariableBinding) binding;
+                    ITypeBinding owner = variable.getDeclaringClass() != null
+                            ? variable.getDeclaringClass() : variable.getType();
+                    declaringType = owner != null ? owner.getQualifiedName() : null;
+                } else if (binding instanceof ITypeBinding) {
+                    declaringType = ((ITypeBinding) binding).getQualifiedName();
+                }
+                return new BindingSnapshot(declaringType, null, signatureKey);
+            }
+        });
+
+        T copy = (T) ASTNode.copySubtree(ast, original);
+        Iterator<BindingSnapshot> iterator = snapshots.iterator();
+        copy.accept(new ASTVisitor() {
+            private void attach(ASTNode node) {
+                if (iterator.hasNext()) {
+                    node.setProperty(BINDING_SNAPSHOT_PROPERTY, iterator.next());
+                }
+            }
+
+            @Override
+            public boolean visit(MethodInvocation node) {
+                attach(node);
+                return true;
+            }
+
+            @Override
+            public boolean visit(SimpleName node) {
+                attach(node);
+                return true;
+            }
+
+            @Override
+            public boolean visit(QualifiedName node) {
+                attach(node);
+                return true;
+            }
+        });
+        return copy;
+    }
 
     private static int totalStatement;
     private static int totalBranch;
@@ -278,7 +377,7 @@ public class ASTHelper {
             if (initializer == null) return statement;
 
             // 1. Tạo dòng khai báo tách rời: "int x;" (Bỏ phần gán)
-            VariableDeclarationStatement newDecl = (VariableDeclarationStatement) ASTNode.copySubtree(ast, varDecl);
+            VariableDeclarationStatement newDecl = copySubtreeWithBindingSnapshots(ast, varDecl);
             ((VariableDeclarationFragment) newDecl.fragments().get(0)).setInitializer(null);
 
             if (initializer instanceof ConditionalExpression) {
@@ -336,7 +435,7 @@ public class ASTHelper {
     private static IfStatement generateIfElseStatementForReturn(AST ast, Expression condition) {
         // 1. Thiết lập điều kiện If
         IfStatement ifStmt = ast.newIfStatement();
-        ifStmt.setExpression((Expression) ASTNode.copySubtree(ast, condition));
+        ifStmt.setExpression(copySubtreeWithBindingSnapshots(ast, condition));
 
         // 2. Tạo khối Then: { return true; }
         Block thenBlock = ast.newBlock();
@@ -359,7 +458,7 @@ public class ASTHelper {
     private static IfStatement generateIfElseStatementForLogicalAssignment(AST ast,Expression initializer,String varName) {
         // 1. Thiết lập điều kiện If
         IfStatement ifStmt = ast.newIfStatement();
-        ifStmt.setExpression((Expression) ASTNode.copySubtree(ast, initializer));
+        ifStmt.setExpression(copySubtreeWithBindingSnapshots(ast, initializer));
 //        2. Tạo khối Then
         Block thenBlock = ast.newBlock();
         Assignment thenAssign = ast.newAssignment();
@@ -403,8 +502,8 @@ public class ASTHelper {
     // Hàm tạo câu lệnh Gán (x = y;)
     private static Statement createAssignment(AST ast, Expression leftHandSide, Expression rightHandSide) {
         Assignment assignment = ast.newAssignment();
-        assignment.setLeftHandSide((Expression) ASTNode.copySubtree(ast, leftHandSide));
-        assignment.setRightHandSide((Expression) ASTNode.copySubtree(ast, rightHandSide));
+        assignment.setLeftHandSide(copySubtreeWithBindingSnapshots(ast, leftHandSide));
+        assignment.setRightHandSide(copySubtreeWithBindingSnapshots(ast, rightHandSide));
         return ast.newExpressionStatement(assignment);
     }
 
@@ -417,7 +516,7 @@ public class ASTHelper {
         if (syntheticToOriginalMap != null) syntheticToOriginalMap.put(ifStmt, originalNode);
 
         // Điều kiện
-        ifStmt.setExpression((Expression) ASTNode.copySubtree(ast, condExpr.getExpression()));
+        ifStmt.setExpression(copySubtreeWithBindingSnapshots(ast, condExpr.getExpression()));
 
         // --- THEN ---
         Statement thenStmt;
@@ -431,7 +530,7 @@ public class ASTHelper {
             Statement targetStmt;
             if (isReturn) {
                 ReturnStatement ret = ast.newReturnStatement();
-                ret.setExpression((Expression) ASTNode.copySubtree(ast, thenExpr));
+                ret.setExpression(copySubtreeWithBindingSnapshots(ast, thenExpr));
                 targetStmt = ret;
             } else {
                 targetStmt = createAssignment(ast, assignTarget, thenExpr);
@@ -461,7 +560,7 @@ public class ASTHelper {
             Statement targetStmt;
             if (isReturn) {
                 ReturnStatement ret = ast.newReturnStatement();
-                ret.setExpression((Expression) ASTNode.copySubtree(ast, elseExpr));
+                ret.setExpression(copySubtreeWithBindingSnapshots(ast, elseExpr));
                 targetStmt = ret;
             } else {
                 targetStmt = createAssignment(ast, assignTarget, elseExpr);
@@ -1132,12 +1231,12 @@ public class ASTHelper {
 
         if (kind == CfgEnhancedForConditionNode.IterableKind.ARRAY) {
             FieldAccess length = ast.newFieldAccess();
-            length.setExpression((Expression) ASTNode.copySubtree(ast, iterable));
+            length.setExpression(copySubtreeWithBindingSnapshots(ast, iterable));
             length.setName(ast.newSimpleName("length"));
             right = length;
         } else {
             MethodInvocation size = ast.newMethodInvocation();
-            size.setExpression((Expression) ASTNode.copySubtree(ast, iterable));
+            size.setExpression(copySubtreeWithBindingSnapshots(ast, iterable));
             size.setName(ast.newSimpleName("size"));
             right = size;
         }
@@ -1209,12 +1308,12 @@ public class ASTHelper {
         Expression rhs;
         if (kind == CfgEnhancedForConditionNode.IterableKind.ARRAY) {
             ArrayAccess arrayAccess = ast.newArrayAccess();
-            arrayAccess.setArray((Expression) ASTNode.copySubtree(ast, conditionNode.getOriginalIterableExpr()));
+            arrayAccess.setArray(copySubtreeWithBindingSnapshots(ast, conditionNode.getOriginalIterableExpr()));
             arrayAccess.setIndex(ast.newSimpleName(indexName));
             rhs = arrayAccess;
         } else {
             MethodInvocation get = ast.newMethodInvocation();
-            get.setExpression((Expression) ASTNode.copySubtree(ast, conditionNode.getOriginalIterableExpr()));
+            get.setExpression(copySubtreeWithBindingSnapshots(ast, conditionNode.getOriginalIterableExpr()));
             get.setName(ast.newSimpleName("get"));
             get.arguments().add(ast.newSimpleName(indexName));
             rhs = get;
@@ -1226,18 +1325,18 @@ public class ASTHelper {
         fragment.setInitializer(rhs);
 
         VariableDeclarationStatement declStmt = ast.newVariableDeclarationStatement(fragment);
-        declStmt.setType((Type) ASTNode.copySubtree(ast, param.getType()));
+        declStmt.setType(copySubtreeWithBindingSnapshots(ast, param.getType()));
 
         // Copy modifiers (vd: final) và annotations từ parameter gốc
         for (Object modObj : param.modifiers()) {
-            declStmt.modifiers().add(ASTNode.copySubtree(ast, (ASTNode) modObj));
+            declStmt.modifiers().add(copySubtreeWithBindingSnapshots(ast, (ASTNode) modObj));
         }
 
         // Nếu là array kiểu extra dimensions (vd: for (int[] x : matrix)), cần copy thêm
         if (!param.extraDimensions().isEmpty()) {
             // JDT >= 3.10: dùng getExtraDimensions2() / Dimension nodes nếu cần giữ nguyên
             for (Object dimObj : param.extraDimensions()) {
-                fragment.extraDimensions().add(ASTNode.copySubtree(ast, (ASTNode) dimObj));
+                fragment.extraDimensions().add(copySubtreeWithBindingSnapshots(ast, (ASTNode) dimObj));
             }
         }
 

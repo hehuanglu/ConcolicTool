@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/acceptance/harness/validate_stage_reports.py",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-validator-controls/missing-trace",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-validator-controls/missing-trace.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788441277.507631,
+  "durationSeconds": 0.21152281761169434,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

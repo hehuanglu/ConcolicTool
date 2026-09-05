@@ -1,0 +1,15 @@
+STMT src/main/java/LongExpressions.java:74 block
+STMT src/main/java/LongExpressions.java:75 block
+STMT src/main/java/LongExpressions.java:77 eval
+EXPR src/main/java/LongExpressions.java:77 INT32 assign LLongExpressions;.narrowing(J)I#y 0 storage=int
+EXPR src/main/java/LongExpressions.java:79 INT32 cast:int  0 storage=int
+EXPR src/main/java/LongExpressions.java:81 INT64 variable LLongExpressions;.narrowing(J)I#x#0#0 0 storage=long
+STMT src/main/java/LongExpressions.java:82 return
+EXPR src/main/java/LongExpressions.java:83 INT32 ?:  0 storage=int
+EXPR src/main/java/LongExpressions.java:84 BOOL <  0 storage=boolean
+EXPR src/main/java/LongExpressions.java:85 INT32 variable LLongExpressions;.narrowing(J)I#y 0 storage=int
+EXPR src/main/java/LongExpressions.java:86 INT32 literal  0 storage=int
+EXPR src/main/java/LongExpressions.java:87 INT32 cast:byte  0 storage=int
+EXPR src/main/java/LongExpressions.java:89 INT32 variable LLongExpressions;.narrowing(J)I#y 0 storage=int
+EXPR src/main/java/LongExpressions.java:90 INT32 cast:char  0 storage=int
+EXPR src/main/java/LongExpressions.java:92 INT32 variable LLongExpressions;.narrowing(J)I#y 0 storage=int

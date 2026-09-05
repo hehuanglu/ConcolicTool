@@ -1,0 +1,19 @@
+{
+  "name": "green-example-compile",
+  "command": [
+    "/Library/Java/JavaVirtualMachines/jdk-11.0.27.jdk/Contents/Home/bin/javac",
+    "--release",
+    "11",
+    "-d",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-002/green-example/classes",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-002/green-example/OracleMain.java",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-002/green-example/Candidate.java"
+  ],
+  "expectedExit": 0,
+  "expectedToken": "",
+  "passed": true,
+  "exitCode": 0,
+  "stdout": "",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:34:43.946457+00:00"
+}

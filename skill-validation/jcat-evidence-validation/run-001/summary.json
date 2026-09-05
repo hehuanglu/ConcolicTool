@@ -1,0 +1,177 @@
+{
+  "syntheticTestsOnly": true,
+  "scriptSha256": "66bc6e272761a6bfcd80d01fa42f41566a95cb23b833e47eff8043ac67dc161f",
+  "testScriptSha256": "d9fe9209feb000dc653005f1b8ac7488f19e25d664180bf01fcf9daaaaaf30a2",
+  "tests": [
+    {
+      "name": "valid-contract",
+      "passed": true
+    },
+    {
+      "name": "tampered-content",
+      "passed": true
+    },
+    {
+      "name": "missing-artifact",
+      "passed": true
+    },
+    {
+      "name": "missing-role",
+      "passed": true
+    },
+    {
+      "name": "stale-run",
+      "passed": true
+    },
+    {
+      "name": "absolute-path",
+      "passed": true
+    },
+    {
+      "name": "traversal",
+      "passed": true
+    },
+    {
+      "name": "backslash",
+      "passed": true
+    },
+    {
+      "name": "symlink-file",
+      "passed": true
+    },
+    {
+      "name": "empty-log",
+      "passed": true
+    },
+    {
+      "name": "bad-schema",
+      "passed": true
+    },
+    {
+      "name": "bad-stages",
+      "passed": true
+    },
+    {
+      "name": "missing-stage",
+      "passed": true
+    },
+    {
+      "name": "unknown-status",
+      "passed": true
+    },
+    {
+      "name": "invalid-artifact-object",
+      "passed": true
+    },
+    {
+      "name": "bad-hash",
+      "passed": true
+    },
+    {
+      "name": "shared-file",
+      "passed": true
+    },
+    {
+      "name": "caught-error-pass",
+      "passed": true
+    },
+    {
+      "name": "review-missing-quote",
+      "passed": true
+    },
+    {
+      "name": "review-wrong-oracle",
+      "passed": true
+    },
+    {
+      "name": "replay-wrong-run",
+      "passed": true
+    },
+    {
+      "name": "partial-is-not-pass",
+      "passed": true
+    },
+    {
+      "name": "malformed-json",
+      "passed": true
+    },
+    {
+      "name": "duplicate-json",
+      "passed": true
+    },
+    {
+      "name": "nonfinite-json",
+      "passed": true
+    },
+    {
+      "name": "symlink-bundle",
+      "passed": false
+    },
+    {
+      "name": "matching-runs",
+      "passed": true
+    },
+    {
+      "name": "same-run-twice",
+      "passed": true
+    },
+    {
+      "name": "one-run-only",
+      "passed": true
+    },
+    {
+      "name": "partial-comparison",
+      "passed": false
+    },
+    {
+      "name": "semantic-difference",
+      "passed": true
+    },
+    {
+      "name": "context-difference",
+      "passed": true
+    },
+    {
+      "name": "snapshot",
+      "passed": true
+    },
+    {
+      "name": "baseline-unchanged",
+      "passed": true
+    },
+    {
+      "name": "refuse-overwrite",
+      "passed": true
+    },
+    {
+      "name": "refuse-self-snapshot",
+      "passed": true
+    },
+    {
+      "name": "baseline-modified",
+      "passed": true
+    },
+    {
+      "name": "baseline-added",
+      "passed": true
+    },
+    {
+      "name": "baseline-deleted",
+      "passed": true
+    },
+    {
+      "name": "empty-legacy",
+      "passed": true
+    },
+    {
+      "name": "missing-legacy-log",
+      "passed": true
+    },
+    {
+      "name": "legacy-caught-error",
+      "passed": true
+    }
+  ],
+  "passed": 40,
+  "total": 42
+}

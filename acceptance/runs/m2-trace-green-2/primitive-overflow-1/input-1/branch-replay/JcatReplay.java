@@ -1,0 +1,1 @@
+public class JcatReplay {public static void main(String[] args) {if (PrimitiveOverflow.overflow(2147483647) != (1)) throw new AssertionError("REPLAY_MISMATCH");System.out.println("JAVA_REPLAY_PASS");}}

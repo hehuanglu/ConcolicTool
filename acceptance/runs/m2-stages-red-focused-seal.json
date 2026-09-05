@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "root": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-red-focused",
+  "files": {
+    "summary.json": "8e7889b5a7c94973abde7d2b36b4a4cccb6150fda4bfb65da9c0180215bc4fee",
+    "tests/launch.json": "362330953678a9d7404d96be0da420d98fc69d4a116e1c623017f48ca7f08ca9",
+    "tests/receipt.json": "6dfbf7f9d422d042e4807b2b3a99477b1b1a5c42aa36cbf325d2b3e25bc0587f",
+    "tests/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/stdout.txt": "6e218185e51f15d4fdbd6c335000d97f9680c306d066d3e8cbe02ee62b0d674a"
+  }
+}

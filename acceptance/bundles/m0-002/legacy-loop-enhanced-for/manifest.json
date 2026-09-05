@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "runId": "legacy-loop-enhanced-for",
+  "caseId": "loop-enhanced-for",
+  "artifacts": {
+    "source": {
+      "path": "source.json",
+      "sha256": "49bdcd1d885d55016c8d90ce64df671f15fe2c749a7eaab0474cb74a47756b17",
+      "runId": "legacy-loop-enhanced-for"
+    },
+    "config": {
+      "path": "config.json",
+      "sha256": "fe3d610f5237b7fdd07dab99d4a6e43de16ee55714a6160f98bcd7824505ed1c",
+      "runId": "legacy-loop-enhanced-for"
+    },
+    "oracleSpec": {
+      "path": "oracle.json",
+      "sha256": "cdc8145b63bb09f777f3d845b9b49877d379ed361a4303f5220f5ee42c7cba28",
+      "runId": "legacy-loop-enhanced-for"
+    },
+    "toolchain": {
+      "path": "toolchain.json",
+      "sha256": "25a71603627e16265cfc7ac3628b6da205f9acdd2d136a61b5442694851b45a3",
+      "runId": "legacy-loop-enhanced-for"
+    },
+    "log": {
+      "path": "log.txt",
+      "sha256": "f3818be4216c68124d725fee80dfe20a3c7d0f1a8deabd16d63961fa6ecbfcb0",
+      "runId": "legacy-loop-enhanced-for"
+    },
+    "receipt": {
+      "path": "receipt.json",
+      "sha256": "4516415527337d53479a9aaa65e6ce0ba8aef75847a56320121360f1db820dba",
+      "runId": "legacy-loop-enhanced-for"
+    },
+    "sourceFile0": {
+      "path": "project/src/main/java/LoopEnhancedFor.java",
+      "sha256": "294159e5ae11ec833ccc6c3e36a7305052aadcd881185f67f243f44add7db819",
+      "runId": "legacy-loop-enhanced-for"
+    },
+    "legacyCapture5": {
+      "path": "captured/5-TestData.txt",
+      "sha256": "b714a8e2412816a323b463eeaa604016b681e024fdb15c6666ebe617b299f76b",
+      "runId": "legacy-loop-enhanced-for"
+    },
+    "legacyCapture8": {
+      "path": "captured/8-LoopEnhancedFor.java",
+      "sha256": "c587bb01e24a4a8862efa23267169667f319bf4189eb59518ed145985e14e97c",
+      "runId": "legacy-loop-enhanced-for"
+    },
+    "legacyCapture10": {
+      "path": "captured/10-TestDriver.java",
+      "sha256": "6e994c1d7dcb66aecadc6395a9567c23b19b344a5bf16388decdfd9ea59b8c83",
+      "runId": "legacy-loop-enhanced-for"
+    },
+    "legacyCapture12": {
+      "path": "captured/12-runTestDriverData.txt",
+      "sha256": "a4d23da3a8320800c79fdd7096a3705cbfd478b6c7f805028c8c351d493b9891",
+      "runId": "legacy-loop-enhanced-for"
+    }
+  },
+  "stages": {
+    "process": "PASS",
+    "solver": "PARTIAL",
+    "materialization": "PARTIAL",
+    "driver": "PARTIAL",
+    "oracle": "NOT_RUN"
+  }
+}

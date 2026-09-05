@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "root": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-focused-recheck",
+  "files": {
+    "FocusedJUnit.class": "e179d6c92f52f63065be940f2f52d6fc8160167d75551d201320fb3af40f4b20",
+    "compile/launch.json": "aa22e6713b5ec37efdb014670e64df1e8a4cb4081fe8598ae8afdee579a8c5b7",
+    "compile/receipt.json": "88cdd6713058ec451a102842e80ac562e3212c1d577abb6aa7fb7c49f35570d6",
+    "compile/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compile/stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "summary.json": "0f224f3c2ed063a7bc9fb4906e39df70190edbc4b8683ca219af823fe011d581",
+    "tests/launch.json": "2c45c3511aab7a8703258b26f9ecf962009d179ba03089d51ec04b7fc342c673",
+    "tests/receipt.json": "86a6dbcec5acfb7357c76925be645f0cc4a6c625981717ba13261cdc4356d31f",
+    "tests/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/stdout.txt": "1cc9253eb519bfc9ce832d86463831f1e4982f98d940cad2c4bc63eb9c47818b"
+  }
+}

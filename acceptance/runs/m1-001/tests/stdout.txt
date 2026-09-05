@@ -1,0 +1,54 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< org.jcat:finaltool >-------------------------
+[INFO] Building finaltool 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finaltool ---
+[INFO] skip non existing resourceDirectory /Users/hahoangloc/Working/JCAT/finaltool/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finaltool ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 5 source files with javac [debug release 11] to target/classes
+[INFO] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/frontend/JdtFrontend.java: Some input files use or override a deprecated API.
+[INFO] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/frontend/JdtFrontend.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/frontend/JdtFrontend.java:[166,20] reference to MethodRef is ambiguous
+  both class org.eclipse.jdt.core.dom.MethodRef in org.eclipse.jdt.core.dom and class jcat.domain.Semantics.MethodRef in jcat.domain.Semantics match
+[ERROR] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/frontend/JdtFrontend.java:[86,27] reference to MethodRef is ambiguous
+  both class org.eclipse.jdt.core.dom.MethodRef in org.eclipse.jdt.core.dom and class jcat.domain.Semantics.MethodRef in jcat.domain.Semantics match
+[ERROR] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/frontend/JdtFrontend.java:[108,28] reference to MethodRef is ambiguous
+  both class org.eclipse.jdt.core.dom.MethodRef in org.eclipse.jdt.core.dom and class jcat.domain.Semantics.MethodRef in jcat.domain.Semantics match
+[ERROR] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/frontend/JdtFrontend.java:[125,21] reference to MethodRef is ambiguous
+  both class org.eclipse.jdt.core.dom.MethodRef in org.eclipse.jdt.core.dom and class jcat.domain.Semantics.MethodRef in jcat.domain.Semantics match
+[ERROR] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/frontend/JdtFrontend.java:[171,20] reference to MethodRef is ambiguous
+  both class org.eclipse.jdt.core.dom.MethodRef in org.eclipse.jdt.core.dom and class jcat.domain.Semantics.MethodRef in jcat.domain.Semantics match
+[INFO] 5 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.550 s
+[INFO] Finished at: 2026-09-03T18:13:56+07:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project finaltool: Compilation failure: Compilation failure: 
+[ERROR] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/frontend/JdtFrontend.java:[166,20] reference to MethodRef is ambiguous
+[ERROR]   both class org.eclipse.jdt.core.dom.MethodRef in org.eclipse.jdt.core.dom and class jcat.domain.Semantics.MethodRef in jcat.domain.Semantics match
+[ERROR] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/frontend/JdtFrontend.java:[86,27] reference to MethodRef is ambiguous
+[ERROR]   both class org.eclipse.jdt.core.dom.MethodRef in org.eclipse.jdt.core.dom and class jcat.domain.Semantics.MethodRef in jcat.domain.Semantics match
+[ERROR] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/frontend/JdtFrontend.java:[108,28] reference to MethodRef is ambiguous
+[ERROR]   both class org.eclipse.jdt.core.dom.MethodRef in org.eclipse.jdt.core.dom and class jcat.domain.Semantics.MethodRef in jcat.domain.Semantics match
+[ERROR] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/frontend/JdtFrontend.java:[125,21] reference to MethodRef is ambiguous
+[ERROR]   both class org.eclipse.jdt.core.dom.MethodRef in org.eclipse.jdt.core.dom and class jcat.domain.Semantics.MethodRef in jcat.domain.Semantics match
+[ERROR] /Users/hahoangloc/Working/JCAT/finaltool/src/main/java/jcat/frontend/JdtFrontend.java:[171,20] reference to MethodRef is ambiguous
+[ERROR]   both class org.eclipse.jdt.core.dom.MethodRef in org.eclipse.jdt.core.dom and class jcat.domain.Semantics.MethodRef in jcat.domain.Semantics match
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

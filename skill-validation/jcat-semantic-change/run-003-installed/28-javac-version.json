@@ -1,0 +1,14 @@
+{
+  "name": "javac-version",
+  "command": [
+    "/Library/Java/JavaVirtualMachines/jdk-11.0.27.jdk/Contents/Home/bin/javac",
+    "-version"
+  ],
+  "expectedExit": 0,
+  "expectedToken": "javac",
+  "passed": true,
+  "exitCode": 0,
+  "stdout": "javac 11.0.27\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:37:39.119841+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/harness-tests-001/feature-classes",
+    "/Users/hahoangloc/Working/JCAT/acceptance/fixtures/FeatureCandidates.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/harness-tests-001",
+  "startedEpoch": 1788426908.160321,
+  "durationSeconds": 0.6625630855560303,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

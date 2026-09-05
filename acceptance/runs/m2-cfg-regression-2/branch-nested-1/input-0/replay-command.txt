@@ -1,0 +1,4 @@
+java
+-cp
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-regression-2/branch-nested-1/input-0/classes
+JcatReplay

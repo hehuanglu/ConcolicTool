@@ -1,0 +1,12 @@
+{
+  "reports": [
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-1/cfg-MCDC-mcdcPair-1/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    }
+  ],
+  "scope": "Stage/artifact consistency only; full M2 incomplete"
+}

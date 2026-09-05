@@ -1,0 +1,44 @@
+STDOUT
+[Z3][DEBUG] ===== START Z3 NATIVE LOADER =====
+[Z3][DEBUG] os.name = Mac OS X
+[Z3][DEBUG] os.arch = aarch64
+[Z3][DEBUG] user.dir = /Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/legacy-string-substring
+[Z3][DEBUG] z3.native.dir property = /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Z3_NATIVE_DIR env = null
+[Z3][DEBUG] Resolving Z3 bin directory...
+[Z3][DEBUG] Checking -Dz3.native.dir: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][OK] Valid Z3 bin dir from system property: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][OK] Resolved Z3 bin directory: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Loading native libraries from: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Trying System.load: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3.dylib
+[Z3][OK] Loaded native library: libz3.dylib
+[Z3][DEBUG] Trying System.load: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3java.dylib
+[Z3][OK] Loaded native library: libz3java.dylib
+[Z3][OK] Z3 native libraries loaded successfully from: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] ===== END Z3 NATIVE LOADER: SUCCESS =====
+Running ConcolicTestingWithStub4Libs...
+retFuncList.count = 1
+javac -d core-engine/cfg/target/classes core-engine/cfg/src/main/java/data/clonedProject/*.java 
+error: file not found: core-engine/cfg/src/main/java/data/clonedProject/*.java
+Usage: javac <options> <source files>
+use --help for a list of possible options
+Process exited with code = 2
+
+[COMPILE LOG] warning: Implicitly compiled files were not subject to annotation processing.
+[COMPILE LOG]   Use -proc:none to disable annotation processing or -implicit to specify a policy for implicit compilation.
+[COMPILE LOG] 1 warning
+Bool Node được phủ: s.length() >= 3 && s.substring(1,3).equals("bc") -> false
+String
+node 1: s.length() >= 3 && s.substring(1,3).equals("bc")
+Expr: (let ((a!1 (ite (and (>= 1 0) (<= 1 3) (<= 3 (str.len s)))
+                (str.substr s 1 (- 3 1))
+                "")))
+  (and (>= (str.len s) 3) (= a!1 "bc")))
+node 2: return true;
+
+61373
+Dữ liệu thô: \u{efbd}bc
+Bool Node được phủ: s.length() >= 3 && s.substring(1,3).equals("bc") -> true
+CORPUS_RESULT=[[dummy String], [bc]]
+
+STDERR

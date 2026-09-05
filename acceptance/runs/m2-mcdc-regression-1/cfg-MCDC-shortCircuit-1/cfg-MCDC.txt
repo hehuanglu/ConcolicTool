@@ -1,0 +1,23 @@
+coverage=MCDC
+scope=statement-cfg;expressions-are-trees;mcdc-pairs-not-certified
+entry=src/main/java/CfgControls.java:142/cfg-entry/0/cfg/MCDC/entry
+exit=src/main/java/CfgControls.java:142/cfg-exit/0/cfg/MCDC/exit
+NODE	src/main/java/CfgControls.java:142/cfg-entry/0/cfg/MCDC/entry	ENTRY	src/main/java/CfgControls.java	695	91	src/main/java/CfgControls.java:142	cfg-entry
+EDGE	src/main/java/CfgControls.java:142/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0	src/main/java/CfgControls.java:142/cfg-entry/0/cfg/MCDC/entry	src/main/java/CfgControls.java:145/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:142/cfg-exit/0/cfg/MCDC/exit	EXIT	src/main/java/CfgControls.java	695	91	src/main/java/CfgControls.java:142	cfg-exit
+NODE	src/main/java/CfgControls.java:145/cfg/MCDC/eval	EVAL	src/main/java/CfgControls.java	709	3	src/main/java/CfgControls.java:145	source
+EDGE	src/main/java/CfgControls.java:145/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/CfgControls.java:145/cfg/MCDC/eval	src/main/java/CfgControls.java:153/cfg/MCDC/condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:153/cfg/MCDC/condition	DECISION	src/main/java/CfgControls.java	727	3	src/main/java/CfgControls.java:153	source
+EDGE	src/main/java/CfgControls.java:153/cfg/MCDC/condition/edge/TRUE/0	src/main/java/CfgControls.java:153/cfg/MCDC/condition	src/main/java/CfgControls.java:156/cfg/MCDC/condition	TRUE	null	goal=true	decisionOutcome=null
+EDGE	src/main/java/CfgControls.java:153/cfg/MCDC/condition/edge/FALSE/1	src/main/java/CfgControls.java:153/cfg/MCDC/condition	src/main/java/CfgControls.java:164/cfg/MCDC/return	FALSE	null	goal=true	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:156/cfg/MCDC/condition	DECISION	src/main/java/CfgControls.java	734	5	src/main/java/CfgControls.java:156	source
+EDGE	src/main/java/CfgControls.java:156/cfg/MCDC/condition/edge/TRUE/0	src/main/java/CfgControls.java:156/cfg/MCDC/condition	src/main/java/CfgControls.java:160/cfg/MCDC/condition	TRUE	null	goal=true	decisionOutcome=null
+EDGE	src/main/java/CfgControls.java:156/cfg/MCDC/condition/edge/FALSE/1	src/main/java/CfgControls.java:156/cfg/MCDC/condition	src/main/java/CfgControls.java:164/cfg/MCDC/return	FALSE	null	goal=true	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:160/cfg/MCDC/condition	DECISION	src/main/java/CfgControls.java	744	5	src/main/java/CfgControls.java:160	source
+EDGE	src/main/java/CfgControls.java:160/cfg/MCDC/condition/edge/TRUE/0	src/main/java/CfgControls.java:160/cfg/MCDC/condition	src/main/java/CfgControls.java:164/cfg/MCDC/return	TRUE	null	goal=true	decisionOutcome=null
+EDGE	src/main/java/CfgControls.java:160/cfg/MCDC/condition/edge/FALSE/1	src/main/java/CfgControls.java:160/cfg/MCDC/condition	src/main/java/CfgControls.java:168/cfg/MCDC/return	FALSE	null	goal=true	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:164/cfg/MCDC/return	RETURN	src/main/java/CfgControls.java	750	12	src/main/java/CfgControls.java:164	source
+EDGE	src/main/java/CfgControls.java:164/cfg/MCDC/return/edge/RETURN/0	src/main/java/CfgControls.java:164/cfg/MCDC/return	src/main/java/CfgControls.java:142/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:168/cfg/MCDC/return	RETURN	src/main/java/CfgControls.java	771	9	src/main/java/CfgControls.java:168	source
+EDGE	src/main/java/CfgControls.java:168/cfg/MCDC/return/edge/RETURN/0	src/main/java/CfgControls.java:168/cfg/MCDC/return	src/main/java/CfgControls.java:142/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/CfgControls.java:148/decision	src/main/java/CfgControls.java:164/cfg/MCDC/return	src/main/java/CfgControls.java:168/cfg/MCDC/return	src/main/java/CfgControls.java:153/cfg/MCDC/condition,src/main/java/CfgControls.java:156/cfg/MCDC/condition,src/main/java/CfgControls.java:160/cfg/MCDC/condition

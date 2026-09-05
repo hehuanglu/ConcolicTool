@@ -1,0 +1,4 @@
+f666ead022d8feef17242a6be816d6b37eecfb82c8a017ac0b5807dae70d0cf5
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:src/main/java
+src/main/java/NarrowingExpressions.java:17df05254034ac583c87f110308638cb7a65b83453e091183980590cab77aa8f

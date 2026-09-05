@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "verify",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-red",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-validation-3/m2-cfg-red-seal.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788508309.627868,
+  "durationSeconds": 0.07830595970153809,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

@@ -1,0 +1,16 @@
+{
+  "name": "green-example-replay",
+  "command": [
+    "/Library/Java/JavaVirtualMachines/jdk-11.0.27.jdk/Contents/Home/bin/java",
+    "-cp",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-001/green-example/classes",
+    "OracleMain"
+  ],
+  "expectedExit": 0,
+  "expectedToken": "ORACLE_PASS cases=5",
+  "passed": true,
+  "exitCode": 0,
+  "stdout": "ORACLE_PASS cases=5\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:34:11.210039+00:00"
+}

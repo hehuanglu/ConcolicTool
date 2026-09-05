@@ -1,0 +1,3 @@
+STMT src/main/java/NarrowStorage.java:13 block
+STMT src/main/java/NarrowStorage.java:14 return
+EXPR src/main/java/NarrowStorage.java:15 INT32 pre++ LNarrowStorage;.byteStep(B)B#x#0#0 0 storage=byte

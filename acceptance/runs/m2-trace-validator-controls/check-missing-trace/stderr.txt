@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/hahoangloc/Working/JCAT/acceptance/harness/validate_stage_reports.py", line 60, in <module>
+    results=[validate(path) for path in paths]
+             ~~~~~~~~^^^^^^
+  File "/Users/hahoangloc/Working/JCAT/acceptance/harness/validate_stage_reports.py", line 45, in validate
+    require((traced/'branch-trace.txt').read_bytes()==(traced/'expected-control-trace.txt').read_bytes(),'trace mismatch')
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-validator-controls/missing-trace/input-0/branch-replay/branch-trace.txt'

@@ -1,0 +1,8 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-2/long-overflow-2/input-2/classes
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-2/long-overflow-2/snapshot/src/main/java/LongExpressions.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-2/long-overflow-2/input-2/JcatReplay.java

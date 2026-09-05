@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-validation/m2-cfg-regression-1-seal.json",
+  "sha256": "5b3595d4db6ebe6336e34bf03a70c004ea9fbc99e8c074f26eff985bcdc8eae2",
+  "files": 6767
+}

@@ -1,0 +1,121 @@
+[Z3][DEBUG] ===== START Z3 NATIVE LOADER =====
+[Z3][DEBUG] os.name = Mac OS X
+[Z3][DEBUG] os.arch = aarch64
+[Z3][DEBUG] user.dir = /Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/legacy-primitive-overflow
+[Z3][DEBUG] z3.native.dir property = /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Z3_NATIVE_DIR env = null
+[Z3][DEBUG] Resolving Z3 bin directory...
+[Z3][DEBUG] Checking -Dz3.native.dir: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][OK] Valid Z3 bin dir from system property: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][OK] Resolved Z3 bin directory: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Loading native libraries from: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Trying System.load: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3.dylib
+[Z3][OK] Loaded native library: libz3.dylib
+[Z3][DEBUG] Trying System.load: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3java.dylib
+[Z3][OK] Loaded native library: libz3java.dylib
+[Z3][OK] Z3 native libraries loaded successfully from: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] ===== END Z3 NATIVE LOADER: SUCCESS =====
+Running ConcolicTestingWithStub4Libs...
+retFuncList.count = 1
+javac -d core-engine/cfg/target/classes core-engine/cfg/src/main/java/data/clonedProject/*.java 
+error: file not found: core-engine/cfg/src/main/java/data/clonedProject/*.java
+Usage: javac <options> <source files>
+use --help for a list of possible options
+Process exited with code = 2
+.java.
+[COMPILE LOG] error: file not found: core-engine/cfg/src/main/java/data/clonedProject/java/TestDriver.java
+[COMPILE LOG] Usage: javac <options> <source files>
+[COMPILE LOG] use --help for a list of possible options
+node 1: int y=x + 1;
+
+node 2: y < x
+Expr: (< (+ x 1) x)
+node 3: return 1;
+
+node 4: int y=x + 1;
+
+node 5: y < x
+Expr: (< (+ x 1) x)
+node 6: return 1;
+
+node 7: int y=x + 1;
+
+node 8: y < x
+Expr: (< (+ x 1) x)
+node 9: return 1;
+
+node 10: int y=x + 1;
+
+node 11: y < x
+Expr: (< (+ x 1) x)
+node 12: return 1;
+
+node 13: int y=x + 1;
+
+node 14: y < x
+Expr: (< (+ x 1) x)
+node 15: return 1;
+
+node 16: int y=x + 1;
+
+node 17: y < x
+Expr: (not (< (+ x 1) x))
+node 18: return 0;
+
+Dữ liệu thô: 0
+[COMPILE LOG] error: file not found: core-engine/cfg/src/main/java/data/clonedProject/java/TestDriver.java
+[COMPILE LOG] Usage: javac <options> <source files>
+[COMPILE LOG] use --help for a list of possible options
+node 19: int y=x + 1;
+
+null
+node 20: y < x
+Expr: (not (< (+ x 1) x))
+node 21: return 0;
+
+Dữ liệu thô: 0
+[COMPILE LOG] error: file not found: core-engine/cfg/src/main/java/data/clonedProject/java/TestDriver.java
+[COMPILE LOG] Usage: javac <options> <source files>
+[COMPILE LOG] use --help for a list of possible options
+node 22: int y=x + 1;
+
+node 23: y < x
+Expr: (not (< (+ x 1) x))
+node 24: return 0;
+
+Dữ liệu thô: 0
+[COMPILE LOG] error: file not found: core-engine/cfg/src/main/java/data/clonedProject/java/TestDriver.java
+[COMPILE LOG] Usage: javac <options> <source files>
+[COMPILE LOG] use --help for a list of possible options
+node 25: int y=x + 1;
+
+node 26: y < x
+Expr: (not (< (+ x 1) x))
+node 27: return 0;
+
+Dữ liệu thô: 0
+[COMPILE LOG] error: file not found: core-engine/cfg/src/main/java/data/clonedProject/java/TestDriver.java
+[COMPILE LOG] Usage: javac <options> <source files>
+[COMPILE LOG] use --help for a list of possible options
+node 28: int y=x + 1;
+
+node 29: y < x
+Expr: (not (< (+ x 1) x))
+node 30: return 0;
+
+Dữ liệu thô: 0
+[COMPILE LOG] error: file not found: core-engine/cfg/src/main/java/data/clonedProject/java/TestDriver.java
+[COMPILE LOG] Usage: javac <options> <source files>
+[COMPILE LOG] use --help for a list of possible options
+15:54:35.104 [main] ERROR core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs - Lỗi nghiêm trọng làm dừng quá trình Test: Không compile được class instrumented: data.clonedProject..java.PrimitiveOverflow
+java.lang.RuntimeException: Không compile được class instrumented: data.clonedProject..java.PrimitiveOverflow
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.compileInstrumentedClass(ConcolicTestingWithStub4Libs.java:678) ~[classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.loadLatestClass(ConcolicTestingWithStub4Libs.java:605) ~[classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.calculateFullTestSuiteCoverage(ConcolicTestingWithStub4Libs.java:684) ~[classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:323) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [runner-classes/:?]
+Caused by: java.lang.RuntimeException: Không tìm thấy source file: /Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/legacy-primitive-overflow/core-engine/cfg/src/main/java/data/clonedProject/java/PrimitiveOverflow.java
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.compileInstrumentedClass(ConcolicTestingWithStub4Libs.java:646) ~[classes/:?]
+	... 5 more
+CORPUS_RESULT=[]

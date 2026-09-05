@@ -1,0 +1,210 @@
+{
+  "junit": {
+    "tests": 74,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "comparisons": [
+    {
+      "case": "primitive-basic",
+      "filesCompared": 73,
+      "differences": []
+    },
+    {
+      "case": "primitive-overflow",
+      "filesCompared": 47,
+      "differences": []
+    },
+    {
+      "case": "ternary-return",
+      "filesCompared": 39,
+      "differences": []
+    },
+    {
+      "case": "logical-assignment",
+      "filesCompared": 91,
+      "differences": []
+    },
+    {
+      "case": "branch-constants",
+      "filesCompared": 34,
+      "differences": []
+    },
+    {
+      "case": "branch-effects",
+      "filesCompared": 69,
+      "differences": []
+    },
+    {
+      "case": "branch-nested",
+      "filesCompared": 78,
+      "differences": []
+    },
+    {
+      "case": "branch-sameOutput",
+      "filesCompared": 39,
+      "differences": []
+    },
+    {
+      "case": "cfg-BRANCH-defaults",
+      "filesCompared": 75,
+      "differences": []
+    },
+    {
+      "case": "cfg-BRANCH-fallThrough",
+      "filesCompared": 75,
+      "differences": []
+    },
+    {
+      "case": "cfg-BRANCH-grouped",
+      "filesCompared": 75,
+      "differences": []
+    },
+    {
+      "case": "cfg-BRANCH-nested",
+      "filesCompared": 53,
+      "differences": []
+    },
+    {
+      "case": "cfg-BRANCH-noDefault",
+      "filesCompared": 47,
+      "differences": []
+    },
+    {
+      "case": "cfg-BRANCH-sameOutput",
+      "filesCompared": 47,
+      "differences": []
+    },
+    {
+      "case": "cfg-BRANCH-selectorException",
+      "filesCompared": 61,
+      "differences": []
+    },
+    {
+      "case": "cfg-BRANCH-shortCircuit",
+      "filesCompared": 75,
+      "differences": []
+    },
+    {
+      "case": "cfg-MCDC-defaults",
+      "filesCompared": 75,
+      "differences": []
+    },
+    {
+      "case": "cfg-MCDC-fallThrough",
+      "filesCompared": 75,
+      "differences": []
+    },
+    {
+      "case": "cfg-MCDC-grouped",
+      "filesCompared": 75,
+      "differences": []
+    },
+    {
+      "case": "cfg-MCDC-nested",
+      "filesCompared": 53,
+      "differences": []
+    },
+    {
+      "case": "cfg-MCDC-noDefault",
+      "filesCompared": 47,
+      "differences": []
+    },
+    {
+      "case": "cfg-MCDC-sameOutput",
+      "filesCompared": 47,
+      "differences": []
+    },
+    {
+      "case": "cfg-MCDC-selectorException",
+      "filesCompared": 61,
+      "differences": []
+    },
+    {
+      "case": "cfg-MCDC-shortCircuit",
+      "filesCompared": 51,
+      "differences": []
+    },
+    {
+      "case": "long-conditional",
+      "filesCompared": 39,
+      "differences": []
+    },
+    {
+      "case": "long-division",
+      "filesCompared": 33,
+      "differences": []
+    },
+    {
+      "case": "long-mixed",
+      "filesCompared": 19,
+      "differences": []
+    },
+    {
+      "case": "long-narrowing",
+      "filesCompared": 39,
+      "differences": []
+    },
+    {
+      "case": "long-overflow",
+      "filesCompared": 41,
+      "differences": []
+    },
+    {
+      "case": "long-shift",
+      "filesCompared": 19,
+      "differences": []
+    },
+    {
+      "case": "narrow-byteBranch",
+      "filesCompared": 39,
+      "differences": []
+    },
+    {
+      "case": "narrow-charBranch",
+      "filesCompared": 39,
+      "differences": []
+    },
+    {
+      "case": "narrow-effects",
+      "filesCompared": 39,
+      "differences": []
+    },
+    {
+      "case": "narrow-shortBranch",
+      "filesCompared": 39,
+      "differences": []
+    },
+    {
+      "case": "storage-byteBranch",
+      "filesCompared": 45,
+      "differences": []
+    },
+    {
+      "case": "storage-byteStep",
+      "filesCompared": 19,
+      "differences": []
+    },
+    {
+      "case": "storage-charStep",
+      "filesCompared": 19,
+      "differences": []
+    },
+    {
+      "case": "storage-guarded",
+      "filesCompared": 97,
+      "differences": []
+    },
+    {
+      "case": "storage-locals",
+      "filesCompared": 47,
+      "differences": []
+    },
+    {
+      "case": "storage-shortStep",
+      "filesCompared": 19,
+      "differences": []
+    }
+  ]
+}

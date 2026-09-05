@@ -1,0 +1,8 @@
+{
+  "caseId": "logical-assignment",
+  "oracleSha256": "cdc8145b63bb09f777f3d845b9b49877d379ed361a4303f5220f5ee42c7cba28",
+  "runnerSha256": "ab3c3f271f96e72ba00bf7efff52128f7cfadb44483358b559de0a9d80b68637",
+  "candidatePass": true,
+  "reviewStatus": "PENDING_USER_REVIEW",
+  "coverageStatus": "NOT_MEASURED"
+}

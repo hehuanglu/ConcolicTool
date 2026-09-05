@@ -1,0 +1,13 @@
+{
+  "command": [
+    "git",
+    "rev-parse",
+    "HEAD"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788442556.151454,
+  "durationSeconds": 0.011775016784667969,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

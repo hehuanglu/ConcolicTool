@@ -1,0 +1,73 @@
+src/main/java/CfgControls.java:379/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/CfgControls.java:382/cfg/BRANCH/eval
+src/main/java/CfgControls.java:382
+src/main/java/CfgControls.java:384
+src/main/java/CfgControls.java:387/cfg/BRANCH/eval
+src/main/java/CfgControls.java:387
+src/main/java/CfgControls.java:389
+src/main/java/CfgControls.java:392/cfg/BRANCH/while
+src/main/java/CfgControls.java:393
+src/main/java/CfgControls.java:394
+src/main/java/CfgControls.java:395
+src/main/java/CfgControls.java:397/cfg/BRANCH/eval
+src/main/java/CfgControls.java:398
+src/main/java/CfgControls.java:402/cfg/BRANCH/eval
+src/main/java/CfgControls.java:402
+src/main/java/CfgControls.java:404
+src/main/java/CfgControls.java:405/cfg/BRANCH/while
+src/main/java/CfgControls.java:406
+src/main/java/CfgControls.java:407
+src/main/java/CfgControls.java:408
+src/main/java/CfgControls.java:410/cfg/BRANCH/eval
+src/main/java/CfgControls.java:411
+src/main/java/CfgControls.java:413/cfg/BRANCH/if
+src/main/java/CfgControls.java:414
+src/main/java/CfgControls.java:415
+src/main/java/CfgControls.java:416
+src/main/java/CfgControls.java:413/decision-outcome-true/0/cfg/BRANCH/outcome-true
+src/main/java/CfgControls.java:417/cfg/BRANCH/continue
+src/main/java/CfgControls.java:392/cfg/BRANCH/while
+src/main/java/CfgControls.java:393
+src/main/java/CfgControls.java:394
+src/main/java/CfgControls.java:395
+src/main/java/CfgControls.java:397/cfg/BRANCH/eval
+src/main/java/CfgControls.java:398
+src/main/java/CfgControls.java:402/cfg/BRANCH/eval
+src/main/java/CfgControls.java:402
+src/main/java/CfgControls.java:404
+src/main/java/CfgControls.java:405/cfg/BRANCH/while
+src/main/java/CfgControls.java:406
+src/main/java/CfgControls.java:407
+src/main/java/CfgControls.java:408
+src/main/java/CfgControls.java:410/cfg/BRANCH/eval
+src/main/java/CfgControls.java:411
+src/main/java/CfgControls.java:413/cfg/BRANCH/if
+src/main/java/CfgControls.java:414
+src/main/java/CfgControls.java:415
+src/main/java/CfgControls.java:416
+src/main/java/CfgControls.java:413/decision-outcome-true/0/cfg/BRANCH/outcome-true
+src/main/java/CfgControls.java:417/cfg/BRANCH/continue
+src/main/java/CfgControls.java:392/cfg/BRANCH/while
+src/main/java/CfgControls.java:393
+src/main/java/CfgControls.java:394
+src/main/java/CfgControls.java:395
+src/main/java/CfgControls.java:426/cfg/BRANCH/return
+src/main/java/CfgControls.java:427
+src/main/java/CfgControls.java:428
+src/main/java/CfgControls.java:429
+src/main/java/CfgControls.java:430
+src/main/java/CfgControls.java:379/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/CfgControls.java:393/boolean-value/0=true:(BOOL < [(INT32 const:0), (INT32 const:2)])
+src/main/java/CfgControls.java:392=true:(BOOL < [(INT32 const:0), (INT32 const:2)])
+src/main/java/CfgControls.java:406/boolean-value/0=true:(BOOL < [(INT32 const:0), (INT32 const:2)])
+src/main/java/CfgControls.java:405=true:(BOOL < [(INT32 const:0), (INT32 const:2)])
+src/main/java/CfgControls.java:414/boolean-value/0=true:(BOOL == [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)])
+src/main/java/CfgControls.java:413=true:(BOOL == [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)])
+src/main/java/CfgControls.java:393/boolean-value/0=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/CfgControls.java:392=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/CfgControls.java:406/boolean-value/0=true:(BOOL < [(INT32 const:0), (INT32 const:2)])
+src/main/java/CfgControls.java:405=true:(BOOL < [(INT32 const:0), (INT32 const:2)])
+src/main/java/CfgControls.java:414/boolean-value/0=true:(BOOL == [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)])
+src/main/java/CfgControls.java:413=true:(BOOL == [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)])
+src/main/java/CfgControls.java:393/boolean-value/0=false:(BOOL < [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/CfgControls.java:392=false:(BOOL < [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:2)])

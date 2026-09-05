@@ -1,0 +1,2 @@
+logicalAssignmentShortCircuitsDivision: tests=1, failures=0
+explicitNarrowingCastsMatchOriginalJava: tests=1, failures=0

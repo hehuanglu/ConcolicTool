@@ -1,0 +1,3 @@
+src/main/java/NarrowStorage.java:13
+src/main/java/NarrowStorage.java:14
+src/main/java/NarrowStorage.java:15

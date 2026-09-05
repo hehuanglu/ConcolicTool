@@ -1,0 +1,6 @@
+{
+  "pipelineStatus": "crash",
+  "exitCode": 0,
+  "durationSeconds": 3,
+  "rawTrace": "values.size() == 0===true===false===1---end---return -1;\n===false===false===1---end---0.722833===-1"
+}

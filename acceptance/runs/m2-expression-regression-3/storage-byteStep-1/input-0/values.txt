@@ -1,0 +1,3 @@
+x:byte/INT32=0
+returnType=byte
+outcome=1

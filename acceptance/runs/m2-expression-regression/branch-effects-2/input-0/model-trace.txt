@@ -1,0 +1,20 @@
+src/main/java/BranchControls.java:13/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/BranchControls.java:16/cfg/BRANCH/eval
+src/main/java/BranchControls.java:16
+src/main/java/BranchControls.java:18
+src/main/java/BranchControls.java:19/cfg/BRANCH/if
+src/main/java/BranchControls.java:20
+src/main/java/BranchControls.java:21
+src/main/java/BranchControls.java:22
+src/main/java/BranchControls.java:23
+src/main/java/BranchControls.java:24
+src/main/java/BranchControls.java:19/decision-outcome-false/0/cfg/BRANCH/outcome-false
+src/main/java/BranchControls.java:35/cfg/BRANCH/return
+src/main/java/BranchControls.java:36
+src/main/java/BranchControls.java:13/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/BranchControls.java:22/boolean-value/0=false:(BOOL != [(INT32 var:LBranchControls;.effects(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BranchControls.java:21/short-circuit/1=false:(BOOL != [(INT32 var:LBranchControls;.effects(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BranchControls.java:21/boolean-value/0=false:(BOOL != [(INT32 var:LBranchControls;.effects(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BranchControls.java:20/short-circuit/1=false:(BOOL != [(INT32 var:LBranchControls;.effects(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BranchControls.java:20/boolean-value/0=false:(BOOL != [(INT32 var:LBranchControls;.effects(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BranchControls.java:19=false:(BOOL != [(INT32 var:LBranchControls;.effects(I)I#x#0#0), (INT32 const:0)])

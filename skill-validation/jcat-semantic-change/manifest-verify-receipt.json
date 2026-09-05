@@ -1,0 +1,8 @@
+{
+  "command": "python3 -B /Users/hahoangloc/.codex/skills/jcat-evidence-validation/scripts/evidence.py verify CORPUS_MANIFEST.md skill-validation/jcat-evidence-validation/manifest-before.json",
+  "chunk_id": "4a8dff",
+  "wall_time_seconds": 0.000002291,
+  "exit_code": 0,
+  "original_token_count": 39,
+  "output": "{\n  \"check\": \"baseline\",\n  \"verdict\": \"UNCHANGED\",\n  \"files\": 1,\n  \"snapshotSha256\": \"7acaf60f9a4dac3ed67e1d8b8754cddd77496fc695b686b4bd9f0c4d689832ff\"\n}\n"
+}

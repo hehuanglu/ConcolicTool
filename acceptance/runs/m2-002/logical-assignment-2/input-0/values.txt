@@ -1,0 +1,3 @@
+x:INT32=0
+y:INT32=0
+outcome=0

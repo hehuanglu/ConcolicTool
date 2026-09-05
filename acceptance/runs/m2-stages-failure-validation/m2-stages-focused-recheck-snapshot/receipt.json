@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "snapshot",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-focused-recheck",
+    "--output",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-focused-recheck-seal.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788439815.7774148,
+  "durationSeconds": 0.0809783935546875,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

@@ -1,0 +1,22 @@
+{
+  "runId": "legacy-loop-for-while",
+  "caseId": "loop-for-while",
+  "artifactHashes": {
+    "core-engine/cfg/src/main/java/data/clonedProject/LoopForWhile.class": "8c3f00550f34a907b2f9d28c6e7aa2c8a338534dd08e0dbd1503cc345a6c9d46",
+    "core-engine/cfg/src/main/java/data/clonedProject/LoopForWhile.java": "80ab0e17b81bc136119529ca7173c29cf92072ca9498c9b8e9b524839055a4e5",
+    "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.class": "d2d57f0df630514583bcf02bc779d736345692a4fbf8f1408f35101dda5d0b4a",
+    "core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java": "626655b30a7740a17021f361ccdbe065a57963ce33e0066ceeaf7537e47e3d1a",
+    "core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt": "59effae3141caa4f2952515846371975c9f7ae18c493c0215fb0678c27622b92",
+    "core-engine/cfg/target/classes/data/clonedProject/LoopForWhile.class": "8c3f00550f34a907b2f9d28c6e7aa2c8a338534dd08e0dbd1503cc345a6c9d46"
+  },
+  "captureStatus": "FRESH_WORKSPACE_FINAL_ARTIFACTS_ONLY",
+  "missing": [
+    "per-path constraints",
+    "per-path models",
+    "typed values",
+    "oracle-approved replay"
+  ],
+  "processExitCode": 0,
+  "semanticStatus": "NOT_CERTIFIED",
+  "note": "Files belong to this invocation; intermediate path overwrites inside legacy are not reconstructed. Exit zero is not stage success."
+}

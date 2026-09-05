@@ -1,0 +1,19 @@
+STMT src/main/java/NarrowStorage.java:131 block
+STMT src/main/java/NarrowStorage.java:132 block
+STMT src/main/java/NarrowStorage.java:134 eval
+EXPR src/main/java/NarrowStorage.java:134 BOOL assign LNarrowStorage;.guarded(SC)C#take 0 storage=boolean
+EXPR src/main/java/NarrowStorage.java:136 BOOL &&  0 storage=boolean
+EXPR src/main/java/NarrowStorage.java:137 BOOL !=  0 storage=boolean
+EXPR src/main/java/NarrowStorage.java:138 INT32 variable LNarrowStorage;.guarded(SC)C#x#0#0 0 storage=int
+EXPR src/main/java/NarrowStorage.java:139 INT32 literal  0 storage=int
+EXPR src/main/java/NarrowStorage.java:140 BOOL >  0 storage=boolean
+EXPR src/main/java/NarrowStorage.java:141 INT32 pre++ LNarrowStorage;.guarded(SC)C#c#0#1 0 storage=char
+EXPR src/main/java/NarrowStorage.java:143 INT32 literal  0 storage=int
+STMT src/main/java/NarrowStorage.java:144 if
+EXPR src/main/java/NarrowStorage.java:145 BOOL variable LNarrowStorage;.guarded(SC)C#take 0 storage=boolean
+STMT src/main/java/NarrowStorage.java:146 eval
+EXPR src/main/java/NarrowStorage.java:147 INT32 += LNarrowStorage;.guarded(SC)C#c#0#1 0 storage=char
+EXPR src/main/java/NarrowStorage.java:149 INT32 variable LNarrowStorage;.guarded(SC)C#x#0#0 0 storage=int
+STMT src/main/java/NarrowStorage.java:144/else.empty/0 block
+STMT src/main/java/NarrowStorage.java:150 return
+EXPR src/main/java/NarrowStorage.java:151 INT32 variable LNarrowStorage;.guarded(SC)C#c#0#1 0 storage=int

@@ -1,0 +1,19 @@
+{
+  "name": "snapshot",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "snapshot",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-002/protected",
+    "--output",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-002/before.json"
+  ],
+  "expectedExit": 0,
+  "expectedToken": "CAPTURED",
+  "exitCode": 0,
+  "stdout": "{\n  \"check\": \"snapshot\",\n  \"verdict\": \"CAPTURED\",\n  \"output\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-002/before.json\",\n  \"sha256\": \"a5293b7258e72eaac4b59e1cf75e0a1cca6d58101aa8f6bc7305a9f7f3722038\",\n  \"files\": 1\n}\n",
+  "stderr": "",
+  "passed": true,
+  "timestamp": "2026-09-03T08:24:08.124214+00:00"
+}

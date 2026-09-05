@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "control": "unchanged",
+      "exitCode": 0,
+      "controlPassed": true
+    },
+    {
+      "control": "flipped-event",
+      "exitCode": 1,
+      "controlPassed": true
+    },
+    {
+      "control": "missing-trace",
+      "exitCode": 1,
+      "controlPassed": true
+    },
+    {
+      "control": "failed-receipt",
+      "exitCode": 1,
+      "controlPassed": true
+    },
+    {
+      "control": "switch-unchanged",
+      "exitCode": 0,
+      "controlPassed": true
+    },
+    {
+      "control": "switch-unknown-origin",
+      "exitCode": 1,
+      "controlPassed": true
+    },
+    {
+      "control": "switch-duplicate-site",
+      "exitCode": 1,
+      "controlPassed": true
+    },
+    {
+      "control": "switch-missing-site",
+      "exitCode": 1,
+      "controlPassed": true
+    }
+  ],
+  "harnessSha256": "e79e3bfca02bd8c2ed7a58a51e6064f8589cbcdc7069c41a7a90869cbfa35438",
+  "scope": "Synthetic mutations of disposable copies, not observed product defects"
+}

@@ -1,0 +1,51 @@
+{
+  "checks": [
+    {
+      "check": "java-version",
+      "exitCode": 0,
+      "expected": 0
+    },
+    {
+      "check": "git-diff",
+      "exitCode": 0,
+      "expected": 0
+    },
+    {
+      "check": "tests",
+      "exitCode": 0,
+      "expected": 0
+    },
+    {
+      "check": "domain-compile",
+      "exitCode": 0,
+      "expected": 0
+    },
+    {
+      "check": "domain-scan",
+      "exitCode": 0,
+      "expected": 0
+    },
+    {
+      "check": "preserve-corpus",
+      "exitCode": 0,
+      "expected": 0
+    },
+    {
+      "check": "preserve-spike",
+      "exitCode": 0,
+      "expected": 0
+    },
+    {
+      "check": "preserve-manifest",
+      "exitCode": 0,
+      "expected": 0
+    },
+    {
+      "check": "preserve-legacy",
+      "exitCode": 0,
+      "expected": 0
+    }
+  ],
+  "harnessSha256": "554ad9e516c6f60c49b57f4536b94d0a62c0120267e5e3083d5ef027dc511af1",
+  "semanticScope": "M1 frontend only; no solving, coverage, generated-driver oracle, or release certification"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "unicode-escape",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/.codex/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/unicode-escape"
+  ],
+  "expectedExit": 2,
+  "expectedToken": "UNICODE_ESCAPE_REQUIRES_JAVA_PARSER",
+  "passed": true,
+  "exitCode": 2,
+  "stdout": "{\n  \"verdict\": \"INCONCLUSIVE\",\n  \"files\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/unicode-escape/Example.java\",\n      \"sha256\": \"b3f0f8a142542b466302a9dfbe77c47a6e3ef2fce2c3a89a5fcd89bcff92ae18\"\n    }\n  ],\n  \"violations\": [],\n  \"inconclusive\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/unicode-escape/Example.java\",\n      \"code\": \"UNICODE_ESCAPE_REQUIRES_JAVA_PARSER\"\n    }\n  ],\n  \"semanticCorrectness\": \"NOT_CERTIFIED\",\n  \"transitiveDependencies\": \"NOT_CHECKED\"\n}\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:37:38.261933+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "command": [
+    "java",
+    "-cp",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-loop-for-while/classes",
+    "OracleCandidate"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-loop-for-while",
+  "startedEpoch": 1788425650.247157,
+  "durationSeconds": 0.13071990013122559,
+  "exitCode": 0,
+  "timedOut": false
+}

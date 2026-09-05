@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/acceptance/harness/validate_stage_reports.py",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-validator-controls/flipped-event",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-validator-controls/flipped-event.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788441277.201932,
+  "durationSeconds": 0.14313602447509766,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/acceptance/harness/validate_cfg_run.py",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-controls-2/wrong-edge-path",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-controls-2/wrong-edge-path.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788506013.696645,
+  "durationSeconds": 0.040914058685302734,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

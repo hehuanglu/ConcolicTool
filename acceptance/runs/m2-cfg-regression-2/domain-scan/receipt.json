@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-regression-2/build/src/main/java/jcat/domain"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788454038.856936,
+  "durationSeconds": 0.13193488121032715,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

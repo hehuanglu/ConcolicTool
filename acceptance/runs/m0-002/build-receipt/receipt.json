@@ -1,0 +1,17 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-f",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/build/core-engine/cfg/pom.xml",
+    "compile",
+    "dependency:build-classpath",
+    "-Dmdep.outputFile=/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/dependency-classpath.txt"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002",
+  "startedEpoch": 1788426922.500761,
+  "durationSeconds": 8.834873914718628,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

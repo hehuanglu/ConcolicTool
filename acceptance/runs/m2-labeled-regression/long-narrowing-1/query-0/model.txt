@@ -1,0 +1,2 @@
+(define-fun |LLongExpressions;.narrowing(J)I#x#0#0| () (_ BitVec 64)
+  #x00000000ffffffff)

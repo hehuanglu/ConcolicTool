@@ -1,0 +1,19 @@
+{
+  "runId": "legacy-string-substring",
+  "caseId": "string-substring",
+  "artifactHashes": {
+    "core-engine/cfg/src/main/java/data/TestData.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "core-engine/cfg/src/main/java/data/clonedProject/StringBasic.java": "fdd31af1291dfba65f164f71a77c2f23ee6e341c88d91cbaa4e6df4be3dd71e6",
+    "core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "captureStatus": "FRESH_WORKSPACE_FINAL_ARTIFACTS_ONLY",
+  "missing": [
+    "per-path constraints",
+    "per-path models",
+    "typed values",
+    "oracle-approved replay"
+  ],
+  "processExitCode": 0,
+  "semanticStatus": "NOT_CERTIFIED",
+  "note": "Files belong to this invocation; intermediate path overwrites inside legacy are not reconstructed. Exit zero is not stage success."
+}

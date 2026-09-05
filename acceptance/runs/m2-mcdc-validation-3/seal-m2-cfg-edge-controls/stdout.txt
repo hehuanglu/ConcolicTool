@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-validation-3/m2-cfg-edge-controls-seal.json",
+  "sha256": "3f4273175da6d82c59539b830ad5398de3c71a27c8f0b7fc01a8a2bc2f050ad1",
+  "files": 649
+}

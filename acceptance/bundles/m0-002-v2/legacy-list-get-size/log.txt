@@ -1,0 +1,140 @@
+STDOUT
+[Z3][DEBUG] ===== START Z3 NATIVE LOADER =====
+[Z3][DEBUG] os.name = Mac OS X
+[Z3][DEBUG] os.arch = aarch64
+[Z3][DEBUG] user.dir = /Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/legacy-list-get-size
+[Z3][DEBUG] z3.native.dir property = /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Z3_NATIVE_DIR env = null
+[Z3][DEBUG] Resolving Z3 bin directory...
+[Z3][DEBUG] Checking -Dz3.native.dir: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][OK] Valid Z3 bin dir from system property: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][OK] Resolved Z3 bin directory: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Loading native libraries from: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Trying System.load: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3.dylib
+[Z3][OK] Loaded native library: libz3.dylib
+[Z3][DEBUG] Trying System.load: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3java.dylib
+[Z3][OK] Loaded native library: libz3java.dylib
+[Z3][OK] Z3 native libraries loaded successfully from: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] ===== END Z3 NATIVE LOADER: SUCCESS =====
+Running ConcolicTestingWithStub4Libs...
+retFuncList.count = 1
+javac -d core-engine/cfg/target/classes core-engine/cfg/src/main/java/data/clonedProject/*.java 
+error: file not found: core-engine/cfg/src/main/java/data/clonedProject/*.java
+Usage: javac <options> <source files>
+use --help for a list of possible options
+Process exited with code = 2
+
+[COMPILE LOG] warning: Implicitly compiled files were not subject to annotation processing.
+[COMPILE LOG]   Use -proc:none to disable annotation processing or -implicit to specify a policy for implicit compilation.
+[COMPILE LOG] 1 warning
+Bool Node được phủ: values.size() == 0 -> false
+ Phát hiện Parameter là Collection: values
+node 1: values.size() == 0
+Expr: (= java.util.List<java.lang.Integer>.size 0)
+node 2: return -1;
+
+Dữ liệu thô: new int{0}
+16:16:02.121 [main] ERROR core.symbolicExecution.SymbolicExecutionRewrite - Lỗi ép kiểu dữ liệu từ Z3 [new int{0}] sang Java [java.util.List]: For input string: "new int{0}"
+java.lang.NumberFormatException: For input string: "new int{0}"
+	at java.lang.NumberFormatException.forInputString(NumberFormatException.java:65) ~[?:?]
+	at java.lang.Integer.parseInt(Integer.java:652) ~[?:?]
+	at java.lang.Integer.parseInt(Integer.java:770) ~[?:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.parsePrimitiveString(SymbolicExecutionRewrite.java:1485) ~[classes/:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.getEvaluatedTestData(SymbolicExecutionRewrite.java:1283) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:945) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [runner-classes/:?]
+Method: 1
+Criterion: BRANCH
+Lỗi viết sai biểu thức
+----------------------------------------
+
+ Phát hiện Parameter là Collection: values
+node 3: values.size() == 0
+Expr: (= java.util.List<java.lang.Integer>.size 0)
+node 4: return -1;
+
+Dữ liệu thô: new int{0}
+16:16:03.070 [main] ERROR core.symbolicExecution.SymbolicExecutionRewrite - Lỗi ép kiểu dữ liệu từ Z3 [new int{0}] sang Java [java.util.List]: For input string: "new int{0}"
+java.lang.NumberFormatException: For input string: "new int{0}"
+	at java.lang.NumberFormatException.forInputString(NumberFormatException.java:65) ~[?:?]
+	at java.lang.Integer.parseInt(Integer.java:652) ~[?:?]
+	at java.lang.Integer.parseInt(Integer.java:770) ~[?:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.parsePrimitiveString(SymbolicExecutionRewrite.java:1485) ~[classes/:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.getEvaluatedTestData(SymbolicExecutionRewrite.java:1283) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:945) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [runner-classes/:?]
+ Phát hiện Parameter là Collection: values
+node 5: values.size() == 0
+Expr: (= java.util.List<java.lang.Integer>.size 0)
+node 6: return -1;
+
+Dữ liệu thô: new int{0}
+16:16:03.076 [main] ERROR core.symbolicExecution.SymbolicExecutionRewrite - Lỗi ép kiểu dữ liệu từ Z3 [new int{0}] sang Java [java.util.List]: For input string: "new int{0}"
+java.lang.NumberFormatException: For input string: "new int{0}"
+	at java.lang.NumberFormatException.forInputString(NumberFormatException.java:65) ~[?:?]
+	at java.lang.Integer.parseInt(Integer.java:652) ~[?:?]
+	at java.lang.Integer.parseInt(Integer.java:770) ~[?:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.parsePrimitiveString(SymbolicExecutionRewrite.java:1485) ~[classes/:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.getEvaluatedTestData(SymbolicExecutionRewrite.java:1283) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:945) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [runner-classes/:?]
+ Phát hiện Parameter là Collection: values
+node 7: values.size() == 0
+Expr: (= java.util.List<java.lang.Integer>.size 0)
+node 8: return -1;
+
+Dữ liệu thô: new int{0}
+16:16:03.081 [main] ERROR core.symbolicExecution.SymbolicExecutionRewrite - Lỗi ép kiểu dữ liệu từ Z3 [new int{0}] sang Java [java.util.List]: For input string: "new int{0}"
+java.lang.NumberFormatException: For input string: "new int{0}"
+	at java.lang.NumberFormatException.forInputString(NumberFormatException.java:65) ~[?:?]
+	at java.lang.Integer.parseInt(Integer.java:652) ~[?:?]
+	at java.lang.Integer.parseInt(Integer.java:770) ~[?:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.parsePrimitiveString(SymbolicExecutionRewrite.java:1485) ~[classes/:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.getEvaluatedTestData(SymbolicExecutionRewrite.java:1283) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:945) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [runner-classes/:?]
+ Phát hiện Parameter là Collection: values
+node 9: values.size() == 0
+Expr: (= java.util.List<java.lang.Integer>.size 0)
+node 10: return -1;
+
+Dữ liệu thô: new int{0}
+16:16:03.087 [main] ERROR core.symbolicExecution.SymbolicExecutionRewrite - Lỗi ép kiểu dữ liệu từ Z3 [new int{0}] sang Java [java.util.List]: For input string: "new int{0}"
+java.lang.NumberFormatException: For input string: "new int{0}"
+	at java.lang.NumberFormatException.forInputString(NumberFormatException.java:65) ~[?:?]
+	at java.lang.Integer.parseInt(Integer.java:652) ~[?:?]
+	at java.lang.Integer.parseInt(Integer.java:770) ~[?:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.parsePrimitiveString(SymbolicExecutionRewrite.java:1485) ~[classes/:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.getEvaluatedTestData(SymbolicExecutionRewrite.java:1283) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:945) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [runner-classes/:?]
+ Phát hiện Parameter là Collection: values
+node 11: values.size() == 0
+Expr: (= java.util.List<java.lang.Integer>.size 0)
+node 12: return -1;
+
+Dữ liệu thô: new int{0}
+16:16:03.092 [main] ERROR core.symbolicExecution.SymbolicExecutionRewrite - Lỗi ép kiểu dữ liệu từ Z3 [new int{0}] sang Java [java.util.List]: For input string: "new int{0}"
+java.lang.NumberFormatException: For input string: "new int{0}"
+	at java.lang.NumberFormatException.forInputString(NumberFormatException.java:65) ~[?:?]
+	at java.lang.Integer.parseInt(Integer.java:652) ~[?:?]
+	at java.lang.Integer.parseInt(Integer.java:770) ~[?:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.parsePrimitiveString(SymbolicExecutionRewrite.java:1485) ~[classes/:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.getEvaluatedTestData(SymbolicExecutionRewrite.java:1283) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:945) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [runner-classes/:?]
+CORPUS_RESULT=[[[8, 8, 8, 8, 8, 8, 8, 8, 8, 8]], [null]]
+
+STDERR

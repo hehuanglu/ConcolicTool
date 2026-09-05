@@ -1,0 +1,17 @@
+src/main/java/NarrowStorage.java:36/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/NarrowStorage.java:37/cfg/BRANCH/if
+src/main/java/NarrowStorage.java:38
+src/main/java/NarrowStorage.java:39
+src/main/java/NarrowStorage.java:40
+src/main/java/NarrowStorage.java:37/decision-outcome-false/0/cfg/BRANCH/outcome-false
+src/main/java/NarrowStorage.java:43/cfg/BRANCH/return
+src/main/java/NarrowStorage.java:44
+src/main/java/NarrowStorage.java:45
+src/main/java/NarrowStorage.java:46
+src/main/java/NarrowStorage.java:48
+src/main/java/NarrowStorage.java:49
+src/main/java/NarrowStorage.java:36/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/NarrowStorage.java:38/boolean-value/0=false:(BOOL > [(INT32 var:LNarrowStorage;.byteBranch(B)I#x#0#0), (INT32 const:127)])
+src/main/java/NarrowStorage.java:37=false:(BOOL > [(INT32 var:LNarrowStorage;.byteBranch(B)I#x#0#0), (INT32 const:127)])
+src/main/java/NarrowStorage.java:45/boolean-value/0=true:(BOOL < [(INT32 cast:byte [(INT32 + [(INT32 var:LNarrowStorage;.byteBranch(B)I#x#0#0), (INT32 const:1)])]), (INT32 const:0)])
+src/main/java/NarrowStorage.java:44=true:(BOOL < [(INT32 cast:byte [(INT32 + [(INT32 var:LNarrowStorage;.byteBranch(B)I#x#0#0), (INT32 const:1)])]), (INT32 const:0)])

@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/acceptance/harness/validate_cfg_run.py",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-controls/false-case-credit",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-controls/false-case-credit.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788512458.7858062,
+  "durationSeconds": 0.07815289497375488,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

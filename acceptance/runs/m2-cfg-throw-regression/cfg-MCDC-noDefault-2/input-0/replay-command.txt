@@ -1,0 +1,4 @@
+java
+-cp
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-regression/cfg-MCDC-noDefault-2/input-0/classes
+JcatReplay

@@ -1,0 +1,4 @@
+java
+-cp
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression-2/logical-assignment-1/input-2/classes
+JcatReplay

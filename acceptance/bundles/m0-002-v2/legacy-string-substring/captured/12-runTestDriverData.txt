@@ -1,0 +1,2 @@
+s.length() >= 3 && s.substring(1,3).equals("bc")===true===false===1---end---return true;
+===false===false===0---end---0.853583===true

@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "verify",
+    "/Users/hahoangloc/Working/JCAT/CORPUS_MANIFEST.md",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-start/manifest.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788435472.4665868,
+  "durationSeconds": 0.0750131607055664,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

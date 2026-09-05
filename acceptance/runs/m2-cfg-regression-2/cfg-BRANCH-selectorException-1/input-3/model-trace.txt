@@ -1,0 +1,12 @@
+src/main/java/CfgControls.java:237/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/CfgControls.java:238/cfg/BRANCH/switch
+src/main/java/CfgControls.java:239
+src/main/java/CfgControls.java:240
+src/main/java/CfgControls.java:241
+src/main/java/CfgControls.java:246/cfg/BRANCH/case
+src/main/java/CfgControls.java:247/cfg/BRANCH/return
+src/main/java/CfgControls.java:248
+src/main/java/CfgControls.java:237/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/CfgControls.java:239/operator/1/divisor-nonzero/0=true:(BOOL != [(INT32 var:LCfgControls;.selectorException(I)I#x#0#0), (INT32 const:0)])
+src/main/java/CfgControls.java:238/switch-case/0=false:(BOOL == [(INT32 / [(INT32 const:10), (INT32 var:LCfgControls;.selectorException(I)I#x#0#0)]), (INT32 const:1)])
+src/main/java/CfgControls.java:238/switch-case/1=true:(BOOL & [(BOOL const:1), (BOOL ! [(BOOL == [(INT32 / [(INT32 const:10), (INT32 var:LCfgControls;.selectorException(I)I#x#0#0)]), (INT32 const:1)])])])

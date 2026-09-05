@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-validation/m2-mcdc-regression-1-seal.json",
+  "sha256": "afe3593eea1bb7a39bed9832279aeda9368b6c3db149e7a44df6c59923939a23",
+  "files": 10228
+}

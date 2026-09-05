@@ -674,6 +674,9 @@ public class SymbolicExecutionRewrite {
 
         for (Map.Entry<String, List<Expr>> entry : symbolicArrayIndexExpressions.entrySet()) {
             int size = 1000; //
+            if (finalZ3Expression == null) {
+                finalZ3Expression = ctx.mkTrue();
+            }
             for (Expr indexExpr : entry.getValue()) {
                 if (indexExpr instanceof IntExpr) {
                     IntExpr intIdx = (IntExpr) indexExpr;
@@ -2141,5 +2144,4 @@ public class SymbolicExecutionRewrite {
 
 
 }
-
 

@@ -1,0 +1,16 @@
+{
+  "name": "block-comment",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-001/block-comment"
+  ],
+  "expectedExit": 0,
+  "expectedToken": "NO_DIRECT_REFERENCES_FOUND",
+  "passed": true,
+  "exitCode": 0,
+  "stdout": "{\n  \"verdict\": \"NO_DIRECT_REFERENCES_FOUND\",\n  \"files\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-001/block-comment/Example.java\",\n      \"sha256\": \"81254cc04d846df0fbe59367b7dfa1371a62bc9cc68b91ce8834257d17d370bc\"\n    }\n  ],\n  \"violations\": [],\n  \"inconclusive\": [],\n  \"semanticCorrectness\": \"NOT_CERTIFIED\",\n  \"transitiveDependencies\": \"NOT_CHECKED\"\n}\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:34:07.469293+00:00"
+}

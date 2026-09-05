@@ -1,0 +1,8 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-green-2/primitive-basic-1/input-2/classes
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-green-2/primitive-basic-1/snapshot/src/main/java/PrimitiveBasic.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-green-2/primitive-basic-1/input-2/JcatReplay.java

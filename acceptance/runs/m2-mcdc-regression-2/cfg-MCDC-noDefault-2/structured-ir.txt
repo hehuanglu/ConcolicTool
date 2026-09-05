@@ -1,0 +1,14 @@
+STMT src/main/java/CfgControls.java:118 block
+STMT src/main/java/CfgControls.java:119 block
+STMT src/main/java/CfgControls.java:121 eval
+EXPR src/main/java/CfgControls.java:121 INT32 assign LCfgControls;.noDefault(I)I#r 0 storage=int
+EXPR src/main/java/CfgControls.java:123 INT32 literal  4 storage=int
+STMT src/main/java/CfgControls.java:124 switch
+EXPR src/main/java/CfgControls.java:125 INT32 variable LCfgControls;.noDefault(I)I#x#0#0 0 storage=int
+STMT src/main/java/CfgControls.java:126 case
+EXPR src/main/java/CfgControls.java:127 INT32 literal  1 storage=int
+STMT src/main/java/CfgControls.java:128 eval
+EXPR src/main/java/CfgControls.java:129 INT32 assign LCfgControls;.noDefault(I)I#r 0 storage=int
+EXPR src/main/java/CfgControls.java:131 INT32 literal  8 storage=int
+STMT src/main/java/CfgControls.java:132 return
+EXPR src/main/java/CfgControls.java:133 INT32 variable LCfgControls;.noDefault(I)I#r 0 storage=int

@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-validation/m2-cfg-stage-checker-red-seal.json",
+  "sha256": "5a53b78d5c5fc762b5b352b105c1ee4f5b162e95ffc241878a7e4ebbc1d37050",
+  "files": 5
+}

@@ -1,0 +1,8 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/ternary-return-1/input-1/classes
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/ternary-return-1/snapshot/src/main/java/TernaryReturn.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/ternary-return-1/input-1/JcatReplay.java

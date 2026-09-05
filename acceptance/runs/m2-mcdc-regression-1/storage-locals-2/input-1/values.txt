@@ -1,0 +1,3 @@
+x:int/INT32=124
+returnType=int
+outcome=-4

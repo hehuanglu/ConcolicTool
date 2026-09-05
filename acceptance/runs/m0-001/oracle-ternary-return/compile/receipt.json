@@ -1,0 +1,17 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-ternary-return/classes",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-ternary-return/project/src/main/java/TernaryReturn.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-ternary-return/OracleCandidate.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-ternary-return",
+  "startedEpoch": 1788425651.5441742,
+  "durationSeconds": 0.7065427303314209,
+  "exitCode": 0,
+  "timedOut": false
+}

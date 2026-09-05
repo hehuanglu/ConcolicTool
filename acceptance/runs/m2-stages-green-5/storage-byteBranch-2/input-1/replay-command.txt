@@ -1,0 +1,4 @@
+java
+-cp
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-5/storage-byteBranch-2/input-1/classes
+JcatReplay

@@ -1,0 +1,25 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-cp",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-5/domain-classes",
+    "-d",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-5/domain-classes",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-5/build/src/main/java/jcat/domain/ConcolicExplorer.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-5/build/src/main/java/jcat/domain/JavaPrimitive.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-5/build/src/main/java/jcat/domain/PrimitiveExecution.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-5/build/src/main/java/jcat/domain/PrimitiveIr.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-5/build/src/main/java/jcat/domain/Semantics.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-5/build/src/main/java/jcat/domain/SolverContract.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-5/build/src/main/java/jcat/domain/Terms.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788439849.2795498,
+  "durationSeconds": 1.001664161682129,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

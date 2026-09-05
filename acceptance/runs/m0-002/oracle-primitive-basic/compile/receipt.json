@@ -1,0 +1,18 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/oracle-primitive-basic/classes",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/oracle-primitive-basic/project/src/main/java/PrimitiveBasic.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/oracle-primitive-basic/OracleCandidate.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-002/oracle-primitive-basic",
+  "startedEpoch": 1788426910.732605,
+  "durationSeconds": 0.7222588062286377,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

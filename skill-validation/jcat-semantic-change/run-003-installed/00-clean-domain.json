@@ -1,0 +1,16 @@
+{
+  "name": "clean-domain",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/.codex/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/clean-domain"
+  ],
+  "expectedExit": 0,
+  "expectedToken": "NO_DIRECT_REFERENCES_FOUND",
+  "passed": true,
+  "exitCode": 0,
+  "stdout": "{\n  \"verdict\": \"NO_DIRECT_REFERENCES_FOUND\",\n  \"files\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/clean-domain/Example.java\",\n      \"sha256\": \"de9a019d2489c875ebc26880dd4a5cf842a094fa47dfc2eb2fa277b30ba1c264\"\n    }\n  ],\n  \"violations\": [],\n  \"inconclusive\": [],\n  \"semanticCorrectness\": \"NOT_CERTIFIED\",\n  \"transitiveDependencies\": \"NOT_CHECKED\"\n}\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:37:37.328388+00:00"
+}

@@ -1,0 +1,158 @@
+{
+  "checks": [
+    {
+      "label": "java",
+      "exitCode": 0
+    },
+    {
+      "label": "maven",
+      "exitCode": 0
+    },
+    {
+      "label": "git-diff",
+      "exitCode": 0
+    },
+    {
+      "label": "tests",
+      "exitCode": 0
+    },
+    {
+      "label": "domain-compile",
+      "exitCode": 0
+    },
+    {
+      "label": "domain-scan",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-primitive-basic-1",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-primitive-basic-2",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-primitive-overflow-1",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-primitive-overflow-2",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-ternary-return-1",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-ternary-return-2",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-logical-assignment-1",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-logical-assignment-2",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-narrow-byteBranch-1",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-narrow-byteBranch-2",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-narrow-shortBranch-1",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-narrow-shortBranch-2",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-narrow-charBranch-1",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-narrow-charBranch-2",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-narrow-effects-1",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-narrow-effects-2",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-storage-byteStep-1",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-storage-byteStep-2",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-storage-byteBranch-1",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-storage-byteBranch-2",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-storage-shortStep-1",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-storage-shortStep-2",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-storage-charStep-1",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-storage-charStep-2",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-storage-locals-1",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-storage-locals-2",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-storage-guarded-1",
+      "exitCode": 0
+    },
+    {
+      "label": "cli-storage-guarded-2",
+      "exitCode": 0
+    },
+    {
+      "label": "preserve-corpus",
+      "exitCode": 0
+    },
+    {
+      "label": "preserve-spike",
+      "exitCode": 0
+    },
+    {
+      "label": "preserve-manifest",
+      "exitCode": 0
+    },
+    {
+      "label": "preserve-legacy",
+      "exitCode": 0
+    }
+  ],
+  "harnessSha256": "25c56d9b842db6b2ab8fcb64bd65d95a4e72aa592b0203f6fe1dafa8d4ba0da5",
+  "fullM2": "INCOMPLETE"
+}

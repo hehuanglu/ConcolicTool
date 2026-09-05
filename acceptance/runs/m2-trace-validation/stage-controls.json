@@ -1,0 +1,19 @@
+{
+  "reports": [
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-stage-controls/inaccessible/run-status.json",
+      "process": "FAIL",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-stage-controls/unsupported/run-status.json",
+      "process": "UNSUPPORTED",
+      "inputs": 0,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    }
+  ],
+  "scope": "Stage/artifact consistency only; full M2 incomplete"
+}

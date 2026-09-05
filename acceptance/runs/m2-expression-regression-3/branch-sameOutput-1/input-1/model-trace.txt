@@ -1,0 +1,11 @@
+src/main/java/BranchControls.java:45/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/BranchControls.java:46/cfg/BRANCH/if
+src/main/java/BranchControls.java:47
+src/main/java/BranchControls.java:48
+src/main/java/BranchControls.java:49
+src/main/java/BranchControls.java:46/decision-outcome-true/0/cfg/BRANCH/outcome-true
+src/main/java/BranchControls.java:50/cfg/BRANCH/return
+src/main/java/BranchControls.java:51
+src/main/java/BranchControls.java:45/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/BranchControls.java:47/boolean-value/0=true:(BOOL > [(INT32 var:LBranchControls;.sameOutput(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BranchControls.java:46=true:(BOOL > [(INT32 var:LBranchControls;.sameOutput(I)I#x#0#0), (INT32 const:0)])

@@ -1,0 +1,18 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-f",
+    "finaltool/pom.xml",
+    "-Dtest=jcat.domain.CfgTest#labeledBreakAndContinueUseNamedLexicalTargets",
+    "test",
+    "-Djcat.corpus=/Users/hahoangloc/Working/JCAT/corpus",
+    "-Djcat.native=/Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788511347.606504,
+  "durationSeconds": 5.81194806098938,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

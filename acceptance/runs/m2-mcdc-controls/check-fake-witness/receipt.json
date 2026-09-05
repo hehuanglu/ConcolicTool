@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/acceptance/harness/validate_cfg_run.py",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-controls/fake-witness",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-controls/fake-witness.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788502590.2057862,
+  "durationSeconds": 0.0775139331817627,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

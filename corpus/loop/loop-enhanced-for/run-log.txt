@@ -1,0 +1,199 @@
+[Z3][DEBUG] ===== START Z3 NATIVE LOADER =====
+[Z3][DEBUG] os.name = Mac OS X
+[Z3][DEBUG] os.arch = aarch64
+[Z3][DEBUG] user.dir = /Users/hahoangloc/Working/JCAT
+[Z3][DEBUG] z3.native.dir property = /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Z3_NATIVE_DIR env = null
+[Z3][DEBUG] Resolving Z3 bin directory...
+[Z3][DEBUG] Checking -Dz3.native.dir: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][OK] Valid Z3 bin dir from system property: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][OK] Resolved Z3 bin directory: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Loading native libraries from: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] Trying System.load: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3.dylib
+[Z3][OK] Loaded native library: libz3.dylib
+[Z3][DEBUG] Trying System.load: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3java.dylib
+[Z3][OK] Loaded native library: libz3java.dylib
+[Z3][OK] Z3 native libraries loaded successfully from: /Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+[Z3][DEBUG] ===== END Z3 NATIVE LOADER: SUCCESS =====
+Running ConcolicTestingWithStub4Libs...
+retFuncList.count = 1
+javac -d core-engine/cfg/target/classes core-engine/cfg/src/main/java/data/clonedProject/*.java 
+error: file not found: core-engine/cfg/src/main/java/data/clonedProject/*.java
+Usage: javac <options> <source files>
+use --help for a list of possible options
+Process exited with code = 2
+
+[COMPILE LOG] warning: Implicitly compiled files were not subject to annotation processing.
+[COMPILE LOG]   Use -proc:none to disable annotation processing or -implicit to specify a policy for implicit compilation.
+[COMPILE LOG] 1 warning
+node 1: int total=0;
+
+node 2: int index_value=0
+node 3: index_value < values.length
+node 4: int value=values[index_value];
+
+21:36:10.017 [main] ERROR core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs - HỆ THỐNG CRASH SAU KHI GIẢI PATH: null
+java.lang.NullPointerException: null
+	at com.microsoft.z3.Context.checkContextMatch(Context.java:4538) ~[z3-4.16.0.jar:?]
+	at com.microsoft.z3.Context.checkContextMatch(Context.java:4567) ~[z3-4.16.0.jar:?]
+	at com.microsoft.z3.Context.mkAnd(Context.java:963) ~[z3-4.16.0.jar:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.execute(SymbolicExecutionRewrite.java:684) ~[classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:912) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [jcat-corpus-runner/:?]
+Dữ liệu thô: 
+21:36:10.030 [main] ERROR core.symbolicExecution.SymbolicExecutionRewrite - Lỗi ép kiểu dữ liệu từ Z3 [] sang Java [[I]: Invalid array format: 
+java.lang.IllegalArgumentException: Invalid array format: 
+	at core.symbolicExecution.SymbolicExecutionRewrite.getEvaluatedTestData(SymbolicExecutionRewrite.java:1248) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:945) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [jcat-corpus-runner/:?]
+Method: 1
+Criterion: BRANCH
+Lỗi viết sai biểu thức
+----------------------------------------
+
+node 5: int total=0;
+
+node 6: int index_value=0
+node 7: index_value < values.length
+node 8: int value=values[index_value];
+
+21:36:10.982 [main] ERROR core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs - HỆ THỐNG CRASH SAU KHI GIẢI PATH: null
+java.lang.NullPointerException: null
+	at com.microsoft.z3.Context.checkContextMatch(Context.java:4538) ~[z3-4.16.0.jar:?]
+	at com.microsoft.z3.Context.checkContextMatch(Context.java:4567) ~[z3-4.16.0.jar:?]
+	at com.microsoft.z3.Context.mkAnd(Context.java:963) ~[z3-4.16.0.jar:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.execute(SymbolicExecutionRewrite.java:684) ~[classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:912) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [jcat-corpus-runner/:?]
+Dữ liệu thô: 
+21:36:10.983 [main] ERROR core.symbolicExecution.SymbolicExecutionRewrite - Lỗi ép kiểu dữ liệu từ Z3 [] sang Java [[I]: Invalid array format: 
+java.lang.IllegalArgumentException: Invalid array format: 
+	at core.symbolicExecution.SymbolicExecutionRewrite.getEvaluatedTestData(SymbolicExecutionRewrite.java:1248) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:945) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [jcat-corpus-runner/:?]
+node 9: int total=0;
+
+node 10: int index_value=0
+node 11: index_value < values.length
+node 12: int value=values[index_value];
+
+21:36:10.986 [main] ERROR core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs - HỆ THỐNG CRASH SAU KHI GIẢI PATH: null
+java.lang.NullPointerException: null
+	at com.microsoft.z3.Context.checkContextMatch(Context.java:4538) ~[z3-4.16.0.jar:?]
+	at com.microsoft.z3.Context.checkContextMatch(Context.java:4567) ~[z3-4.16.0.jar:?]
+	at com.microsoft.z3.Context.mkAnd(Context.java:963) ~[z3-4.16.0.jar:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.execute(SymbolicExecutionRewrite.java:684) ~[classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:912) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [jcat-corpus-runner/:?]
+Dữ liệu thô: 
+21:36:10.986 [main] ERROR core.symbolicExecution.SymbolicExecutionRewrite - Lỗi ép kiểu dữ liệu từ Z3 [] sang Java [[I]: Invalid array format: 
+java.lang.IllegalArgumentException: Invalid array format: 
+	at core.symbolicExecution.SymbolicExecutionRewrite.getEvaluatedTestData(SymbolicExecutionRewrite.java:1248) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:945) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [jcat-corpus-runner/:?]
+node 13: int total=0;
+
+node 14: int index_value=0
+node 15: index_value < values.length
+node 16: int value=values[index_value];
+
+21:36:10.990 [main] ERROR core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs - HỆ THỐNG CRASH SAU KHI GIẢI PATH: null
+java.lang.NullPointerException: null
+	at com.microsoft.z3.Context.checkContextMatch(Context.java:4538) ~[z3-4.16.0.jar:?]
+	at com.microsoft.z3.Context.checkContextMatch(Context.java:4567) ~[z3-4.16.0.jar:?]
+	at com.microsoft.z3.Context.mkAnd(Context.java:963) ~[z3-4.16.0.jar:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.execute(SymbolicExecutionRewrite.java:684) ~[classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:912) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [jcat-corpus-runner/:?]
+Dữ liệu thô: 
+21:36:10.991 [main] ERROR core.symbolicExecution.SymbolicExecutionRewrite - Lỗi ép kiểu dữ liệu từ Z3 [] sang Java [[I]: Invalid array format: 
+java.lang.IllegalArgumentException: Invalid array format: 
+	at core.symbolicExecution.SymbolicExecutionRewrite.getEvaluatedTestData(SymbolicExecutionRewrite.java:1248) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:945) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [jcat-corpus-runner/:?]
+node 17: int total=0;
+
+node 18: int index_value=0
+node 19: index_value < values.length
+null
+node 20: int value=values[index_value];
+
+21:36:10.994 [main] ERROR core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs - HỆ THỐNG CRASH SAU KHI GIẢI PATH: null
+java.lang.NullPointerException: null
+	at com.microsoft.z3.Context.checkContextMatch(Context.java:4538) ~[z3-4.16.0.jar:?]
+	at com.microsoft.z3.Context.checkContextMatch(Context.java:4567) ~[z3-4.16.0.jar:?]
+	at com.microsoft.z3.Context.mkAnd(Context.java:963) ~[z3-4.16.0.jar:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.execute(SymbolicExecutionRewrite.java:684) ~[classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:912) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [jcat-corpus-runner/:?]
+Dữ liệu thô: 
+21:36:10.994 [main] ERROR core.symbolicExecution.SymbolicExecutionRewrite - Lỗi ép kiểu dữ liệu từ Z3 [] sang Java [[I]: Invalid array format: 
+java.lang.IllegalArgumentException: Invalid array format: 
+	at core.symbolicExecution.SymbolicExecutionRewrite.getEvaluatedTestData(SymbolicExecutionRewrite.java:1248) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:945) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [jcat-corpus-runner/:?]
+node 21: int total=0;
+
+node 22: int index_value=0
+node 23: index_value < values.length
+node 24: int value=values[index_value];
+
+21:36:10.997 [main] ERROR core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs - HỆ THỐNG CRASH SAU KHI GIẢI PATH: null
+java.lang.NullPointerException: null
+	at com.microsoft.z3.Context.checkContextMatch(Context.java:4538) ~[z3-4.16.0.jar:?]
+	at com.microsoft.z3.Context.checkContextMatch(Context.java:4567) ~[z3-4.16.0.jar:?]
+	at com.microsoft.z3.Context.mkAnd(Context.java:963) ~[z3-4.16.0.jar:?]
+	at core.symbolicExecution.SymbolicExecutionRewrite.execute(SymbolicExecutionRewrite.java:684) ~[classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:912) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [jcat-corpus-runner/:?]
+Dữ liệu thô: 
+21:36:10.997 [main] ERROR core.symbolicExecution.SymbolicExecutionRewrite - Lỗi ép kiểu dữ liệu từ Z3 [] sang Java [[I]: Invalid array format: 
+java.lang.IllegalArgumentException: Invalid array format: 
+	at core.symbolicExecution.SymbolicExecutionRewrite.getEvaluatedTestData(SymbolicExecutionRewrite.java:1248) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.solveAndRunTest(ConcolicTestingWithStub4Libs.java:945) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.startGenerating(ConcolicTestingWithStub4Libs.java:271) [classes/:?]
+	at core.testGeneration.ConcolicTestGeneration.ConcolicTestingWithStub.ConcolicTestingWithStub4Libs.runFullConcolic(ConcolicTestingWithStub4Libs.java:96) [classes/:?]
+	at corpus.tools.CorpusRunner.main(CorpusRunner.java:15) [jcat-corpus-runner/:?]
+node 25: int total=0;
+
+node 26: int index_value=0
+node 27: index_value < values.length
+node 28: int total=0;
+
+node 29: int index_value=0
+node 30: index_value < values.length
+node 31: int total=0;
+
+node 32: int index_value=0
+node 33: index_value < values.length
+node 34: int total=0;
+
+node 35: int index_value=0
+node 36: index_value < values.length
+node 37: int total=0;
+
+node 38: int index_value=0
+node 39: index_value < values.length
+CORPUS_RESULT=[[[I@6ecab872], [null]]

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-package-basic/classes",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-package-basic/project/src/main/java/alpha/beta/PackageBasic.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-package-basic/OracleCandidate.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-package-basic",
+  "startedEpoch": 1788425654.162653,
+  "durationSeconds": 0.8799028396606445,
+  "exitCode": 0,
+  "timedOut": false
+}

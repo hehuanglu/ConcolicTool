@@ -1,0 +1,2 @@
+scope=if,ternary,short-circuit;constant-controls-excluded;not-full-coverage
+src/main/java/LogicalAssignment.java:20/short-circuit/1	src/main/java/LogicalAssignment.java	108	6

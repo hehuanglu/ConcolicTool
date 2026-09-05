@@ -1,0 +1,17 @@
+{
+  "name": "shared-file",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/JCAT/skills/jcat-evidence-validation/scripts/evidence.py",
+    "validate",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-evidence-validation/run-001/shared-file/manifest.json"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "REUSED_ARTIFACT_FILE",
+  "exitCode": 1,
+  "stdout": "{\n  \"check\": \"validate\",\n  \"verdict\": \"INVALID\",\n  \"error\": \"REUSED_ARTIFACT_FILE:result\",\n  \"errorType\": \"Invalid\"\n}\n",
+  "stderr": "",
+  "passed": true,
+  "timestamp": "2026-09-03T08:23:31.516210+00:00"
+}

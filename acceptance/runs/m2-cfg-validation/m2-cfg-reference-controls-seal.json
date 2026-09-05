@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "root": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-reference-controls",
+  "files": {
+    "cli-null-local/launch.json": "88e43a7be83bf634437619659dd2fd90860fcc56db03140ebb0dde9c71cf1195",
+    "cli-null-local/receipt.json": "74c8ec3fa42e274f48eb6f517c38a8cf3b52cc6f8a2b5fef56f6dffb30a0f882",
+    "cli-null-local/stderr.txt": "3f1b415c77585362e8984f0a4482123b1bf100c6a3d90cf5a319d8f3605962ab",
+    "cli-null-local/stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cli-string-switch/launch.json": "ec5991ab4d8c2566f4ca1370e18ad63e70214d77055721f0035744e5302584c4",
+    "cli-string-switch/receipt.json": "e2f2fb1219610f76684593cec806b811242c314aec8e2417dbed943869688aa1",
+    "cli-string-switch/stderr.txt": "f21f60a2561f2f81d31b2ed3d1e5c335e3ce19025bfcc34d904463e73016f8f9",
+    "cli-string-switch/stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "null-local/run-status.json": "911d2a21ef9dda74269ae8670ab5c1bd736b1e544917630a831ea2cd03db0991",
+    "null-local/snapshot/snapshot.txt": "9680c6bdb59b59904d9a13ff4321752f804896b59cdde5c5516e5c7533836175",
+    "null-local/snapshot/src/UnsupportedReference.java": "634f836b6cabaf8bf58b7aece91e755221a9c84a149f320599266c7095ba42aa",
+    "null-local-fixture/source-hashes.json": "88f5572ddc334fc845f57806f605e725cf6535f66145b5ded2c9d0795fdf9e30",
+    "null-local-fixture/src/UnsupportedReference.java": "634f836b6cabaf8bf58b7aece91e755221a9c84a149f320599266c7095ba42aa",
+    "string-switch/run-status.json": "cae3877a809d33276263056b9519a310e87aa2a9d5566e8d6f98ca8152b37d03",
+    "string-switch/snapshot/snapshot.txt": "fc746260d6d523a330348bef5114ec1a1a6b6c8b35e1c30968686dc4f8600f9e",
+    "string-switch/snapshot/src/UnsupportedReference.java": "8a7ece0e533e5605fb8dcb7dfb4bf344801de5f6f036a0d8fa2a9c0fa6b8319e",
+    "string-switch-fixture/source-hashes.json": "db96e093274e0a0268438d368c63f3bcfb2b6e525b3b450fc5595daa8b7ae72e",
+    "string-switch-fixture/src/UnsupportedReference.java": "8a7ece0e533e5605fb8dcb7dfb4bf344801de5f6f036a0d8fa2a9c0fa6b8319e",
+    "summary.json": "0d70875c4fd299358e797614e09707a553014e4d236c339646ade39a8883c7cd"
+  }
+}

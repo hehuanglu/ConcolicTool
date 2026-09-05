@@ -1,0 +1,9 @@
+coverage=BRANCH
+scope=statement-cfg;expressions-are-trees;mcdc-pairs-not-certified
+entry=src/main/java/LongExpressions.java:45/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/LongExpressions.java:45/cfg-exit/0/cfg/BRANCH/exit
+NODE	src/main/java/LongExpressions.java:45/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/LongExpressions.java	275	37	src/main/java/LongExpressions.java:45	cfg-entry
+EDGE	src/main/java/LongExpressions.java:45/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/LongExpressions.java:45/cfg-entry/0/cfg/BRANCH/entry	src/main/java/LongExpressions.java:46/cfg/BRANCH/return	NORMAL	null	goal=false
+NODE	src/main/java/LongExpressions.java:45/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/LongExpressions.java	275	37	src/main/java/LongExpressions.java:45	cfg-exit
+NODE	src/main/java/LongExpressions.java:46/cfg/BRANCH/return	RETURN	src/main/java/LongExpressions.java	277	33	src/main/java/LongExpressions.java:46	source
+EDGE	src/main/java/LongExpressions.java:46/cfg/BRANCH/return/edge/RETURN/0	src/main/java/LongExpressions.java:46/cfg/BRANCH/return	src/main/java/LongExpressions.java:45/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false

@@ -1,0 +1,1 @@
+{"captureStatus":"log-only","pipelineStatus":"success","runs":2,"comparison":"observable branch expressions are stable; complete constraints are not emitted","evidence":["run-1.log","run-2.log"]}

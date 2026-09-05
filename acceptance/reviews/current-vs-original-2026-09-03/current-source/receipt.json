@@ -1,0 +1,14 @@
+{
+  "command": [
+    "diff",
+    "-qr",
+    "/Users/hahoangloc/Working/JCAT/finaltool/src",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-green-2/build/src"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT",
+  "startedEpoch": 1788442557.6523678,
+  "durationSeconds": 0.011393070220947266,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

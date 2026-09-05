@@ -1,0 +1,10 @@
+{
+  "checks": [],
+  "errors": [
+    {
+      "run": "wrong-selector-event",
+      "error": "AssertionError()"
+    }
+  ],
+  "scope": "Saved CFG and selected Java control events; not MC/DC pairs or full CFG certification"
+}

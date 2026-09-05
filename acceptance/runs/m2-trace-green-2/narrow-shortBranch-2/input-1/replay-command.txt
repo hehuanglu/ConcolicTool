@@ -1,0 +1,4 @@
+java
+-cp
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-green-2/narrow-shortBranch-2/input-1/classes
+JcatReplay

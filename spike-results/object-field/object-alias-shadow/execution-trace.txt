@@ -1,0 +1,4 @@
+ObjectAliasShadow alias=this;
+===false===false===1---end---alias.value=value;
+===false===false===2---end---return this.value;
+===false===false===3---end---0.712458===8

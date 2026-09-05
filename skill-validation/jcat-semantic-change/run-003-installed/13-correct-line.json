@@ -1,0 +1,16 @@
+{
+  "name": "correct-line",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/.codex/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/correct-line"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "\"line\": 3",
+  "passed": true,
+  "exitCode": 1,
+  "stdout": "{\n  \"verdict\": \"VIOLATION\",\n  \"files\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/correct-line/Example.java\",\n      \"sha256\": \"c8b6d612f2ace83ca64a972d4a13e86a470aaf78cfea4869848d9ccd5b230383\"\n    }\n  ],\n  \"violations\": [\n    {\n      \"path\": \"/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/correct-line/Example.java\",\n      \"line\": 3,\n      \"reference\": \"com.microsoft.z3\",\n      \"code\": \"FORBIDDEN_DOMAIN_REFERENCE\"\n    }\n  ],\n  \"inconclusive\": [],\n  \"semanticCorrectness\": \"NOT_CERTIFIED\",\n  \"transitiveDependencies\": \"NOT_CHECKED\"\n}\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:37:38.010487+00:00"
+}

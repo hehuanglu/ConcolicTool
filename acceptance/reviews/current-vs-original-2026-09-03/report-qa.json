@@ -1,0 +1,10 @@
+{
+  "reportSha256": "b5c95dfd9603d8d86f9873f611c8bef992b35734f8f393cb809edf91cf13806f",
+  "links": 97,
+  "sections": 12,
+  "tableRows": 77,
+  "errors": [],
+  "mainJavaFiles": 17,
+  "testJavaFiles": 6,
+  "scope": "HTML structure and local-link existence; not browser visual rendering or semantic certification"
+}

@@ -1,0 +1,4 @@
+ccbbe5799ee1cd5ec19b5080114b9f923132c8c1989b22c4d522bcbf277066e0
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:src/main/java
+src/main/java/NarrowStorage.java:013b394a610c731ae1c47f517a895ceaaa13037b83a2aab661da172b67e929be

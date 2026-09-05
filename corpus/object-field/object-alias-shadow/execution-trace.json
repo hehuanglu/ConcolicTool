@@ -1,0 +1,6 @@
+{
+  "pipelineStatus": "success",
+  "exitCode": 0,
+  "durationSeconds": 3,
+  "rawTrace": "ObjectAliasShadow alias=this;\n===false===false===1---end---alias.value=value;\n===false===false===2---end---return this.value;\n===false===false===3---end---0.656834===8"
+}

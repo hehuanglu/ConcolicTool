@@ -1,0 +1,8 @@
+{
+  "command": "python3 -B /Users/hahoangloc/.codex/skills/jcat-semantic-change/scripts/test_semantic_change.py --output skill-validation/jcat-semantic-change/run-003-installed",
+  "chunk_id": "87085a",
+  "wall_time_seconds": 3.485298125,
+  "exit_code": 0,
+  "original_token_count": 170,
+  "output": "PASS clean-domain\nPASS jdt-import\nPASS z3-import\nPASS static-import\nPASS fully-qualified\nPASS spaced-reference\nPASS comment-between-tokens\nPASS line-comment\nPASS block-comment\nPASS string-literal\nPASS escaped-quote\nPASS text-block\nPASS prefix-lookalike\nPASS correct-line\nPASS unterminated-comment\nPASS unterminated-string\nPASS unterminated-textblock\nPASS unicode-escape\nPASS empty-java\nPASS whitespace-java\nPASS comment-only-java\nPASS empty-root\nPASS empty-second-root\nPASS missing-root\nPASS symlink-root\nPASS symlink-file\nPASS nested-file\nPASS java-version\nPASS javac-version\nPASS red-control-compile\nPASS red-control-replay\nPASS green-example-compile\nPASS green-example-replay\n"
+}

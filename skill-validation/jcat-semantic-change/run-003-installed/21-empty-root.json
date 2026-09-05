@@ -1,0 +1,16 @@
+{
+  "name": "empty-root",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/.codex/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/empty"
+  ],
+  "expectedExit": 1,
+  "expectedToken": "NO_JAVA_FILES",
+  "passed": true,
+  "exitCode": 1,
+  "stdout": "{\n  \"verdict\": \"INVALID\",\n  \"error\": \"NO_JAVA_FILES:/Users/hahoangloc/Working/JCAT/skill-validation/jcat-semantic-change/run-003-installed/empty\"\n}\n",
+  "stderr": "",
+  "timestamp": "2026-09-03T08:37:38.560283+00:00"
+}

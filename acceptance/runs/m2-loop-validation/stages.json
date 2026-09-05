@@ -1,0 +1,677 @@
+{
+  "reports": [
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/branch-constants-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 5,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/branch-constants-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 5,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/branch-effects-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/branch-effects-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/branch-nested-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 17,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/branch-nested-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 17,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/branch-sameOutput-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/branch-sameOutput-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-defaults-1/run-status.json",
+      "process": "PASS",
+      "inputs": 5,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-defaults-2/run-status.json",
+      "process": "PASS",
+      "inputs": 5,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-doFlow-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-doFlow-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-fallThrough-1/run-status.json",
+      "process": "PASS",
+      "inputs": 5,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-fallThrough-2/run-status.json",
+      "process": "PASS",
+      "inputs": 5,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-forFlow-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-forFlow-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-grouped-1/run-status.json",
+      "process": "PASS",
+      "inputs": 5,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-grouped-2/run-status.json",
+      "process": "PASS",
+      "inputs": 5,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-mcdcPair-1/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 12,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-mcdcPair-2/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 12,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-nested-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-nested-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-noDefault-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-noDefault-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-sameOutput-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-sameOutput-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-selectorException-1/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-selectorException-2/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-shortCircuit-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 16,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-shortCircuit-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 16,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-whileFlow-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 16,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-BRANCH-whileFlow-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 16,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-defaults-1/run-status.json",
+      "process": "PASS",
+      "inputs": 5,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-defaults-2/run-status.json",
+      "process": "PASS",
+      "inputs": 5,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-doFlow-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-doFlow-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-fallThrough-1/run-status.json",
+      "process": "PASS",
+      "inputs": 5,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-fallThrough-2/run-status.json",
+      "process": "PASS",
+      "inputs": 5,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-forFlow-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-forFlow-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-grouped-1/run-status.json",
+      "process": "PASS",
+      "inputs": 5,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-grouped-2/run-status.json",
+      "process": "PASS",
+      "inputs": 5,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-mcdcPair-1/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-mcdcPair-2/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-nested-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-nested-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-noDefault-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-noDefault-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-sameOutput-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-sameOutput-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-selectorException-1/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-selectorException-2/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-shortCircuit-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-shortCircuit-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-whileFlow-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 16,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/cfg-MCDC-whileFlow-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 16,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/logical-assignment-1/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 15,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/logical-assignment-2/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 15,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/long-conditional-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/long-conditional-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/long-division-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 2,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/long-division-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 2,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/long-mixed-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/long-mixed-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/long-narrowing-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/long-narrowing-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/long-overflow-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 2,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/long-overflow-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 2,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/long-shift-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/long-shift-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/narrow-byteBranch-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/narrow-byteBranch-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/narrow-charBranch-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/narrow-charBranch-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/narrow-effects-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/narrow-effects-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/narrow-shortBranch-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/narrow-shortBranch-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/primitive-basic-1/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/primitive-basic-2/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/primitive-overflow-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/primitive-overflow-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/storage-byteBranch-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/storage-byteBranch-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/storage-byteStep-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/storage-byteStep-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/storage-charStep-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/storage-charStep-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/storage-guarded-1/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 17,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/storage-guarded-2/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 17,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/storage-locals-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/storage-locals-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/storage-shortStep-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/storage-shortStep-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/ternary-return-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/ternary-return-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    }
+  ],
+  "scope": "Stage/artifact consistency only; full M2 incomplete"
+}

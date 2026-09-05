@@ -1,0 +1,5 @@
+coverage=BRANCH
+scope=statement-CFG;expression-trees
+mcdcPolicy=NOT_APPLICABLE
+mcdcProof=OBSERVED_PAIRS_NOT_INFEASIBILITY
+noMatchWithoutDefault=EXECUTION_ONLY

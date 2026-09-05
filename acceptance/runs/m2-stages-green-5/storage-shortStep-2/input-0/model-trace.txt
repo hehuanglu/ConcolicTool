@@ -1,0 +1,6 @@
+src/main/java/NarrowStorage.java:59
+src/main/java/NarrowStorage.java:60
+src/main/java/NarrowStorage.java:61
+src/main/java/NarrowStorage.java:63
+src/main/java/NarrowStorage.java:64
+src/main/java/NarrowStorage.java:65

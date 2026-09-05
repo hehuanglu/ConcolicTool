@@ -1,0 +1,8 @@
+#surefire_0
+#Thu Sep 03 19:17:57 ICT 2026
+basedir=/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-red/build
+mdep.outputFile=/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-red/classpath.txt
+jcat.corpus=/Users/hahoangloc/Working/JCAT/corpus
+user.dir=/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-red/build
+jcat.native=/Users/hahoangloc/Working/JCAT/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin
+localRepository=/Users/hahoangloc/.m2/repository

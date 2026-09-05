@@ -1,0 +1,4 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=NOT_IMPLEMENTED
+src/main/java/NarrowingExpressions.java:15/cfg/BRANCH/ternary-condition/edge/TRUE/0	WITNESSED
+src/main/java/NarrowingExpressions.java:15/cfg/BRANCH/ternary-condition/edge/FALSE/1	WITNESSED

@@ -1,0 +1,19 @@
+coverage=BRANCH
+scope=statement-cfg;root-ternary-logical-control;remaining-expressions-are-trees;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/LongExpressions.java:74/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/LongExpressions.java:74/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=src/main/java/LongExpressions.java:74/cfg-throw/0/cfg/BRANCH/throw
+NODE	src/main/java/LongExpressions.java:74/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/LongExpressions.java	431	53	src/main/java/LongExpressions.java:74	cfg-entry
+EDGE	src/main/java/LongExpressions.java:74/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/LongExpressions.java:74/cfg-entry/0/cfg/BRANCH/entry	src/main/java/LongExpressions.java:77/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/LongExpressions.java:74/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/LongExpressions.java	431	53	src/main/java/LongExpressions.java:74	cfg-exit
+NODE	src/main/java/LongExpressions.java:74/cfg-throw/0/cfg/BRANCH/throw	THROW	src/main/java/LongExpressions.java	431	53	src/main/java/LongExpressions.java:74	cfg-throw
+NODE	src/main/java/LongExpressions.java:77/cfg/BRANCH/eval	EVAL	src/main/java/LongExpressions.java	437	10	src/main/java/LongExpressions.java:77	source
+EDGE	src/main/java/LongExpressions.java:77/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/LongExpressions.java:77/cfg/BRANCH/eval	src/main/java/LongExpressions.java:83/cfg/BRANCH/ternary-condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/LongExpressions.java:82/expression-value/0/cfg/BRANCH/return	RETURN	src/main/java/LongExpressions.java	449	33	src/main/java/LongExpressions.java:82	expression-value
+EDGE	src/main/java/LongExpressions.java:82/expression-value/0/cfg/BRANCH/return/edge/RETURN/0	src/main/java/LongExpressions.java:82/expression-value/0/cfg/BRANCH/return	src/main/java/LongExpressions.java:74/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/LongExpressions.java:82/expression-value/1/cfg/BRANCH/return	RETURN	src/main/java/LongExpressions.java	449	33	src/main/java/LongExpressions.java:82	expression-value
+EDGE	src/main/java/LongExpressions.java:82/expression-value/1/cfg/BRANCH/return/edge/RETURN/0	src/main/java/LongExpressions.java:82/expression-value/1/cfg/BRANCH/return	src/main/java/LongExpressions.java:74/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/LongExpressions.java:83/cfg/BRANCH/ternary-condition	DECISION	src/main/java/LongExpressions.java	456	25	src/main/java/LongExpressions.java:83	source
+EDGE	src/main/java/LongExpressions.java:83/cfg/BRANCH/ternary-condition/edge/TRUE/0	src/main/java/LongExpressions.java:83/cfg/BRANCH/ternary-condition	src/main/java/LongExpressions.java:82/expression-value/0/cfg/BRANCH/return	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/LongExpressions.java:83/cfg/BRANCH/ternary-condition/edge/FALSE/1	src/main/java/LongExpressions.java:83/cfg/BRANCH/ternary-condition	src/main/java/LongExpressions.java:82/expression-value/1/cfg/BRANCH/return	FALSE	null	goal=true	decisionOutcome=false
+DECISION_GROUP	src/main/java/LongExpressions.java:83/expression-decision	src/main/java/LongExpressions.java:82/expression-value/0/cfg/BRANCH/return	src/main/java/LongExpressions.java:82/expression-value/1/cfg/BRANCH/return	src/main/java/LongExpressions.java:83/cfg/BRANCH/ternary-condition

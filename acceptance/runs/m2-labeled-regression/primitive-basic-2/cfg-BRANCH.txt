@@ -1,0 +1,27 @@
+coverage=BRANCH
+scope=statement-cfg;while-do-for;labeled-break-continue;root-ternary-logical-control;remaining-expressions-are-trees;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/PrimitiveBasic.java:15/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/PrimitiveBasic.java:15/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=src/main/java/PrimitiveBasic.java:15/cfg-throw/0/cfg/BRANCH/throw
+NODE	src/main/java/PrimitiveBasic.java:15/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/PrimitiveBasic.java	85	71	src/main/java/PrimitiveBasic.java:15	cfg-entry
+EDGE	src/main/java/PrimitiveBasic.java:15/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/PrimitiveBasic.java:15/cfg-entry/0/cfg/BRANCH/entry	src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/PrimitiveBasic.java:15/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/PrimitiveBasic.java	85	71	src/main/java/PrimitiveBasic.java:15	cfg-exit
+NODE	src/main/java/PrimitiveBasic.java:15/cfg-throw/0/cfg/BRANCH/throw	THROW	src/main/java/PrimitiveBasic.java	85	71	src/main/java/PrimitiveBasic.java:15	cfg-throw
+NODE	src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if	DECISION	src/main/java/PrimitiveBasic.java	95	23	src/main/java/PrimitiveBasic.java:16	source
+EDGE	src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if/edge/TRUE/0	src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if	src/main/java/PrimitiveBasic.java:16/decision-outcome-true/0/cfg/BRANCH/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if/edge/FALSE/1	src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if	src/main/java/PrimitiveBasic.java:16/decision-outcome-false/0/cfg/BRANCH/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/PrimitiveBasic.java:16/decision-outcome-false/0/cfg/BRANCH/outcome-false	JUMP	src/main/java/PrimitiveBasic.java	95	23	src/main/java/PrimitiveBasic.java:16	decision-outcome-false
+EDGE	src/main/java/PrimitiveBasic.java:16/decision-outcome-false/0/cfg/BRANCH/outcome-false/edge/NORMAL/0	src/main/java/PrimitiveBasic.java:16/decision-outcome-false/0/cfg/BRANCH/outcome-false	src/main/java/PrimitiveBasic.java:22/cfg/BRANCH/ternary-condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/PrimitiveBasic.java:16/decision-outcome-true/0/cfg/BRANCH/outcome-true	JUMP	src/main/java/PrimitiveBasic.java	95	23	src/main/java/PrimitiveBasic.java:16	decision-outcome-true
+EDGE	src/main/java/PrimitiveBasic.java:16/decision-outcome-true/0/cfg/BRANCH/outcome-true/edge/NORMAL/0	src/main/java/PrimitiveBasic.java:16/decision-outcome-true/0/cfg/BRANCH/outcome-true	src/main/java/PrimitiveBasic.java:19/cfg/BRANCH/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/PrimitiveBasic.java:19/cfg/BRANCH/return	RETURN	src/main/java/PrimitiveBasic.java	109	9	src/main/java/PrimitiveBasic.java:19	source
+EDGE	src/main/java/PrimitiveBasic.java:19/cfg/BRANCH/return/edge/RETURN/0	src/main/java/PrimitiveBasic.java:19/cfg/BRANCH/return	src/main/java/PrimitiveBasic.java:15/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/PrimitiveBasic.java:21/expression-value/0/cfg/BRANCH/return	RETURN	src/main/java/PrimitiveBasic.java	127	23	src/main/java/PrimitiveBasic.java:21	expression-value
+EDGE	src/main/java/PrimitiveBasic.java:21/expression-value/0/cfg/BRANCH/return/edge/RETURN/0	src/main/java/PrimitiveBasic.java:21/expression-value/0/cfg/BRANCH/return	src/main/java/PrimitiveBasic.java:15/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/PrimitiveBasic.java:21/expression-value/1/cfg/BRANCH/return	RETURN	src/main/java/PrimitiveBasic.java	127	23	src/main/java/PrimitiveBasic.java:21	expression-value
+EDGE	src/main/java/PrimitiveBasic.java:21/expression-value/1/cfg/BRANCH/return/edge/RETURN/0	src/main/java/PrimitiveBasic.java:21/expression-value/1/cfg/BRANCH/return	src/main/java/PrimitiveBasic.java:15/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/PrimitiveBasic.java:22/cfg/BRANCH/ternary-condition	DECISION	src/main/java/PrimitiveBasic.java	134	15	src/main/java/PrimitiveBasic.java:22	source
+EDGE	src/main/java/PrimitiveBasic.java:22/cfg/BRANCH/ternary-condition/edge/TRUE/0	src/main/java/PrimitiveBasic.java:22/cfg/BRANCH/ternary-condition	src/main/java/PrimitiveBasic.java:21/expression-value/0/cfg/BRANCH/return	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/PrimitiveBasic.java:22/cfg/BRANCH/ternary-condition/edge/FALSE/1	src/main/java/PrimitiveBasic.java:22/cfg/BRANCH/ternary-condition	src/main/java/PrimitiveBasic.java:21/expression-value/1/cfg/BRANCH/return	FALSE	null	goal=true	decisionOutcome=false
+DECISION_GROUP	src/main/java/PrimitiveBasic.java:16/decision	src/main/java/PrimitiveBasic.java:16/decision-outcome-true/0/cfg/BRANCH/outcome-true	src/main/java/PrimitiveBasic.java:16/decision-outcome-false/0/cfg/BRANCH/outcome-false	src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if
+DECISION_GROUP	src/main/java/PrimitiveBasic.java:22/expression-decision	src/main/java/PrimitiveBasic.java:21/expression-value/0/cfg/BRANCH/return	src/main/java/PrimitiveBasic.java:21/expression-value/1/cfg/BRANCH/return	src/main/java/PrimitiveBasic.java:22/cfg/BRANCH/ternary-condition

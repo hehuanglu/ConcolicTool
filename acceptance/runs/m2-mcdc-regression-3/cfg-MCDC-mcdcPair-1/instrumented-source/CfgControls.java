@@ -1,0 +1,47 @@
+/** Derived Java 11 CFG fixtures; not an amendment to the pinned M0 catalog. */
+public class CfgControls {
+    public static int defaults(int x) {
+        int r=0;
+        switch(x) {case 1:r=1;break;default:r=4;case 2:r+=2;}
+        return r;
+    }
+    public static int fallThrough(int x) {
+        int r=0;
+        switch(x) {case 1:r++;case 2:r+=2;break;default:r=9;}
+        return r;
+    }
+    public static int grouped(int x) {
+        int r=0;
+        switch(x++) {case 1:case 2:r=10;break;default:r=20;}
+        return r+x;
+    }
+    public static int noDefault(int x) {
+        int r=4;
+        switch(x) {case 1:r=8;}
+        return r;
+    }
+    public static int shortCircuit(int x) {
+        int r=0;
+        if(!(x>0 && ++r>0) || ++r>1)return r+10;
+        return r;
+    }
+    public static int sameOutput(int x) {
+        switch(x) {case 1:return 1;default:return 1;}
+    }
+    public static int mcdcPair(int x) {
+        if (__jcat_trace_249d466c033a9046.Recorder.hit("src/main/java/CfgControls.java:199/mcdc-condition/0",(x > 0)) && __jcat_trace_249d466c033a9046.Recorder.hit("src/main/java/CfgControls.java:202/mcdc-condition/0",(x < 10))) return 1;
+        return 0;
+    }
+    public static int nested(int x) {
+        int r=0;
+        switch(x) {
+            case 1:switch(x+1) {case 2:r=4;break;default:return 99;}
+                r++;break;
+            default:return 7;
+        }
+        return r;
+    }
+    public static int selectorException(int x) {
+        switch(10/x) {case 1:return 1;default:return 2;}
+    }
+}

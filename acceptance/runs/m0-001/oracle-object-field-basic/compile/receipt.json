@@ -1,0 +1,17 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-object-field-basic/classes",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-object-field-basic/project/src/main/java/ObjectFieldBasic.java",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-object-field-basic/OracleCandidate.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m0-001/oracle-object-field-basic",
+  "startedEpoch": 1788425648.331437,
+  "durationSeconds": 0.5017008781433105,
+  "exitCode": 0,
+  "timedOut": false
+}

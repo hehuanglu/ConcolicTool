@@ -1,0 +1,17 @@
+coverage=BRANCH
+scope=statement-cfg;while-do-for;labeled-break-continue;root-ternary-logical-control;remaining-expressions-are-trees;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/NarrowingExpressions.java:13/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/NarrowingExpressions.java:13/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=src/main/java/NarrowingExpressions.java:13/cfg-throw/0/cfg/BRANCH/throw
+NODE	src/main/java/NarrowingExpressions.java:13/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/NarrowingExpressions.java	160	31	src/main/java/NarrowingExpressions.java:13	cfg-entry
+EDGE	src/main/java/NarrowingExpressions.java:13/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/NarrowingExpressions.java:13/cfg-entry/0/cfg/BRANCH/entry	src/main/java/NarrowingExpressions.java:15/cfg/BRANCH/ternary-condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NarrowingExpressions.java:13/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/NarrowingExpressions.java	160	31	src/main/java/NarrowingExpressions.java:13	cfg-exit
+NODE	src/main/java/NarrowingExpressions.java:13/cfg-throw/0/cfg/BRANCH/throw	THROW	src/main/java/NarrowingExpressions.java	160	31	src/main/java/NarrowingExpressions.java:13	cfg-throw
+NODE	src/main/java/NarrowingExpressions.java:14/expression-value/0/cfg/BRANCH/return	RETURN	src/main/java/NarrowingExpressions.java	162	27	src/main/java/NarrowingExpressions.java:14	expression-value
+EDGE	src/main/java/NarrowingExpressions.java:14/expression-value/0/cfg/BRANCH/return/edge/RETURN/0	src/main/java/NarrowingExpressions.java:14/expression-value/0/cfg/BRANCH/return	src/main/java/NarrowingExpressions.java:13/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NarrowingExpressions.java:14/expression-value/1/cfg/BRANCH/return	RETURN	src/main/java/NarrowingExpressions.java	162	27	src/main/java/NarrowingExpressions.java:14	expression-value
+EDGE	src/main/java/NarrowingExpressions.java:14/expression-value/1/cfg/BRANCH/return/edge/RETURN/0	src/main/java/NarrowingExpressions.java:14/expression-value/1/cfg/BRANCH/return	src/main/java/NarrowingExpressions.java:13/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NarrowingExpressions.java:15/cfg/BRANCH/ternary-condition	DECISION	src/main/java/NarrowingExpressions.java	169	19	src/main/java/NarrowingExpressions.java:15	source
+EDGE	src/main/java/NarrowingExpressions.java:15/cfg/BRANCH/ternary-condition/edge/TRUE/0	src/main/java/NarrowingExpressions.java:15/cfg/BRANCH/ternary-condition	src/main/java/NarrowingExpressions.java:14/expression-value/0/cfg/BRANCH/return	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/NarrowingExpressions.java:15/cfg/BRANCH/ternary-condition/edge/FALSE/1	src/main/java/NarrowingExpressions.java:15/cfg/BRANCH/ternary-condition	src/main/java/NarrowingExpressions.java:14/expression-value/1/cfg/BRANCH/return	FALSE	null	goal=true	decisionOutcome=false
+DECISION_GROUP	src/main/java/NarrowingExpressions.java:15/expression-decision	src/main/java/NarrowingExpressions.java:14/expression-value/0/cfg/BRANCH/return	src/main/java/NarrowingExpressions.java:14/expression-value/1/cfg/BRANCH/return	src/main/java/NarrowingExpressions.java:15/cfg/BRANCH/ternary-condition

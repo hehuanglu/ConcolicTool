@@ -1,0 +1,4 @@
+(define-fun |LLogicalAssignment;.check(II)Z#y#0#1| () (_ BitVec 32)
+  #x00000000)
+(define-fun |LLogicalAssignment;.check(II)Z#x#0#0| () (_ BitVec 32)
+  #x21800000)

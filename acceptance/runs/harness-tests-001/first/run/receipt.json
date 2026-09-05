@@ -1,0 +1,14 @@
+{
+  "command": [
+    "java",
+    "-cp",
+    "/Users/hahoangloc/Working/JCAT/acceptance/runs/harness-tests-001/first",
+    "TestDriver"
+  ],
+  "cwd": "/Users/hahoangloc/Working/JCAT/acceptance/runs/harness-tests-001/first",
+  "startedEpoch": 1788426909.663572,
+  "durationSeconds": 0.1286468505859375,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

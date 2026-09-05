@@ -1,0 +1,8 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-5/narrow-shortBranch-2/input-1/classes
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-5/narrow-shortBranch-2/snapshot/src/main/java/NarrowingExpressions.java
+/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-green-5/narrow-shortBranch-2/input-1/JcatReplay.java

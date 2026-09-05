@@ -1,0 +1,4 @@
+{
+  "expectedReturn": 1,
+  "fixtureOnly": true
+}

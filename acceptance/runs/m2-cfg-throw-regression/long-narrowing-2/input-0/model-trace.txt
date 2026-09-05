@@ -1,0 +1,15 @@
+src/main/java/LongExpressions.java:74/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/LongExpressions.java:77/cfg/BRANCH/eval
+src/main/java/LongExpressions.java:77
+src/main/java/LongExpressions.java:79
+src/main/java/LongExpressions.java:81
+src/main/java/LongExpressions.java:82/cfg/BRANCH/return
+src/main/java/LongExpressions.java:83
+src/main/java/LongExpressions.java:84
+src/main/java/LongExpressions.java:85
+src/main/java/LongExpressions.java:86
+src/main/java/LongExpressions.java:90
+src/main/java/LongExpressions.java:92
+src/main/java/LongExpressions.java:74/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/LongExpressions.java:84/boolean-value/0=false:(BOOL < [(INT32 cast:int [(INT64 var:LLongExpressions;.narrowing(J)I#x#0#0)]), (INT32 const:0)])
+src/main/java/LongExpressions.java:83=false:(BOOL < [(INT32 cast:int [(INT64 var:LLongExpressions;.narrowing(J)I#x#0#0)]), (INT32 const:0)])

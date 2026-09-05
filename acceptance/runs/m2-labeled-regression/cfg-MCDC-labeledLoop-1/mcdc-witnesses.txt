@@ -1,0 +1,5 @@
+policy=MASKING_SHORT_CIRCUIT
+scope=observed-witness-pairs;not-infeasibility-proof
+NOT_WITNESSED	src/main/java/CfgControls.java:392/loop-decision	src/main/java/CfgControls.java:392/cfg/MCDC/while
+NOT_WITNESSED	src/main/java/CfgControls.java:405/loop-decision	src/main/java/CfgControls.java:405/cfg/MCDC/while
+NOT_WITNESSED	src/main/java/CfgControls.java:413/decision	src/main/java/CfgControls.java:414/cfg/MCDC/condition
