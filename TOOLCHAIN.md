@@ -6,14 +6,14 @@ Quan sát ngày 2026-09-03 tại workspace hiện tại; không phải build/tes
 - `java -version`: Oracle Java 11.0.27, runtime `11.0.27+8-LTS-232`.
 - `mvn -version`: Maven 3.9.11; dùng Oracle Java 11.0.27; macOS 26.2 aarch64; locale en_VN, UTF-8.
 - `python3 --version`: 3.13.2; cache/checker dùng standard library.
-- `core-engine/cfg/pom.xml`: source/target 11, JDT 3.33.0, Z3 4.16.0, mockito-inline 4.11.0, JUnit 4.12, Lombok 1.18.32, compiler plugin 3.11.0, surefire 2.22.2. Đây là khai báo POM, chưa phải effective dependency tree đã resolve trong lượt này.
+- `original-tool/core-engine/cfg/pom.xml`: source/target 11, JDT 3.33.0, Z3 4.16.0, mockito-inline 4.11.0, JUnit 4.12, Lombok 1.18.32, compiler plugin 3.11.0, surefire 2.22.2. Đây là khai báo POM, chưa phải effective dependency tree đã resolve trong lượt này.
 
 ## Khác biệt môi trường cần xử lý khi thực hiện plan
 
-- POM đặt `z3.native.dir=${project.basedir}/../../z3-4.16.0-arm64-osx-15.7.3/bin`, tức bundle ở root JCAT khi basedir là cfg; runner dùng bundle tại `processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin`. Phải resolve đường dẫn tuyệt đối và kiểm tra JAR/JNI/architecture cùng version trước run. Chưa sửa POM.
+- POM đặt `z3.native.dir=${project.basedir}/../../z3-4.16.0-arm64-osx-15.7.3/bin`, tức bundle ở root `original-tool` khi basedir là cfg; runner dùng bundle tại `original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin`. Phải resolve đường dẫn tuyệt đối và kiểm tra JAR/JNI/architecture cùng version trước run. Chưa sửa POM.
 - Thử `.../bin/z3 -version` trả permission denied: binary có mode `-rw-r--r--`. Không chmod, không tuyên bố đã xác nhận runtime version từ CLI; lỗi này không tự chứng minh JNI cũng không chạy được.
 - Không có root aggregate POM; không giả định `mvn test` ở root là workflow đúng.
-- Runner legacy dùng `/tmp/jcat-corpus-classpath.txt`, `/tmp/jcat-corpus-runner` và generated driver/trace dùng chung dưới `core-engine/cfg/src/main/java/data`. Chưa bảo đảm per-run freshness/isolation.
+- Runner legacy dùng `/tmp/jcat-corpus-classpath.txt`, `/tmp/jcat-corpus-runner` và generated driver/trace dùng chung dưới `original-tool/core-engine/cfg/src/main/java/data`. Chưa bảo đảm per-run freshness/isolation.
 
 ## Runbook
 

@@ -103,7 +103,7 @@ Cập nhật casts: [M2_CAST_CHANGE.md](acceptance/M2_CAST_CHANGE.md) — thêm 
 ## Checklist kiểm định nhanh
 
 - Xác nhận branch `codex/spike-validate` và chỉ ba vùng engine thuộc scope spike.
-- Build `core-engine/cfg` phải thành công.
+- Build `original-tool/core-engine/cfg` phải thành công.
 - Đối chiếu raw log của bốn target cases với `SPIKE_REPORT.md`.
 - Kiểm tra 17 cases có artifact riêng và baseline không bị rerun ghi đè.
 - Đọc riêng các gate process, solver, materialization, compile/run và semantic oracle; không dùng 13/4 như correctness score.

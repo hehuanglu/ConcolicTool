@@ -8,7 +8,7 @@ import run_m0 as h
 run=(h.ROOT/sys.argv[1]).resolve();out=(h.ROOT/sys.argv[2]).resolve()
 if run.parent!=h.ROOT/'acceptance/runs' or out.parent!=h.ROOT/'acceptance/runs':raise ValueError('Direct run children required')
 out.mkdir();cp=str(run/'build/target/classes')+':'+(run/'classpath.txt').read_text().strip()
-native=h.ROOT/'processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin';checks=[]
+native=h.ROOT/'original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin';checks=[]
 for name,source in [
     ('null-local','public class UnsupportedReference {public static int f(int x){Object a=null;return a==null?1:2;}}'),
     ('string-switch','public class UnsupportedReference {public static int f(int x){String s=null;switch(s){case "a":return 1;default:return 2;}}}')]:

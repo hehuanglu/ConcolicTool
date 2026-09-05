@@ -103,8 +103,8 @@ def replay(case, output):
 def prepare_legacy(output):
     module = output / 'build/core-engine/cfg'
     module.mkdir(parents=True)
-    shutil.copyfile(ROOT / 'core-engine/cfg/pom.xml', module / 'pom.xml')
-    shutil.copytree(ROOT / 'core-engine/cfg/src', module / 'src', ignore=shutil.ignore_patterns('data', '*.class'))
+    shutil.copyfile(ROOT / 'original-tool/core-engine/cfg/pom.xml', module / 'pom.xml')
+    shutil.copytree(ROOT / 'original-tool/core-engine/cfg/src', module / 'src', ignore=shutil.ignore_patterns('data', '*.class'))
     cpfile = output / 'dependency-classpath.txt'
     result = command(['mvn', '-o', '-f', module / 'pom.xml', 'compile', 'dependency:build-classpath',
                       '-Dmdep.outputFile=' + str(cpfile)], output, output / 'build-receipt', 180)
@@ -136,7 +136,7 @@ def legacy(case, output, cp):
     (output / 'core-engine/cfg/src/main/java/data/testDriverData').mkdir(parents=True)
     (output / 'core-engine/cfg/src/main/java/data/clonedProject').mkdir()
     (output / 'core-engine/cfg/target/classes').mkdir(parents=True)
-    native = ROOT / 'processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin'
+    native = ROOT / 'original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin'
     receipt = command(['java', '-cp', cp, '-Dz3.native.dir=' + str(native), 'corpus.tools.CorpusRunner',
                        source, case['method'], case['class'] + '.java'], output, output / 'process')
     artifacts = {}
@@ -166,7 +166,7 @@ def main():
     shutil.copyfile(ROOT / 'acceptance/oracles/candidates.json', output / 'oracle-candidates.json')
     shutil.copyfile(ROOT / 'acceptance/config.json', output / 'config.json')
     write(output / 'run.json', dict(runId=str(uuid.uuid4()), harnessSha256=sha(Path(__file__)), oracleReview='PENDING_USER_REVIEW'))
-    targets = ['corpus', 'spike-results', 'CORPUS_MANIFEST.md', 'core-engine/cfg/src']
+    targets = ['corpus', 'spike-results', 'CORPUS_MANIFEST.md', 'original-tool/core-engine/cfg/src']
     import sys
     for index, target in enumerate(targets):
         result = command([sys.executable, '-B', EVIDENCE, 'snapshot', ROOT / target, '--output', output / f'before-{index}.json'], ROOT, output / f'snapshot-{index}')

@@ -30,7 +30,7 @@ command('cfg-check',[sys.executable,'-B',h.ROOT/'acceptance/harness/validate_cfg
 command('source-matches-build',['diff','-qr',h.ROOT/'finaltool/src',run/'build/src'])
 command('pom-matches-build',['cmp',h.ROOT/'finaltool/pom.xml',run/'build/pom.xml'])
 command('lexical-boundary',[sys.executable,'-B',h.ROOT/'skills/jcat-semantic-change/scripts/check_boundaries.py',h.ROOT/'finaltool/src/main/java/jcat/domain'])
-for name,target in [('corpus','corpus'),('spike','spike-results'),('manifest','CORPUS_MANIFEST.md'),('legacy','core-engine/cfg/src')]:
+for name,target in [('corpus','corpus'),('spike','spike-results'),('manifest','CORPUS_MANIFEST.md'),('legacy','original-tool/core-engine/cfg/src')]:
     command('preserve-'+name,[sys.executable,'-B',h.EVIDENCE,'verify',h.ROOT/target,h.ROOT/f'acceptance/runs/m2-cfg-before-{name}.json'])
 command('seal-run',[sys.executable,'-B',h.EVIDENCE,'snapshot',run,'--output',out/'run-seal.json'])
 command('verify-seal',[sys.executable,'-B',h.EVIDENCE,'verify',run,out/'run-seal.json'])

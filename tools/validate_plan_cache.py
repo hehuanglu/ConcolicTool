@@ -39,9 +39,9 @@ with tempfile.TemporaryDirectory(prefix='jcat-cache-check-') as temp:
     (path / 'manifest.json').write_text('{"sources": []}')
     run('reject empty', [sys.executable, '-B', CHECKER, 'verify', path], 1)
     run('reject overwrite', [sys.executable, '-B', CHECKER, 'fetch', path], 1)
-files = [CHECKER, Path(__file__), ROOT / 'core-engine/cfg/pom.xml']
-files += list((ROOT / 'processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin').glob('*.dylib'))
-files += list((ROOT / 'processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin').glob('*.jar'))
+files = [CHECKER, Path(__file__), ROOT / 'original-tool/core-engine/cfg/pom.xml']
+files += list((ROOT / 'original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin').glob('*.dylib'))
+files += list((ROOT / 'original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin').glob('*.jar'))
 report = dict(timestamp_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(), checks=checks,
               files=[dict(path=str(p.relative_to(ROOT)), sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in files],
               semantic_status='NOT_CERTIFIED', engine_run=False)

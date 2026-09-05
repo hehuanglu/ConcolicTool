@@ -5,8 +5,8 @@ ROOT_DIR=$1
 OUT_ROOT="$ROOT_DIR/spike-results"
 CP_FILE=/tmp/jcat-corpus-classpath.txt
 RUNNER_CLASSES=/tmp/jcat-corpus-runner
-Z3_DIR="$ROOT_DIR/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"
-RUN_CP="$RUNNER_CLASSES:$ROOT_DIR/core-engine/cfg/target/classes:$(tr -d '\n' < "$CP_FILE")"
+Z3_DIR="$ROOT_DIR/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"
+RUN_CP="$RUNNER_CLASSES:$ROOT_DIR/original-tool/core-engine/cfg/target/classes:$(tr -d '\n' < "$CP_FILE")"
 
 run_case() {
     category=$1
@@ -42,10 +42,10 @@ run_case() {
         status=crash
     fi
 
-    if [ -f "$ROOT_DIR/core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java" ]; then
-        cp "$ROOT_DIR/core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java" "$out_dir/driver.java"
+    if [ -f "$ROOT_DIR/original-tool/core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java" ]; then
+        cp "$ROOT_DIR/original-tool/core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java" "$out_dir/driver.java"
     fi
-    trace="$ROOT_DIR/core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt"
+    trace="$ROOT_DIR/original-tool/core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt"
     if [ -f "$trace" ]; then cp "$trace" "$out_dir/execution-trace.txt"; fi
     printf '{"caseId":"%s","category":"%s","status":"%s","exitCode":%s}\n' \
         "$case_id" "$category" "$status" "$exit_code" > "$out_dir/status.json"

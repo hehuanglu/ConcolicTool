@@ -13,7 +13,7 @@ approval=json.loads((root/'acceptance/oracles/approval-v1.json').read_text())
 if approval['oracleSha256']!=h.sha(root/'acceptance/oracles/candidates.json'):raise ValueError('Oracle changed')
 shutil.copyfile(root/'acceptance/oracles/approval-v1.json',out/'approval.json')
 shutil.copytree(root/'finaltool/src',build/'src');shutil.copyfile(root/'finaltool/pom.xml',build/'pom.xml')
-native=root/'processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin'
+native=root/'original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin'
 checks=[]
 def run(label,args,timeout=180):
     receipt=h.command(args,root,out/label,timeout)
@@ -87,7 +87,7 @@ try:
                     run('cli-'+name,['java','-cp',cp,'jcat.cli.PrimitiveCheck',prepared,source,
                         'CfgControls#'+method+'(I)I',out/name,native,mode],90)
 finally:
-    for target,snapshot in [('corpus','corpus'),('spike-results','spike'),('CORPUS_MANIFEST.md','manifest'),('core-engine/cfg/src','legacy')]:
+    for target,snapshot in [('corpus','corpus'),('spike-results','spike'),('CORPUS_MANIFEST.md','manifest'),('original-tool/core-engine/cfg/src','legacy')]:
         run('preserve-'+snapshot,[sys.executable,'-B',h.EVIDENCE,'verify',root/target,root/f'acceptance/runs/m2-start/{snapshot}.json'])
     h.write(out/'source-hashes.json',{str(p.relative_to(build)):h.sha(p) for p in sorted((build/'src').rglob('*')) if p.is_file()})
     h.write(out/'summary.json',dict(checks=checks,harnessSha256=h.sha(Path(__file__)),fullM2='INCOMPLETE'))

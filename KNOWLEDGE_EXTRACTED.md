@@ -4,7 +4,7 @@ Tham chiếu code trong phần trích xuất thuộc baseline; đây không ph�
 
 ## Phạm vi và mức tin cậy
 
-Tài liệu này trích xuất hành vi đáng giữ từ luồng `upload-project` → `unit-testing` → `core-engine/cfg`. Đây là đặc tả hành vi, không phải sự xác nhận rằng implementation hiện tại luôn đúng. Nhãn **ý định** dùng cho thuật toán có thể suy ra từ cấu trúc code; nhãn **đã hiện thực** dùng khi có nhánh xử lý cụ thể.
+Tài liệu này trích xuất hành vi đáng giữ từ luồng `upload-project` → `unit-testing` → `original-tool/core-engine/cfg`. Đây là đặc tả hành vi, không phải sự xác nhận rằng implementation hiện tại luôn đúng. Nhãn **ý định** dùng cho thuật toán có thể suy ra từ cấu trúc code; nhãn **đã hiện thực** dùng khi có nhánh xử lý cụ thể.
 
 ## Luồng nghiệp vụ hai service
 

@@ -33,7 +33,7 @@ domain=list(sorted((build/'src/main/java/jcat/domain').glob('*.java')))
 classes=out/'domain-classes'; classes.mkdir()
 run('domain-compile',['javac','--release','11','-proc:none','-cp',classes,'-d',classes,*domain])
 run('domain-scan',[sys.executable,'-B',root/'skills/jcat-semantic-change/scripts/check_boundaries.py',build/'src/main/java/jcat/domain'])
-for name,target,snapshot in [('corpus','corpus','corpus'),('spike','spike-results','spike'),('manifest','CORPUS_MANIFEST.md','manifest'),('legacy','core-engine/cfg/src','legacy')]:
+for name,target,snapshot in [('corpus','corpus','corpus'),('spike','spike-results','spike'),('manifest','CORPUS_MANIFEST.md','manifest'),('legacy','original-tool/core-engine/cfg/src','legacy')]:
     run('preserve-'+name,[sys.executable,'-B',harness.EVIDENCE,'verify',root/target,root/f'acceptance/runs/m1-start/{snapshot}.json'])
 harness.write(out/'source-hashes.json',{str(p.relative_to(build)):harness.sha(p) for p in sorted((build/'src').rglob('*')) if p.is_file()})
 harness.write(out/'summary.json',dict(checks=checks,harnessSha256=harness.sha(Path(__file__)),

@@ -28,7 +28,7 @@ for path in sorted(root.glob('legacy-*/process/receipt.json')):
                       semanticStatus='NOT_CERTIFIED'))
 dependencies = root / 'dependency-classpath.txt'
 tool_files = [Path(x) for x in dependencies.read_text().strip().split(os.pathsep)]
-native = harness.ROOT / 'processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin'
+native = harness.ROOT / 'original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin'
 tool_files += [native/'libz3.dylib', native/'libz3java.dylib']
 harness.write(out/'toolchain-hashes.json',{str(p):harness.sha(p) for p in tool_files})
 # These remain historical evidence, never presented as fresh run logs.

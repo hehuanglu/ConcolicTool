@@ -208,7 +208,7 @@ public class CfgTest {
     }
     @Test public void solverCanExploreAllSwitchAlternatives() throws Exception {
         Method m=lower("switch(x){case 1:return 10;case 2:return 20;default:return 30;}");
-        Path nativePath=Paths.get(System.getProperty("jcat.native","../../processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"));
+        Path nativePath=Paths.get(System.getProperty("jcat.native","original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"));
         try(Z3Solver solver=new Z3Solver(nativePath)) {
             ConcolicExplorer.Exploration result=new ConcolicExplorer().explore(m,solver,100,System.nanoTime()+60_000_000_000L,input-> {
                 Path out=temp.newFolder().toPath();new JavaReplay().verify(m,input,root.resolve("snapshot/src"),out.resolve("original"));

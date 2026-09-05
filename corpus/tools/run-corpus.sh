@@ -4,8 +4,8 @@ set -u
 ROOT_DIR=$1
 CP_FILE=/tmp/jcat-corpus-classpath.txt
 RUNNER_CLASSES=/tmp/jcat-corpus-runner
-Z3_DIR="$ROOT_DIR/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"
-RUN_CP="$RUNNER_CLASSES:$ROOT_DIR/core-engine/cfg/target/classes:$(tr -d '\n' < "$CP_FILE")"
+Z3_DIR="$ROOT_DIR/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"
+RUN_CP="$RUNNER_CLASSES:$ROOT_DIR/original-tool/core-engine/cfg/target/classes:$(tr -d '\n' < "$CP_FILE")"
 
 run_case() {
     category=$1
@@ -48,13 +48,13 @@ run_case() {
         printf '{"captureStatus":"not-emitted-by-legacy-pipeline","pipelineStatus":"%s","evidence":"run-log.txt"}\n' "$status" > "$case_dir/$artifact.json"
     done
 
-    if [ -f "$ROOT_DIR/core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java" ]; then
-        cp "$ROOT_DIR/core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java" "$case_dir/driver.java"
+    if [ -f "$ROOT_DIR/original-tool/core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java" ]; then
+        cp "$ROOT_DIR/original-tool/core-engine/cfg/src/main/java/data/clonedProject/TestDriver.java" "$case_dir/driver.java"
     else
         printf '/* Legacy pipeline did not emit a driver. See run-log.txt. */\n' > "$case_dir/driver.java"
     fi
 
-    trace_file="$ROOT_DIR/core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt"
+    trace_file="$ROOT_DIR/original-tool/core-engine/cfg/src/main/java/data/testDriverData/runTestDriverData.txt"
     if [ -f "$trace_file" ]; then
         if command -v jq >/dev/null 2>&1; then
             jq -Rs --arg status "$status" --argjson exitCode "$exit_code" \

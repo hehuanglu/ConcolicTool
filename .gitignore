@@ -58,3 +58,13 @@ backend-service/project-service/src/main/resources/application.properties
 /management-service/api-gateway/src/test/
 /service-log/
 /core-engine/cfg/src/main/java/data/clonedProject
+
+# Generated files under the archived legacy tool after repository reorganization
+/original-tool/**/target/
+/original-tool/**/build/
+/original-tool/core-engine/cfg/src/main/java/data/clonedProject/
+/original-tool/core-engine/cfg/src/main/java/data/testDriverData/
+
+# Local Python bytecode
+__pycache__/
+*.py[cod]

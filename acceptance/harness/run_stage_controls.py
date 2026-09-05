@@ -20,7 +20,7 @@ checks=[]
 for method,stage in [('inaccessible','FAIL'),('unsupported','UNSUPPORTED')]:
     target=out/method
     receipt=h.command(['java','-cp',cp,'jcat.cli.PrimitiveCheck',project,source,
-        'StageControl#'+method+'(I)I',target,h.ROOT/'processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin'],h.ROOT,out/('command-'+method),90)
+        'StageControl#'+method+'(I)I',target,h.ROOT/'original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin'],h.ROOT,out/('command-'+method),90)
     report=json.loads((target/'run-status.json').read_text())
     passed=receipt['exitCode']==1 and not receipt['timedOut'] and report['stages']['process']==stage
     checks.append(dict(case=method,expectedExitCode=1,actualExitCode=receipt['exitCode'],controlPassed=passed))
