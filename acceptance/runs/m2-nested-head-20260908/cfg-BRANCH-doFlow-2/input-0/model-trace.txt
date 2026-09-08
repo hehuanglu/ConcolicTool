@@ -1,0 +1,35 @@
+src/main/java/CfgControls.java:314/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/CfgControls.java:317/cfg/BRANCH/eval
+src/main/java/CfgControls.java:317
+src/main/java/CfgControls.java:319
+src/main/java/CfgControls.java:322/cfg/BRANCH/eval
+src/main/java/CfgControls.java:323
+src/main/java/CfgControls.java:320/cfg/BRANCH/do
+src/main/java/CfgControls.java:325
+src/main/java/CfgControls.java:326
+src/main/java/CfgControls.java:327
+src/main/java/CfgControls.java:320/do.back/0/cfg/BRANCH/back
+src/main/java/CfgControls.java:322/cfg/BRANCH/eval
+src/main/java/CfgControls.java:323
+src/main/java/CfgControls.java:320/cfg/BRANCH/do
+src/main/java/CfgControls.java:325
+src/main/java/CfgControls.java:326
+src/main/java/CfgControls.java:327
+src/main/java/CfgControls.java:320/do.back/0/cfg/BRANCH/back
+src/main/java/CfgControls.java:322/cfg/BRANCH/eval
+src/main/java/CfgControls.java:323
+src/main/java/CfgControls.java:320/cfg/BRANCH/do
+src/main/java/CfgControls.java:325
+src/main/java/CfgControls.java:326
+src/main/java/CfgControls.java:327
+src/main/java/CfgControls.java:328/cfg/BRANCH/return
+src/main/java/CfgControls.java:329
+src/main/java/CfgControls.java:330
+src/main/java/CfgControls.java:331
+src/main/java/CfgControls.java:314/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/CfgControls.java:325/boolean-value/0=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:3)])
+src/main/java/CfgControls.java:320=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:3)])
+src/main/java/CfgControls.java:325/boolean-value/0=true:(BOOL < [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:3)])
+src/main/java/CfgControls.java:320=true:(BOOL < [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:3)])
+src/main/java/CfgControls.java:325/boolean-value/0=false:(BOOL < [(INT32 + [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:3)])
+src/main/java/CfgControls.java:320=false:(BOOL < [(INT32 + [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:3)])

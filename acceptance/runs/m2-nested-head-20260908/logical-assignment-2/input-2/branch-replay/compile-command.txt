@@ -1,0 +1,9 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/logical-assignment-2/input-2/branch-replay/classes
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/logical-assignment-2/instrumented-source/LogicalAssignment.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/logical-assignment-2/instrumented-source/__jcat_trace_e39c53a4ea6a47e4/Recorder.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/logical-assignment-2/input-2/branch-replay/JcatReplay.java

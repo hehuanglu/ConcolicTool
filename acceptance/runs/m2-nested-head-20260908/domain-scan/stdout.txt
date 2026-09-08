@@ -1,0 +1,45 @@
+{
+  "verdict": "NO_DIRECT_REFERENCES_FOUND",
+  "files": [
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/build/src/main/java/jcat/domain/ConcolicExplorer.java",
+      "sha256": "f411ed5d152f0682101f0bfe598d002c28dd651f150255e95ec3ea9636a4b4cd"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/build/src/main/java/jcat/domain/ControlFlowGraph.java",
+      "sha256": "2155deb4a71233664f981a3e25e08cd676c6a9c98cd38f761ea5e75010dc9c34"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/build/src/main/java/jcat/domain/JavaPrimitive.java",
+      "sha256": "e5d8c66b90b882bfb77e178168f9857deec1a45e428ebddf5b818fe1164e6589"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/build/src/main/java/jcat/domain/McDcReport.java",
+      "sha256": "c87720f7b6631a9b619276d5ed0691062f834b8733e38523255591a755cfa3e7"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/build/src/main/java/jcat/domain/PrimitiveExecution.java",
+      "sha256": "63a26ddffd4eac30a36311911beb4c64a6bd265ebc0b48bbb4c83ee99cae773e"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/build/src/main/java/jcat/domain/PrimitiveIr.java",
+      "sha256": "53712dfceb39733eaf1ca05b874d47eec839478214f4f190a0879af27d0298a9"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/build/src/main/java/jcat/domain/Semantics.java",
+      "sha256": "5624aaa74e891efbdf15f1bbe81291b5b185f62f65f06200bad54c5d9aee6cd6"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/build/src/main/java/jcat/domain/SolverContract.java",
+      "sha256": "176c97b0ffec812ee881318fff39b426e1d9e59847e0969393118564822a790e"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/build/src/main/java/jcat/domain/Terms.java",
+      "sha256": "4442c19815b8c2b7bccd59e3e1b4d49295aa44e5d76a613bb515e077351a4a17"
+    }
+  ],
+  "violations": [],
+  "inconclusive": [],
+  "semanticCorrectness": "NOT_CERTIFIED",
+  "transitiveDependencies": "NOT_CHECKED"
+}

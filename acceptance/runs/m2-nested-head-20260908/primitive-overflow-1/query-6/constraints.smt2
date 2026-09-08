@@ -1,0 +1,7 @@
+(declare-fun |LPrimitiveOverflow;.overflow(I)I#x#0#0| () (_ BitVec 32))
+(assert (bvslt (bvadd |LPrimitiveOverflow;.overflow(I)I#x#0#0| #x00000001)
+       |LPrimitiveOverflow;.overflow(I)I#x#0#0|))
+(assert (bvslt (bvadd |LPrimitiveOverflow;.overflow(I)I#x#0#0| #x00000001)
+       |LPrimitiveOverflow;.overflow(I)I#x#0#0|))
+(assert (not (bvslt (bvadd |LPrimitiveOverflow;.overflow(I)I#x#0#0| #x00000001)
+            |LPrimitiveOverflow;.overflow(I)I#x#0#0|)))

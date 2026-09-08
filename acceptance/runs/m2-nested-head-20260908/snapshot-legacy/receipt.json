@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/skills/jcat-evidence-validation/scripts/evidence.py",
+    "snapshot",
+    "/Users/hahoangloc/Working/ConcolicTool/original-tool/core-engine/cfg/src",
+    "--output",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/baseline/legacy.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1788849672.05361,
+  "durationSeconds": 0.13363885879516602,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

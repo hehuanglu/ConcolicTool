@@ -4,9 +4,12 @@
 
 Đây là điểm bắt đầu để kiểm định audit, corpus, crash deep dive và spike mà không trộn baseline với kết quả thử nghiệm.
 
-## Báo cáo tổng hợp để kiểm định — 03/09/2026
+## Điểm bắt đầu hiện tại — 06/09/2026
 
-[Hiện trạng và đối chiếu tool gốc](acceptance/REVIEW_CURRENT_VS_ORIGINAL.html): tách tool gốc/spike/finaltool, inventory toàn bộ sản phẩm, workflow/API, CFG, 17 case, bằng chứng, 11 root causes và gate M0–M7. Lượt tổng hợp chỉ đọc/kiểm tra evidence đã lưu, không chạy lại Java hoặc triển khai tính năng. Source/POM mới khớp bản build kiểm chứng; xem phương pháp và giới hạn trong báo cáo, không dùng số tests làm phần trăm hoàn thành.
+[Handoff tiếp tục M2](M2_CONTEXT_HANDOFF.md) tổng hợp trạng thái code, quyết định
+enhanced-for/nested-expression/memory, evidence gần nhất và lát cắt kế tiếp.
+Các báo cáo change M2 bên dưới vẫn là ledger chi tiết; không dùng số tests làm
+phần trăm hoàn thành.
 
 ## Tiến độ triển khai mới nhất
 
@@ -63,7 +66,7 @@ repair được giữ; đây là lịch sử trước cập nhật MC/DC bên tr
 
 Cập nhật casts: [M2_CAST_CHANGE.md](acceptance/M2_CAST_CHANGE.md) — thêm biểu thức chuyển kiểu byte/short/char, **32 tests + 42 lượt replay Java gốc đạt**; giữ trước/sau sửa. Chưa có storage kiểu hẹp, long hoặc coverage trace độc lập; M2 vẫn chưa qua gate. Số 27/26 dưới đây thuộc lượt trước.
 
-[M0_CLOSURE.md](acceptance/M0_CLOSURE.md): ba quyết định đã được duyệt, giữ bound 3 + PARTIAL và Mockito theo hợp đồng. [M1_REPORT.md](acceptance/M1_REPORT.md): frontend/contract skeleton trong finaltool; 15 tests đạt. [M2_REPORT.md](acceptance/M2_REPORT.md): phần int/boolean đã triển khai, 27 tests và 26 lượt đối chiếu Java gốc đạt; có log lỗi trước sửa và kiểm tra baseline không đổi. **M2 chưa hoàn thành**, chưa chuyển M3–M5; chưa có chứng nhận phủ nhánh độc lập/toàn engine.
+[M0_CLOSURE.md](acceptance/M0_CLOSURE.md): ba quyết định đã được duyệt, giữ bound 3 + PARTIAL và Mockito theo hợp đồng. [M1_REPORT.md](acceptance/M1_REPORT.md): frontend/contract skeleton trong finaltool; 15 tests đạt. **M2 chưa hoàn thành**; trạng thái tổng hợp và điểm tiếp tục nằm trong [M2_CONTEXT_HANDOFF.md](M2_CONTEXT_HANDOFF.md).
 
 ## Thứ tự đọc đề xuất
 

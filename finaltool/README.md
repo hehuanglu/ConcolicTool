@@ -50,9 +50,11 @@ default thì cạnh no-match chỉ phục vụ thực thi. Probe ghi giá trị 
 selector thực của Java, không chèn vào thân case để suy đoán nhánh được chọn.
 
 Giới hạn: MCDC hiện tách &&/||/! của if và kiểm tra cặp witness quan sát được;
-biểu thức ternary và các biểu thức khác vẫn nằm trong cây biểu thức. Chưa có
-proof infeasible/unique-cause; vòng lặp vẫn ngoài slice hiện tại. Object/null báo `UNSUPPORTED_OBJECT_NULL` trước execution;
+CFG hạ đệ quy `?:`, `&&`, `||` dưới arithmetic, cast, assignment, initializer
+và return trong primitive slice. Calls, fields và arrays vẫn ngoài slice.
+Chưa có proof infeasible/unique-cause. While/do/basic-for và labeled controls đã
+có CFG với bound 3; enhanced-for vẫn hoãn. Object/null báo `UNSUPPORTED_OBJECT_NULL` trước execution;
 chưa phải hỗ trợ một phần method chứa object. Xem [M2_CFG_CHANGE.md](../acceptance/M2_CFG_CHANGE.md)
 và [M2_MCDC_CHANGE.md](../acceptance/M2_MCDC_CHANGE.md).
 
-Xem [báo cáo M2](../acceptance/M2_REPORT.md) để biết phạm vi đã kiểm tra và các giới hạn. `partial=false` chỉ áp dụng mô hình đang khám phá, không phải chứng nhận phủ hết nhánh hoặc hoàn thành M2.
+Xem [handoff M2](../M2_CONTEXT_HANDOFF.md) để biết trạng thái hiện tại và điểm tiếp tục. `partial=false` chỉ áp dụng mô hình đang khám phá, không phải chứng nhận phủ hết nhánh hoặc hoàn thành M2.

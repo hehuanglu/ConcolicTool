@@ -1,0 +1,30 @@
+diff --git a/acceptance/harness/run_m2.py b/acceptance/harness/run_m2.py
+index b0dcc09d..5ff9e70a 100644
+--- a/acceptance/harness/run_m2.py
++++ b/acceptance/harness/run_m2.py
+@@ -20,6 +20,14 @@ def run(label,args,timeout=180):
+     checks.append(dict(label=label,exitCode=receipt['exitCode']))
+     return receipt['exitCode']==0
+ 
++protected=[('corpus','corpus'),('spike-results','spike'),
++           ('CORPUS_MANIFEST.md','manifest'),('original-tool/core-engine/cfg/src','legacy')]
++baseline=out/'baseline'
++baseline.mkdir()
++for target,snapshot in protected:
++    run('snapshot-'+snapshot,[sys.executable,'-B',h.EVIDENCE,'snapshot',root/target,
++                              '--output',baseline/(snapshot+'.json')])
++
+ try:
+     run('java',['java','-version']);run('maven',['mvn','-version']);run('git-diff',['git','diff','--binary'])
+     cpfile=out/'classpath.txt'
+@@ -87,8 +95,8 @@ try:
+                     run('cli-'+name,['java','-cp',cp,'jcat.cli.PrimitiveCheck',prepared,source,
+                         'CfgControls#'+method+'(I)I',out/name,native,mode],90)
+ finally:
+-    for target,snapshot in [('corpus','corpus'),('spike-results','spike'),('CORPUS_MANIFEST.md','manifest'),('original-tool/core-engine/cfg/src','legacy')]:
+-        run('preserve-'+snapshot,[sys.executable,'-B',h.EVIDENCE,'verify',root/target,root/f'acceptance/runs/m2-start/{snapshot}.json'])
++    for target,snapshot in protected:
++        run('preserve-'+snapshot,[sys.executable,'-B',h.EVIDENCE,'verify',root/target,baseline/(snapshot+'.json')])
+     h.write(out/'source-hashes.json',{str(p.relative_to(build)):h.sha(p) for p in sorted((build/'src').rglob('*')) if p.is_file()})
+     h.write(out/'summary.json',dict(checks=checks,harnessSha256=h.sha(Path(__file__)),fullM2='INCOMPLETE'))
+ print(json.dumps(checks,indent=2))

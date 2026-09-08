@@ -1,0 +1,8 @@
+(declare-fun |LPrimitiveBasic;.classify(IZ)I#enabled#0#1| () Bool)
+(declare-fun |LPrimitiveBasic;.classify(IZ)I#x#0#0| () (_ BitVec 32))
+(assert |LPrimitiveBasic;.classify(IZ)I#enabled#0#1|)
+(assert (not (not |LPrimitiveBasic;.classify(IZ)I#enabled#0#1|)))
+(assert (not (not |LPrimitiveBasic;.classify(IZ)I#enabled#0#1|)))
+(assert (bvsgt |LPrimitiveBasic;.classify(IZ)I#x#0#0| #x0000000a))
+(assert (bvsgt |LPrimitiveBasic;.classify(IZ)I#x#0#0| #x0000000a))
+(assert (not (bvsgt |LPrimitiveBasic;.classify(IZ)I#x#0#0| #x0000000a)))

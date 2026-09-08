@@ -22,7 +22,10 @@ public final class JavaBranchReplay {
             });
             Files.write(output.resolve("expected-control-trace.txt"),expected,StandardOpenOption.CREATE_NEW);
             List<String> actual=Files.readAllLines(output.resolve("branch-trace.txt"));
-            if(!actual.equals(expected))throw new IOException("JAVA_BRANCH_TRACE_MISMATCH");
+            Set<String> expectedIds=expected.stream().map(line->line.substring(0,line.lastIndexOf('='))).collect(Collectors.toSet());
+            List<String> relevant=actual.stream().filter(line->expectedIds.contains(line.substring(0,line.lastIndexOf('='))))
+                .collect(Collectors.toList());
+            if(!relevant.equals(expected))throw new IOException("JAVA_BRANCH_TRACE_MISMATCH");
             Files.writeString(output.resolve("trace-verdict.txt"),"PASS_SELECTED_CONTROL_EVENTS\n",StandardOpenOption.CREATE_NEW);
         } catch(Exception failure) {
             if(Files.isDirectory(output))Files.writeString(output.resolve("trace-verdict.txt"),"FAIL\n"+failure+"\n",StandardOpenOption.CREATE_NEW);

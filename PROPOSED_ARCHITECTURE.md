@@ -4,7 +4,7 @@ Revision: **2026-09-03 / final-review-v1 — Mức A đã duyệt; M1 frontend/s
 
 ## Quyết định kiến trúc
 
-Cập nhật triển khai M2: [M2_REPORT.md](acceptance/M2_REPORT.md) ghi nhận phần int/boolean với solver và Java replay trong `finaltool/`. Biểu diễn lệnh hiện có còn dạng cấu trúc, chưa đủ CFG cạnh/trace như thiết kế dưới đây. Những thành phần ngoài báo cáo M1/M2 vẫn là kiến trúc đích.
+Cập nhật triển khai M2 và điểm tiếp tục hiện tại nằm tại [M2_CONTEXT_HANDOFF.md](M2_CONTEXT_HANDOFF.md). `finaltool/` đã có CFG node/edge thực thi cho primitive controls, switch, loop cơ bản, labeled control và THROW trong phạm vi được báo cáo; nested control expression vẫn chưa được hạ đệ quy đầy đủ. Những thành phần ngoài handoff và các change report M2 vẫn là kiến trúc đích.
 
 Explicit narrowing expressions giữ toán tử `cast:byte/short/char/int`. Cập nhật storage M2: `JavaPrimitive` lưu kiểu khai báo độc lập với int32 carrier; lệnh ghi biến giữ `storageType`, parameter/return giữ Java type. Byte/short mở rộng có dấu, char không dấu; compound assignment và tăng/giảm thu hẹp trước khi ghi lại. Explorer thêm miền hợp lệ của tham số vào truy vấn solver; driver kiểm tra miền và phát literal đúng kiểu. Long chưa triển khai. Xem [M2_STORAGE_CHANGE.md](acceptance/M2_STORAGE_CHANGE.md).
 

@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/skills/jcat-evidence-validation/scripts/evidence.py",
+    "verify",
+    "/Users/hahoangloc/Working/ConcolicTool/spike-results",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/baseline/spike.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1788850259.929197,
+  "durationSeconds": 0.07334184646606445,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

@@ -68,6 +68,7 @@ public final class ControlFlowGraph {
     private static final class Builder {
         final Coverage coverage;final Map<String,Node> nodes=new TreeMap<>();final Map<String,DecisionGroup> groups=new TreeMap<>();String exit,exceptionalExit;
         int expressionLeafOrdinal;
+        int expressionTempOrdinal;
         Builder(Coverage coverage) {this.coverage=Objects.requireNonNull(coverage);}
         String id(SourceRef source,String role) {return source.nodeId+"/cfg/"+coverage+"/"+role;}
         String put(SourceRef source,String role,Kind kind,SourceRef decision,Expr expression,List<Edge> edges) {
@@ -207,11 +208,18 @@ public final class ControlFlowGraph {
             }
         }
         String condition(Expr expr,String yes,String no,String trueOutcome,String falseOutcome,List<String> conditions) {
-            if(expr.op.equals("unary!"))return condition(expr.args.get(0),no,yes,trueOutcome,falseOutcome,conditions);
+            return condition(expr,yes,no,trueOutcome,falseOutcome,conditions,null);
+        }
+        String condition(Expr expr,String yes,String no,String trueOutcome,String falseOutcome,List<String> conditions,SourceRef observedSource) {
+            if(expr.op.equals("unary!"))return condition(expr.args.get(0),no,yes,trueOutcome,falseOutcome,conditions,observedSource);
             if(expr.op.equals("&&") || expr.op.equals("||")) {
-                String next=condition(expr.args.get(expr.args.size()-1),yes,no,trueOutcome,falseOutcome,conditions);
-                for(int i=expr.args.size()-2;i>=0;i--)next=condition(expr.args.get(i),expr.op.equals("&&")?next:yes,
-                    expr.op.equals("&&")?no:next,trueOutcome,falseOutcome,conditions);
+                int last=expr.args.size()-1;
+                String next=condition(expr.args.get(last),yes,no,trueOutcome,falseOutcome,conditions,null);
+                for(int i=last-1;i>=0;i--) {
+                    SourceRef source=coverage==Coverage.BRANCH?expr.source.derived("short-circuit",i+1):null;
+                    next=condition(expr.args.get(i),expr.op.equals("&&")?next:yes,
+                        expr.op.equals("&&")?no:next,trueOutcome,falseOutcome,conditions,source);
+                }
                 return next;
             }
             // Non-short-circuit boolean operators need a separate expression-flow
@@ -220,7 +228,8 @@ public final class ControlFlowGraph {
             List<Edge> edges=new ArrayList<>(List.of(edge(from,yes,EdgeKind.TRUE,0,null,null,outcome(yes,trueOutcome,falseOutcome)),
                 edge(from,no,EdgeKind.FALSE,1,null,null,outcome(no,trueOutcome,falseOutcome))));
             addThrow(from,expr,edges);
-            String node=put(expr.source,"condition",Kind.DECISION,expr.source.derived("mcdc-condition",0),expr,edges);
+            SourceRef decision=observedSource!=null?observedSource:expr.source.derived("mcdc-condition",0);
+            String node=put(expr.source,"condition",Kind.DECISION,decision,expr,edges);
             conditions.add(node);return node;
         }
         Boolean outcome(String target,String trueOutcome,String falseOutcome) {
@@ -229,8 +238,7 @@ public final class ControlFlowGraph {
             return null;
         }
         boolean controlledExpression(Expr expression) {
-            if(expression.op.equals("?:") || expression.op.equals("&&") || expression.op.equals("||"))return true;
-            return expression.op.equals("assign") && controlledExpression(expression.args.get(0));
+            return containsControl(expression);
         }
         String expressionStatement(Stmt statement,String next) {
             Expr root=statement.expression;boolean assignment=root.op.equals("assign");
@@ -240,16 +248,28 @@ public final class ControlFlowGraph {
         }
         interface Sink {Expr apply(Expr value);}
         String expressionFlow(Expr expression,Sink sink,Stmt statement,String next) {
+            return lowerValue(expression, sink, statement, next);
+        }
+        /** Lower control-bearing descendants before evaluating their parent.
+         * Each child is captured exactly once in a synthetic local, so the
+         * eventual parent leaf retains Java's left-to-right evaluation order
+         * without evaluating a nested conditional/logical expression twice. */
+        String lowerValue(Expr expression,Sink sink,Stmt statement,String next) {
             if(expression.op.equals("?:")) {
-                String yes=expressionFlow(expression.args.get(1),sink,statement,next);
-                String no=expressionFlow(expression.args.get(2),sink,statement,next);
+                String yes=lowerValue(expression.args.get(1),sink,statement,next);
+                String no=lowerValue(expression.args.get(2),sink,statement,next);
                 String from=id(expression.source,"ternary-condition");
                 List<Edge> edges=new ArrayList<>(List.of(edge(from,yes,EdgeKind.TRUE,0,null,null,true),
                     edge(from,no,EdgeKind.FALSE,1,null,null,false)));
-                addThrow(from,expression.args.get(0),edges);
-                String node=put(expression.source,"ternary-condition",Kind.DECISION,expression.source,expression.args.get(0),edges);
+                String tempId=expression.source.nodeId+"/temporary/"+(expressionTempOrdinal++);
+                SourceRef tempSource=expression.source.derived("ternary-condition-value",expressionTempOrdinal-1);
+                Expr condition=new Expr("variable",expression.args.get(0).sort,tempId,0,List.of(),tempSource,
+                    JavaPrimitive.carrier(expression.args.get(0).sort));
+                String node=put(expression.source,"ternary-condition",Kind.DECISION,expression.source,condition,edges);
                 String group=expression.source.nodeId+"/expression-decision";
-                groups.put(group,new DecisionGroup(group,List.of(node),yes,no));return node;
+                groups.put(group,new DecisionGroup(group,List.of(node),yes,no));
+                return lowerValue(expression.args.get(0),value -> new Expr("assign",value.sort,tempId,0,
+                    List.of(value),tempSource,JavaPrimitive.carrier(value.sort)),statement,node);
             }
             if(expression.op.equals("&&") || expression.op.equals("||")) {
                 Expr yesValue=new Expr("literal",Sort.BOOL,"",1,List.of(),expression.source.derived("logical-result-true",0));
@@ -261,14 +281,46 @@ public final class ControlFlowGraph {
                 String group=expression.source.nodeId+"/expression-decision";
                 groups.put(group,new DecisionGroup(group,conditions,yes,no));return start;
             }
-            return expressionLeaf(sink.apply(expression),statement,next,"value");
+            if(!containsControl(expression)) return expressionLeaf(sink.apply(expression),statement,next,"value");
+
+            // Materialize every operand in source order. This is a domain
+            // temporary, not a source variable or compiler handle.
+            Expr[] captured=new Expr[expression.args.size()];
+            List<String> tempIds=new ArrayList<>();
+            List<SourceRef> tempSources=new ArrayList<>();
+            for(int i=0;i<expression.args.size();i++) {
+                Expr child=expression.args.get(i);
+                String tempId=expression.source.nodeId+"/temporary/"+(expressionTempOrdinal++);
+                SourceRef tempSource=expression.source.derived("nested-value",expressionTempOrdinal-1);
+                Expr temp=new Expr("variable",child.sort,tempId,0,List.of(),tempSource,child.storageType);
+                captured[i]=temp;
+                tempIds.add(tempId);tempSources.add(tempSource);
+            }
+            List<Expr> args=new ArrayList<>();
+            for(Expr arg:captured) args.add(arg);
+            Expr rebuilt=new Expr(expression.op,expression.sort,expression.variable,expression.literal,args,
+                    expression.source,expression.storageType);
+            String continuation=expressionLeaf(sink.apply(rebuilt),statement,next,"value");
+            for(int i=expression.args.size()-1;i>=0;i--) {
+                Expr child=expression.args.get(i);
+                String tempId=tempIds.get(i);SourceRef tempSource=tempSources.get(i);
+                String after=continuation;
+                continuation=lowerValue(child,value -> new Expr("assign",child.sort,tempId,0,
+                        List.of(value),tempSource,JavaPrimitive.carrier(value.sort)),statement,after);
+            }
+            return continuation;
+        }
+        boolean containsControl(Expr expression) {
+            if(expression.op.equals("?:") || expression.op.equals("&&") || expression.op.equals("||")) return true;
+            for(Expr child:expression.args) if(containsControl(child)) return true;
+            return false;
         }
         String expressionLeaf(Expr expression,Stmt statement,String next,String role) {
             SourceRef source=statement.source.derived("expression-"+role,expressionLeafOrdinal++);
             String from=id(source,statement.op);
-            return put(source,statement.op,statement.op.equals("return")?Kind.RETURN:Kind.EVAL,null,expression,
-                expressionEdges(from,expression,statement.op.equals("return")?exit:next,
-                    statement.op.equals("return")?EdgeKind.RETURN:EdgeKind.NORMAL));
+            boolean returned=statement.op.equals("return") && !expression.op.equals("assign");
+            return put(source,statement.op,returned?Kind.RETURN:Kind.EVAL,null,expression,
+                expressionEdges(from,expression,returned?exit:next,returned?EdgeKind.RETURN:EdgeKind.NORMAL));
         }
         List<Edge> expressionEdges(String from,Expr expression,String normalTarget,EdgeKind normalKind) {
             List<Edge> edges=new ArrayList<>(List.of(edge(from,normalTarget,normalKind,0,null,null)));

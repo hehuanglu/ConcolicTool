@@ -1,0 +1,12 @@
+Exception in thread "main" java.lang.IllegalArgumentException: UNSUPPORTED_M2_TYPE: double
+	at jcat.frontend.PrimitiveLowerer.javaType(PrimitiveLowerer.java:184)
+	at jcat.frontend.PrimitiveLowerer.sort(PrimitiveLowerer.java:177)
+	at jcat.frontend.PrimitiveLowerer.expressionSort(PrimitiveLowerer.java:188)
+	at jcat.frontend.PrimitiveLowerer.expression(PrimitiveLowerer.java:120)
+	at jcat.frontend.PrimitiveLowerer.expression(PrimitiveLowerer.java:127)
+	at jcat.frontend.PrimitiveLowerer.statement(PrimitiveLowerer.java:42)
+	at jcat.frontend.PrimitiveLowerer.statement(PrimitiveLowerer.java:38)
+	at jcat.frontend.PrimitiveLowerer.lower(PrimitiveLowerer.java:27)
+	at jcat.cli.PrimitiveCheck.execute(PrimitiveCheck.java:39)
+	at jcat.cli.PrimitiveCheck.run(PrimitiveCheck.java:27)
+	at jcat.cli.PrimitiveCheck.main(PrimitiveCheck.java:17)

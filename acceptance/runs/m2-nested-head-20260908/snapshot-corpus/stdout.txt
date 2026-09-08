@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/baseline/corpus.json",
+  "sha256": "1271b234b885f083b3f4e7455707a594fd36914bd6b35743f8eae6e16e6b8c9d",
+  "files": 148
+}

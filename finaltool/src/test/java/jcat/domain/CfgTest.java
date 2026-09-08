@@ -137,6 +137,29 @@ public class CfgTest {
         }
         replay(m,2,2);replay(m,0,-1);
     }
+    @Test public void nestedControlUnderArithmeticAndCastIsLoweredRecursively() throws Exception {
+        Method m=lower("return 10+(x>0?x:2);");
+        ControlFlowGraph graph=ControlFlowGraph.build(m,Coverage.BRANCH);
+        assertEquals(1,graph.nodes.values().stream().filter(n->n.kind==Kind.DECISION).count());
+        assertFalse(graph.nodes.values().stream().filter(n->n.kind==Kind.RETURN)
+            .anyMatch(n->n.expression.op.equals("?:")));
+        replay(m,3,13);replay(m,0,12);
+
+        m=lower("return (int)(x>0?x:2);");
+        graph=ControlFlowGraph.build(m,Coverage.BRANCH);
+        assertEquals(1,graph.nodes.values().stream().filter(n->n.kind==Kind.DECISION).count());
+        replay(m,3,3);replay(m,0,2);
+    }
+    @Test public void nestedShortCircuitIsLoweredOnlyOnSelectedTernaryPath() throws Exception {
+        Method m=lower("return (x>0 && 10/x>0)?1:2;");
+        ControlFlowGraph graph=ControlFlowGraph.build(m,Coverage.BRANCH);
+        assertTrue(graph.nodes.values().stream().filter(n->n.kind==Kind.DECISION).count()>=2);
+        PrimitiveExecution.Outcome zero=run(m,Coverage.BRANCH,0);
+        assertEquals(2,zero.value.bits);assertTrue(zero.exception.isEmpty());
+        PrimitiveExecution.Outcome positive=run(m,Coverage.BRANCH,1);
+        assertEquals(1,positive.value.bits);assertTrue(positive.exception.isEmpty());
+        replay(m,0,2);replay(m,1,1);
+    }
     @Test public void logicalAssignmentCfgPreservesShortCircuitSideEffects() throws Exception {
         Method m=lower("boolean b=false;b=x>0 && ++x>1;return b?x:-x;");
         ControlFlowGraph branch=ControlFlowGraph.build(m,Coverage.BRANCH),mcdc=ControlFlowGraph.build(m,Coverage.MCDC);
@@ -208,7 +231,7 @@ public class CfgTest {
     }
     @Test public void solverCanExploreAllSwitchAlternatives() throws Exception {
         Method m=lower("switch(x){case 1:return 10;case 2:return 20;default:return 30;}");
-        Path nativePath=Paths.get(System.getProperty("jcat.native","original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"));
+        Path nativePath=Paths.get(System.getProperty("jcat.native","../original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"));
         try(Z3Solver solver=new Z3Solver(nativePath)) {
             ConcolicExplorer.Exploration result=new ConcolicExplorer().explore(m,solver,100,System.nanoTime()+60_000_000_000L,input-> {
                 Path out=temp.newFolder().toPath();new JavaReplay().verify(m,input,root.resolve("snapshot/src"),out.resolve("original"));

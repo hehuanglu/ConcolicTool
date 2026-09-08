@@ -59,6 +59,9 @@ backend-service/project-service/src/main/resources/application.properties
 /service-log/
 /core-engine/cfg/src/main/java/data/clonedProject
 
+# Generated files under the active Maven implementation
+/finaltool/target/
+
 # Generated files under the archived legacy tool after repository reorganization
 /original-tool/**/target/
 /original-tool/**/build/
@@ -68,3 +71,5 @@ backend-service/project-service/src/main/resources/application.properties
 # Local Python bytecode
 __pycache__/
 *.py[cod]
+# macOS metadata
+.DS_Store

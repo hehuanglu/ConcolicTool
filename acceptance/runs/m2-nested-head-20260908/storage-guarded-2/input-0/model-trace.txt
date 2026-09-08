@@ -1,0 +1,19 @@
+src/main/java/NarrowStorage.java:131/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/NarrowStorage.java:137/cfg/BRANCH/condition
+src/main/java/NarrowStorage.java:137
+src/main/java/NarrowStorage.java:138
+src/main/java/NarrowStorage.java:139
+src/main/java/NarrowStorage.java:134/expression-logical-false/1/cfg/BRANCH/eval
+src/main/java/NarrowStorage.java:134
+src/main/java/NarrowStorage.java:136/logical-result-false/0
+src/main/java/NarrowStorage.java:144/cfg/BRANCH/if
+src/main/java/NarrowStorage.java:145
+src/main/java/NarrowStorage.java:144/decision-outcome-false/0/cfg/BRANCH/outcome-false
+src/main/java/NarrowStorage.java:150/cfg/BRANCH/return
+src/main/java/NarrowStorage.java:151
+src/main/java/NarrowStorage.java:131/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/NarrowStorage.java:137/boolean-value/0=false:(BOOL != [(INT32 var:LNarrowStorage;.guarded(SC)C#x#0#0), (INT32 const:0)])
+src/main/java/NarrowStorage.java:136/short-circuit/1=false:(BOOL != [(INT32 var:LNarrowStorage;.guarded(SC)C#x#0#0), (INT32 const:0)])
+src/main/java/NarrowStorage.java:134/boolean-value/0=false:(BOOL const:0)
+src/main/java/NarrowStorage.java:145/boolean-value/0=false:(BOOL const:0)
+src/main/java/NarrowStorage.java:144=false:(BOOL const:0)

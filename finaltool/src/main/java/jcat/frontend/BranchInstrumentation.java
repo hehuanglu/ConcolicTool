@@ -102,7 +102,11 @@ public final class BranchInstrumentation {
                 switchHelpers.append("return value;}");
                 probes.add(new Probe(node.getExpression(),base,probes.size(),function));return true;
             }
-            @Override public boolean visit(ConditionalExpression node) {add(node.getExpression(),registry.referenceOf(node).nodeId);return true;}
+            @Override public boolean visit(ConditionalExpression node) {
+                add(node.getExpression(),registry.referenceOf(node).nodeId);
+                if(coverage==Coverage.MCDC && logicalRoot(node.getExpression()))mcdc(node.getExpression());
+                return true;
+            }
             @Override public boolean visit(ReturnStatement node) {
                 if(node.getExpression()!=null && logicalRoot(node.getExpression()))mcdc(node.getExpression());
                 return true;
@@ -117,11 +121,29 @@ public final class BranchInstrumentation {
             }
             @Override public boolean visit(InfixExpression node) {
                 if(node.getOperator()!=InfixExpression.Operator.CONDITIONAL_AND && node.getOperator()!=InfixExpression.Operator.CONDITIONAL_OR)return true;
+                // A left-associated logical chain nested in a ternary is
+                // represented by one outer short-circuit site in the branch
+                // contract; do not emit a duplicate probe for its inner AST
+                // wrapper. Its operands remain visited and independently
+                // instrumented when they are actual control sites.
+                if(node.getParent() instanceof InfixExpression && hasConditionalAncestor(node)) return true;
+                if(coverage==Coverage.MCDC && hasConditionalAncestor(node)) return true;
+                if(coverage==Coverage.BRANCH && node.getParent() instanceof ConditionalExpression && hasLogicalChild(node)) return true;
                 if(split.contains(node))return true;
                 List<Expression> operands=new ArrayList<>(List.of(node.getLeftOperand(),node.getRightOperand()));
                 for(Object operand:node.extendedOperands())operands.add((Expression)operand);
                 for(int i=0;i<operands.size()-1;i++)add(operands.get(i),registry.referenceOf(node).derived("short-circuit",i+1).nodeId);
                 return true;
+            }
+            private boolean hasConditionalAncestor(ASTNode node) {
+                for(ASTNode parent=node.getParent();parent!=null;parent=parent.getParent())
+                    if(parent instanceof ConditionalExpression)return true;
+                return false;
+            }
+            private boolean hasLogicalChild(InfixExpression node) {
+                for(Object operand:node.extendedOperands())if(operand instanceof InfixExpression
+                        && logicalRoot((Expression)operand))return true;
+                return logicalRoot(node.getLeftOperand());
             }
         });
         String namespace="__jcat_trace_"+method.snapshotId.substring(0,16);

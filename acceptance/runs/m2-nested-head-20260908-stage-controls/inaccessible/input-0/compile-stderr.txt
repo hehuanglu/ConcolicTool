@@ -1,0 +1,4 @@
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908-stage-controls/inaccessible/input-0/JcatReplay.java:1: error: inaccessible(int) has private access in StageControl
+public class JcatReplay {public static void main(String[] args) {if (StageControl.inaccessible(0) != (1)) throw new AssertionError("REPLAY_MISMATCH");System.out.println("JAVA_REPLAY_PASS");}}
+                                                                                 ^
+1 error

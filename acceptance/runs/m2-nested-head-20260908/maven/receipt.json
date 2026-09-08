@@ -1,0 +1,12 @@
+{
+  "command": [
+    "mvn",
+    "-version"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1788849672.2662442,
+  "durationSeconds": 0.6124598979949951,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

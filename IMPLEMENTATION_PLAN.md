@@ -1,6 +1,6 @@
 # JCAT — kế hoạch triển khai theo gate
 
-Revision: **final-review-v1 / 2026-09-03 — Mức A đã duyệt; M0/M1 đã báo cáo, M2 đang triển khai phần int/boolean**. Mức B/M6–M7 chưa xin duyệt. Spike không hoàn thành milestone. Scope theo [FINAL_APPROVAL.md](FINAL_APPROVAL.md); nghiệm thu theo [ACCEPTANCE_CRITERIA.md](ACCEPTANCE_CRITERIA.md). Tiến độ/evidence/giới hạn: [acceptance/M2_REPORT.md](acceptance/M2_REPORT.md). M2 chưa qua gate; M3–M5 chưa triển khai; đích tool là `finaltool/`.
+Revision: **final-review-v1 / 2026-09-03 — Mức A đã duyệt; M0/M1 đã báo cáo, M2 đang triển khai**. Mức B/M6–M7 chưa xin duyệt. Spike không hoàn thành milestone. Scope theo [FINAL_APPROVAL.md](FINAL_APPROVAL.md); nghiệm thu theo [ACCEPTANCE_CRITERIA.md](ACCEPTANCE_CRITERIA.md). Trạng thái và điểm tiếp tục: [M2_CONTEXT_HANDOFF.md](M2_CONTEXT_HANDOFF.md). M2 chưa qua gate; M3–M5 chưa triển khai; đích tool là `finaltool/`.
 
 ## Nguyên tắc thực hiện
 

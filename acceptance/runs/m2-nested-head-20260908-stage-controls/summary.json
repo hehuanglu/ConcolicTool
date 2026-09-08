@@ -1,0 +1,19 @@
+{
+  "checks": [
+    {
+      "case": "inaccessible",
+      "expectedExitCode": 1,
+      "actualExitCode": 1,
+      "controlPassed": true
+    },
+    {
+      "case": "unsupported",
+      "expectedExitCode": 1,
+      "actualExitCode": 1,
+      "controlPassed": true
+    }
+  ],
+  "buildSourceHashesSha256": "34485e50f7c286e336a5e4876e6503a249569ad9419e7b3c93dd72770c344eb0",
+  "fixtureSha256": "a26f67c544ce4e7acb8bd16bec969ab008e7cb4854e65d9eab12faa5c6b59f0b",
+  "harnessSha256": "69cb784f0b43a627add89f5c35998af72e4d6f34b2d6c40ba1a5df4595216f73"
+}

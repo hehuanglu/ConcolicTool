@@ -1,0 +1,8 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=NOT_IMPLEMENTED
+src/main/java/CfgControls.java:392/cfg/MCDC/while/edge/TRUE/0	WITNESSED
+src/main/java/CfgControls.java:392/cfg/MCDC/while/edge/FALSE/1	WITNESSED
+src/main/java/CfgControls.java:405/cfg/MCDC/while/edge/TRUE/0	WITNESSED
+src/main/java/CfgControls.java:405/cfg/MCDC/while/edge/FALSE/1	NOT_WITNESSED
+src/main/java/CfgControls.java:414/cfg/MCDC/condition/edge/TRUE/0	WITNESSED
+src/main/java/CfgControls.java:414/cfg/MCDC/condition/edge/FALSE/1	NOT_WITNESSED

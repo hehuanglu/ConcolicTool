@@ -1,0 +1,41 @@
+coverage=BRANCH
+scope=statement-cfg;while-do-for;labeled-break-continue;root-ternary-logical-control;remaining-expressions-are-trees;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/CfgControls.java:278/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/CfgControls.java:278/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=src/main/java/CfgControls.java:278/cfg-throw/0/cfg/BRANCH/throw
+NODE	src/main/java/CfgControls.java:278/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/CfgControls.java	1378	101	src/main/java/CfgControls.java:278	cfg-entry
+EDGE	src/main/java/CfgControls.java:278/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/CfgControls.java:278/cfg-entry/0/cfg/BRANCH/entry	src/main/java/CfgControls.java:281/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:278/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/CfgControls.java	1378	101	src/main/java/CfgControls.java:278	cfg-exit
+NODE	src/main/java/CfgControls.java:278/cfg-throw/0/cfg/BRANCH/throw	THROW	src/main/java/CfgControls.java	1378	101	src/main/java/CfgControls.java:278	cfg-throw
+NODE	src/main/java/CfgControls.java:281/cfg/BRANCH/eval	EVAL	src/main/java/CfgControls.java	1392	3	src/main/java/CfgControls.java:281	source
+EDGE	src/main/java/CfgControls.java:281/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/CfgControls.java:281/cfg/BRANCH/eval	src/main/java/CfgControls.java:284/cfg/BRANCH/while	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:284/cfg/BRANCH/while	LOOP	src/main/java/CfgControls.java	1405	48	src/main/java/CfgControls.java:284	source
+EDGE	src/main/java/CfgControls.java:284/cfg/BRANCH/while/edge/TRUE/0	src/main/java/CfgControls.java:284/cfg/BRANCH/while	src/main/java/CfgControls.java:289/cfg/BRANCH/eval	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/CfgControls.java:284/cfg/BRANCH/while/edge/FALSE/1	src/main/java/CfgControls.java:284/cfg/BRANCH/while	src/main/java/CfgControls.java:302/cfg/BRANCH/return	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/CfgControls.java:284/while.back/0/cfg/BRANCH/back	JUMP	src/main/java/CfgControls.java	1405	48	src/main/java/CfgControls.java:284	while.back
+EDGE	src/main/java/CfgControls.java:284/while.back/0/cfg/BRANCH/back/edge/BACK/0	src/main/java/CfgControls.java:284/while.back/0/cfg/BRANCH/back	src/main/java/CfgControls.java:284/cfg/BRANCH/while	BACK	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:289/cfg/BRANCH/eval	EVAL	src/main/java/CfgControls.java	1417	4	src/main/java/CfgControls.java:289	source
+EDGE	src/main/java/CfgControls.java:289/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/CfgControls.java:289/cfg/BRANCH/eval	src/main/java/CfgControls.java:292/cfg/BRANCH/if	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:292/cfg/BRANCH/if	DECISION	src/main/java/CfgControls.java	1421	17	src/main/java/CfgControls.java:292	source
+EDGE	src/main/java/CfgControls.java:292/cfg/BRANCH/if/edge/TRUE/0	src/main/java/CfgControls.java:292/cfg/BRANCH/if	src/main/java/CfgControls.java:292/decision-outcome-true/0/cfg/BRANCH/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/CfgControls.java:292/cfg/BRANCH/if/edge/FALSE/1	src/main/java/CfgControls.java:292/cfg/BRANCH/if	src/main/java/CfgControls.java:292/decision-outcome-false/0/cfg/BRANCH/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/CfgControls.java:292/decision-outcome-false/0/cfg/BRANCH/outcome-false	JUMP	src/main/java/CfgControls.java	1421	17	src/main/java/CfgControls.java:292	decision-outcome-false
+EDGE	src/main/java/CfgControls.java:292/decision-outcome-false/0/cfg/BRANCH/outcome-false/edge/NORMAL/0	src/main/java/CfgControls.java:292/decision-outcome-false/0/cfg/BRANCH/outcome-false	src/main/java/CfgControls.java:297/cfg/BRANCH/if	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:292/decision-outcome-true/0/cfg/BRANCH/outcome-true	JUMP	src/main/java/CfgControls.java	1421	17	src/main/java/CfgControls.java:292	decision-outcome-true
+EDGE	src/main/java/CfgControls.java:292/decision-outcome-true/0/cfg/BRANCH/outcome-true/edge/NORMAL/0	src/main/java/CfgControls.java:292/decision-outcome-true/0/cfg/BRANCH/outcome-true	src/main/java/CfgControls.java:296/cfg/BRANCH/continue	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:296/cfg/BRANCH/continue	JUMP	src/main/java/CfgControls.java	1429	9	src/main/java/CfgControls.java:296	source
+EDGE	src/main/java/CfgControls.java:296/cfg/BRANCH/continue/edge/CONTINUE/0	src/main/java/CfgControls.java:296/cfg/BRANCH/continue	src/main/java/CfgControls.java:284/cfg/BRANCH/while	CONTINUE	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:297/cfg/BRANCH/if	DECISION	src/main/java/CfgControls.java	1438	14	src/main/java/CfgControls.java:297	source
+EDGE	src/main/java/CfgControls.java:297/cfg/BRANCH/if/edge/TRUE/0	src/main/java/CfgControls.java:297/cfg/BRANCH/if	src/main/java/CfgControls.java:297/decision-outcome-true/0/cfg/BRANCH/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/CfgControls.java:297/cfg/BRANCH/if/edge/FALSE/1	src/main/java/CfgControls.java:297/cfg/BRANCH/if	src/main/java/CfgControls.java:297/decision-outcome-false/0/cfg/BRANCH/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/CfgControls.java:297/decision-outcome-false/0/cfg/BRANCH/outcome-false	JUMP	src/main/java/CfgControls.java	1438	14	src/main/java/CfgControls.java:297	decision-outcome-false
+EDGE	src/main/java/CfgControls.java:297/decision-outcome-false/0/cfg/BRANCH/outcome-false/edge/NORMAL/0	src/main/java/CfgControls.java:297/decision-outcome-false/0/cfg/BRANCH/outcome-false	src/main/java/CfgControls.java:284/while.back/0/cfg/BRANCH/back	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:297/decision-outcome-true/0/cfg/BRANCH/outcome-true	JUMP	src/main/java/CfgControls.java	1438	14	src/main/java/CfgControls.java:297	decision-outcome-true
+EDGE	src/main/java/CfgControls.java:297/decision-outcome-true/0/cfg/BRANCH/outcome-true/edge/NORMAL/0	src/main/java/CfgControls.java:297/decision-outcome-true/0/cfg/BRANCH/outcome-true	src/main/java/CfgControls.java:301/cfg/BRANCH/break	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:301/cfg/BRANCH/break	JUMP	src/main/java/CfgControls.java	1446	6	src/main/java/CfgControls.java:301	source
+EDGE	src/main/java/CfgControls.java:301/cfg/BRANCH/break/edge/BREAK/0	src/main/java/CfgControls.java:301/cfg/BRANCH/break	src/main/java/CfgControls.java:302/cfg/BRANCH/return	BREAK	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:302/cfg/BRANCH/return	RETURN	src/main/java/CfgControls.java	1462	11	src/main/java/CfgControls.java:302	source
+EDGE	src/main/java/CfgControls.java:302/cfg/BRANCH/return/edge/RETURN/0	src/main/java/CfgControls.java:302/cfg/BRANCH/return	src/main/java/CfgControls.java:278/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/CfgControls.java:284/loop-decision	src/main/java/CfgControls.java:289/cfg/BRANCH/eval	src/main/java/CfgControls.java:302/cfg/BRANCH/return	src/main/java/CfgControls.java:284/cfg/BRANCH/while
+DECISION_GROUP	src/main/java/CfgControls.java:292/decision	src/main/java/CfgControls.java:292/decision-outcome-true/0/cfg/BRANCH/outcome-true	src/main/java/CfgControls.java:292/decision-outcome-false/0/cfg/BRANCH/outcome-false	src/main/java/CfgControls.java:292/cfg/BRANCH/if
+DECISION_GROUP	src/main/java/CfgControls.java:297/decision	src/main/java/CfgControls.java:297/decision-outcome-true/0/cfg/BRANCH/outcome-true	src/main/java/CfgControls.java:297/decision-outcome-false/0/cfg/BRANCH/outcome-false	src/main/java/CfgControls.java:297/cfg/BRANCH/if

@@ -1,0 +1,32 @@
+src/main/java/BranchControls.java:91/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/BranchControls.java:94/cfg/BRANCH/eval
+src/main/java/BranchControls.java:94
+src/main/java/BranchControls.java:96
+src/main/java/BranchControls.java:102/cfg/BRANCH/condition
+src/main/java/BranchControls.java:102
+src/main/java/BranchControls.java:103
+src/main/java/BranchControls.java:104
+src/main/java/BranchControls.java:97/expression-logical-true/4/cfg/BRANCH/return
+src/main/java/BranchControls.java:98/ternary-condition-value/1
+src/main/java/BranchControls.java:100/logical-result-true/0
+src/main/java/BranchControls.java:98/cfg/BRANCH/ternary-condition
+src/main/java/BranchControls.java:98/ternary-condition-value/1
+src/main/java/BranchControls.java:97/expression-value/2/cfg/BRANCH/return
+src/main/java/BranchControls.java:114/ternary-condition-value/0
+src/main/java/BranchControls.java:115
+src/main/java/BranchControls.java:116
+src/main/java/BranchControls.java:117
+src/main/java/BranchControls.java:114/cfg/BRANCH/ternary-condition
+src/main/java/BranchControls.java:114/ternary-condition-value/0
+src/main/java/BranchControls.java:97/expression-value/0/cfg/BRANCH/return
+src/main/java/BranchControls.java:118
+src/main/java/BranchControls.java:91/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/BranchControls.java:102/boolean-value/0=true:(BOOL > [(INT32 var:LBranchControls;.nested(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BranchControls.java:101/short-circuit/1=true:(BOOL > [(INT32 var:LBranchControls;.nested(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BranchControls.java:98/ternary-condition-value/1/boolean-value/0=true:(BOOL const:1)
+src/main/java/BranchControls.java:98/ternary-condition-value/1/boolean-value/0=true:(BOOL const:1)
+src/main/java/BranchControls.java:98=true:(BOOL const:1)
+src/main/java/BranchControls.java:115/boolean-value/0=true:(BOOL == [(INT32 const:0), (INT32 const:0)])
+src/main/java/BranchControls.java:114/ternary-condition-value/0/boolean-value/0=true:(BOOL == [(INT32 const:0), (INT32 const:0)])
+src/main/java/BranchControls.java:114/ternary-condition-value/0/boolean-value/0=true:(BOOL == [(INT32 const:0), (INT32 const:0)])
+src/main/java/BranchControls.java:114=true:(BOOL == [(INT32 const:0), (INT32 const:0)])
