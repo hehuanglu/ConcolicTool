@@ -1,0 +1,4 @@
+5ffcc032ec9d57e95d7f2f45754d24d360afe547455c6a1e80362127d1665725
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:String.GeeksForGeeks/java
+String.GeeksForGeeks/java/CheckForRotation.java:05b73ef35a873d43222ba37aac035a94c1ee622786887f5c268e5c710f20f855

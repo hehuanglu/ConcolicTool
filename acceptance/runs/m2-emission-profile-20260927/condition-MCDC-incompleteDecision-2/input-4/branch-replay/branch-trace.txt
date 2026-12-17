@@ -1,0 +1,2 @@
+src/main/java/ConditionConsumers.java:230/mcdc-condition/0=true
+src/main/java/ConditionConsumers.java:233/mcdc-condition/0=false

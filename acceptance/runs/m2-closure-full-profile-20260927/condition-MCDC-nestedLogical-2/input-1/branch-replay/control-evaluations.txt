@@ -1,0 +1,5 @@
+0	src/main/java/ConditionConsumers.java:309/mcdc-condition/0=true
+1	src/main/java/ConditionConsumers.java:312/mcdc-condition/0=true
+2	src/main/java/ConditionConsumers.java:316=true
+3	src/main/java/ConditionConsumers.java:316/mcdc-condition/0=true
+4	src/main/java/ConditionConsumers.java:305=true

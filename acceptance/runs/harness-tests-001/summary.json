@@ -1,8 +1,0 @@
-{
-  "tests": 6,
-  "failures": 0,
-  "errors": 0,
-  "harnessSha256": "a02283cd3b47d61423f07df5607464c49cc90cd0d25ce7d7e8b61427ecba6f0b",
-  "testSha256": "628a41250281ec8f74eb0999ead22e2b576985296d278d9f7b67ed4a481fd256",
-  "oracleReview": "PENDING_USER_REVIEW"
-}

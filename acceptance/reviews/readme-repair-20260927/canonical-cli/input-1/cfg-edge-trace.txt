@@ -1,0 +1,6 @@
+src/main/java/demo/Calculator.java:17/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/demo/Calculator.java:18/cfg/BRANCH/if/edge/FALSE/1
+src/main/java/demo/Calculator.java:18/decision-outcome-false/0/cfg/BRANCH/outcome-false/edge/NORMAL/0
+src/main/java/demo/Calculator.java:23/expression-value/2/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/demo/Calculator.java:24/cfg/BRANCH/ternary-condition/edge/FALSE/1
+src/main/java/demo/Calculator.java:23/expression-value/1/cfg/BRANCH/return/edge/RETURN/0

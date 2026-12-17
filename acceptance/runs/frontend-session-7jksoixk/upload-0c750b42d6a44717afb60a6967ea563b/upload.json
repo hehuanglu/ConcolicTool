@@ -1,0 +1,19 @@
+{
+  "id": "0c750b42d6a44717afb60a6967ea563b",
+  "filename": "CoinChange.java",
+  "sha256": "5e32bda096fc93b5689174667e871addf5d9ac27d785d5273771c1d477280e05",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-7jksoixk/upload-0c750b42d6a44717afb60a6967ea563b/upload/CoinChange.java",
+  "methods": [
+    {
+      "signature": "CoinChange#change([II)I",
+      "label": "CoinChange.change(int[], int) → int",
+      "limitation": "UNSUPPORTED_M2: EnhancedForStatement @ 569"
+    },
+    {
+      "signature": "CoinChange#minimumCoins([II)I",
+      "label": "CoinChange.minimumCoins(int[], int) → int",
+      "limitation": "UNSUPPORTED_M2: QualifiedName @ 1363"
+    }
+  ],
+  "diagnostics": []
+}

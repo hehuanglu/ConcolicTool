@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: jcat.cli.StageReportingTest
+-------------------------------------------------------------------------------
+Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 22.734 s - in jcat.cli.StageReportingTest

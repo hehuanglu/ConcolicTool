@@ -1,0 +1,11 @@
+STMT src/main/java/NestedEvaluationOrder.java:60 block
+STMT src/main/java/NestedEvaluationOrder.java:61 return
+EXPR src/main/java/NestedEvaluationOrder.java:62 INT32 cast:int  0 storage=int
+EXPR src/main/java/NestedEvaluationOrder.java:65 INT64 >>>  0 storage=long
+EXPR src/main/java/NestedEvaluationOrder.java:67 INT64 ?:  0 storage=long
+EXPR src/main/java/NestedEvaluationOrder.java:68 BOOL >  0 storage=boolean
+EXPR src/main/java/NestedEvaluationOrder.java:69 INT32 variable LNestedEvaluationOrder;.promotion(I)I#x#0#0 0 storage=int
+EXPR src/main/java/NestedEvaluationOrder.java:70 INT32 literal  0 storage=int
+EXPR src/main/java/NestedEvaluationOrder.java:71 INT32 literal  -2 storage=int
+EXPR src/main/java/NestedEvaluationOrder.java:73 INT64 literal  0 storage=long
+EXPR src/main/java/NestedEvaluationOrder.java:74 INT32 literal  1 storage=int

@@ -1,0 +1,10 @@
+BOOLEAN_VALUE	src/main/java/ChainedLabels.java:222/boolean-value/0=true
+CONTROL	src/main/java/ChainedLabels.java:211=true
+BOOLEAN_VALUE	src/main/java/ChainedLabels.java:232/boolean-value/0=true
+CONTROL	src/main/java/ChainedLabels.java:232/mcdc-condition/0=true
+BOOLEAN_VALUE	src/main/java/ChainedLabels.java:222/boolean-value/0=true
+CONTROL	src/main/java/ChainedLabels.java:211=true
+BOOLEAN_VALUE	src/main/java/ChainedLabels.java:232/boolean-value/0=false
+CONTROL	src/main/java/ChainedLabels.java:232/mcdc-condition/0=false
+BOOLEAN_VALUE	src/main/java/ChainedLabels.java:222/boolean-value/0=false
+CONTROL	src/main/java/ChainedLabels.java:211=false

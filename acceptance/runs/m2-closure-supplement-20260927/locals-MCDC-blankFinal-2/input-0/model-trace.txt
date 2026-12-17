@@ -1,0 +1,15 @@
+src/main/java/UninitializedLocals.java:257/cfg-entry/0/cfg/MCDC/entry
+src/main/java/UninitializedLocals.java:261/cfg/MCDC/declare
+src/main/java/UninitializedLocals.java:264/cfg/MCDC/condition
+src/main/java/UninitializedLocals.java:264
+src/main/java/UninitializedLocals.java:265
+src/main/java/UninitializedLocals.java:266
+src/main/java/UninitializedLocals.java:263/decision-outcome-false/0/cfg/MCDC/outcome-false
+src/main/java/UninitializedLocals.java:271/cfg/MCDC/eval
+src/main/java/UninitializedLocals.java:272
+src/main/java/UninitializedLocals.java:274
+src/main/java/UninitializedLocals.java:275/cfg/MCDC/return
+src/main/java/UninitializedLocals.java:276
+src/main/java/UninitializedLocals.java:257/cfg-exit/0/cfg/MCDC/exit
+src/main/java/UninitializedLocals.java:264/boolean-value/0=false:(BOOL > [(INT32 var:LUninitializedLocals;.blankFinal(I)I#x#0#0), (INT32 const:0)])
+src/main/java/UninitializedLocals.java:264/mcdc-condition/0=false:(BOOL > [(INT32 var:LUninitializedLocals;.blankFinal(I)I#x#0#0), (INT32 const:0)])

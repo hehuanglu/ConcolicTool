@@ -1,0 +1,16 @@
+src/main/java/ConditionConsumers.java:12/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:15/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:20/expression-value/9/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:22/cfg/MCDC/ternary-condition/edge/TRUE/0
+src/main/java/ConditionConsumers.java:20/expression-value/7/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:20/expression-value/6/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:20/expression-value/5/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:20/cfg/MCDC/condition/edge/TRUE/0
+src/main/java/ConditionConsumers.java:31/expression-value/4/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:33/cfg/MCDC/ternary-condition/edge/TRUE/0
+src/main/java/ConditionConsumers.java:31/expression-value/2/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:31/expression-value/1/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:31/expression-value/0/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:31/cfg/MCDC/condition/edge/TRUE/0
+src/main/java/ConditionConsumers.java:18/decision-outcome-true/0/cfg/MCDC/outcome-true/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:42/cfg/MCDC/return/edge/RETURN/0

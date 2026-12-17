@@ -1,0 +1,14 @@
+{
+  "id": "797a264838fc43aea2d7fe15969ab5a4",
+  "filename": "Calculator.java",
+  "sha256": "10c52935d8c8a0628d4cdf05a40770e35bd821e36bb8ebf02ab5620574a71a75",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-live-20260927-fibonacci-fixed-v2/upload-797a264838fc43aea2d7fe15969ab5a4/upload/Calculator.java",
+  "methods": [
+    {
+      "signature": "demo.Calculator#classify(IZ)I",
+      "label": "demo.Calculator.classify(int, boolean) → int",
+      "limitation": ""
+    }
+  ],
+  "diagnostics": []
+}

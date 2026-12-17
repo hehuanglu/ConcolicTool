@@ -1,6 +1,0 @@
-{
-  "quote": "SYNTHETIC TEST ONLY: approve oracle",
-  "location": "synthetic-fixture:1",
-  "timestamp": "2000-01-01T00:00:00Z",
-  "oracleSha256": "6898e287e12bd3c73292ab320954398df32a0904f066d525d3f5ae2b7c26bc29"
-}

@@ -1,0 +1,4 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+src/main/java/DefiniteAssignment.java:168/mcdc-condition/0	src/main/java/DefiniteAssignment.java	536	3
+src/main/java/DefiniteAssignment.java:168/boolean-value/0	src/main/java/DefiniteAssignment.java	536	3
+EXCLUDED_CONSTANT	src/main/java/DefiniteAssignment.java:165

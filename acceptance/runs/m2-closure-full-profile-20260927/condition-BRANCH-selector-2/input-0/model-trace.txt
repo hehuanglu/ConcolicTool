@@ -1,0 +1,33 @@
+src/main/java/ConditionConsumers.java:171/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/ConditionConsumers.java:173/expression-value/4/cfg/BRANCH/eval
+src/main/java/ConditionConsumers.java:175/ternary-condition-value/3
+src/main/java/ConditionConsumers.java:176
+src/main/java/ConditionConsumers.java:177
+src/main/java/ConditionConsumers.java:178
+src/main/java/ConditionConsumers.java:175/cfg/BRANCH/ternary-condition
+src/main/java/ConditionConsumers.java:175/ternary-condition-value/3
+src/main/java/ConditionConsumers.java:173/expression-value/3/cfg/BRANCH/eval
+src/main/java/ConditionConsumers.java:173/nested-value/1
+src/main/java/ConditionConsumers.java:181
+src/main/java/ConditionConsumers.java:173/expression-value/1/cfg/BRANCH/eval
+src/main/java/ConditionConsumers.java:173/nested-value/2
+src/main/java/ConditionConsumers.java:183
+src/main/java/ConditionConsumers.java:173/expression-value/0/cfg/BRANCH/eval
+src/main/java/ConditionConsumers.java:173/consumer-value/0
+src/main/java/ConditionConsumers.java:173
+src/main/java/ConditionConsumers.java:173/nested-value/1
+src/main/java/ConditionConsumers.java:173/nested-value/2
+src/main/java/ConditionConsumers.java:172/cfg/BRANCH/switch
+src/main/java/ConditionConsumers.java:173/consumer-value/0
+src/main/java/ConditionConsumers.java:188/cfg/BRANCH/case
+src/main/java/ConditionConsumers.java:189/cfg/BRANCH/return
+src/main/java/ConditionConsumers.java:190
+src/main/java/ConditionConsumers.java:191
+src/main/java/ConditionConsumers.java:192
+src/main/java/ConditionConsumers.java:171/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/ConditionConsumers.java:176/boolean-value/0=false:(BOOL > [(INT32 var:LConditionConsumers;.selector(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:175/ternary-condition-value/3/boolean-value/0=false:(BOOL > [(INT32 var:LConditionConsumers;.selector(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:175/ternary-condition-value/3/boolean-value/0=false:(BOOL > [(INT32 var:LConditionConsumers;.selector(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:175=false:(BOOL > [(INT32 var:LConditionConsumers;.selector(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:172/switch-case/0=false:(BOOL == [(INT32 + [(INT32 - [(INT32 var:LConditionConsumers;.selector(I)I#x#0#0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:3)])
+src/main/java/ConditionConsumers.java:172/switch-case/1=true:(BOOL & [(BOOL const:1), (BOOL ! [(BOOL == [(INT32 + [(INT32 - [(INT32 var:LConditionConsumers;.selector(I)I#x#0#0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:3)])])])

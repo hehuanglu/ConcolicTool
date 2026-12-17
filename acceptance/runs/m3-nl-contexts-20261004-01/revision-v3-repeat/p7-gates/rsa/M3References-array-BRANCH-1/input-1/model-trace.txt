@@ -1,0 +1,8 @@
+src/main/java/M3References.java:71/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/M3References.java:72/cfg/BRANCH/return
+src/main/java/M3References.java:73
+src/main/java/M3References.java:74
+src/main/java/M3References.java:75
+src/main/java/M3References.java:71/cfg-throw/0/cfg/BRANCH/throw
+src/main/java/M3References.java:73/receiver-nonnull/0=true:(BOOL != [(INT32 var:LM3References;.array([II)I#a#0#0), (INT32 const:0)])
+src/main/java/M3References.java:73/index-in-bounds/0=false:(BOOL & [(BOOL >= [(INT32 var:LM3References;.array([II)I#i#0#1), (INT32 const:0)]), (BOOL < [(INT32 var:LM3References;.array([II)I#i#0#1), (INT32 ite [(BOOL == [(INT32 var:LM3References;.array([II)I#a#0#0), (INT32 const:1)]), (INT32 var:LM3References;.array([II)I/reference-pool/1/length), (INT32 const:0)])])])

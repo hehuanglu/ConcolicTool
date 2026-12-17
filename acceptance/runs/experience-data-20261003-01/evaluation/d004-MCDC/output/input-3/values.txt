@@ -1,0 +1,4 @@
+arr:int[]/REFERENCE=1
+x:int/INT32=0
+returnType=int
+outcome=1

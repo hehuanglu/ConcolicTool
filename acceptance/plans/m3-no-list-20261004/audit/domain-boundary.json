@@ -1,0 +1,93 @@
+{
+  "verdict": "NO_DIRECT_REFERENCES_FOUND",
+  "files": [
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/ArrayTerm.java",
+      "sha256": "5734279c853efe50648c5a92fbc74d759c7ce31bb39883372e08daab352fa8ad"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/BoxedRecord.java",
+      "sha256": "f4c0b6e726d64bc1e74b53251039627f9333e5904c4a372c417a9805ad613cc6"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/ConcolicExplorer.java",
+      "sha256": "aa70d1fc0fe96064d93f8dafc4e32293337cca94dd7b46e9be10720d24b32aa9"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/ControlFlowGraph.java",
+      "sha256": "7223a64eb620231e68a57ee31923b64715050464e06ed8b83d699d459bff89fc"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/JavaPrimitive.java",
+      "sha256": "e5d8c66b90b882bfb77e178168f9857deec1a45e428ebddf5b818fe1164e6589"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/JavaValueType.java",
+      "sha256": "32ea43092c8539946c0d1928f51ec035f99e4ba11625587686a7d835295febf7"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/LibraryRegistry.java",
+      "sha256": "da8233a8221d31f0e5b7c7ea166f303bf464b0d259e2dce28e7265f442828f1f"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/McDcReport.java",
+      "sha256": "d0708d8fc552e5436bccf0dc4130ecd8978651a7583ff50bb4afa74987fea197"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/ObjectId.java",
+      "sha256": "3061c1f695cc8ce6a3d0030c96c649da70fa4860a1ec97b2938cf04514363713"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/PrimitiveExecution.java",
+      "sha256": "01ace0461786fd9019c95d7bde4aec7f4df5a3f6511c57643a7fbb9d22df55b8"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/PrimitiveIr.java",
+      "sha256": "3d87e240842aa497e8bf79062de4736789cb792cb2406b2fe8f4807d8da2d2c0"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/RefValue.java",
+      "sha256": "5ee477c7b4dde645ad0b2e29013fdea7344cf48fd796f6180bc4d76d719eefe7"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/ReferenceIdentityPool.java",
+      "sha256": "199b7574fce5415221480cc114e6b1bf2b8d93817601d331775ead6bbc512ea8"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/ReferenceInputs.java",
+      "sha256": "05930f555141bc7243ff4dc29f1218ed4c036d07992053f168b4b413efc019fa"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/Semantics.java",
+      "sha256": "4f03f40f111f2c4d7a933842aade5c8fa458178b6e55de53e9c3a15bc62da8f5"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/SolverContract.java",
+      "sha256": "97dd6a4394b90c562f4511663a15e07594418e8d18c5465208fe27f461b447d9"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/StringTerm.java",
+      "sha256": "ecf194efbc9e58d673360fc94c9e2798e87d4830ce2706e7334d4a1749b2cfe9"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/SymbolicReference.java",
+      "sha256": "d901ed095dd493b3cefdca880dd9a48420d89f4c66cff37251c1e8b9013901ac"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/Terms.java",
+      "sha256": "4442c19815b8c2b7bccd59e3e1b4d49295aa44e5d76a613bb515e077351a4a17"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/TypedHeap.java",
+      "sha256": "25c92dbd1617de2af82e7236e97c862846ae05625a4b7258d538d7243e915935"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/domain/ValueGraph.java",
+      "sha256": "fd761d13c7e363ae22b16058546d75a99a98a1919c714bcdd52ec3a1ff8657f3"
+    }
+  ],
+  "violations": [],
+  "inconclusive": [],
+  "semanticCorrectness": "NOT_CERTIFIED",
+  "transitiveDependencies": "NOT_CHECKED"
+}

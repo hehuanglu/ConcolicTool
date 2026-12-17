@@ -1,0 +1,4 @@
+328767cb95df18f5240f409c5c90eea9bd23822a8763ef75f315d25fcf8d20e8
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:String.TheAlgorithms/java
+String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java:a68e7aa35d443e51fefec2d81e44bcf616c711b1b5536f947aa71a38a246b645

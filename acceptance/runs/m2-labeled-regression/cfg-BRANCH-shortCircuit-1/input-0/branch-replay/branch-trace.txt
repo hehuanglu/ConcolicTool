@@ -1,3 +1,0 @@
-src/main/java/CfgControls.java:152/short-circuit/1=false
-src/main/java/CfgControls.java:149/short-circuit/1=true
-src/main/java/CfgControls.java:148=true

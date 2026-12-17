@@ -1,4 +1,0 @@
-(define-fun |LNarrowStorage;.guarded(SC)C#x#0#0| () (_ BitVec 32)
-  #xffff8000)
-(define-fun |LNarrowStorage;.guarded(SC)C#c#0#1| () (_ BitVec 32)
-  #x00000000)

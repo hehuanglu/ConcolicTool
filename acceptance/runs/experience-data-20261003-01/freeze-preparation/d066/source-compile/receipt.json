@@ -1,0 +1,17 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-preparation/d066/compile-classes",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-preparation/d066/project/Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791106324.054919,
+  "durationSeconds": 0.7816109657287598,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

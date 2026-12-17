@@ -1,0 +1,2 @@
+scope=if,ternary,short-circuit,switch-selector;coverage=MCDC;constant-controls-excluded;not-full-coverage
+src/main/java/NestedEvaluationOrder.java:89	src/main/java/NestedEvaluationOrder.java	505	5

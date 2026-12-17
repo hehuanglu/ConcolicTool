@@ -1,0 +1,8 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+src/main/java/BoundedQueue.java:51/mcdc-condition/0	src/main/java/BoundedQueue.java	359	5
+src/main/java/BoundedQueue.java:51/boolean-value/0	src/main/java/BoundedQueue.java	359	5
+src/main/java/BoundedQueue.java:60	src/main/java/BoundedQueue.java	410	5
+src/main/java/BoundedQueue.java:61/boolean-value/0	src/main/java/BoundedQueue.java	410	5
+src/main/java/BoundedQueue.java:71/operator/1/divisor-nonzero/0	src/main/java/BoundedQueue.java	475	16
+src/main/java/BoundedQueue.java:74	src/main/java/BoundedQueue.java	476	6
+src/main/java/BoundedQueue.java:75/boolean-value/0	src/main/java/BoundedQueue.java	476	6

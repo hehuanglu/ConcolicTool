@@ -24,7 +24,7 @@ public final class Semantics {
         public SourceRef derived(String loweringRole, int ordinal) {
             if (loweringRole.isBlank() || ordinal < 0) throw new IllegalArgumentException("Invalid lowering identity");
             return new SourceRef(snapshotId, fileId, nodeId + "/" + loweringRole + "/" + ordinal,
-                    start, length, nodeId, loweringRole);
+                    start, length, originNodeId, loweringRole);
         }
     }
 

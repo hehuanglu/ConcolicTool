@@ -1,0 +1,16 @@
+src/main/java/CfgControls.java:142/cfg-entry/0/cfg/MCDC/entry
+src/main/java/CfgControls.java:145/cfg/MCDC/eval
+src/main/java/CfgControls.java:145
+src/main/java/CfgControls.java:147
+src/main/java/CfgControls.java:153/cfg/MCDC/condition
+src/main/java/CfgControls.java:153
+src/main/java/CfgControls.java:154
+src/main/java/CfgControls.java:155
+src/main/java/CfgControls.java:148/decision-outcome-true/0/cfg/MCDC/outcome-true
+src/main/java/CfgControls.java:164/cfg/MCDC/return
+src/main/java/CfgControls.java:165
+src/main/java/CfgControls.java:166
+src/main/java/CfgControls.java:167
+src/main/java/CfgControls.java:142/cfg-exit/0/cfg/MCDC/exit
+src/main/java/CfgControls.java:153/boolean-value/0=false:(BOOL > [(INT32 var:LCfgControls;.shortCircuit(I)I#x#0#0), (INT32 const:0)])
+src/main/java/CfgControls.java:153/mcdc-condition/0=false:(BOOL > [(INT32 var:LCfgControls;.shortCircuit(I)I#x#0#0), (INT32 const:0)])

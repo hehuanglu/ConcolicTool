@@ -1,2 +1,0 @@
-(define-fun |LCfgControls;.shortCircuit(I)I#x#0#0| () (_ BitVec 32)
-  #x00000001)

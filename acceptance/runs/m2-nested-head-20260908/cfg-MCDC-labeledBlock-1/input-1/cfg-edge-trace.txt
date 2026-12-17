@@ -1,5 +1,0 @@
-src/main/java/CfgControls.java:439/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
-src/main/java/CfgControls.java:444/cfg/MCDC/condition/edge/TRUE/0
-src/main/java/CfgControls.java:443/decision-outcome-true/0/cfg/MCDC/outcome-true/edge/NORMAL/0
-src/main/java/CfgControls.java:447/cfg/MCDC/break/edge/BREAK/0
-src/main/java/CfgControls.java:453/cfg/MCDC/return/edge/RETURN/0

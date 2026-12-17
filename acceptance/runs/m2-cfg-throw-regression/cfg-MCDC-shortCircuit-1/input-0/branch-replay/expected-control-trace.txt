@@ -1,1 +1,0 @@
-src/main/java/CfgControls.java:153/mcdc-condition/0=false

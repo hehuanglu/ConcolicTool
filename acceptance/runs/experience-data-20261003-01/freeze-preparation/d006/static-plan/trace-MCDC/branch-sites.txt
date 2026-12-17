@@ -1,0 +1,15 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+Array.LeetCode/java/AlternatingGroupsI.java:25	Array.LeetCode/java/AlternatingGroupsI.java	162	9
+Array.LeetCode/java/AlternatingGroupsI.java:31/boolean-value/0	Array.LeetCode/java/AlternatingGroupsI.java	162	9
+Array.LeetCode/java/AlternatingGroupsI.java:41/mcdc-condition/0	Array.LeetCode/java/AlternatingGroupsI.java	196	27
+Array.LeetCode/java/AlternatingGroupsI.java:50/mcdc-condition/0	Array.LeetCode/java/AlternatingGroupsI.java	227	30
+Array.LeetCode/java/AlternatingGroupsI.java:41/boolean-value/0	Array.LeetCode/java/AlternatingGroupsI.java	196	27
+Array.LeetCode/java/AlternatingGroupsI.java:50/boolean-value/0	Array.LeetCode/java/AlternatingGroupsI.java	227	30
+Array.LeetCode/java/AlternatingGroupsI.java:67/mcdc-condition/0	Array.LeetCode/java/AlternatingGroupsI.java	322	30
+Array.LeetCode/java/AlternatingGroupsI.java:78/mcdc-condition/0	Array.LeetCode/java/AlternatingGroupsI.java	356	26
+Array.LeetCode/java/AlternatingGroupsI.java:67/boolean-value/0	Array.LeetCode/java/AlternatingGroupsI.java	322	30
+Array.LeetCode/java/AlternatingGroupsI.java:78/boolean-value/0	Array.LeetCode/java/AlternatingGroupsI.java	356	26
+Array.LeetCode/java/AlternatingGroupsI.java:93/mcdc-condition/0	Array.LeetCode/java/AlternatingGroupsI.java	429	26
+Array.LeetCode/java/AlternatingGroupsI.java:102/mcdc-condition/0	Array.LeetCode/java/AlternatingGroupsI.java	459	26
+Array.LeetCode/java/AlternatingGroupsI.java:93/boolean-value/0	Array.LeetCode/java/AlternatingGroupsI.java	429	26
+Array.LeetCode/java/AlternatingGroupsI.java:102/boolean-value/0	Array.LeetCode/java/AlternatingGroupsI.java	459	26

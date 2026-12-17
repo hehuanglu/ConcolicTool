@@ -1,7 +1,0 @@
-{
-  "check": "snapshot",
-  "verdict": "CAPTURED",
-  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-validation/m2-mcdc-red-seal.json",
-  "sha256": "2b0469746f0bcd7961f1acc70ce4fa0660b8b616453780dde8af994dbcc61b7d",
-  "files": 126
-}

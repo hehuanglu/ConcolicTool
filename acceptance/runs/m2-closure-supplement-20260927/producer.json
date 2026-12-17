@@ -1,0 +1,11 @@
+{
+  "buildRun": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927",
+  "sourceInventorySha256": "5659c2425b92fba37404a31b34c70fbb88ab46bfa5f708cf80160ea65857f3ac",
+  "testReceiptSha256": "ea455e86006fa4ff851207b242b99a7044d2b05ac2ffcd6208220b07e51974a0",
+  "fixtureHashes": {
+    "ChainedLabels": "51ba38d1587ccba03029010b3cc533851a7f37bfef6bd494da42e015402a4e30",
+    "UninitializedLocals": "263ccaf70139b67d451f9b8cc7cfd524f77674c3bda2ffb94b2084b1f9e0b96f",
+    "DefiniteAssignment": "e144d14bdbc6a19ff191c727f2c462ab9d491d7bee7abeac354b39daf7e9105f",
+    "NumericCompositions": "be7fd93369e489a4a1bf13684b3c9e533598a16fb754b961a5c8d2150d0f13ee"
+  }
+}

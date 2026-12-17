@@ -1,0 +1,15 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+String.GeeksForGeeks/java/IsomorphicStrings.java:25	String.GeeksForGeeks/java/IsomorphicStrings.java	192	5
+String.GeeksForGeeks/java/IsomorphicStrings.java:31/boolean-value/0	String.GeeksForGeeks/java/IsomorphicStrings.java	192	5
+String.GeeksForGeeks/java/IsomorphicStrings.java:53	String.GeeksForGeeks/java/IsomorphicStrings.java	413	5
+String.GeeksForGeeks/java/IsomorphicStrings.java:59/boolean-value/0	String.GeeksForGeeks/java/IsomorphicStrings.java	413	5
+String.GeeksForGeeks/java/IsomorphicStrings.java:65	String.GeeksForGeeks/java/IsomorphicStrings.java	577	40
+String.GeeksForGeeks/java/IsomorphicStrings.java:66/short-circuit/1	String.GeeksForGeeks/java/IsomorphicStrings.java	577	18
+String.GeeksForGeeks/java/IsomorphicStrings.java:73/mcdc-condition/0	String.GeeksForGeeks/java/IsomorphicStrings.java	599	18
+String.GeeksForGeeks/java/IsomorphicStrings.java:67/boolean-value/0	String.GeeksForGeeks/java/IsomorphicStrings.java	577	18
+String.GeeksForGeeks/java/IsomorphicStrings.java:73/boolean-value/0	String.GeeksForGeeks/java/IsomorphicStrings.java	599	18
+String.GeeksForGeeks/java/IsomorphicStrings.java:82	String.GeeksForGeeks/java/IsomorphicStrings.java	823	40
+String.GeeksForGeeks/java/IsomorphicStrings.java:83/short-circuit/1	String.GeeksForGeeks/java/IsomorphicStrings.java	823	18
+String.GeeksForGeeks/java/IsomorphicStrings.java:90/mcdc-condition/0	String.GeeksForGeeks/java/IsomorphicStrings.java	845	18
+String.GeeksForGeeks/java/IsomorphicStrings.java:84/boolean-value/0	String.GeeksForGeeks/java/IsomorphicStrings.java	823	18
+String.GeeksForGeeks/java/IsomorphicStrings.java:90/boolean-value/0	String.GeeksForGeeks/java/IsomorphicStrings.java	845	18

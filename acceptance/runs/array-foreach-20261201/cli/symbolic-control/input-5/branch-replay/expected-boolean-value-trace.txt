@@ -1,0 +1,1 @@
+src/main/java/ArrayForEachFixture.java:155/boolean-value/0=true

@@ -1,0 +1,6 @@
+0	BOOLEAN_VALUE	src/main/java/CfgControls.java:153/boolean-value/0=true
+1	CONTROL	src/main/java/CfgControls.java:153/mcdc-condition/0=true
+2	BOOLEAN_VALUE	src/main/java/CfgControls.java:156/boolean-value/0=true
+3	CONTROL	src/main/java/CfgControls.java:156/mcdc-condition/0=true
+4	BOOLEAN_VALUE	src/main/java/CfgControls.java:160/boolean-value/0=true
+5	CONTROL	src/main/java/CfgControls.java:160/mcdc-condition/0=true

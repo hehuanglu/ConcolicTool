@@ -1,0 +1,1 @@
+{"schema":"jcat-replay-observation","schemaVersion":2,"exception":"","uncheckedAliasRoots":[],"roots":{"LSearchCli;.index(Ljava/lang/String;)Z#text#0#0":{"type":"java.lang.String","kind":"REFERENCE","alias":"LSearchCli;.index(Ljava/lang/String;)Z#text#0#0","units":[97]}}}

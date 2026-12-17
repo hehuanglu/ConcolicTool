@@ -1,1 +1,0 @@
-src/main/java/LogicalAssignment.java:20/short-circuit/1=true

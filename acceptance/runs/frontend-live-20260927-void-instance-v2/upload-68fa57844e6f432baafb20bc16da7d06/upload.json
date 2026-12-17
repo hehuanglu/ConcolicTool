@@ -1,0 +1,19 @@
+{
+  "id": "68fa57844e6f432baafb20bc16da7d06",
+  "filename": "Overloads.java",
+  "sha256": "319937b2dd1a6d308ada87589fc09e699d71dfa146f0298eb41b2c9e305dd097",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-live-20260927-void-instance-v2/upload-68fa57844e6f432baafb20bc16da7d06/upload/Overloads.java",
+  "methods": [
+    {
+      "signature": "Overloads#f(I)I",
+      "label": "Overloads.f(int) → int",
+      "limitation": ""
+    },
+    {
+      "signature": "Overloads#f(J)J",
+      "label": "Overloads.f(long) → long",
+      "limitation": ""
+    }
+  ],
+  "diagnostics": []
+}

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-preparation/d100/compile-classes",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-preparation/d100/project/String.GeeksForGeeks/java/KthNonRepeatingCharacter.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791106335.1961222,
+  "durationSeconds": 0.551001787185669,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

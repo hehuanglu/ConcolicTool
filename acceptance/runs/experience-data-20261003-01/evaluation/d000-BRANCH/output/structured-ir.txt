@@ -1,0 +1,53 @@
+STMT Array.GeeksForGeeks/java/BinarySearch.java:16 block
+STMT Array.GeeksForGeeks/java/BinarySearch.java:17 block
+STMT Array.GeeksForGeeks/java/BinarySearch.java:19 eval
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:19 INT32 assign LBinarySearch;.binarySearch([II)I#low 0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:21 INT32 literal  0 storage=int
+STMT Array.GeeksForGeeks/java/BinarySearch.java:22 eval
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:22 INT32 assign LBinarySearch;.binarySearch([II)I#high 0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:24 INT32 -  0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:25 INT32 array-length  0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:26 REFERENCE variable LBinarySearch;.binarySearch([II)I#arr#0#0 0 storage=int[]
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:28 INT32 literal  1 storage=int
+STMT Array.GeeksForGeeks/java/BinarySearch.java:29 while
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:30 BOOL <=  0 storage=boolean
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:31 INT32 variable LBinarySearch;.binarySearch([II)I#low 0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:32 INT32 variable LBinarySearch;.binarySearch([II)I#high 0 storage=int
+STMT Array.GeeksForGeeks/java/BinarySearch.java:33 block
+STMT Array.GeeksForGeeks/java/BinarySearch.java:34 block
+STMT Array.GeeksForGeeks/java/BinarySearch.java:36 eval
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:36 INT32 assign LBinarySearch;.binarySearch([II)I#0#mid 0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:38 INT32 +  0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:39 INT32 variable LBinarySearch;.binarySearch([II)I#low 0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:40 INT32 /  0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:42 INT32 -  0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:43 INT32 variable LBinarySearch;.binarySearch([II)I#high 0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:44 INT32 variable LBinarySearch;.binarySearch([II)I#low 0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:45 INT32 literal  2 storage=int
+STMT Array.GeeksForGeeks/java/BinarySearch.java:46 if
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:47 BOOL ==  0 storage=boolean
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:48 INT32 array-read  0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:49 REFERENCE variable LBinarySearch;.binarySearch([II)I#arr#0#0 0 storage=int[]
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:50 INT32 variable LBinarySearch;.binarySearch([II)I#0#mid 0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:51 INT32 variable LBinarySearch;.binarySearch([II)I#x#0#1 0 storage=int
+STMT Array.GeeksForGeeks/java/BinarySearch.java:52 return
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:53 INT32 variable LBinarySearch;.binarySearch([II)I#0#mid 0 storage=int
+STMT Array.GeeksForGeeks/java/BinarySearch.java:46/else.empty/0 block
+STMT Array.GeeksForGeeks/java/BinarySearch.java:54 if
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:55 BOOL <  0 storage=boolean
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:56 INT32 array-read  0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:57 REFERENCE variable LBinarySearch;.binarySearch([II)I#arr#0#0 0 storage=int[]
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:58 INT32 variable LBinarySearch;.binarySearch([II)I#0#mid 0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:59 INT32 variable LBinarySearch;.binarySearch([II)I#x#0#1 0 storage=int
+STMT Array.GeeksForGeeks/java/BinarySearch.java:60 eval
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:61 INT32 assign LBinarySearch;.binarySearch([II)I#low 0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:63 INT32 +  0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:64 INT32 variable LBinarySearch;.binarySearch([II)I#0#mid 0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:65 INT32 literal  1 storage=int
+STMT Array.GeeksForGeeks/java/BinarySearch.java:66 eval
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:67 INT32 assign LBinarySearch;.binarySearch([II)I#high 0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:69 INT32 -  0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:70 INT32 variable LBinarySearch;.binarySearch([II)I#0#mid 0 storage=int
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:71 INT32 literal  1 storage=int
+STMT Array.GeeksForGeeks/java/BinarySearch.java:72 return
+EXPR Array.GeeksForGeeks/java/BinarySearch.java:73 INT32 literal  -1 storage=int

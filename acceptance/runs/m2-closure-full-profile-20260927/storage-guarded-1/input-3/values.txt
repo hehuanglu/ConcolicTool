@@ -1,0 +1,4 @@
+x:short/INT32=16384
+c:char/INT32=0
+returnType=char
+outcome=16385

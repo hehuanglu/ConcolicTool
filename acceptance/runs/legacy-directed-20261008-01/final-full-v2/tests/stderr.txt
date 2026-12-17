@@ -1,0 +1,2 @@
+DGN-1 output-create diagnostic: /Users/hahoangloc/Working/ConcolicTool/acceptance/runs/legacy-directed-20261008-01/final-full-v2/raw-replays/diagnostic-f7c711c4-9283-4fdd-a237-52a25187c0f6/run.diagnostic-31a01bb5-67d3-4b8d-a0fe-15d66813a3b1
+DGN-1 output-create diagnostic: /var/folders/75/6_tyjkx53z18r176lxlb7xv80000gn/T/junit13277048082101025880/junit6917021118477142198/run.diagnostic-a454f9c2-b89d-44b9-b787-194b8cbadf31

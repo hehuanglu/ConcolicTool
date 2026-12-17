@@ -1,0 +1,14 @@
+{"elapsedNanos":42344167,"event":"INPUT_START","input":0,"producerQuery":-1}
+{"elapsedNanos":3411328917,"event":"VERIFIED","input":0,"newGoals":2,"producerQuery":-1,"witnessedEdges":2,"witnessedPairs":0}
+{"elapsedNanos":3445243334,"event":"QUERY","query":0,"status":"SAT"}
+{"elapsedNanos":3456119375,"event":"QUERY","query":1,"status":"UNSAT"}
+{"elapsedNanos":3463108542,"event":"QUERY","query":2,"status":"SAT"}
+{"elapsedNanos":3466937292,"event":"QUERY","query":3,"status":"UNSAT"}
+{"elapsedNanos":3469975959,"event":"INPUT_START","input":1,"producerQuery":0}
+{"elapsedNanos":6611628792,"event":"VERIFIED","input":1,"newGoals":1,"producerQuery":0,"witnessedEdges":3,"witnessedPairs":1}
+{"elapsedNanos":6614969834,"event":"QUERY","query":4,"status":"SAT"}
+{"elapsedNanos":6618541750,"event":"QUERY","query":5,"status":"UNSAT"}
+{"elapsedNanos":6620183709,"event":"INPUT_START","input":2,"producerQuery":2}
+{"elapsedNanos":9938387625,"event":"VERIFIED","input":2,"newGoals":1,"producerQuery":2,"witnessedEdges":4,"witnessedPairs":2}
+{"elapsedNanos":9941022625,"event":"QUERY","query":6,"status":"SAT"}
+{"elapsedNanos":9943390000,"event":"QUERY","query":7,"status":"UNSAT"}

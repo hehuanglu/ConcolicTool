@@ -1,0 +1,9 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+src/main/java/M3Checkpoint.java:344/mcdc-condition/0	src/main/java/M3Checkpoint.java	1204	7
+src/main/java/M3Checkpoint.java:347/mcdc-condition/0	src/main/java/M3Checkpoint.java	1215	4
+src/main/java/M3Checkpoint.java:350/mcdc-condition/0	src/main/java/M3Checkpoint.java	1223	10
+src/main/java/M3Checkpoint.java:355/mcdc-condition/0	src/main/java/M3Checkpoint.java	1237	7
+src/main/java/M3Checkpoint.java:344/boolean-value/0	src/main/java/M3Checkpoint.java	1204	7
+src/main/java/M3Checkpoint.java:347/boolean-value/0	src/main/java/M3Checkpoint.java	1215	4
+src/main/java/M3Checkpoint.java:350/boolean-value/0	src/main/java/M3Checkpoint.java	1223	10
+src/main/java/M3Checkpoint.java:355/boolean-value/0	src/main/java/M3Checkpoint.java	1237	7

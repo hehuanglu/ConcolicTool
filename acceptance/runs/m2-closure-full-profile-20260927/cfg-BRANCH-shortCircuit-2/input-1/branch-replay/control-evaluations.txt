@@ -1,0 +1,5 @@
+0	src/main/java/CfgControls.java:152/short-circuit/1=true
+1	src/main/java/CfgControls.java:156/mcdc-condition/0=true
+2	src/main/java/CfgControls.java:149/short-circuit/1=false
+3	src/main/java/CfgControls.java:160/mcdc-condition/0=true
+4	src/main/java/CfgControls.java:148=true

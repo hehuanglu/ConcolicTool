@@ -1,0 +1,7 @@
+0	src/main/java/CfgControls.java:392=true
+1	src/main/java/CfgControls.java:405=true
+2	src/main/java/CfgControls.java:413=true
+3	src/main/java/CfgControls.java:392=true
+4	src/main/java/CfgControls.java:405=true
+5	src/main/java/CfgControls.java:413=true
+6	src/main/java/CfgControls.java:392=false

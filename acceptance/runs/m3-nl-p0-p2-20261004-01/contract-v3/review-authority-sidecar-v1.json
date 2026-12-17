@@ -1,0 +1,34 @@
+{
+  "schema": "jcat-review-authority-sidecar",
+  "schemaVersion": 1,
+  "legacyEvidenceV1": "UNCHANGED; delegated records are not passed as user review quotes to generic evidence v1",
+  "humanWorkflowApproval": {
+    "kind": "USER_APPROVAL",
+    "quote": "approve\n",
+    "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+    "timestamp": "2026-09-27T18:39:13.839Z",
+    "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a",
+    "scope": "m3-workflow-v1 technical autonomy; not new per-oracle human review"
+  },
+  "currentContractReview": {
+    "kind": "DELEGATED_TECHNICAL_REVIEW",
+    "delegation": {
+      "ledger": "FINAL_APPROVAL.md",
+      "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+      "timestamp": "2026-09-27T18:39:13.839Z",
+      "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a"
+    },
+    "reviewer": "assistant",
+    "subjectSha256": "5bea6f7cbe0c584adde2d4bc475b21c44f8a12864220ab447ad1bd71a0234e8a",
+    "subjectPath": "acceptance/runs/m3-nl-p0-p2-20261004-01/contract-v3/operation-matrix.json",
+    "scope": "checkpoint scope reconciliation and explicit undecided context candidates",
+    "oracleAssets": {
+      "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/independent-oracle/runtime/stdout.txt": "2897590b7ffc7441fd65b44f4277d3ef3c41a9070aeab70cc7bc3e4c3159bc36",
+      "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/small-change-review.json": "2409e803889211bf3c05263e1d3ce5e738db4e20d4b34c73f660b2013a0ec865",
+      "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/scope-test-delta-review.json": "1c6c8ff444aa2d57cf71f5aa94982f4c5c434d089f52c441e4c2d9ec2dab36b5",
+      "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/ExperienceJava11Oracle.java": "1f58849e21d9be6622918724bb7e5e781ea956a7fd9efb2f3450eb953ddc6162"
+    },
+    "oracleAssetStatus": "HISTORICAL_REVIEW_REFERENCES_HASH_VERIFIED; NO_NEW_ORACLE_REAPPROVAL"
+  },
+  "milestoneAcceptance": false
+}

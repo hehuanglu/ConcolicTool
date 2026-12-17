@@ -1,0 +1,2 @@
+src/main/java/ChainedLabels.java:266/boolean-value/0
+src/main/java/ChainedLabels.java:276/boolean-value/0

@@ -1,0 +1,22 @@
+coverage=MCDC
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/CfgControls.java:314/cfg-entry/0/cfg/MCDC/entry
+exit=src/main/java/CfgControls.java:314/cfg-exit/0/cfg/MCDC/exit
+exceptionalExit=src/main/java/CfgControls.java:314/cfg-throw/0/cfg/MCDC/throw
+NODE	src/main/java/CfgControls.java:314/cfg-entry/0/cfg/MCDC/entry	ENTRY	src/main/java/CfgControls.java	1516	74	src/main/java/CfgControls.java:314	cfg-entry
+EDGE	src/main/java/CfgControls.java:314/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0	src/main/java/CfgControls.java:314/cfg-entry/0/cfg/MCDC/entry	src/main/java/CfgControls.java:317/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:314/cfg-exit/0/cfg/MCDC/exit	EXIT	src/main/java/CfgControls.java	1516	74	src/main/java/CfgControls.java:314	cfg-exit
+NODE	src/main/java/CfgControls.java:314/cfg-throw/0/cfg/MCDC/throw	THROW	src/main/java/CfgControls.java	1516	74	src/main/java/CfgControls.java:314	cfg-throw
+NODE	src/main/java/CfgControls.java:317/cfg/MCDC/eval	EVAL	src/main/java/CfgControls.java	1530	3	src/main/java/CfgControls.java:317	source
+EDGE	src/main/java/CfgControls.java:317/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/CfgControls.java:317/cfg/MCDC/eval	src/main/java/CfgControls.java:322/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:320/cfg/MCDC/do	DO_LOOP	src/main/java/CfgControls.java	1543	21	src/main/java/CfgControls.java:320	source
+DECISION_SITE	src/main/java/CfgControls.java:320/cfg/MCDC/do	src/main/java/CfgControls.java:320
+EDGE	src/main/java/CfgControls.java:320/cfg/MCDC/do/edge/TRUE/0	src/main/java/CfgControls.java:320/cfg/MCDC/do	src/main/java/CfgControls.java:320/do.back/0/cfg/MCDC/back	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/CfgControls.java:320/cfg/MCDC/do/edge/FALSE/1	src/main/java/CfgControls.java:320/cfg/MCDC/do	src/main/java/CfgControls.java:328/cfg/MCDC/return	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/CfgControls.java:320/do.back/0/cfg/MCDC/back	JUMP	src/main/java/CfgControls.java	1543	21	src/main/java/CfgControls.java:320	do.back
+EDGE	src/main/java/CfgControls.java:320/do.back/0/cfg/MCDC/back/edge/BACK/0	src/main/java/CfgControls.java:320/do.back/0/cfg/MCDC/back	src/main/java/CfgControls.java:322/cfg/MCDC/eval	BACK	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:322/cfg/MCDC/eval	EVAL	src/main/java/CfgControls.java	1547	4	src/main/java/CfgControls.java:322	source
+EDGE	src/main/java/CfgControls.java:322/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/CfgControls.java:322/cfg/MCDC/eval	src/main/java/CfgControls.java:320/cfg/MCDC/do	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:328/cfg/MCDC/return	RETURN	src/main/java/CfgControls.java	1573	11	src/main/java/CfgControls.java:328	source
+EDGE	src/main/java/CfgControls.java:328/cfg/MCDC/return/edge/RETURN/0	src/main/java/CfgControls.java:328/cfg/MCDC/return	src/main/java/CfgControls.java:314/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/CfgControls.java:320/loop-decision	src/main/java/CfgControls.java:322/cfg/MCDC/eval	src/main/java/CfgControls.java:328/cfg/MCDC/return	src/main/java/CfgControls.java:320/cfg/MCDC/do

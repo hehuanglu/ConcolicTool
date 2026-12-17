@@ -1,8 +1,0 @@
--------------------------------------------------------------------------------
-Test set: jcat.domain.PrimitiveSliceTest
--------------------------------------------------------------------------------
-Tests run: 12, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 12.064 s <<< FAILURE! - in jcat.domain.PrimitiveSliceTest
-logicalAssignmentShortCircuitsDivision(jcat.domain.PrimitiveSliceTest)  Time elapsed: 1.192 s  <<< FAILURE!
-java.lang.AssertionError
-	at jcat.domain.PrimitiveSliceTest.logicalAssignmentShortCircuitsDivision(PrimitiveSliceTest.java:78)
-

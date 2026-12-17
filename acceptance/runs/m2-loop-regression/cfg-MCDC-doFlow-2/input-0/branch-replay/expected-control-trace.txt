@@ -1,3 +1,0 @@
-src/main/java/CfgControls.java:320=true
-src/main/java/CfgControls.java:320=true
-src/main/java/CfgControls.java:320=false

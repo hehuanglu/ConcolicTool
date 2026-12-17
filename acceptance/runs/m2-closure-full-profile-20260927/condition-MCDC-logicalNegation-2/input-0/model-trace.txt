@@ -1,0 +1,30 @@
+src/main/java/ConditionConsumers.java:276/cfg-entry/0/cfg/MCDC/entry
+src/main/java/ConditionConsumers.java:281/cfg/MCDC/condition
+src/main/java/ConditionConsumers.java:281
+src/main/java/ConditionConsumers.java:282
+src/main/java/ConditionConsumers.java:283
+src/main/java/ConditionConsumers.java:285/expression-value/2/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:285/ternary-condition-value/1
+src/main/java/ConditionConsumers.java:286
+src/main/java/ConditionConsumers.java:287
+src/main/java/ConditionConsumers.java:288
+src/main/java/ConditionConsumers.java:285/cfg/MCDC/ternary-condition
+src/main/java/ConditionConsumers.java:285/ternary-condition-value/1
+src/main/java/ConditionConsumers.java:285/expression-value/0/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:285/consumer-value/0
+src/main/java/ConditionConsumers.java:289
+src/main/java/ConditionConsumers.java:285/cfg/MCDC/condition
+src/main/java/ConditionConsumers.java:285/consumer-value/0
+src/main/java/ConditionConsumers.java:277/decision-outcome-true/0/cfg/MCDC/outcome-true
+src/main/java/ConditionConsumers.java:291/cfg/MCDC/return
+src/main/java/ConditionConsumers.java:292
+src/main/java/ConditionConsumers.java:276/cfg-exit/0/cfg/MCDC/exit
+src/main/java/ConditionConsumers.java:281/boolean-value/0=false:(BOOL > [(INT32 var:LConditionConsumers;.logicalNegation(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:281/mcdc-condition/0=false:(BOOL > [(INT32 var:LConditionConsumers;.logicalNegation(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:286/boolean-value/0=true:(BOOL < [(INT32 var:LConditionConsumers;.logicalNegation(I)I#x#0#0), (INT32 const:2)])
+src/main/java/ConditionConsumers.java:285/ternary-condition-value/1/boolean-value/0=true:(BOOL < [(INT32 var:LConditionConsumers;.logicalNegation(I)I#x#0#0), (INT32 const:2)])
+src/main/java/ConditionConsumers.java:285/ternary-condition-value/1/boolean-value/0=true:(BOOL < [(INT32 var:LConditionConsumers;.logicalNegation(I)I#x#0#0), (INT32 const:2)])
+src/main/java/ConditionConsumers.java:285=true:(BOOL < [(INT32 var:LConditionConsumers;.logicalNegation(I)I#x#0#0), (INT32 const:2)])
+src/main/java/ConditionConsumers.java:285/consumer-value/0/boolean-value/0=true:(BOOL const:1)
+src/main/java/ConditionConsumers.java:285/consumer-value/0/boolean-value/0=true:(BOOL const:1)
+src/main/java/ConditionConsumers.java:285/mcdc-condition/0=true:(BOOL const:1)

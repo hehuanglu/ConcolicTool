@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/bin/zsh",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/reviews/run-guide-check-20260927/README-quickstart.sh"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool/finaltool",
+  "scriptSha256": "0968d25e3f78d5dcfb77dbac7e0077d4a4c905d137b3109216c2678e00eb7561",
+  "exitCode": 0,
+  "durationSeconds": 18.382431983947754,
+  "scope": "README_QUICKSTART_FROM_FINALTOOL_CWD_NOT_FULL_GATE"
+}

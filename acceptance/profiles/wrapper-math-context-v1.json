@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "revision": "wrapper-math-context-v1",
+  "authority": "User current checkpoint extension plus existing M3 technical/oracle delegation; no new approval record",
+  "semanticSources": [
+    "Java11 JLS 5.1.7/5.1.8/5.2/5.3/5.6/15.7/15.12/15.25",
+    "pinned Java11 wrapper/Math API and 11.0.27 source/runtime"
+  ],
+  "signatures": {
+    "java.lang.Integer": [
+      "valueOf(I)Ljava/lang/Integer;",
+      "intValue()I",
+      "byteValue()B",
+      "shortValue()S",
+      "longValue()J",
+      "equals(Ljava/lang/Object;)Z",
+      "compare(II)I"
+    ],
+    "java.lang.Boolean": [
+      "valueOf(Z)Ljava/lang/Boolean;",
+      "booleanValue()Z",
+      "equals(Ljava/lang/Object;)Z",
+      "compare(ZZ)I"
+    ],
+    "java.lang.Character": [
+      "valueOf(C)Ljava/lang/Character;",
+      "charValue()C",
+      "equals(Ljava/lang/Object;)Z",
+      "compare(CC)I"
+    ],
+    "java.lang.Math": [
+      "abs(I)I",
+      "abs(J)J",
+      "min(II)I",
+      "min(JJ)J",
+      "max(II)I",
+      "max(JJ)J",
+      "addExact(II)I",
+      "addExact(JJ)J",
+      "subtractExact(II)I",
+      "subtractExact(JJ)J",
+      "multiplyExact(II)I",
+      "multiplyExact(JJ)J"
+    ]
+  },
+  "contexts": [
+    {
+      "context": "parameters",
+      "decision": "typed wrapper input/null/alias; general Object rejected"
+    },
+    {
+      "context": "local initialization",
+      "decision": "identity-preserving reference or exact primitive boxing"
+    },
+    {
+      "context": "assignment",
+      "decision": "same as initialization; rebinding keeps original caller root"
+    },
+    {
+      "context": "returns",
+      "decision": "input alias or scoped boxing; unproven derived identities guarded"
+    },
+    {
+      "context": "conditional",
+      "decision": "JDT Java11 result type; selected branch converted exactly once"
+    },
+    {
+      "context": "primitive expression",
+      "decision": "unbox before later operands; numeric promotion or Bool"
+    },
+    {
+      "context": "invocation argument",
+      "decision": "resolved parameter conversions in evaluation order"
+    },
+    {
+      "context": "equals Object argument",
+      "decision": "scoped wrapper/String/array/List/null or boxed scoped primitive only"
+    },
+    {
+      "context": "primitive cast",
+      "decision": "unbox then primitive narrowing/widening"
+    },
+    {
+      "context": "wrapper cast",
+      "decision": "explicit UNSUPPORTED"
+    },
+    {
+      "context": "boxed increment/compound",
+      "decision": "explicit UNSUPPORTED"
+    },
+    {
+      "context": "switch wrapper selector",
+      "decision": "explicit UNSUPPORTED"
+    },
+    {
+      "context": "primitive array initializer/write/index/length",
+      "decision": "shared unboxing before primitive carrier conversion; existing array kinds/bounds only"
+    },
+    {
+      "context": "constant narrowing plus Character boxing",
+      "decision": "Java11 assignment context only, validated source; invocation narrowing excluded"
+    }
+  ],
+  "staticQualification": {
+    "typeName": "SUPPORTED",
+    "qualifiedTypeName": "SUPPORTED",
+    "staticImport": "SUPPORTED",
+    "expressionQualifier": "UNSUPPORTED_STATIC_QUALIFIER: qualifier evaluation not implemented"
+  },
+  "identity": {
+    "input": "fresh constructor materialization per graph ID with supported alias roots",
+    "derived": "Boolean all, Integer -128..127, Character 0..127 cache IDs; outside guard reference equality and escaping identity; payload operations supported"
+  },
+  "bounds": {
+    "string": 16,
+    "container": 8,
+    "loop": 3,
+    "depth": 3,
+    "paths": 100,
+    "queryMs": 5000,
+    "jobMs": 60000,
+    "seed": 0
+  },
+  "declarations": {
+    "parameters": [
+      "Integer",
+      "Boolean",
+      "Character"
+    ],
+    "locals": [
+      "Integer",
+      "Boolean",
+      "Character"
+    ],
+    "returns": [
+      "Integer",
+      "Boolean",
+      "Character"
+    ],
+    "fields": "UNSUPPORTED",
+    "objectParameters": "UNSUPPORTED",
+    "wrapperConstructors": "UNSUPPORTED_IN_TARGET; codec internally uses constructors to preserve graph identities"
+  },
+  "proofs": [
+    "references/cache/2026-10-03-wrapper-v1/manifest.json",
+    "acceptance/runs/checkpoint-wbm-20261003-01/cache-probe/runtime/stdout.txt"
+  ]
+}

@@ -1,4 +1,0 @@
-policy=MASKING_SHORT_CIRCUIT
-scope=observed-witness-pairs;not-infeasibility-proof
-WITNESS	src/main/java/CfgControls.java:197/decision	src/main/java/CfgControls.java:199/cfg/MCDC/condition	input-1	input-1	condition=false->true	decision=false->true
-WITNESS	src/main/java/CfgControls.java:197/decision	src/main/java/CfgControls.java:202/cfg/MCDC/condition	input-1	input-2	condition=true->false	decision=true->false

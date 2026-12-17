@@ -1,0 +1,16 @@
+src/main/java/ConditionConsumers.java:227/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/ConditionConsumers.java:230/cfg/BRANCH/condition
+src/main/java/ConditionConsumers.java:230
+src/main/java/ConditionConsumers.java:231
+src/main/java/ConditionConsumers.java:232
+src/main/java/ConditionConsumers.java:233/cfg/BRANCH/condition
+src/main/java/ConditionConsumers.java:233
+src/main/java/ConditionConsumers.java:234
+src/main/java/ConditionConsumers.java:235
+src/main/java/ConditionConsumers.java:237
+src/main/java/ConditionConsumers.java:238
+src/main/java/ConditionConsumers.java:239
+src/main/java/ConditionConsumers.java:227/cfg-throw/0/cfg/BRANCH/throw
+src/main/java/ConditionConsumers.java:230/boolean-value/0=true:(BOOL > [(INT32 var:LConditionConsumers;.incompleteDecision(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:229/short-circuit/1=true:(BOOL > [(INT32 var:LConditionConsumers;.incompleteDecision(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:234/operator/1/divisor-nonzero/0=false:(BOOL != [(INT32 - [(INT32 var:LConditionConsumers;.incompleteDecision(I)I#x#0#0), (INT32 const:1)]), (INT32 const:0)])

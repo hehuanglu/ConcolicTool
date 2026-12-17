@@ -1,0 +1,13 @@
+src/main/java/NumericCompositions.java:18/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+src/main/java/NumericCompositions.java:21/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:28/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:38/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:48/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:62/expression-value/6/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:62/expression-value/5/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:62/expression-value/4/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:68/cfg/MCDC/ternary-condition/edge/TRUE/0
+src/main/java/NumericCompositions.java:62/expression-value/2/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:62/expression-value/1/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:62/expression-value/0/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:74/cfg/MCDC/return/edge/RETURN/0

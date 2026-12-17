@@ -1,0 +1,6 @@
+src/main/java/BoundedQueue.java:12/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/BoundedQueue.java:13/cfg/BRANCH/if/edge/FALSE/1
+src/main/java/BoundedQueue.java:13/decision-outcome-false/0/cfg/BRANCH/outcome-false/edge/NORMAL/0
+src/main/java/BoundedQueue.java:33/cfg/BRANCH/if/edge/FALSE/1
+src/main/java/BoundedQueue.java:33/decision-outcome-false/0/cfg/BRANCH/outcome-false/edge/NORMAL/0
+src/main/java/BoundedQueue.java:39/cfg/BRANCH/return/edge/RETURN/0

@@ -1,0 +1,18 @@
+STMT src/main/java/ConditionConsumers.java:201 block
+STMT src/main/java/ConditionConsumers.java:202 if
+EXPR src/main/java/ConditionConsumers.java:203 BOOL >  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:204 INT32 /  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:205 INT32 literal  10 storage=int
+EXPR src/main/java/ConditionConsumers.java:206 INT32 variable LConditionConsumers;.conditionException(I)I#x#0#0 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:208 INT32 ?:  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:209 BOOL >  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:210 INT32 variable LConditionConsumers;.conditionException(I)I#x#0#0 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:211 INT32 literal  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:212 INT32 literal  1 storage=int
+EXPR src/main/java/ConditionConsumers.java:213 INT32 literal  2 storage=int
+EXPR src/main/java/ConditionConsumers.java:214 INT32 literal  0 storage=int
+STMT src/main/java/ConditionConsumers.java:215 return
+EXPR src/main/java/ConditionConsumers.java:216 INT32 literal  7 storage=int
+STMT src/main/java/ConditionConsumers.java:202/else.empty/0 block
+STMT src/main/java/ConditionConsumers.java:217 return
+EXPR src/main/java/ConditionConsumers.java:218 INT32 literal  9 storage=int

@@ -1,0 +1,20 @@
+Array.GeeksForGeeks/java/BinarySearch.java:16/cfg-entry/0/cfg/MCDC/entry
+Array.GeeksForGeeks/java/BinarySearch.java:19/cfg/MCDC/eval
+Array.GeeksForGeeks/java/BinarySearch.java:19
+Array.GeeksForGeeks/java/BinarySearch.java:21
+Array.GeeksForGeeks/java/BinarySearch.java:22/cfg/MCDC/eval
+Array.GeeksForGeeks/java/BinarySearch.java:22
+Array.GeeksForGeeks/java/BinarySearch.java:24
+Array.GeeksForGeeks/java/BinarySearch.java:25
+Array.GeeksForGeeks/java/BinarySearch.java:26
+Array.GeeksForGeeks/java/BinarySearch.java:28
+Array.GeeksForGeeks/java/BinarySearch.java:29/cfg/MCDC/while
+Array.GeeksForGeeks/java/BinarySearch.java:30
+Array.GeeksForGeeks/java/BinarySearch.java:31
+Array.GeeksForGeeks/java/BinarySearch.java:32
+Array.GeeksForGeeks/java/BinarySearch.java:72/cfg/MCDC/return
+Array.GeeksForGeeks/java/BinarySearch.java:73
+Array.GeeksForGeeks/java/BinarySearch.java:16/cfg-exit/0/cfg/MCDC/exit
+Array.GeeksForGeeks/java/BinarySearch.java:25/receiver-nonnull/0=true:(BOOL != [(INT32 var:LBinarySearch;.binarySearch([II)I#arr#0#0), (INT32 const:0)])
+Array.GeeksForGeeks/java/BinarySearch.java:30/boolean-value/0=false:(BOOL <= [(INT32 const:0), (INT32 - [(INT32 ite [(BOOL == [(INT32 var:LBinarySearch;.binarySearch([II)I#arr#0#0), (INT32 const:1)]), (INT32 var:LBinarySearch;.binarySearch([II)I/reference-pool/1/length), (INT32 const:0)]), (INT32 const:1)])])
+Array.GeeksForGeeks/java/BinarySearch.java:29=false:(BOOL <= [(INT32 const:0), (INT32 - [(INT32 ite [(BOOL == [(INT32 var:LBinarySearch;.binarySearch([II)I#arr#0#0), (INT32 const:1)]), (INT32 var:LBinarySearch;.binarySearch([II)I/reference-pool/1/length), (INT32 const:0)]), (INT32 const:1)])])

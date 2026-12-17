@@ -1,0 +1,7 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+src/main/java/CfgControls.java:392	src/main/java/CfgControls.java	1817	3
+src/main/java/CfgControls.java:393/boolean-value/0	src/main/java/CfgControls.java	1817	3
+src/main/java/CfgControls.java:405	src/main/java/CfgControls.java	1867	3
+src/main/java/CfgControls.java:406/boolean-value/0	src/main/java/CfgControls.java	1867	3
+src/main/java/CfgControls.java:414/mcdc-condition/0	src/main/java/CfgControls.java	1880	4
+src/main/java/CfgControls.java:414/boolean-value/0	src/main/java/CfgControls.java	1880	4

@@ -1,1 +1,0 @@
-class X { org.eclipse.jdt.core.dom.ASTNode x; }

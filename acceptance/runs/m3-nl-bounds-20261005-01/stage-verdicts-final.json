@@ -1,0 +1,326 @@
+{
+  "integratedTechnicalGate": "BLOCKED_CONTEXT_RESOURCE_REPEATS_DGN_AND_HISTORICAL_INTEGRITY",
+  "fullJUnit": {
+    "tests": 267,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "profileGate": "SCOPED_PROFILE_GATES_PASS",
+  "failedGateSteps": [],
+  "profileStages": {
+    "process:PASS": 584,
+    "solver:PASS": 522,
+    "materialization:PASS": 584,
+    "driver:PASS": 584,
+    "oracle:PARTIAL": 584,
+    "solver:NOT_RUN": 62
+  },
+  "profileQueryStatuses": {
+    "UNSAT": 3672,
+    "SAT": 1850
+  },
+  "contextStages": {
+    "process:PASS": 19,
+    "solver:PASS": 15,
+    "materialization:PASS": 19,
+    "driver:PASS": 19,
+    "oracle:PARTIAL": 19,
+    "solver:PARTIAL": 4
+  },
+  "contextWitnesses": {
+    "SCOPED_CONCRETE_ORACLE_REPLAYS_PASS": 11
+  },
+  "contextRepeats": {
+    "CONSISTENT_SCOPED_BYTES": 4,
+    "INCONCLUSIVE": 15,
+    "DIFFERENT": 3
+  },
+  "contextValidatorErrors": [
+    {
+      "selector": "AlternativelyMergeTwoStrings#merge(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
+      "mode": "BRANCH",
+      "repeat": 1,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/02b4d401bb0410f8b021670d3110cc270f75e9afa75f7970a882118641ba9ece/BRANCH-1/output/input-20/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "AlternativelyMergeTwoStrings#merge(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
+      "mode": "BRANCH",
+      "repeat": 2,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/02b4d401bb0410f8b021670d3110cc270f75e9afa75f7970a882118641ba9ece/BRANCH-2/output/input-19/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0242#isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "repeat": 1,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/a166185df4a362e132091fbf68591ac55190570cd72c3c86afa030fe68318e03/BRANCH-1/output/input-19/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0242#isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "repeat": 1,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/a166185df4a362e132091fbf68591ac55190570cd72c3c86afa030fe68318e03/MCDC-1/output/input-20/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0242#isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "repeat": 2,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/a166185df4a362e132091fbf68591ac55190570cd72c3c86afa030fe68318e03/BRANCH-2/output/input-19/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0242#isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "repeat": 2,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/a166185df4a362e132091fbf68591ac55190570cd72c3c86afa030fe68318e03/MCDC-2/output/input-15/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0383#canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "repeat": 1,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/d66de395e93004c2432177f1a1b063b027a5e6b0f6e6a0b4ce640b38bfd98565/BRANCH-1/output/input-23/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0383#canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "repeat": 1,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/d66de395e93004c2432177f1a1b063b027a5e6b0f6e6a0b4ce640b38bfd98565/MCDC-1/output/input-24/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0383#canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "repeat": 2,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/d66de395e93004c2432177f1a1b063b027a5e6b0f6e6a0b4ce640b38bfd98565/BRANCH-2/output/input-24/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0383#canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "repeat": 2,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/d66de395e93004c2432177f1a1b063b027a5e6b0f6e6a0b4ce640b38bfd98565/MCDC-2/output/input-23/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0387#firstUniqChar(Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "repeat": 1,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/6cbfe212fe3080b7e28c5b9ddca84e894c0e4864a3e5d9da864154877c571644/BRANCH-1/output/input-15/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0387#firstUniqChar(Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "repeat": 1,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/6cbfe212fe3080b7e28c5b9ddca84e894c0e4864a3e5d9da864154877c571644/MCDC-1/output/input-15/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0387#firstUniqChar(Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "repeat": 2,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/6cbfe212fe3080b7e28c5b9ddca84e894c0e4864a3e5d9da864154877c571644/BRANCH-2/output/input-16/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0387#firstUniqChar(Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "repeat": 2,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/6cbfe212fe3080b7e28c5b9ddca84e894c0e4864a3e5d9da864154877c571644/MCDC-2/output/input-14/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0389#findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+      "mode": "BRANCH",
+      "repeat": 1,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/b1ab52b94f23f7206ef9683b217b89d1061b9a032a53592fb318a47aa16d8773/BRANCH-1/output/input-16/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0389#findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+      "mode": "MCDC",
+      "repeat": 1,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/b1ab52b94f23f7206ef9683b217b89d1061b9a032a53592fb318a47aa16d8773/MCDC-1/output/input-15/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0389#findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+      "mode": "BRANCH",
+      "repeat": 2,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/b1ab52b94f23f7206ef9683b217b89d1061b9a032a53592fb318a47aa16d8773/BRANCH-2/output/input-16/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0389#findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+      "mode": "MCDC",
+      "repeat": 2,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/b1ab52b94f23f7206ef9683b217b89d1061b9a032a53592fb318a47aa16d8773/MCDC-2/output/input-16/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0424#characterReplacement(Ljava/lang/String;I)I",
+      "mode": "BRANCH",
+      "repeat": 1,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/2e22f29e3a700e1bd09c28c6b1adc9e4973e0a4c19237d57bd71c948a8cf4e7d/BRANCH-1/output/input-17/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0424#characterReplacement(Ljava/lang/String;I)I",
+      "mode": "MCDC",
+      "repeat": 1,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/2e22f29e3a700e1bd09c28c6b1adc9e4973e0a4c19237d57bd71c948a8cf4e7d/MCDC-1/output/input-14/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0424#characterReplacement(Ljava/lang/String;I)I",
+      "mode": "BRANCH",
+      "repeat": 2,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/2e22f29e3a700e1bd09c28c6b1adc9e4973e0a4c19237d57bd71c948a8cf4e7d/BRANCH-2/output/input-18/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "prob_0424#characterReplacement(Ljava/lang/String;I)I",
+      "mode": "MCDC",
+      "repeat": 2,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/2e22f29e3a700e1bd09c28c6b1adc9e4973e0a4c19237d57bd71c948a8cf4e7d/MCDC-2/output/input-15/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "com.thealgorithms.strings.ZAlgorithm#zFunction(Ljava/lang/String;)[I",
+      "mode": "BRANCH",
+      "repeat": 1,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/b98a0a1b2afcdbddd49e5b2368ddf032497175480cef9a1004185b094a351ae3/BRANCH-1/output/input-11/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "com.thealgorithms.strings.ZAlgorithm#zFunction(Ljava/lang/String;)[I",
+      "mode": "BRANCH",
+      "repeat": 2,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/b98a0a1b2afcdbddd49e5b2368ddf032497175480cef9a1004185b094a351ae3/BRANCH-2/output/input-11/values.txt'",
+        "cfg: "
+      ]
+    },
+    {
+      "selector": "com.thealgorithms.strings.ZAlgorithm#zFunction(Ljava/lang/String;)[I",
+      "mode": "MCDC",
+      "repeat": 2,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/all-contexts-stable/b98a0a1b2afcdbddd49e5b2368ddf032497175480cef9a1004185b094a351ae3/MCDC-2/output/input-12/values.txt'",
+        "cfg: "
+      ]
+    }
+  ],
+  "sourceQueryWitnesses": {
+    "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS": 29
+  },
+  "currentP4": {
+    "runs": 628,
+    "requiredRuns": 628,
+    "validRunStatuses": 628,
+    "allStatusesPresent": true,
+    "queries": {
+      "NOT_APPLICABLE_NON_SAT": 8348,
+      "ASSIGNMENT_SATISFIES_EMITTED_SMT": 2976
+    },
+    "inputs": {
+      "SCOPED_SEED_JAVA_SOURCE_TRACE_JOIN": 628,
+      "SCOPED_SAT_HEAP_JAVA_JOIN": 1777,
+      "MISSING_OR_INVALID_JOIN": 25
+    },
+    "durationSeconds": 125.1713884159999,
+    "recordsSha256": "de7b5dc6e4ce4d76e3bbbbd73d6ef0a618f92c0d2facd8624c0e61f3d3dec051",
+    "checkerHashes": {
+      "acceptance/harness/nl_seed_link.py": "8c3dde7fb2c3bddbafba7537c2970a4277d1878318229cf14bfe54ddb57aef74",
+      "acceptance/harness/nl_session.py": "743440b14fe7c1f360a3ea47ae8ea9d49b4e930ab1fd43385617b6b12bb0da15",
+      "acceptance/harness/nl_assignment_link.py": "3e0239f059fc7f0f33552172831ac46b5168ce2f03f6dfa0c7fc2c72b7fffb26",
+      "acceptance/harness/nl_saved_java_link.py": "a23a66c047de245503c994cd68283e6b62f1cbc075ae9a45911a05fbaaf39232",
+      "acceptance/harness/nl_selected.py": "b19048ddd75455c16e924eab48f280d108986e8e172e0a56fce8a0d649d78ff6",
+      "acceptance/harness/nl_model_link.py": "788791f7558dc24ad53ce6d9fc62fa4614edacc902e83d8ef8e72a68327aaac1",
+      "acceptance/harness/nl_trace_link.py": "f270183555d98f4a0b7b84b999739a7884b5ea038b0073c71a8a44a866b9c144",
+      "acceptance/harness/nl_detector_controls.py": "7ed901c94a45d3633931e338e95c1f5719c79756f015bb4e8e25dd8b5aa12948",
+      "acceptance/harness/nl_context_gate.py": "1a42b972a07da584f7c47621a753106be3655c9676c3e7e8f8f1ad9cbf263d9f",
+      "acceptance/harness/nl_counted_witness.py": "7c9867c4a15c41e97aa50f81dd6a4e81d51c5680268c7900d4a991195b06fad5",
+      "acceptance/harness/nl_gates.py": "b75b3739cd589a44ffb5a742ee682f21b7ba7027f5a3ba54b06873b7c7f77d53",
+      "acceptance/harness/nl_prefix_link.py": "b852a9aa9e8a7f03fff4e83493dc2221af8f3bffc91854f1dfc060a82b89d75c",
+      "acceptance/harness/nl_smt_check.py": "cf9f0833ab602f2c333e75bc88d7290589bbdaf676f101676d63f4e8a484054b",
+      "acceptance/harness/nl_bounds_contract.py": "a766a59f05db5b8ee45aec262af6e113dd76c895298406b8abf0c9d590aae4e7"
+    },
+    "policy": "ALL_GENERATED_SAT_EXECUTIONS_PLUS_SEPARATE_SEED_OBSERVATIONS;NOT_JAVA_ENCODING_EQUIVALENCE_OR_FALSE_UNSAT_PROOF;ALL_FAILURES_RETAINED"
+  },
+  "encodingControlOperational": {
+    "WITHIN_RECORDED_WALL_LIMIT": 25,
+    "PARTIAL_MEASURED_WALL_EXCEEDS_CONFIGURED_HARNESS_LIMIT": 4
+  },
+  "initialSourceQueryWitnesses": {
+    "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS": 21,
+    "PARTIAL_WALL_CUTOFF_MISSING_QUERY_PROOF": 8
+  },
+  "historicalP4": {
+    "SATAssignments": 2028,
+    "SATJavaJoins": 1260,
+    "missingSATObservations": 37,
+    "seeds": 608,
+    "verifiedSeedObservations": 607,
+    "missingSeedObservations": 1
+  },
+  "DGN_1": "PARTIAL",
+  "historicalIntegrity": "VIOLATION",
+  "sessionPreservation": "UNCHANGED",
+  "freeze": false,
+  "campaign": false,
+  "closureLabels": "PENDING",
+  "operationalAcceptance": "NOT_USER_ACCEPTED"
+}

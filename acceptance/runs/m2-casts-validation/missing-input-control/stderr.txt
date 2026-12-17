@@ -1,4 +1,0 @@
-Traceback (most recent call last):
-  File "/Users/hahoangloc/Working/JCAT/acceptance/harness/summarize_m2.py", line 22, in <module>
-    raise ValueError(f'Missing comparison input: {base / required}')
-ValueError: Missing comparison input: /Users/hahoangloc/Working/JCAT/acceptance/runs/m2-casts-red/primitive-basic-1/structured-ir.txt

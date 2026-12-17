@@ -1,0 +1,11 @@
+src/main/java/ConditionConsumers.java:276/cfg-entry/0/cfg/MCDC/entry
+src/main/java/ConditionConsumers.java:281/cfg/MCDC/condition
+src/main/java/ConditionConsumers.java:281
+src/main/java/ConditionConsumers.java:282
+src/main/java/ConditionConsumers.java:283
+src/main/java/ConditionConsumers.java:277/decision-outcome-false/0/cfg/MCDC/outcome-false
+src/main/java/ConditionConsumers.java:293/cfg/MCDC/return
+src/main/java/ConditionConsumers.java:294
+src/main/java/ConditionConsumers.java:276/cfg-exit/0/cfg/MCDC/exit
+src/main/java/ConditionConsumers.java:281/boolean-value/0=true:(BOOL > [(INT32 var:LConditionConsumers;.logicalNegation(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:281/mcdc-condition/0=true:(BOOL > [(INT32 var:LConditionConsumers;.logicalNegation(I)I#x#0#0), (INT32 const:0)])

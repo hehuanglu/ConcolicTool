@@ -1,0 +1,2 @@
+0	BOOLEAN_VALUE	src/main/java/NarrowingExpressions.java:16/boolean-value/0=false
+1	CONTROL	src/main/java/NarrowingExpressions.java:15=false

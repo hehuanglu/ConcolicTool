@@ -1,0 +1,19 @@
+STMT src/main/java/BranchControls.java:62 block
+STMT src/main/java/BranchControls.java:63 block
+STMT src/main/java/BranchControls.java:66 eval
+EXPR src/main/java/BranchControls.java:66 BOOL assign LBranchControls;.constants(I)I#flag 0 storage=boolean
+EXPR src/main/java/BranchControls.java:68 BOOL literal  1 storage=boolean
+STMT src/main/java/BranchControls.java:69 block
+STMT src/main/java/BranchControls.java:71 eval
+EXPR src/main/java/BranchControls.java:71 INT32 assign LBranchControls;.constants(I)I#b 0 storage=byte
+EXPR src/main/java/BranchControls.java:73 INT32 ?:  0 storage=int
+EXPR src/main/java/BranchControls.java:74 BOOL variable LBranchControls;.constants(I)I#flag 0 storage=boolean
+EXPR src/main/java/BranchControls.java:75 INT32 literal  1 storage=int
+EXPR src/main/java/BranchControls.java:76 INT32 literal  2 storage=int
+STMT src/main/java/BranchControls.java:77 if
+EXPR src/main/java/BranchControls.java:78 BOOL variable LBranchControls;.constants(I)I#flag 0 storage=boolean
+STMT src/main/java/BranchControls.java:79 return
+EXPR src/main/java/BranchControls.java:80 INT32 variable LBranchControls;.constants(I)I#b 0 storage=int
+STMT src/main/java/BranchControls.java:77/else.empty/0 block
+STMT src/main/java/BranchControls.java:81 return
+EXPR src/main/java/BranchControls.java:82 INT32 literal  0 storage=int

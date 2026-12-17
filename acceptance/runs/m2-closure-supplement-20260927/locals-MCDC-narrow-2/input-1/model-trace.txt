@@ -1,0 +1,48 @@
+src/main/java/UninitializedLocals.java:112/cfg-entry/0/cfg/MCDC/entry
+src/main/java/UninitializedLocals.java:115/cfg/MCDC/declare
+src/main/java/UninitializedLocals.java:119/cfg/MCDC/declare
+src/main/java/UninitializedLocals.java:123/cfg/MCDC/declare
+src/main/java/UninitializedLocals.java:127/cfg/MCDC/declare
+src/main/java/UninitializedLocals.java:129/cfg/MCDC/eval
+src/main/java/UninitializedLocals.java:130
+src/main/java/UninitializedLocals.java:132
+src/main/java/UninitializedLocals.java:134
+src/main/java/UninitializedLocals.java:135/cfg/MCDC/eval
+src/main/java/UninitializedLocals.java:136
+src/main/java/UninitializedLocals.java:138
+src/main/java/UninitializedLocals.java:140
+src/main/java/UninitializedLocals.java:141/cfg/MCDC/eval
+src/main/java/UninitializedLocals.java:142
+src/main/java/UninitializedLocals.java:144
+src/main/java/UninitializedLocals.java:146
+src/main/java/UninitializedLocals.java:147/cfg/MCDC/eval
+src/main/java/UninitializedLocals.java:148
+src/main/java/UninitializedLocals.java:150
+src/main/java/UninitializedLocals.java:151
+src/main/java/UninitializedLocals.java:152
+src/main/java/UninitializedLocals.java:153/expression-value/4/cfg/MCDC/eval
+src/main/java/UninitializedLocals.java:154/left-associative/3/nested-value/0
+src/main/java/UninitializedLocals.java:154/left-associative/2
+src/main/java/UninitializedLocals.java:154/left-associative/1
+src/main/java/UninitializedLocals.java:155
+src/main/java/UninitializedLocals.java:156
+src/main/java/UninitializedLocals.java:157
+src/main/java/UninitializedLocals.java:153/expression-value/3/cfg/MCDC/eval
+src/main/java/UninitializedLocals.java:159/ternary-condition-value/2
+src/main/java/UninitializedLocals.java:160
+src/main/java/UninitializedLocals.java:159/cfg/MCDC/ternary-condition
+src/main/java/UninitializedLocals.java:159/ternary-condition-value/2
+src/main/java/UninitializedLocals.java:153/expression-value/1/cfg/MCDC/eval
+src/main/java/UninitializedLocals.java:154/left-associative/3/nested-value/1
+src/main/java/UninitializedLocals.java:161
+src/main/java/UninitializedLocals.java:153/expression-value/0/cfg/MCDC/return
+src/main/java/UninitializedLocals.java:154/left-associative/3
+src/main/java/UninitializedLocals.java:154/left-associative/3/nested-value/0
+src/main/java/UninitializedLocals.java:154/left-associative/3/nested-value/1
+src/main/java/UninitializedLocals.java:112/cfg-exit/0/cfg/MCDC/exit
+src/main/java/UninitializedLocals.java:150/boolean-value/0=true:(BOOL > [(INT32 var:LUninitializedLocals;.narrow(I)I#x#0#0), (INT32 const:0)])
+src/main/java/UninitializedLocals.java:148/boolean-value/0=true:(BOOL > [(INT32 var:LUninitializedLocals;.narrow(I)I#x#0#0), (INT32 const:0)])
+src/main/java/UninitializedLocals.java:160/boolean-value/0=true:(BOOL > [(INT32 var:LUninitializedLocals;.narrow(I)I#x#0#0), (INT32 const:0)])
+src/main/java/UninitializedLocals.java:159/ternary-condition-value/2/boolean-value/0=true:(BOOL > [(INT32 var:LUninitializedLocals;.narrow(I)I#x#0#0), (INT32 const:0)])
+src/main/java/UninitializedLocals.java:159/ternary-condition-value/2/boolean-value/0=true:(BOOL > [(INT32 var:LUninitializedLocals;.narrow(I)I#x#0#0), (INT32 const:0)])
+src/main/java/UninitializedLocals.java:159=true:(BOOL > [(INT32 var:LUninitializedLocals;.narrow(I)I#x#0#0), (INT32 const:0)])

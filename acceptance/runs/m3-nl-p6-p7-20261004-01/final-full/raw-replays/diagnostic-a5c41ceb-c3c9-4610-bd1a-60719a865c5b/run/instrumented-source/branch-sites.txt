@@ -1,0 +1,3 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/Sample.java:14	src/main/java/Sample.java	55	3
+src/main/java/Sample.java:15/boolean-value/0	src/main/java/Sample.java	55	3

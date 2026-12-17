@@ -1,1 +1,0 @@
-package __jcat_trace_aa9505e420667dc3; public final class Recorder {public static boolean hit(String id, boolean value) {try {java.nio.file.Files.writeString(java.nio.file.Paths.get("branch-trace.txt"), id+"="+value+"\n", java.nio.file.StandardOpenOption.APPEND);}catch(java.io.IOException failure){throw new java.io.UncheckedIOException(failure);}return value;}}

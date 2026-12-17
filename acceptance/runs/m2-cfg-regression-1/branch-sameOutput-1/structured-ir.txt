@@ -1,9 +1,0 @@
-STMT src/main/java/BranchControls.java:45 block
-STMT src/main/java/BranchControls.java:46 if
-EXPR src/main/java/BranchControls.java:47 BOOL >  0 storage=boolean
-EXPR src/main/java/BranchControls.java:48 INT32 variable LBranchControls;.sameOutput(I)I#x#0#0 0 storage=int
-EXPR src/main/java/BranchControls.java:49 INT32 literal  0 storage=int
-STMT src/main/java/BranchControls.java:50 return
-EXPR src/main/java/BranchControls.java:51 INT32 literal  1 storage=int
-STMT src/main/java/BranchControls.java:52 return
-EXPR src/main/java/BranchControls.java:53 INT32 literal  1 storage=int

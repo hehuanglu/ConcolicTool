@@ -1,0 +1,11 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java:33	String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java	1580	50
+String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java:35/mcdc-condition/0	String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java	1580	17
+String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java:38/mcdc-condition/0	String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java	1601	29
+String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java:35/boolean-value/0	String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java	1580	17
+String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java:38/boolean-value/0	String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java	1601	29
+String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java:48	String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java	1737	50
+String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java:50/mcdc-condition/0	String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java	1737	17
+String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java:53/mcdc-condition/0	String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java	1758	29
+String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java:50/boolean-value/0	String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java	1737	17
+String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java:53/boolean-value/0	String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java	1758	29

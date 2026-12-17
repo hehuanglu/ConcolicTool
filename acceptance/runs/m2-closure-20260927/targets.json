@@ -1,0 +1,9 @@
+[
+  "corpus",
+  "spike-results",
+  "CORPUS_MANIFEST.md",
+  "original-tool/core-engine/cfg/src",
+  "acceptance/runs/m2-casts-red",
+  "acceptance/runs/m2-labels-full-profile-20260927",
+  "acceptance/profiles/m2-a03-candidate-v3.json"
+]

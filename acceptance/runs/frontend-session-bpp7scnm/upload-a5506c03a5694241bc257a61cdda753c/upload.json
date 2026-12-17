@@ -1,0 +1,14 @@
+{
+  "id": "a5506c03a5694241bc257a61cdda753c",
+  "filename": "Calculator.java",
+  "sha256": "10c52935d8c8a0628d4cdf05a40770e35bd821e36bb8ebf02ab5620574a71a75",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-bpp7scnm/upload-a5506c03a5694241bc257a61cdda753c/upload/Calculator.java",
+  "methods": [
+    {
+      "signature": "demo.Calculator#classify(IZ)I",
+      "label": "demo.Calculator.classify(int, boolean) → int",
+      "limitation": ""
+    }
+  ],
+  "diagnostics": []
+}

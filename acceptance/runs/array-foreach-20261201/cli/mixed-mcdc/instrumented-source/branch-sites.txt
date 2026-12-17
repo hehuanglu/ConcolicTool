@@ -1,0 +1,7 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+src/main/java/ArrayForEachFixture.java:1105/mcdc-condition/0	src/main/java/ArrayForEachFixture.java	6176	7
+src/main/java/ArrayForEachFixture.java:1106/mcdc-condition/0	src/main/java/ArrayForEachFixture.java	6187	10
+src/main/java/ArrayForEachFixture.java:1105/boolean-value/0	src/main/java/ArrayForEachFixture.java	6176	7
+src/main/java/ArrayForEachFixture.java:1106/boolean-value/0	src/main/java/ArrayForEachFixture.java	6187	10
+EXCLUDED_IMPLICIT_ARRAY_LOOP	src/main/java/ArrayForEachFixture.java:1089
+EXCLUDED_IMPLICIT_ARRAY_LOOP	src/main/java/ArrayForEachFixture.java:1096

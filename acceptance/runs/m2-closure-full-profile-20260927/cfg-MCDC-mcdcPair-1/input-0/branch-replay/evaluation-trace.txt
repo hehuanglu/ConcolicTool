@@ -1,0 +1,2 @@
+BOOLEAN_VALUE	src/main/java/CfgControls.java:199/boolean-value/0=false
+CONTROL	src/main/java/CfgControls.java:199/mcdc-condition/0=false

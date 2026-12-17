@@ -37,6 +37,22 @@ public class BranchReplayTest {
         new JavaBranchReplay().verify(method,input,plan,out,System.nanoTime()+30_000_000_000L);
         return out;
     }
+    @Test public void omittedModelEventsWithSameOutputAreRejected() throws Exception {
+        prepare("if(x>0)return 1;else return 1;");
+        TestInput correct=input(1);
+        TestInput omitted=new TestInput(correct.inputs,new Outcome(correct.outcome.value,"",List.of(),correct.outcome.visited));
+        new JavaReplay().verify(method,omitted,snapshot.resolve("src/main/java"),root.resolve("omitted-original"));
+        try {
+            new JavaBranchReplay().verify(method,omitted,plan,root.resolve("omitted"),System.nanoTime()+30_000_000_000L);
+            fail("Missing model decisions accepted");
+        } catch(java.io.IOException expected) {assertEquals("JAVA_BRANCH_TRACE_MISMATCH",expected.getMessage());}
+    }
+    @Test public void everyNonconstantCfgDecisionHasAnIndependentProbe() throws Exception {
+        prepare("if(x>0 && x<10)return 1;return 0;");
+        for(ControlFlowGraph.Node node:ControlFlowGraph.build(method,ControlFlowGraph.Coverage.BRANCH).nodes.values())
+            if(node.decisionSource!=null)assertTrue("Unmeasured decision: "+node.decisionSource.nodeId,
+                plan.decisionIds.contains(node.decisionSource.nodeId));
+    }
     @Test public void wrongBranchWithSameOutputIsRejected() throws Exception {
         prepare("if(x>0)return 1;else return 1;");
         TestInput correct=input(1);List<Decision> wrong=new ArrayList<>();
@@ -55,7 +71,8 @@ public class BranchReplayTest {
         byte[] before=Files.readAllBytes(snapshot.resolve("src/main/java/pkg/Sample.java"));
         assertEquals(2,input(1).outcome.value.bits);
         Path positive=replay(input(1),"positive"),zero=replay(input(0),"zero");
-        assertEquals(3,Files.readAllLines(positive.resolve("branch-trace.txt")).size());
+        // Two formerly unmeasured final atoms now have independent probes too.
+        assertEquals(5,Files.readAllLines(positive.resolve("branch-trace.txt")).size());
         // JDT represents the chain as (x!=0 && ++a>0) && a++>0:
         // both nested short-circuit decisions complete, then the if decision.
         assertEquals(0,input(0).outcome.value.bits);

@@ -1,5 +1,0 @@
-coverage=MCDC
-scope=statement-CFG;expression-trees
-mcdcPolicy=MASKING_SHORT_CIRCUIT
-mcdcProof=OBSERVED_PAIRS_NOT_INFEASIBILITY
-noMatchWithoutDefault=EXECUTION_ONLY

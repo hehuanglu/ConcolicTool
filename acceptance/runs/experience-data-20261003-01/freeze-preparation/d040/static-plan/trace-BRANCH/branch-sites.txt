@@ -1,0 +1,14 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+Array.TheAlgorithms/java/InterpolationSearch.java:31	Array.TheAlgorithms/java/InterpolationSearch.java	1444	56
+Array.TheAlgorithms/java/InterpolationSearch.java:32/short-circuit/1	Array.TheAlgorithms/java/InterpolationSearch.java	1444	35
+Array.TheAlgorithms/java/InterpolationSearch.java:42/mcdc-condition/0	Array.TheAlgorithms/java/InterpolationSearch.java	1483	17
+Array.TheAlgorithms/java/InterpolationSearch.java:33/short-circuit/1	Array.TheAlgorithms/java/InterpolationSearch.java	1444	12
+Array.TheAlgorithms/java/InterpolationSearch.java:37/mcdc-condition/0	Array.TheAlgorithms/java/InterpolationSearch.java	1460	19
+Array.TheAlgorithms/java/InterpolationSearch.java:34/boolean-value/0	Array.TheAlgorithms/java/InterpolationSearch.java	1444	12
+Array.TheAlgorithms/java/InterpolationSearch.java:37/boolean-value/0	Array.TheAlgorithms/java/InterpolationSearch.java	1460	19
+Array.TheAlgorithms/java/InterpolationSearch.java:42/boolean-value/0	Array.TheAlgorithms/java/InterpolationSearch.java	1483	17
+Array.TheAlgorithms/java/InterpolationSearch.java:57/operator/1/divisor-nonzero/0	Array.TheAlgorithms/java/InterpolationSearch.java	1646	27
+Array.TheAlgorithms/java/InterpolationSearch.java:76	Array.TheAlgorithms/java/InterpolationSearch.java	1758	17
+Array.TheAlgorithms/java/InterpolationSearch.java:77/boolean-value/0	Array.TheAlgorithms/java/InterpolationSearch.java	1758	17
+Array.TheAlgorithms/java/InterpolationSearch.java:85	Array.TheAlgorithms/java/InterpolationSearch.java	1892	16
+Array.TheAlgorithms/java/InterpolationSearch.java:86/boolean-value/0	Array.TheAlgorithms/java/InterpolationSearch.java	1892	16

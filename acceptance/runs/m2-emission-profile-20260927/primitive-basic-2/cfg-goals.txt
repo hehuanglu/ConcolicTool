@@ -1,0 +1,6 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=NOT_APPLICABLE
+src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if/edge/TRUE/0	WITNESSED
+src/main/java/PrimitiveBasic.java:16/cfg/BRANCH/if/edge/FALSE/1	WITNESSED
+src/main/java/PrimitiveBasic.java:22/cfg/BRANCH/ternary-condition/edge/TRUE/0	WITNESSED
+src/main/java/PrimitiveBasic.java:22/cfg/BRANCH/ternary-condition/edge/FALSE/1	WITNESSED

@@ -1,0 +1,88 @@
+{
+  "revision": "m3-nl-contexts-v3",
+  "freeze": "BLOCKED",
+  "campaign": "NOT_STARTED",
+  "blockers": [
+    {
+      "id": "BOUND_CONTEXT_COMPLETION",
+      "status": "OPEN",
+      "count": 6,
+      "policy": "KEEP_SCOPE_AND_BOUNDS"
+    },
+    {
+      "id": "DGN_1",
+      "status": "PARTIAL",
+      "missingPositive": 29,
+      "sequenceReferenceLinkage": "UNSUPPORTED",
+      "sourceJavaJoin": "MISSING"
+    },
+    {
+      "id": "FULL_PROFILE_GATE",
+      "status": "BLOCKED",
+      "failedChecks": [
+        "m2",
+        "wrapper",
+        "matrix-validation",
+        "supplement-validation",
+        "wrapper-validation"
+      ]
+    },
+    {
+      "id": "P6",
+      "status": "DESIGN_ONLY;CORRECTNESS_COST_PROOF_MISSING;SPLIT_REJECTED;SCHEDULING_NOT_CLOSURE"
+    },
+    {
+      "id": "LIST",
+      "status": "DEVELOPMENT_PAUSED_EXISTING_TESTS_UNCHANGED"
+    },
+    {
+      "id": "PROFILE_REPEAT_DIFFERENCE",
+      "status": "OPEN_RETAINED",
+      "count": 1,
+      "assessment": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/repeat-difference-assessment.json",
+      "policy": "NO_NORMALIZATION;PROCESS_PASS_DEADLINE_PARTIAL_NOT_CLEAN_REPEAT"
+    },
+    {
+      "id": "CONTEXT_REPEAT_DIFFERENCE",
+      "status": "OPEN_RETAINED",
+      "count": 1,
+      "assessment": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/context-repeat-difference-assessment.json",
+      "policy": "NO_NORMALIZATION;DEADLINE_PARTIAL_NOT_COMPLETE_METHOD_EXPLORATION"
+    }
+  ],
+  "fullJUnit": {
+    "tests": 254,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "configuredProfileStages": {
+    "process:PASS": 552,
+    "solver:PASS": 521,
+    "materialization:PASS": 584,
+    "driver:PASS": 567,
+    "oracle:PARTIAL": 565,
+    "solver:NOT_RUN": 63,
+    "process:FAIL": 32,
+    "oracle:FAIL": 18,
+    "driver:FAIL": 17,
+    "oracle:NOT_RUN": 1
+  },
+  "contextStages": {
+    "process:PASS": 38,
+    "solver:PASS": 24,
+    "materialization:PASS": 24,
+    "driver:PASS": 22,
+    "oracle:PARTIAL": 19,
+    "process:FAIL": 6,
+    "oracle:FAIL": 5,
+    "driver:FAIL": 2,
+    "solver:NOT_RUN": 20,
+    "materialization:NOT_RUN": 20,
+    "driver:NOT_RUN": 20,
+    "oracle:NOT_RUN": 20
+  },
+  "sourceInventorySha256": "881ad7ffbcff2fae0e43df5e37f2d4cc7f9800d4569a1446f410e5906c3b06c8",
+  "noMilestoneAcceptance": true,
+  "labelsUnchanged": true
+}

@@ -1,0 +1,3 @@
+scope=if,ternary,short-circuit,switch-selector;coverage=MCDC;constant-controls-excluded;not-full-coverage
+src/main/java/ConditionConsumers.java:230/mcdc-condition/0	src/main/java/ConditionConsumers.java	974	3
+src/main/java/ConditionConsumers.java:233/mcdc-condition/0	src/main/java/ConditionConsumers.java	981	10

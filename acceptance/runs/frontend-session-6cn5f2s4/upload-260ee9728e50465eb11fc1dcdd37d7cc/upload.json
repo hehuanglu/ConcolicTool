@@ -1,0 +1,24 @@
+{
+  "id": "260ee9728e50465eb11fc1dcdd37d7cc",
+  "filename": "DiscreteLogarithm.java",
+  "sha256": "a4769f2119b73cf1c1ebfe605630cf8e6cd32c94e898c0d13d72c0d3eca2ba96",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-6cn5f2s4/upload-260ee9728e50465eb11fc1dcdd37d7cc/upload/DiscreteLogarithm.java",
+  "methods": [
+    {
+      "signature": "mathematics.DiscreteLogarithm#generateSet(JJJJLjava/util/HashMap;)V",
+      "label": "mathematics.DiscreteLogarithm.generateSet(long, long, long, long, java.util.HashMap<java.lang.Long,java.lang.Long>) → void",
+      "limitation": "UNSUPPORTED_OBJECT_NULL: java.util.HashMap<java.lang.Long,java.lang.Long>; reference execution deferred"
+    },
+    {
+      "signature": "mathematics.DiscreteLogarithm#getDiscreteLogarithm(Ljava/util/HashMap;JJJ)J",
+      "label": "mathematics.DiscreteLogarithm.getDiscreteLogarithm(java.util.HashMap<java.lang.Long,java.lang.Long>, long, long, long) → long",
+      "limitation": "UNSUPPORTED_OBJECT_NULL: java.util.HashMap<java.lang.Long,java.lang.Long>; reference execution deferred"
+    },
+    {
+      "signature": "mathematics.DiscreteLogarithm#pow(JJJ)J",
+      "label": "mathematics.DiscreteLogarithm.pow(long, long, long) → long",
+      "limitation": "UNSUPPORTED_M2: MethodInvocation @ 1092"
+    }
+  ],
+  "diagnostics": []
+}

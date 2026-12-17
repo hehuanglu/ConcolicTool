@@ -1,0 +1,27 @@
+STMT src/main/java/ConditionConsumers.java:56 block
+STMT src/main/java/ConditionConsumers.java:57 block
+STMT src/main/java/ConditionConsumers.java:59 eval
+EXPR src/main/java/ConditionConsumers.java:59 INT32 assign LConditionConsumers;.whileCondition(I)I#i 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:61 INT32 literal  0 storage=int
+STMT src/main/java/ConditionConsumers.java:62 eval
+EXPR src/main/java/ConditionConsumers.java:62 INT32 assign LConditionConsumers;.whileCondition(I)I#r 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:64 INT32 literal  0 storage=int
+STMT src/main/java/ConditionConsumers.java:65 while
+EXPR src/main/java/ConditionConsumers.java:66 BOOL >  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:68 INT32 ?:  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:69 BOOL <  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:70 INT32 variable LConditionConsumers;.whileCondition(I)I#i 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:71 INT32 literal  2 storage=int
+EXPR src/main/java/ConditionConsumers.java:72 INT32 pre++ LConditionConsumers;.whileCondition(I)I#i 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:74 INT32 literal  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:75 INT32 literal  0 storage=int
+STMT src/main/java/ConditionConsumers.java:76 block
+STMT src/main/java/ConditionConsumers.java:77 eval
+EXPR src/main/java/ConditionConsumers.java:78 INT32 += LConditionConsumers;.whileCondition(I)I#r 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:80 INT32 variable LConditionConsumers;.whileCondition(I)I#i 0 storage=int
+STMT src/main/java/ConditionConsumers.java:81 continue
+STMT src/main/java/ConditionConsumers.java:82 return
+EXPR src/main/java/ConditionConsumers.java:83 INT32 +  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:84 INT32 variable LConditionConsumers;.whileCondition(I)I#r 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:85 INT32 variable LConditionConsumers;.whileCondition(I)I#i 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:86 INT32 variable LConditionConsumers;.whileCondition(I)I#x#0#0 0 storage=int

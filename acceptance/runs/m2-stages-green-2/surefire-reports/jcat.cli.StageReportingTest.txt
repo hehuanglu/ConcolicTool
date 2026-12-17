@@ -1,8 +1,0 @@
--------------------------------------------------------------------------------
-Test set: jcat.cli.StageReportingTest
--------------------------------------------------------------------------------
-Tests run: 8, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 35.824 s <<< FAILURE! - in jcat.cli.StageReportingTest
-solverInputsLinkToActualQuery(jcat.cli.StageReportingTest)  Time elapsed: 20.756 s  <<< ERROR!
-java.lang.RuntimeException: Operation not permitted
-	at jcat.cli.StageReportingTest.solverInputsLinkToActualQuery(StageReportingTest.java:27)
-

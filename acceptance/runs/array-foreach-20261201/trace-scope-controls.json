@@ -1,0 +1,8 @@
+{
+  "selectedTrace": "PASS",
+  "controls": {
+    "missing": "REJECTED",
+    "duplicate": "REJECTED",
+    "explicit-predicate": "REJECTED"
+  }
+}

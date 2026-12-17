@@ -1,2 +1,0 @@
-policy=MASKING_SHORT_CIRCUIT
-scope=observed-witness-pairs;not-infeasibility-proof

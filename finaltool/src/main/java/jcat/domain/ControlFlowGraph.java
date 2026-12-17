@@ -9,7 +9,7 @@ import jcat.domain.SolverContract.Sort;
  * MCDC decomposes short-circuit if decisions; McDcReport evaluates witnesses. */
 public final class ControlFlowGraph {
     public enum Coverage { BRANCH, MCDC }
-    public enum Kind { ENTRY, EXIT, THROW, EVAL, RETURN, DECISION, LOOP, DO_LOOP, SWITCH, CASE, JUMP }
+    public enum Kind { ENTRY, EXIT, THROW, THROW_STATEMENT, DECLARE, EVAL, RETURN, DECISION, LOOP, DO_LOOP, SWITCH, CASE, JUMP }
     public enum EdgeKind { NORMAL, TRUE, FALSE, BACK, CASE, DEFAULT, NO_MATCH, BREAK, CONTINUE, RETURN, THROW }
     public static final class Edge {
         public final String id,target;
@@ -56,10 +56,38 @@ public final class ControlFlowGraph {
         }
     }
     public static ControlFlowGraph build(Method method,Coverage coverage) {return new Builder(coverage).build(method);}
+    /** All emitted identities, including temporary expressions and trace sites. */
+    public List<SourceRef> sources() {
+        Map<String,SourceRef> refs=new TreeMap<>();
+        for(Node node:nodes.values()) {
+            refs.put(node.source.nodeId,node.source);
+            if(node.decisionSource!=null)refs.put(node.decisionSource.nodeId,node.decisionSource);
+            for(Edge edge:node.edges)if(edge.conditionSource!=null)refs.put(edge.conditionSource.nodeId,edge.conditionSource);
+            expressionSources(node.expression,refs);
+        }
+        return List.copyOf(refs.values());
+    }
+    private static void expressionSources(Expr expression,Map<String,SourceRef> refs) {
+        if(expression==null)return;
+        refs.put(expression.source.nodeId,expression.source);
+        if(expression.sort==Sort.BOOL && !expression.op.equals("literal") && !expression.op.equals("declare")) {
+            SourceRef event=expression.source.derived("boolean-value",0);refs.put(event.nodeId,event);
+        }
+        for(SourceRef source:expression.operatorSources)refs.put(source.nodeId,source);
+        if(BoxedRecord.supported(expression.valueType.keyword) || expression.op.equals("convert") || expression.op.startsWith("lib:") || expression.op.equals("array-read") || expression.op.equals("array-length") || expression.op.equals("unbox") || expression.op.equals("/") || expression.op.equals("%"))
+            for(SourceRef source:expression.operatorSources) {
+                SourceRef event=source.derived("divisor-nonzero",0);refs.put(event.nodeId,event);
+            }
+        if(expression.op.equals("/=") || expression.op.equals("%=") || expression.op.endsWith(":/=") || expression.op.endsWith(":%=")) {
+            SourceRef event=expression.source.derived("divisor-nonzero",0);refs.put(event.nodeId,event);
+        }
+        for(Expr child:expression.args)expressionSources(child,refs);
+    }
     public List<String> canonical() {
-        List<String> lines=new ArrayList<>(List.of("coverage="+coverage,"scope=statement-cfg;while-do-for;labeled-break-continue;root-ternary-logical-control;remaining-expressions-are-trees;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES","entry="+entry,"exit="+exit,"exceptionalExit="+exceptionalExit));
+        List<String> lines=new ArrayList<>(List.of("coverage="+coverage,"scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES","entry="+entry,"exit="+exit,"exceptionalExit="+exceptionalExit));
         for(Node n:nodes.values()) {
             lines.add("NODE\t"+n.id+"\t"+n.kind+"\t"+n.source.fileId+"\t"+n.source.start+"\t"+n.source.length+"\t"+n.source.originNodeId+"\t"+n.source.role);
+            if(n.decisionSource!=null)lines.add("DECISION_SITE\t"+n.id+"\t"+n.decisionSource.nodeId);
             for(Edge e:n.edges)lines.add("EDGE\t"+e.id+"\t"+n.id+"\t"+e.target+"\t"+e.kind+"\t"+e.caseValue+"\tgoal="+e.coverageGoal()+"\tdecisionOutcome="+e.decisionOutcome);
         }
         for(DecisionGroup g:decisionGroups.values())lines.add("DECISION_GROUP\t"+g.id+"\t"+g.trueTarget+"\t"+g.falseTarget+"\t"+String.join(",",g.conditions));
@@ -99,9 +127,22 @@ public final class ControlFlowGraph {
             }
             String from=id(stmt.source,stmt.op);
             switch(stmt.op) {
+                case "label": {
+                    Stmt body=stmt.children.get(0);
+                    // Only the directly labeled iteration statement is a
+                    // continue target; outer: inner: loop is not two aliases.
+                    if(Set.of("while","do","for").contains(body.op))
+                        body=new Stmt(body.op,body.expression,body.children,body.source,stmt.label,body.targetLabel);
+                    String entry=statement(body,next,breakTarget,continueTarget,labeledBreaks,labeledContinues);
+                    return put(stmt.source,stmt.op,Kind.JUMP,null,null,
+                        List.of(edge(from,entry,EdgeKind.NORMAL,0,null,null)));
+                }
                 case "block":
                     for(int i=stmt.children.size()-1;i>=0;i--)next=statement(stmt.children.get(i),next,breakTarget,continueTarget,labeledBreaks,labeledContinues);
                     return next;
+                case "throw":
+                    if(controlledExpression(stmt.expression))return expressionStatement(stmt,next);
+                    return throwStatement(from,stmt.source,stmt.expression);
                 case "eval": case "return":
                     if(controlledExpression(stmt.expression))return expressionStatement(stmt,next);
                     return put(stmt.source,stmt.op,stmt.op.equals("return")?Kind.RETURN:Kind.EVAL,null,stmt.expression,
@@ -132,47 +173,51 @@ public final class ControlFlowGraph {
                     }
                     List<Edge> edges=new ArrayList<>(List.of(edge(from,trueOutcome,EdgeKind.TRUE,0,null,null,true),
                         edge(from,falseOutcome,EdgeKind.FALSE,1,null,null,false)));
-                    addThrow(from,stmt.expression,edges);
-                    String node=put(stmt.source,stmt.op,Kind.DECISION,stmt.source,stmt.expression,edges);
-                    groups.put(groupId,new DecisionGroup(groupId,List.of(node),trueOutcome,falseOutcome));return node;
+                    PreparedValue value=prepareValue(stmt.expression,from);
+                    addThrow(from,value.expression,edges);
+                    String node=put(stmt.source,stmt.op,Kind.DECISION,stmt.source,value.expression,edges);
+                    groups.put(groupId,new DecisionGroup(groupId,List.of(node),trueOutcome,falseOutcome));return value.entry;
                 }
                 case "while": {
                     String conditionId=id(stmt.source,"while");
+                    PreparedValue value=prepareValue(stmt.expression,conditionId);
                     if(!stmt.label.isEmpty()) {
                         labeledContinues=new HashMap<>(labeledContinues);
-                        labeledContinues.put(stmt.label,conditionId);
+                        labeledContinues.put(stmt.label,value.entry);
                     }
                     SourceRef backSource=stmt.source.derived("while.back",0);String back=id(backSource,"back");
-                    put(backSource,"back",Kind.JUMP,null,null,List.of(edge(back,conditionId,EdgeKind.BACK,0,null,null)));
-                    String body=statement(stmt.children.get(0),back,next,conditionId,labeledBreaks,labeledContinues);
+                    put(backSource,"back",Kind.JUMP,null,null,List.of(edge(back,value.entry,EdgeKind.BACK,0,null,null)));
+                    String body=statement(stmt.children.get(0),back,next,value.entry,labeledBreaks,labeledContinues);
                     List<Edge> edges=new ArrayList<>(List.of(edge(conditionId,body,EdgeKind.TRUE,0,null,null,true),
                         edge(conditionId,next,EdgeKind.FALSE,1,null,null,false)));
-                    addThrow(conditionId,stmt.expression,edges);
-                    String node=put(stmt.source,"while",Kind.LOOP,stmt.source,stmt.expression,edges);
+                    addThrow(conditionId,value.expression,edges);
+                    String node=put(stmt.source,"while",Kind.LOOP,stmt.source,value.expression,edges);
                     groups.put(stmt.source.nodeId+"/loop-decision",new DecisionGroup(stmt.source.nodeId+"/loop-decision",List.of(node),body,next));
-                    return node;
+                    return value.entry;
                 }
                 case "do": {
                     String conditionId=id(stmt.source,"do");
+                    PreparedValue value=prepareValue(stmt.expression,conditionId);
                     if(!stmt.label.isEmpty()) {
                         labeledContinues=new HashMap<>(labeledContinues);
-                        labeledContinues.put(stmt.label,conditionId);
+                        labeledContinues.put(stmt.label,value.entry);
                     }
-                    String body=statement(stmt.children.get(0),conditionId,next,conditionId,labeledBreaks,labeledContinues);
+                    String body=statement(stmt.children.get(0),value.entry,next,value.entry,labeledBreaks,labeledContinues);
                     SourceRef backSource=stmt.source.derived("do.back",0);String back=id(backSource,"back");
                     put(backSource,"back",Kind.JUMP,null,null,List.of(edge(back,body,EdgeKind.BACK,0,null,null)));
                     List<Edge> edges=new ArrayList<>(List.of(edge(conditionId,back,EdgeKind.TRUE,0,null,null,true),
                         edge(conditionId,next,EdgeKind.FALSE,1,null,null,false)));
-                    addThrow(conditionId,stmt.expression,edges);
-                    String node=put(stmt.source,"do",Kind.DO_LOOP,stmt.source,stmt.expression,edges);
+                    addThrow(conditionId,value.expression,edges);
+                    String node=put(stmt.source,"do",Kind.DO_LOOP,stmt.source,value.expression,edges);
                     groups.put(stmt.source.nodeId+"/loop-decision",new DecisionGroup(stmt.source.nodeId+"/loop-decision",List.of(node),body,next));
                     return body;
                 }
                 case "for": {
                     String conditionId=id(stmt.source,"for");
+                    PreparedValue value=prepareValue(stmt.expression,conditionId);
                     SourceRef backSource=stmt.source.derived("for.back",0);String back=id(backSource,"back");
-                    put(backSource,"back",Kind.JUMP,null,null,List.of(edge(back,conditionId,EdgeKind.BACK,0,null,null)));
-                    String update=statement(stmt.children.get(2),back,next,conditionId,labeledBreaks,labeledContinues);
+                    put(backSource,"back",Kind.JUMP,null,null,List.of(edge(back,value.entry,EdgeKind.BACK,0,null,null)));
+                    String update=statement(stmt.children.get(2),back,next,value.entry,labeledBreaks,labeledContinues);
                     if(!stmt.label.isEmpty()) {
                         labeledContinues=new HashMap<>(labeledContinues);
                         labeledContinues.put(stmt.label,update);
@@ -180,11 +225,14 @@ public final class ControlFlowGraph {
                     String body=statement(stmt.children.get(1),update,next,update,labeledBreaks,labeledContinues);
                     List<Edge> edges=new ArrayList<>(List.of(edge(conditionId,body,EdgeKind.TRUE,0,null,null,true),
                         edge(conditionId,next,EdgeKind.FALSE,1,null,null,false)));
-                    addThrow(conditionId,stmt.expression,edges);
-                    String node=put(stmt.source,"for",Kind.LOOP,stmt.source,stmt.expression,edges);
+                    addThrow(conditionId,value.expression,edges);
+                    String node=put(stmt.source,"for",Kind.LOOP,stmt.source,value.expression,edges);
                     groups.put(stmt.source.nodeId+"/loop-decision",new DecisionGroup(stmt.source.nodeId+"/loop-decision",List.of(node),body,next));
-                    return statement(stmt.children.get(0),node,next,node,labeledBreaks,labeledContinues);
+                    return statement(stmt.children.get(0),value.entry,next,value.entry,labeledBreaks,labeledContinues);
                 }
+                case "declare":
+                    return put(stmt.source,stmt.op,Kind.DECLARE,null,stmt.expression,
+                        List.of(edge(from,next,EdgeKind.NORMAL,0,null,null)));
                 case "case":
                     return put(stmt.source,stmt.op,Kind.CASE,null,null,List.of(edge(from,next,EdgeKind.NORMAL,0,null,null)));
                 case "switch": {
@@ -201,8 +249,10 @@ public final class ControlFlowGraph {
                             fallback?null:child.expression.literal,stmt.source.derived("switch-case",ordinal++)));
                     }
                     if(!hasDefault)edges.add(edge(from,next,EdgeKind.NO_MATCH,ordinal,null,stmt.source.derived("switch-case",ordinal)));
-                    addThrow(from,stmt.expression,edges);
-                    return put(stmt.source,stmt.op,Kind.SWITCH,null,stmt.expression,edges);
+                    PreparedValue value=prepareValue(stmt.expression,from);
+                    addThrow(from,value.expression,edges);
+                    put(stmt.source,stmt.op,Kind.SWITCH,null,value.expression,edges);
+                    return value.entry;
                 }
                 default:throw new IllegalArgumentException("UNSUPPORTED_CFG_STATEMENT: "+stmt.op);
             }
@@ -211,8 +261,9 @@ public final class ControlFlowGraph {
             return condition(expr,yes,no,trueOutcome,falseOutcome,conditions,null);
         }
         String condition(Expr expr,String yes,String no,String trueOutcome,String falseOutcome,List<String> conditions,SourceRef observedSource) {
-            if(expr.op.equals("unary!"))return condition(expr.args.get(0),no,yes,trueOutcome,falseOutcome,conditions,observedSource);
-            if(expr.op.equals("&&") || expr.op.equals("||")) {
+            if(expr.op.equals("unary!") && observedSource==null)
+                return condition(expr.args.get(0),no,yes,trueOutcome,falseOutcome,conditions,null);
+            if(observedSource==null && (expr.op.equals("&&") || expr.op.equals("||"))) {
                 int last=expr.args.size()-1;
                 String next=condition(expr.args.get(last),yes,no,trueOutcome,falseOutcome,conditions,null);
                 for(int i=last-1;i>=0;i--) {
@@ -227,10 +278,30 @@ public final class ControlFlowGraph {
             String from=id(expr.source,"condition");
             List<Edge> edges=new ArrayList<>(List.of(edge(from,yes,EdgeKind.TRUE,0,null,null,outcome(yes,trueOutcome,falseOutcome)),
                 edge(from,no,EdgeKind.FALSE,1,null,null,outcome(no,trueOutcome,falseOutcome))));
-            addThrow(from,expr,edges);
-            SourceRef decision=observedSource!=null?observedSource:expr.source.derived("mcdc-condition",0);
-            String node=put(expr.source,"condition",Kind.DECISION,decision,expr,edges);
-            conditions.add(node);return node;
+            PreparedValue value=prepareValue(expr,from);
+            addThrow(from,value.expression,edges);
+            // Conversion is part of evaluating the Java atom, not a new source
+            // control site. The independent probe observes the original atom.
+            Expr atom=expr;
+            while(atom.op.equals("convert"))atom=atom.args.get(0);
+            SourceRef decision=observedSource!=null?observedSource:atom.source.derived("mcdc-condition",0);
+            String node=put(expr.source,"condition",Kind.DECISION,decision,value.expression,edges);
+            conditions.add(node);return value.entry;
+        }
+        private static final class PreparedValue {
+            final Expr expression;final String entry;
+            PreparedValue(Expr expression,String entry) {this.expression=expression;this.entry=entry;}
+        }
+        /** Reuse expression lowering for each consumer. Loop back/continue edges
+         * target entry, not the final consumer, so effects recur on every test. */
+        PreparedValue prepareValue(Expr expression,String consumer) {
+            if(!containsControl(expression))return new PreparedValue(expression,consumer);
+            SourceRef source=expression.source.derived("consumer-value",expressionTempOrdinal++);
+            String local=source.nodeId;
+            Expr captured=new Expr("variable",expression.sort,local,0,List.of(),source);
+            String entry=lowerValue(expression,value->new Expr("assign",expression.sort,local,0,List.of(value),source),
+                new Stmt("eval",expression,List.of(),expression.source),consumer);
+            return new PreparedValue(captured,entry);
         }
         Boolean outcome(String target,String trueOutcome,String falseOutcome) {
             if(target.equals(trueOutcome))return true;
@@ -244,9 +315,12 @@ public final class ControlFlowGraph {
             Expr root=statement.expression;boolean assignment=root.op.equals("assign");
             Expr control=assignment?root.args.get(0):root;
             return expressionFlow(control,value->assignment?new Expr(root.op,root.sort,root.variable,root.literal,
-                List.of(value),root.source,root.storageType):value,statement,next);
+                List.of(value),root.source,root.valueType):value,statement,next);
         }
         interface Sink {Expr apply(Expr value);}
+        Stmt evaluationStep(Stmt statement) {
+            return new Stmt("eval",statement.expression,List.of(),statement.source);
+        }
         String expressionFlow(Expr expression,Sink sink,Stmt statement,String next) {
             return lowerValue(expression, sink, statement, next);
         }
@@ -256,8 +330,10 @@ public final class ControlFlowGraph {
          * without evaluating a nested conditional/logical expression twice. */
         String lowerValue(Expr expression,Sink sink,Stmt statement,String next) {
             if(expression.op.equals("?:")) {
-                String yes=lowerValue(expression.args.get(1),sink,statement,next);
-                String no=lowerValue(expression.args.get(2),sink,statement,next);
+                Sink promoted=value->sink.apply(new Expr("convert",expression.sort,"",0,List.of(value),
+                    expression.source.derived("conditional-promotion",0),expression.valueType));
+                String yes=lowerValue(expression.args.get(1),promoted,statement,next);
+                String no=lowerValue(expression.args.get(2),promoted,statement,next);
                 String from=id(expression.source,"ternary-condition");
                 List<Edge> edges=new ArrayList<>(List.of(edge(from,yes,EdgeKind.TRUE,0,null,null,true),
                     edge(from,no,EdgeKind.FALSE,1,null,null,false)));
@@ -269,7 +345,7 @@ public final class ControlFlowGraph {
                 String group=expression.source.nodeId+"/expression-decision";
                 groups.put(group,new DecisionGroup(group,List.of(node),yes,no));
                 return lowerValue(expression.args.get(0),value -> new Expr("assign",value.sort,tempId,0,
-                    List.of(value),tempSource,JavaPrimitive.carrier(value.sort)),statement,node);
+                    List.of(value),tempSource,JavaValueType.carrier(value.sort)),evaluationStep(statement),node);
             }
             if(expression.op.equals("&&") || expression.op.equals("||")) {
                 Expr yesValue=new Expr("literal",Sort.BOOL,"",1,List.of(),expression.source.derived("logical-result-true",0));
@@ -283,6 +359,60 @@ public final class ControlFlowGraph {
             }
             if(!containsControl(expression)) return expressionLeaf(sink.apply(expression),statement,next,"value");
 
+            if(expression.op.startsWith("array-update:") && expression.args.size()==3) {
+                // Capture base/index, then check/read the location BEFORE lowering RHS controls.
+                Expr[] saved=new Expr[3];
+                for(int i=0;i<3;i++) {
+                    SourceRef source=expression.source.derived("element-location",expressionTempOrdinal++);
+                    JavaValueType type=i==2?expression.valueType:expression.args.get(i).valueType;
+                    saved[i]=new Expr("variable",type.sort,source.nodeId,0,List.of(),source,type);
+                }
+                Expr rhs=expression.args.get(2);
+                String continuation=lowerValue(rhs,value->sink.apply(new Expr("array-update-saved:"+expression.op.substring(13),
+                    expression.sort,"",0,List.of(saved[0],saved[1],saved[2],value),expression.source,expression.valueType)),statement,next);
+                Expr read=new Expr("array-read",expression.sort,"",0,List.of(saved[0],saved[1]),expression.source,expression.valueType);
+                continuation=expressionLeaf(new Expr("assign",read.sort,saved[2].variable,0,List.of(read),saved[2].source,read.valueType),
+                    evaluationStep(statement),continuation,"element-read");
+                for(int i=1;i>=0;i--) {
+                    Expr temp=saved[i];String after=continuation;
+                    continuation=lowerValue(expression.args.get(i),value->new Expr("assign",temp.sort,temp.variable,0,List.of(value),temp.source,temp.valueType),
+                        evaluationStep(statement),after);
+                }
+                return continuation;
+            }
+            if(expression.op.equals("string+=")) {
+                Expr old=new Expr("variable",Sort.REFERENCE,expression.variable,0,List.of(),expression.source.derived("compound-left",0),expression.valueType);
+                Expr operation=new Expr("string-concat",Sort.REFERENCE,"",0,List.of(old,expression.args.get(0)),expression.source,expression.valueType);
+                return lowerValue(operation,value->sink.apply(new Expr("assign",Sort.REFERENCE,expression.variable,0,List.of(value),expression.source,expression.valueType)),statement,next);
+            }
+
+            // JDT may store a left-associative chain as extended operands.
+            // Finish each binary operation (including any exception) before
+            // evaluating the next operand, preserving intermediate width.
+            if(expression.args.size()>2 && !expression.op.startsWith("lib:") && !expression.op.startsWith("array-")) {
+                Expr left=expression.args.get(0);
+                for(int i=1;i<expression.args.size();i++) {
+                    Expr right=expression.args.get(i);
+                    Sort promoted=left.sort==Sort.BOOL?Sort.BOOL:
+                        left.sort==Sort.INT64 || right.sort==Sort.INT64?Sort.INT64:Sort.INT32;
+                    left=new Expr(expression.op,promoted,"",0,List.of(left,right),
+                        expression.source.derived("left-associative",i),JavaPrimitive.carrier(promoted),
+                        List.of(expression.operatorSources.get(i-1)));
+                }
+                return lowerValue(left,sink,statement,next);
+            }
+
+            // The local's old value is an operand evaluated before the RHS
+            // (JLS 15.26.2), including when the RHS assigns that same local.
+            if(Set.of("+=","-=","*=","/=","%=","&=","|=","^=","<<=",">>=",">>>=").contains(expression.op)) {
+                Expr old=new Expr("variable",expression.sort,expression.variable,0,List.of(),
+                    expression.source.derived("compound-left",0),expression.valueType);
+                Expr operation=new Expr(expression.op.substring(0,expression.op.length()-1),expression.sort,"",0,
+                    List.of(old,expression.args.get(0)),expression.source.derived("compound-operation",0),expression.valueType,List.of(expression.source));
+                return lowerValue(operation,value->sink.apply(new Expr("assign",expression.sort,expression.variable,0,
+                    List.of(value),expression.source,expression.valueType)),statement,next);
+            }
+
             // Materialize every operand in source order. This is a domain
             // temporary, not a source variable or compiler handle.
             Expr[] captured=new Expr[expression.args.size()];
@@ -292,21 +422,21 @@ public final class ControlFlowGraph {
                 Expr child=expression.args.get(i);
                 String tempId=expression.source.nodeId+"/temporary/"+(expressionTempOrdinal++);
                 SourceRef tempSource=expression.source.derived("nested-value",expressionTempOrdinal-1);
-                Expr temp=new Expr("variable",child.sort,tempId,0,List.of(),tempSource,child.storageType);
+                Expr temp=new Expr("variable",child.sort,tempId,0,List.of(),tempSource,child.valueType);
                 captured[i]=temp;
                 tempIds.add(tempId);tempSources.add(tempSource);
             }
             List<Expr> args=new ArrayList<>();
             for(Expr arg:captured) args.add(arg);
             Expr rebuilt=new Expr(expression.op,expression.sort,expression.variable,expression.literal,args,
-                    expression.source,expression.storageType);
+                    expression.source,expression.valueType,expression.operatorSources);
             String continuation=expressionLeaf(sink.apply(rebuilt),statement,next,"value");
             for(int i=expression.args.size()-1;i>=0;i--) {
                 Expr child=expression.args.get(i);
                 String tempId=tempIds.get(i);SourceRef tempSource=tempSources.get(i);
                 String after=continuation;
                 continuation=lowerValue(child,value -> new Expr("assign",child.sort,tempId,0,
-                        List.of(value),tempSource,JavaPrimitive.carrier(value.sort)),statement,after);
+                        List.of(value),tempSource,JavaValueType.carrier(value.sort)),evaluationStep(statement),after);
             }
             return continuation;
         }
@@ -318,9 +448,14 @@ public final class ControlFlowGraph {
         String expressionLeaf(Expr expression,Stmt statement,String next,String role) {
             SourceRef source=statement.source.derived("expression-"+role,expressionLeafOrdinal++);
             String from=id(source,statement.op);
-            boolean returned=statement.op.equals("return") && !expression.op.equals("assign");
+            if(statement.op.equals("throw"))return throwStatement(from,source,expression);
+            boolean returned=statement.op.equals("return");
             return put(source,statement.op,returned?Kind.RETURN:Kind.EVAL,null,expression,
                 expressionEdges(from,expression,returned?exit:next,returned?EdgeKind.RETURN:EdgeKind.NORMAL));
+        }
+        String throwStatement(String from,SourceRef source,Expr expression) {
+            return put(source,"throw",Kind.THROW_STATEMENT,null,expression,
+                List.of(edge(from,exceptionalExit,EdgeKind.THROW,0,null,null)));
         }
         List<Edge> expressionEdges(String from,Expr expression,String normalTarget,EdgeKind normalKind) {
             List<Edge> edges=new ArrayList<>(List.of(edge(from,normalTarget,normalKind,0,null,null)));
@@ -331,7 +466,12 @@ public final class ControlFlowGraph {
                 expression.source.derived("arithmetic-exception",0)));
         }
         boolean mayThrow(Expr expression) {
-            if(expression.op.equals("/") || expression.op.equals("%") || expression.op.equals("/=") || expression.op.equals("%="))return true;
+            if(BoxedRecord.supported(expression.valueType.keyword) || expression.op.equals("convert") || expression.op.startsWith("lib:") ||
+                    expression.op.equals("array-read") || expression.op.equals("array-length") ||
+                    expression.op.equals("array-new") || expression.op.equals("array-write") ||
+                    expression.op.startsWith("array-update:") || expression.op.startsWith("array-update-saved:") ||
+                    expression.op.equals("unbox") || expression.op.equals("/") || expression.op.equals("%") ||
+                    expression.op.equals("/=") || expression.op.equals("%="))return true;
             for(Expr child:expression.args)if(mayThrow(child))return true;
             return false;
         }

@@ -1,0 +1,1669 @@
+{
+  "schemaVersion": 1,
+  "build": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat",
+  "sourceInventorySha256": "881ad7ffbcff2fae0e43df5e37f2d4cc7f9800d4569a1446f410e5906c3b06c8",
+  "rows": [
+    {
+      "code": "CFG-001",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "CFG-004",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "COV-001",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-178e5e26-0ee6-4663-96bf-dc5875c8b2cf/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "e579433c-45b1-4167-92c5-beabfedc22bf/event-002",
+          "runId": "e579433c-45b1-4167-92c5-beabfedc22bf",
+          "stage": "COVERAGE",
+          "code": "COV-001",
+          "verdict": "PARTIAL",
+          "classification": "DIAGNOSTIC_INSUFFICIENT_EVIDENCE",
+          "severity": "WARNING",
+          "confidence": "CONFIRMED",
+          "message": "Coverage goals not witnessed",
+          "causeEventIds": [],
+          "evidence": {
+            "missingMcdc": [],
+            "missingGoals": [
+              "src/main/java/Sample.java:26/cfg/BRANCH/ternary-condition/edge/TRUE/0"
+            ],
+            "artifactPaths": [
+              "cfg-goals.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "455e8c9b6daa7da2f72ba22d8e78f367f724b6e618d1556d7b9561ea8a130c88",
+        "sourceIdentity": "7fe2db8575da7d69c4c9860adfbd8adc9791425b57eac6e4ca6073075bf33082"
+      },
+      "adjacent": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/cli-graph-58f66fec-65df-406f-8e15-bce61c7a0bd4/run",
+        "codes": [
+          "DIA-002"
+        ],
+        "validatorAccepted": true,
+        "processPass": true,
+        "sameOriginalJavaBytes": false,
+        "detectorAdjacencyReview": "PENDING"
+      },
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/COV-001-missing",
+        "removed": "cfg-goals.txt",
+        "errors": [
+          "event 2: missing/invalid evidence path",
+          "event 3: missing/invalid evidence path",
+          "event 4: missing/invalid evidence path",
+          "EXP-005 missing related goal evidence"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "loopBoundIsPartialAndNotSolverFailure: actual missing goal in unchanged loop source; adjacent source match not established",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": {
+        "code": "COV-001",
+        "status": "SCOPED_FAULT_ADJACENT_AND_MISSING_CONTROLS_SAVED;FORMAL_CLOSURE_NOT_CLAIMED",
+        "positive": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-bcd89098-8970-4847-8677-628a319315e0/run",
+        "eventId": "cbf94492-6c69-4171-9ff6-58e1472da140/event-002",
+        "sourceSha256": "d71890c4a7dd5d840a1cda806c875e7da29f4e0842f9bbeb5eb581a49d6578fa",
+        "sameOriginalJavaBytes": true,
+        "accessModifierOnlyAdjacent": false,
+        "adjacent": {
+          "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/output",
+          "sourceSha256": "d71890c4a7dd5d840a1cda806c875e7da29f4e0842f9bbeb5eb581a49d6578fa",
+          "receipt": {
+            "command": [
+              "java",
+              "-cp",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/build/target/classes:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/com/microsoft/z3/4.16.0/z3-4.16.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/org.eclipse.jdt.core/3.33.0/org.eclipse.jdt.core-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.resources/3.18.200/org.eclipse.core.resources-3.18.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.expressions/3.8.200/org.eclipse.core.expressions-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.osgi/3.18.300/org.eclipse.osgi-3.18.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.runtime/3.26.100/org.eclipse.core.runtime-3.26.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.common/3.17.0/org.eclipse.equinox.common-3.17.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.jobs/3.13.200/org.eclipse.core.jobs-3.13.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.registry/3.11.200/org.eclipse.equinox.registry-3.11.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.preferences/3.10.100/org.eclipse.equinox.preferences-3.10.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/org.osgi.service.prefs/1.1.2/org.osgi.service.prefs-1.1.2.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/osgi.annotation/8.0.1/osgi.annotation-8.0.1.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.contenttype/3.8.200/org.eclipse.core.contenttype-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.app/1.6.200/org.eclipse.equinox.app-1.6.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.filesystem/1.9.500/org.eclipse.core.filesystem-1.9.500.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.text/3.12.300/org.eclipse.text-3.12.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.commands/3.10.300/org.eclipse.core.commands-3.10.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/ecj/3.33.0/ecj-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/junit/junit/4.12/junit-4.12.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar",
+              "jcat.cli.PrimitiveCheck",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/project",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/project/src/main/java",
+              "Sample#f(I)I",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/output",
+              "/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+              "BRANCH"
+            ],
+            "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+            "startedEpoch": 1791182197.496821,
+            "durationSeconds": 19.83824896812439,
+            "exitCode": 0,
+            "timedOut": false,
+            "interrupted": false
+          },
+          "codes": [
+            "DIA-002"
+          ]
+        },
+        "missingArtifact": "cfg-goals.txt",
+        "missingErrors": [
+          "event 2: missing/invalid evidence path"
+        ],
+        "positiveLedgerSha256": "00fc37e0551849d78d9cc9b27c973d9e9bf0b304ea75d2d432b89d281e8f8a6d",
+        "review": "Actual test fault receipt; fresh success in same method body/source (DRV-002 changes only private/public); raw artifact deletion rejected. Injection origins remain explicit, not real production incidents."
+      },
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "COV-002",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-178e5e26-0ee6-4663-96bf-dc5875c8b2cf/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "e579433c-45b1-4167-92c5-beabfedc22bf/event-003",
+          "runId": "e579433c-45b1-4167-92c5-beabfedc22bf",
+          "stage": "COVERAGE",
+          "code": "COV-002",
+          "verdict": "PARTIAL",
+          "classification": "ALGORITHM_LIMITATION_SUSPECTED",
+          "severity": "WARNING",
+          "confidence": "CONFIRMED",
+          "message": "Bounded paths receive no coverage credit",
+          "causeEventIds": [],
+          "evidence": {
+            "artifactPaths": [
+              "cfg-goals.txt",
+              "bounded-0/bound.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "455e8c9b6daa7da2f72ba22d8e78f367f724b6e618d1556d7b9561ea8a130c88",
+        "sourceIdentity": "7fe2db8575da7d69c4c9860adfbd8adc9791425b57eac6e4ca6073075bf33082"
+      },
+      "adjacent": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/cli-graph-58f66fec-65df-406f-8e15-bce61c7a0bd4/run",
+        "codes": [
+          "DIA-002"
+        ],
+        "validatorAccepted": true,
+        "processPass": true,
+        "sameOriginalJavaBytes": false,
+        "detectorAdjacencyReview": "PENDING"
+      },
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/COV-002-missing",
+        "removed": "cfg-goals.txt",
+        "errors": [
+          "event 2: missing/invalid evidence path",
+          "event 3: missing/invalid evidence path",
+          "event 4: missing/invalid evidence path",
+          "EXP-005 missing related goal evidence"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "loopBoundIsPartialAndNotSolverFailure: actual bounded loop under existing bound3",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "DIA-001",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "DIA-002",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/cli-graph-58f66fec-65df-406f-8e15-bce61c7a0bd4/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "dc41ec2d-1586-4733-84ea-7f4b5c2eb268/event-000",
+          "runId": "dc41ec2d-1586-4733-84ea-7f4b5c2eb268",
+          "stage": "EVIDENCE",
+          "code": "DIA-002",
+          "verdict": "PARTIAL",
+          "classification": "DIAGNOSTIC_INSUFFICIENT_EVIDENCE",
+          "severity": "WARNING",
+          "confidence": "INSUFFICIENT",
+          "message": "Independent golden oracle review not attached",
+          "causeEventIds": [],
+          "evidence": {
+            "artifactPaths": [
+              "producer-oracle.json"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "2dd5c0550b60cfb34a5cc629117149d3154918ea5bc03d9c48c008307297f689",
+        "sourceIdentity": "55ebe81b888636e190de7aadd885ce63adc9b4c41748477e2e9236acef128eb4"
+      },
+      "adjacent": null,
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/DIA-002-missing",
+        "removed": "producer-oracle.json",
+        "errors": [
+          "event 0: missing/invalid evidence path"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "satReceiptAloneCannotClaimPrefixMismatch: SAT receipt plus injected exception lacks model/input/Java linkage; remains insufficient proof",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "DIA-003",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "DRV-001",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "DRV-002",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-f102afe4-62c2-4163-9451-8b1b64ee25b9/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "1d6d1c90-cb10-4e0e-b257-00778bbd7f0b/event-000",
+          "runId": "1d6d1c90-cb10-4e0e-b257-00778bbd7f0b",
+          "stage": "DRIVER",
+          "code": "DRV-002",
+          "verdict": "FAIL",
+          "classification": "PRODUCT_DEFECT",
+          "severity": "ERROR",
+          "confidence": "CONFIRMED",
+          "message": "JAVA_COMPILE_FAILED: EXIT_NONZERO: /Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-f102afe4-62c2-4163-9451-8b1b64ee25b9/run/input-0",
+          "causeEventIds": [],
+          "evidence": {
+            "exceptionClass": "jcat.driver.JavaReplay$ProcessFailure",
+            "artifactPaths": [
+              "diagnostic-exception.txt",
+              "input-0/compile-command.txt",
+              "input-0/compile-receipt.txt",
+              "input-0/compile-stdout.txt",
+              "input-0/compile-stderr.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "e303abf6429146d0bdbe320e138e06d059bf6cd5af968f0acbc3f209673008b7",
+        "sourceIdentity": "e9c8ee24a62c6d819d93f2c4d66a3f60f2f385d4c86d06fee9982ae5b33aac6e"
+      },
+      "adjacent": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/cli-graph-58f66fec-65df-406f-8e15-bce61c7a0bd4/run",
+        "codes": [
+          "DIA-002"
+        ],
+        "validatorAccepted": true,
+        "processPass": true,
+        "sameOriginalJavaBytes": false,
+        "detectorAdjacencyReview": "PENDING"
+      },
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/DRV-002-missing",
+        "removed": "diagnostic-exception.txt",
+        "errors": [
+          "event 0: missing/invalid evidence path"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "compileFailureIsDriverFailureNotTraceFailure: private method produces actual javac access error; adjacent changes access only",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": {
+        "code": "DRV-002",
+        "status": "SCOPED_FAULT_ADJACENT_AND_MISSING_CONTROLS_SAVED;FORMAL_CLOSURE_NOT_CLAIMED",
+        "positive": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-f102afe4-62c2-4163-9451-8b1b64ee25b9/run",
+        "eventId": "1d6d1c90-cb10-4e0e-b257-00778bbd7f0b/event-000",
+        "sourceSha256": "4244a6e12bf7ec8fcb989c296c07f6415e3dc5e1c17a37bf62193c3865655f7a",
+        "sameOriginalJavaBytes": false,
+        "accessModifierOnlyAdjacent": true,
+        "adjacent": {
+          "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/identity/output",
+          "sourceSha256": "6ce3c4329a36fa00fd902c1a5d71f4a9752b68c174d8e9a887c3cb35e360a925",
+          "receipt": {
+            "command": [
+              "java",
+              "-cp",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/build/target/classes:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/com/microsoft/z3/4.16.0/z3-4.16.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/org.eclipse.jdt.core/3.33.0/org.eclipse.jdt.core-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.resources/3.18.200/org.eclipse.core.resources-3.18.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.expressions/3.8.200/org.eclipse.core.expressions-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.osgi/3.18.300/org.eclipse.osgi-3.18.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.runtime/3.26.100/org.eclipse.core.runtime-3.26.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.common/3.17.0/org.eclipse.equinox.common-3.17.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.jobs/3.13.200/org.eclipse.core.jobs-3.13.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.registry/3.11.200/org.eclipse.equinox.registry-3.11.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.preferences/3.10.100/org.eclipse.equinox.preferences-3.10.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/org.osgi.service.prefs/1.1.2/org.osgi.service.prefs-1.1.2.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/osgi.annotation/8.0.1/osgi.annotation-8.0.1.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.contenttype/3.8.200/org.eclipse.core.contenttype-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.app/1.6.200/org.eclipse.equinox.app-1.6.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.filesystem/1.9.500/org.eclipse.core.filesystem-1.9.500.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.text/3.12.300/org.eclipse.text-3.12.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.commands/3.10.300/org.eclipse.core.commands-3.10.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/ecj/3.33.0/ecj-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/junit/junit/4.12/junit-4.12.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar",
+              "jcat.cli.PrimitiveCheck",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/identity/project",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/identity/project/src/main/java",
+              "Sample#f(I)I",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/identity/output",
+              "/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+              "BRANCH"
+            ],
+            "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+            "startedEpoch": 1791182170.4067042,
+            "durationSeconds": 15.937474727630615,
+            "exitCode": 0,
+            "timedOut": false,
+            "interrupted": false
+          },
+          "codes": [
+            "DIA-002"
+          ]
+        },
+        "missingArtifact": "input-0/compile-stderr.txt",
+        "missingErrors": [
+          "event 0: missing/invalid evidence path"
+        ],
+        "positiveLedgerSha256": "e303abf6429146d0bdbe320e138e06d059bf6cd5af968f0acbc3f209673008b7",
+        "review": "Actual test fault receipt; fresh success in same method body/source (DRV-002 changes only private/public); raw artifact deletion rejected. Injection origins remain explicit, not real production incidents."
+      },
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "DRV-003",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EVD-001",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-38391d41-9ded-4de5-844e-a250b04ff47e/run.diagnostic-c66bb244-f8fe-477a-9611-0ca32fae4655",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "76938ee4-322e-4e00-8379-61660f989bda/event-000",
+          "runId": "76938ee4-322e-4e00-8379-61660f989bda",
+          "stage": "EVIDENCE",
+          "code": "EVD-001",
+          "verdict": "FAIL",
+          "classification": "SYSTEM_FAILURE",
+          "severity": "ERROR",
+          "confidence": "CONFIRMED",
+          "message": "Requested output directory could not be created",
+          "causeEventIds": [],
+          "evidence": {
+            "requestedOutput": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-38391d41-9ded-4de5-844e-a250b04ff47e/run",
+            "exceptionClass": "java.nio.file.FileAlreadyExistsException",
+            "artifactPaths": [
+              "output-create-exception.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "791ecbfc98e2375bb1296505f238536f0dbe7b01333ad31b1a709d86af584ed2",
+        "sourceIdentity": null
+      },
+      "adjacent": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/cli-graph-58f66fec-65df-406f-8e15-bce61c7a0bd4/run",
+        "codes": [
+          "DIA-002"
+        ],
+        "validatorAccepted": true,
+        "processPass": true,
+        "sameOriginalJavaBytes": false,
+        "detectorAdjacencyReview": "PENDING"
+      },
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/EVD-001-missing",
+        "removed": "output-create-exception.txt",
+        "errors": [
+          "event 0: missing/invalid evidence path",
+          "event 0: missing raw failure receipt"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "outputCreateFailureUsesFreshFallbackAndPreservesExistingOutput: real existing directory conflict, fallback separate",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EVD-002",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-a5849cf1-e4c1-428e-bf15-fd7fd09f5af4/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "c1072c30-7fea-4fc7-874b-75eca26c0b2d/event-001",
+          "runId": "c1072c30-7fea-4fc7-874b-75eca26c0b2d",
+          "stage": "EVIDENCE",
+          "code": "EVD-002",
+          "verdict": "FAIL",
+          "classification": "PRODUCT_DEFECT",
+          "severity": "ERROR",
+          "confidence": "CONFIRMED",
+          "message": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-a5849cf1-e4c1-428e-bf15-fd7fd09f5af4/run/queries.txt",
+          "causeEventIds": [],
+          "evidence": {
+            "exceptionClass": "java.nio.file.FileAlreadyExistsException",
+            "artifactPaths": [
+              "diagnostic-exception.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "28b297acf247af265ce3ee50be0b485d43e7c2e9dbf3d37f775db418acfe971f",
+        "sourceIdentity": "ad16d2b1c37b00b95307a539cfbf9176574eded37b9f94f9153e04f43e26706a"
+      },
+      "adjacent": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-f60c75f3-fdd1-4e51-b79a-c51f4d7a2882/run",
+        "codes": [
+          "SOL-003",
+          "DIA-002"
+        ],
+        "validatorAccepted": true,
+        "processPass": true,
+        "sameOriginalJavaBytes": true,
+        "detectorAdjacencyReview": "PENDING"
+      },
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/EVD-002-missing",
+        "removed": "diagnostic-exception.txt",
+        "errors": [
+          "event 1: missing/invalid evidence path",
+          "event 1: missing raw failure receipt"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "artifactWriteConflictIsNotSolverFailure: actual CREATE_NEW conflict on injected queries.txt",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": {
+        "code": "EVD-002",
+        "status": "SCOPED_FAULT_ADJACENT_AND_MISSING_CONTROLS_SAVED;FORMAL_CLOSURE_NOT_CLAIMED",
+        "positive": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-a5849cf1-e4c1-428e-bf15-fd7fd09f5af4/run",
+        "eventId": "c1072c30-7fea-4fc7-874b-75eca26c0b2d/event-001",
+        "sourceSha256": "8854b8f53b36f1b01deb6769f0549ace973ef03afbf87293289dd026b03f7fab",
+        "sameOriginalJavaBytes": true,
+        "accessModifierOnlyAdjacent": false,
+        "adjacent": {
+          "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/arithmetic/output",
+          "sourceSha256": "8854b8f53b36f1b01deb6769f0549ace973ef03afbf87293289dd026b03f7fab",
+          "receipt": {
+            "command": [
+              "java",
+              "-cp",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/build/target/classes:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/com/microsoft/z3/4.16.0/z3-4.16.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/org.eclipse.jdt.core/3.33.0/org.eclipse.jdt.core-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.resources/3.18.200/org.eclipse.core.resources-3.18.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.expressions/3.8.200/org.eclipse.core.expressions-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.osgi/3.18.300/org.eclipse.osgi-3.18.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.runtime/3.26.100/org.eclipse.core.runtime-3.26.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.common/3.17.0/org.eclipse.equinox.common-3.17.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.jobs/3.13.200/org.eclipse.core.jobs-3.13.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.registry/3.11.200/org.eclipse.equinox.registry-3.11.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.preferences/3.10.100/org.eclipse.equinox.preferences-3.10.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/org.osgi.service.prefs/1.1.2/org.osgi.service.prefs-1.1.2.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/osgi.annotation/8.0.1/osgi.annotation-8.0.1.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.contenttype/3.8.200/org.eclipse.core.contenttype-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.app/1.6.200/org.eclipse.equinox.app-1.6.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.filesystem/1.9.500/org.eclipse.core.filesystem-1.9.500.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.text/3.12.300/org.eclipse.text-3.12.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.commands/3.10.300/org.eclipse.core.commands-3.10.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/ecj/3.33.0/ecj-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/junit/junit/4.12/junit-4.12.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar",
+              "jcat.cli.PrimitiveCheck",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/arithmetic/project",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/arithmetic/project/src/main/java",
+              "Sample#f(I)I",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/arithmetic/output",
+              "/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+              "BRANCH"
+            ],
+            "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+            "startedEpoch": 1791182186.4390368,
+            "durationSeconds": 10.956382036209106,
+            "exitCode": 0,
+            "timedOut": false,
+            "interrupted": false
+          },
+          "codes": [
+            "DIA-002"
+          ]
+        },
+        "missingArtifact": "diagnostic-exception.txt",
+        "missingErrors": [
+          "event 1: missing/invalid evidence path",
+          "event 1: missing raw failure receipt"
+        ],
+        "positiveLedgerSha256": "28b297acf247af265ce3ee50be0b485d43e7c2e9dbf3d37f775db418acfe971f",
+        "review": "Actual test fault receipt; fresh success in same method body/source (DRV-002 changes only private/public); raw artifact deletion rejected. Injection origins remain explicit, not real production incidents."
+      },
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EVD-003",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EVD-005",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EXP-001",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-bcd89098-8970-4847-8677-628a319315e0/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "cbf94492-6c69-4171-9ff6-58e1472da140/event-001",
+          "runId": "cbf94492-6c69-4171-9ff6-58e1472da140",
+          "stage": "EXPLORATION",
+          "code": "EXP-001",
+          "verdict": "PARTIAL",
+          "classification": "ALGORITHM_LIMITATION_SUSPECTED",
+          "severity": "WARNING",
+          "confidence": "CONFIRMED",
+          "message": "Path limit reached",
+          "causeEventIds": [],
+          "evidence": {
+            "artifactPaths": [
+              "exploration-receipt.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "00fc37e0551849d78d9cc9b27c973d9e9bf0b304ea75d2d432b89d281e8f8a6d",
+        "sourceIdentity": "bcb2c1d9d57f0f71fabc6f9d3714c88b0a332ec4cb3304096f556d77be513e41"
+      },
+      "adjacent": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/cli-graph-58f66fec-65df-406f-8e15-bce61c7a0bd4/run",
+        "codes": [
+          "DIA-002"
+        ],
+        "validatorAccepted": true,
+        "processPass": true,
+        "sameOriginalJavaBytes": false,
+        "detectorAdjacencyReview": "PENDING"
+      },
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/EXP-001-missing",
+        "removed": "exploration-receipt.txt",
+        "errors": [
+          "event 1: missing/invalid evidence path",
+          "event 1: missing bound/unknown receipt"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "pathLimitHasItsOwnReceiptAndNoLoopDiagnosis: injected maxPaths1 below branch exploration requirements",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": {
+        "code": "EXP-001",
+        "status": "SCOPED_FAULT_ADJACENT_AND_MISSING_CONTROLS_SAVED;FORMAL_CLOSURE_NOT_CLAIMED",
+        "positive": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-bcd89098-8970-4847-8677-628a319315e0/run",
+        "eventId": "cbf94492-6c69-4171-9ff6-58e1472da140/event-001",
+        "sourceSha256": "d71890c4a7dd5d840a1cda806c875e7da29f4e0842f9bbeb5eb581a49d6578fa",
+        "sameOriginalJavaBytes": true,
+        "accessModifierOnlyAdjacent": false,
+        "adjacent": {
+          "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/output",
+          "sourceSha256": "d71890c4a7dd5d840a1cda806c875e7da29f4e0842f9bbeb5eb581a49d6578fa",
+          "receipt": {
+            "command": [
+              "java",
+              "-cp",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/build/target/classes:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/com/microsoft/z3/4.16.0/z3-4.16.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/org.eclipse.jdt.core/3.33.0/org.eclipse.jdt.core-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.resources/3.18.200/org.eclipse.core.resources-3.18.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.expressions/3.8.200/org.eclipse.core.expressions-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.osgi/3.18.300/org.eclipse.osgi-3.18.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.runtime/3.26.100/org.eclipse.core.runtime-3.26.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.common/3.17.0/org.eclipse.equinox.common-3.17.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.jobs/3.13.200/org.eclipse.core.jobs-3.13.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.registry/3.11.200/org.eclipse.equinox.registry-3.11.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.preferences/3.10.100/org.eclipse.equinox.preferences-3.10.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/org.osgi.service.prefs/1.1.2/org.osgi.service.prefs-1.1.2.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/osgi.annotation/8.0.1/osgi.annotation-8.0.1.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.contenttype/3.8.200/org.eclipse.core.contenttype-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.app/1.6.200/org.eclipse.equinox.app-1.6.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.filesystem/1.9.500/org.eclipse.core.filesystem-1.9.500.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.text/3.12.300/org.eclipse.text-3.12.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.commands/3.10.300/org.eclipse.core.commands-3.10.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/ecj/3.33.0/ecj-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/junit/junit/4.12/junit-4.12.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar",
+              "jcat.cli.PrimitiveCheck",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/project",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/project/src/main/java",
+              "Sample#f(I)I",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/output",
+              "/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+              "BRANCH"
+            ],
+            "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+            "startedEpoch": 1791182197.496821,
+            "durationSeconds": 19.83824896812439,
+            "exitCode": 0,
+            "timedOut": false,
+            "interrupted": false
+          },
+          "codes": [
+            "DIA-002"
+          ]
+        },
+        "missingArtifact": "exploration-receipt.txt",
+        "missingErrors": [
+          "event 1: missing/invalid evidence path",
+          "event 1: missing bound/unknown receipt"
+        ],
+        "positiveLedgerSha256": "00fc37e0551849d78d9cc9b27c973d9e9bf0b304ea75d2d432b89d281e8f8a6d",
+        "review": "Actual test fault receipt; fresh success in same method body/source (DRV-002 changes only private/public); raw artifact deletion rejected. Injection origins remain explicit, not real production incidents."
+      },
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EXP-002",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-178e5e26-0ee6-4663-96bf-dc5875c8b2cf/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "e579433c-45b1-4167-92c5-beabfedc22bf/event-001",
+          "runId": "e579433c-45b1-4167-92c5-beabfedc22bf",
+          "inputId": "bounded-0",
+          "queryId": "query-8",
+          "stage": "EXPLORATION",
+          "code": "EXP-002",
+          "verdict": "PARTIAL",
+          "classification": "ALGORITHM_LIMITATION_SUSPECTED",
+          "severity": "WARNING",
+          "confidence": "CONFIRMED",
+          "message": "LOOP_BOUND reached",
+          "causeEventIds": [],
+          "evidence": {
+            "cfgNodeId": "src/main/java/Sample.java:18/cfg/BRANCH/while",
+            "artifactPaths": [
+              "bounded-0/bound.txt",
+              "bounded-0/model-trace.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "455e8c9b6daa7da2f72ba22d8e78f367f724b6e618d1556d7b9561ea8a130c88",
+        "sourceIdentity": "7fe2db8575da7d69c4c9860adfbd8adc9791425b57eac6e4ca6073075bf33082"
+      },
+      "adjacent": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/cli-graph-58f66fec-65df-406f-8e15-bce61c7a0bd4/run",
+        "codes": [
+          "DIA-002"
+        ],
+        "validatorAccepted": true,
+        "processPass": true,
+        "sameOriginalJavaBytes": false,
+        "detectorAdjacencyReview": "PENDING"
+      },
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/EXP-002-missing",
+        "removed": "bounded-0/bound.txt",
+        "errors": [
+          "event 1: missing/invalid evidence path",
+          "event 1: missing bound/unknown receipt",
+          "event 3: missing/invalid evidence path",
+          "event 4: missing/invalid evidence path",
+          "EXP-005 unrelated loop bound"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "loopBoundIsPartialAndNotSolverFailure: actual max loop3 observation",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EXP-003",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EXP-005",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-178e5e26-0ee6-4663-96bf-dc5875c8b2cf/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "e579433c-45b1-4167-92c5-beabfedc22bf/event-004",
+          "runId": "e579433c-45b1-4167-92c5-beabfedc22bf",
+          "stage": "EXPLORATION",
+          "code": "EXP-005",
+          "verdict": "PARTIAL",
+          "classification": "ALGORITHM_LIMITATION_SUSPECTED",
+          "severity": "WARNING",
+          "confidence": "SUSPECTED",
+          "message": "Loop bound and reachable missing goal; independent witness not attached",
+          "causeEventIds": [],
+          "evidence": {
+            "cfgNodeId": "src/main/java/Sample.java:18/cfg/BRANCH/while",
+            "missingGoal": "src/main/java/Sample.java:26/cfg/BRANCH/ternary-condition/edge/TRUE/0",
+            "artifactPaths": [
+              "cfg-goals.txt",
+              "bounded-0/bound.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "455e8c9b6daa7da2f72ba22d8e78f367f724b6e618d1556d7b9561ea8a130c88",
+        "sourceIdentity": "7fe2db8575da7d69c4c9860adfbd8adc9791425b57eac6e4ca6073075bf33082"
+      },
+      "adjacent": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/cli-graph-58f66fec-65df-406f-8e15-bce61c7a0bd4/run",
+        "codes": [
+          "DIA-002"
+        ],
+        "validatorAccepted": true,
+        "processPass": true,
+        "sameOriginalJavaBytes": false,
+        "detectorAdjacencyReview": "PENDING"
+      },
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/EXP-005-missing",
+        "removed": "cfg-goals.txt",
+        "errors": [
+          "event 2: missing/invalid evidence path",
+          "event 3: missing/invalid evidence path",
+          "event 4: missing/invalid evidence path",
+          "EXP-005 missing related goal evidence"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "missing/failed explorer delivery after injected replay/resource/model boundary fault; not independently injected EXP-005 cause",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "FRT-001",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-d0f0ba55-053b-44c2-88bc-3e010344c6d2/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "0eaa670e-52e7-426b-b83f-d9d38d564ff4/event-000",
+          "runId": "0eaa670e-52e7-426b-b83f-d9d38d564ff4",
+          "stage": "FRONTEND",
+          "code": "FRT-001",
+          "verdict": "FAIL",
+          "classification": "PRODUCT_DEFECT",
+          "severity": "ERROR",
+          "confidence": "CONFIRMED",
+          "message": "FRONTEND_DIAGNOSTICS: src/main/java/Sample.java:1: missing cannot be resolved to a variable",
+          "causeEventIds": [],
+          "evidence": {
+            "exceptionClass": "java.lang.IllegalArgumentException",
+            "artifactPaths": [
+              "diagnostic-exception.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "e8d9687fbda0c81d096c10005ea617a9c65ae3e347df9e7508d2ad8411292fa0",
+        "sourceIdentity": "1d6affe583cd30beea99752fe515465a8f88583a20248f971bac21bece8496ab"
+      },
+      "adjacent": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/cli-graph-58f66fec-65df-406f-8e15-bce61c7a0bd4/run",
+        "codes": [
+          "DIA-002"
+        ],
+        "validatorAccepted": true,
+        "processPass": true,
+        "sameOriginalJavaBytes": false,
+        "detectorAdjacencyReview": "PENDING"
+      },
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/FRT-001-missing",
+        "removed": "diagnostic-exception.txt",
+        "errors": [
+          "event 0: missing/invalid evidence path",
+          "event 0: missing raw failure receipt"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "frontendFailureIsNotSolverFailure: original Java unresolved missing name, actual frontend error",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "FRT-002",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "LOW-001",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "LOW-003",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "MAT-001",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "MAT-003",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "MEM-001",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "MEM-002",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "MEM-003",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "MEM-004",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SOL-001",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SOL-002",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SOL-003",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-f60c75f3-fdd1-4e51-b79a-c51f4d7a2882/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "e50ce620-1945-4989-8c0a-63602fe3449c/event-000",
+          "runId": "e50ce620-1945-4989-8c0a-63602fe3449c",
+          "queryId": "query-0",
+          "stage": "SOLVER",
+          "code": "SOL-003",
+          "verdict": "PARTIAL",
+          "classification": "DIAGNOSTIC_INSUFFICIENT_EVIDENCE",
+          "severity": "WARNING",
+          "confidence": "CONFIRMED",
+          "message": "CANCELLED",
+          "causeEventIds": [],
+          "evidence": {
+            "artifactPaths": [
+              "query-0/status.txt",
+              "query-0/constraints.smt2",
+              "query-0/model.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "445baa253ea2466f9d946806dd39be4c6fce672a1db1d2addffaf01722fbb155",
+        "sourceIdentity": "ad16d2b1c37b00b95307a539cfbf9176574eded37b9f94f9153e04f43e26706a"
+      },
+      "adjacent": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/cli-graph-58f66fec-65df-406f-8e15-bce61c7a0bd4/run",
+        "codes": [
+          "DIA-002"
+        ],
+        "validatorAccepted": true,
+        "processPass": true,
+        "sameOriginalJavaBytes": false,
+        "detectorAdjacencyReview": "PENDING"
+      },
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/SOL-003-missing",
+        "removed": "query-0/status.txt",
+        "errors": [
+          "event 0: missing/invalid evidence path"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "solverUnknownRemainsPartialWithoutInfeasibilityClaim: real solver adapter under injected interrupted thread",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SOL-004",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SOL-005",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYM-001",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYM-002",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYM-003",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYM-004",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYS-001",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYS-002",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYS-003",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-c00ddd8c-9050-4e27-9e34-d5643e6de573/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "62b3523a-da1a-4951-961d-e8be1fdd9e06/event-000",
+          "runId": "62b3523a-da1a-4951-961d-e8be1fdd9e06",
+          "stage": "SYSTEM",
+          "code": "SYS-003",
+          "verdict": "PARTIAL",
+          "classification": "SYSTEM_FAILURE",
+          "severity": "WARNING",
+          "confidence": "CONFIRMED",
+          "message": "JAVA_COMPILE_FAILED: DEADLINE: /Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-c00ddd8c-9050-4e27-9e34-d5643e6de573/run/resource-control",
+          "causeEventIds": [],
+          "evidence": {
+            "exceptionClass": "jcat.driver.JavaReplay$ProcessFailure",
+            "artifactPaths": [
+              "diagnostic-exception.txt",
+              "resource-control/compile-command.txt",
+              "resource-control/compile-receipt.txt",
+              "system-receipt.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "037c5dfb8c6bc9e4f426f1e18574097017730a05b48a9ff2f6941305af269d59",
+        "sourceIdentity": "7594dcfaf64fe953fa4d9541bd2553e4cf00e39de1c068d09934ad87a3b554b7"
+      },
+      "adjacent": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/cli-graph-58f66fec-65df-406f-8e15-bce61c7a0bd4/run",
+        "codes": [
+          "DIA-002"
+        ],
+        "validatorAccepted": true,
+        "processPass": true,
+        "sameOriginalJavaBytes": false,
+        "detectorAdjacencyReview": "PENDING"
+      },
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/SYS-003-missing",
+        "removed": "diagnostic-exception.txt",
+        "errors": [
+          "event 0: missing/invalid evidence path"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "replayDeadlineAndCancellationCannotBecomeCompilerDefects: real replay with exhausted deadline",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": {
+        "code": "SYS-003",
+        "status": "SCOPED_FAULT_ADJACENT_AND_MISSING_CONTROLS_SAVED;FORMAL_CLOSURE_NOT_CLAIMED",
+        "positive": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-c00ddd8c-9050-4e27-9e34-d5643e6de573/run",
+        "eventId": "62b3523a-da1a-4951-961d-e8be1fdd9e06/event-000",
+        "sourceSha256": "6ce3c4329a36fa00fd902c1a5d71f4a9752b68c174d8e9a887c3cb35e360a925",
+        "sameOriginalJavaBytes": true,
+        "accessModifierOnlyAdjacent": false,
+        "adjacent": {
+          "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/identity/output",
+          "sourceSha256": "6ce3c4329a36fa00fd902c1a5d71f4a9752b68c174d8e9a887c3cb35e360a925",
+          "receipt": {
+            "command": [
+              "java",
+              "-cp",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/build/target/classes:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/com/microsoft/z3/4.16.0/z3-4.16.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/org.eclipse.jdt.core/3.33.0/org.eclipse.jdt.core-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.resources/3.18.200/org.eclipse.core.resources-3.18.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.expressions/3.8.200/org.eclipse.core.expressions-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.osgi/3.18.300/org.eclipse.osgi-3.18.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.runtime/3.26.100/org.eclipse.core.runtime-3.26.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.common/3.17.0/org.eclipse.equinox.common-3.17.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.jobs/3.13.200/org.eclipse.core.jobs-3.13.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.registry/3.11.200/org.eclipse.equinox.registry-3.11.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.preferences/3.10.100/org.eclipse.equinox.preferences-3.10.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/org.osgi.service.prefs/1.1.2/org.osgi.service.prefs-1.1.2.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/osgi.annotation/8.0.1/osgi.annotation-8.0.1.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.contenttype/3.8.200/org.eclipse.core.contenttype-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.app/1.6.200/org.eclipse.equinox.app-1.6.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.filesystem/1.9.500/org.eclipse.core.filesystem-1.9.500.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.text/3.12.300/org.eclipse.text-3.12.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.commands/3.10.300/org.eclipse.core.commands-3.10.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/ecj/3.33.0/ecj-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/junit/junit/4.12/junit-4.12.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar",
+              "jcat.cli.PrimitiveCheck",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/identity/project",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/identity/project/src/main/java",
+              "Sample#f(I)I",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/identity/output",
+              "/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+              "BRANCH"
+            ],
+            "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+            "startedEpoch": 1791182170.4067042,
+            "durationSeconds": 15.937474727630615,
+            "exitCode": 0,
+            "timedOut": false,
+            "interrupted": false
+          },
+          "codes": [
+            "DIA-002"
+          ]
+        },
+        "missingArtifact": "resource-control/compile-receipt.txt",
+        "missingErrors": [
+          "event 0: missing/invalid evidence path"
+        ],
+        "positiveLedgerSha256": "037c5dfb8c6bc9e4f426f1e18574097017730a05b48a9ff2f6941305af269d59",
+        "review": "Actual test fault receipt; fresh success in same method body/source (DRV-002 changes only private/public); raw artifact deletion rejected. Injection origins remain explicit, not real production incidents."
+      },
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYS-004",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-92d203d4-57e2-4144-977f-dd73ec86ab09/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "9f3770d5-dfe1-4913-88c3-fa5d09a29ffb/event-000",
+          "runId": "9f3770d5-dfe1-4913-88c3-fa5d09a29ffb",
+          "stage": "SYSTEM",
+          "code": "SYS-004",
+          "verdict": "PARTIAL",
+          "classification": "SYSTEM_FAILURE",
+          "severity": "WARNING",
+          "confidence": "CONFIRMED",
+          "message": "JAVA_COMPILE_FAILED: CANCELLED: /Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-92d203d4-57e2-4144-977f-dd73ec86ab09/run/resource-control",
+          "causeEventIds": [],
+          "evidence": {
+            "exceptionClass": "jcat.driver.JavaReplay$ProcessFailure",
+            "artifactPaths": [
+              "diagnostic-exception.txt",
+              "resource-control/compile-command.txt",
+              "resource-control/compile-receipt.txt",
+              "system-receipt.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "d9a8141af3aeb35d543453b5315cd9233303cb8f4c1141da7f70c2c5608c81ed",
+        "sourceIdentity": "7594dcfaf64fe953fa4d9541bd2553e4cf00e39de1c068d09934ad87a3b554b7"
+      },
+      "adjacent": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/cli-graph-58f66fec-65df-406f-8e15-bce61c7a0bd4/run",
+        "codes": [
+          "DIA-002"
+        ],
+        "validatorAccepted": true,
+        "processPass": true,
+        "sameOriginalJavaBytes": false,
+        "detectorAdjacencyReview": "PENDING"
+      },
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/SYS-004-missing",
+        "removed": "diagnostic-exception.txt",
+        "errors": [
+          "event 0: missing/invalid evidence path"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "replayDeadlineAndCancellationCannotBecomeCompilerDefects: real replay under interrupted thread",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": {
+        "code": "SYS-004",
+        "status": "SCOPED_FAULT_ADJACENT_AND_MISSING_CONTROLS_SAVED;FORMAL_CLOSURE_NOT_CLAIMED",
+        "positive": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-92d203d4-57e2-4144-977f-dd73ec86ab09/run",
+        "eventId": "9f3770d5-dfe1-4913-88c3-fa5d09a29ffb/event-000",
+        "sourceSha256": "6ce3c4329a36fa00fd902c1a5d71f4a9752b68c174d8e9a887c3cb35e360a925",
+        "sameOriginalJavaBytes": true,
+        "accessModifierOnlyAdjacent": false,
+        "adjacent": {
+          "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/identity/output",
+          "sourceSha256": "6ce3c4329a36fa00fd902c1a5d71f4a9752b68c174d8e9a887c3cb35e360a925",
+          "receipt": {
+            "command": [
+              "java",
+              "-cp",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/build/target/classes:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/com/microsoft/z3/4.16.0/z3-4.16.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/org.eclipse.jdt.core/3.33.0/org.eclipse.jdt.core-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.resources/3.18.200/org.eclipse.core.resources-3.18.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.expressions/3.8.200/org.eclipse.core.expressions-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.osgi/3.18.300/org.eclipse.osgi-3.18.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.runtime/3.26.100/org.eclipse.core.runtime-3.26.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.common/3.17.0/org.eclipse.equinox.common-3.17.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.jobs/3.13.200/org.eclipse.core.jobs-3.13.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.registry/3.11.200/org.eclipse.equinox.registry-3.11.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.preferences/3.10.100/org.eclipse.equinox.preferences-3.10.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/org.osgi.service.prefs/1.1.2/org.osgi.service.prefs-1.1.2.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/osgi.annotation/8.0.1/osgi.annotation-8.0.1.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.contenttype/3.8.200/org.eclipse.core.contenttype-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.app/1.6.200/org.eclipse.equinox.app-1.6.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.filesystem/1.9.500/org.eclipse.core.filesystem-1.9.500.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.text/3.12.300/org.eclipse.text-3.12.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.commands/3.10.300/org.eclipse.core.commands-3.10.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/ecj/3.33.0/ecj-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/junit/junit/4.12/junit-4.12.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar",
+              "jcat.cli.PrimitiveCheck",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/identity/project",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/identity/project/src/main/java",
+              "Sample#f(I)I",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/identity/output",
+              "/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+              "BRANCH"
+            ],
+            "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+            "startedEpoch": 1791182170.4067042,
+            "durationSeconds": 15.937474727630615,
+            "exitCode": 0,
+            "timedOut": false,
+            "interrupted": false
+          },
+          "codes": [
+            "DIA-002"
+          ]
+        },
+        "missingArtifact": "resource-control/compile-receipt.txt",
+        "missingErrors": [
+          "event 0: missing/invalid evidence path"
+        ],
+        "positiveLedgerSha256": "d9a8141af3aeb35d543453b5315cd9233303cb8f4c1141da7f70c2c5608c81ed",
+        "review": "Actual test fault receipt; fresh success in same method body/source (DRV-002 changes only private/public); raw artifact deletion rejected. Injection origins remain explicit, not real production incidents."
+      },
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "TRC-001",
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "positive": null,
+      "adjacent": null,
+      "missingEvidence": null,
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "MISSING_POSITIVE;NO_SYNTHETIC_EVENT_SUBSTITUTION",
+      "faultOriginSource": null,
+      "faultOriginSourceSha256": null,
+      "specificControl": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "TRC-002",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-71589b69-1a16-4acf-be0d-e3c71e925cee/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "bf5cf3e3-ed0f-40b9-94e4-280bbf92b826/event-001",
+          "runId": "bf5cf3e3-ed0f-40b9-94e4-280bbf92b826",
+          "stage": "TRACE",
+          "code": "TRC-002",
+          "verdict": "FAIL",
+          "classification": "PRODUCT_DEFECT",
+          "severity": "ERROR",
+          "confidence": "CONFIRMED",
+          "message": "TRACE_MISSING",
+          "causeEventIds": [],
+          "evidence": {
+            "exceptionClass": "java.io.IOException",
+            "artifactPaths": [
+              "diagnostic-exception.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "87fd1eea14d5b45db137a8bb3fe4141d409594f47c6b3f714ab84856441b5df5",
+        "sourceIdentity": "bcb2c1d9d57f0f71fabc6f9d3714c88b0a332ec4cb3304096f556d77be513e41"
+      },
+      "adjacent": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-bcd89098-8970-4847-8677-628a319315e0/run",
+        "codes": [
+          "DIA-002",
+          "EXP-001",
+          "COV-001"
+        ],
+        "validatorAccepted": true,
+        "processPass": true,
+        "sameOriginalJavaBytes": true,
+        "detectorAdjacencyReview": "PENDING"
+      },
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/TRC-002-missing",
+        "removed": "diagnostic-exception.txt",
+        "errors": [
+          "event 1: missing/invalid evidence path",
+          "event 1: missing raw failure receipt"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "missingTraceIsNotClaimedAsMismatch: actual trace deletion after replay, injected IOException reported as missing",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": {
+        "code": "TRC-002",
+        "status": "SCOPED_FAULT_ADJACENT_AND_MISSING_CONTROLS_SAVED;FORMAL_CLOSURE_NOT_CLAIMED",
+        "positive": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-71589b69-1a16-4acf-be0d-e3c71e925cee/run",
+        "eventId": "bf5cf3e3-ed0f-40b9-94e4-280bbf92b826/event-001",
+        "sourceSha256": "d71890c4a7dd5d840a1cda806c875e7da29f4e0842f9bbeb5eb581a49d6578fa",
+        "sameOriginalJavaBytes": true,
+        "accessModifierOnlyAdjacent": false,
+        "adjacent": {
+          "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/output",
+          "sourceSha256": "d71890c4a7dd5d840a1cda806c875e7da29f4e0842f9bbeb5eb581a49d6578fa",
+          "receipt": {
+            "command": [
+              "java",
+              "-cp",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/build/target/classes:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/com/microsoft/z3/4.16.0/z3-4.16.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/org.eclipse.jdt.core/3.33.0/org.eclipse.jdt.core-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.resources/3.18.200/org.eclipse.core.resources-3.18.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.expressions/3.8.200/org.eclipse.core.expressions-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.osgi/3.18.300/org.eclipse.osgi-3.18.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.runtime/3.26.100/org.eclipse.core.runtime-3.26.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.common/3.17.0/org.eclipse.equinox.common-3.17.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.jobs/3.13.200/org.eclipse.core.jobs-3.13.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.registry/3.11.200/org.eclipse.equinox.registry-3.11.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.preferences/3.10.100/org.eclipse.equinox.preferences-3.10.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/org.osgi.service.prefs/1.1.2/org.osgi.service.prefs-1.1.2.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/osgi.annotation/8.0.1/osgi.annotation-8.0.1.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.contenttype/3.8.200/org.eclipse.core.contenttype-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.app/1.6.200/org.eclipse.equinox.app-1.6.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.filesystem/1.9.500/org.eclipse.core.filesystem-1.9.500.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.text/3.12.300/org.eclipse.text-3.12.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.commands/3.10.300/org.eclipse.core.commands-3.10.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/ecj/3.33.0/ecj-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/junit/junit/4.12/junit-4.12.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar",
+              "jcat.cli.PrimitiveCheck",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/project",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/project/src/main/java",
+              "Sample#f(I)I",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/output",
+              "/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+              "BRANCH"
+            ],
+            "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+            "startedEpoch": 1791182197.496821,
+            "durationSeconds": 19.83824896812439,
+            "exitCode": 0,
+            "timedOut": false,
+            "interrupted": false
+          },
+          "codes": [
+            "DIA-002"
+          ]
+        },
+        "missingArtifact": "diagnostic-exception.txt",
+        "missingErrors": [
+          "event 1: missing/invalid evidence path",
+          "event 1: missing raw failure receipt"
+        ],
+        "positiveLedgerSha256": "87fd1eea14d5b45db137a8bb3fe4141d409594f47c6b3f714ab84856441b5df5",
+        "review": "Actual test fault receipt; fresh success in same method body/source (DRV-002 changes only private/public); raw artifact deletion rejected. Injection origins remain explicit, not real production incidents."
+      },
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "TRC-004",
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "positive": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-e1092a1b-b39e-4a9b-9c33-6995f0ae07a8/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "20f542d7-0495-4af1-bcc3-373f1422142b/event-001",
+          "runId": "20f542d7-0495-4af1-bcc3-373f1422142b",
+          "stage": "TRACE",
+          "code": "TRC-004",
+          "verdict": "FAIL",
+          "classification": "PRODUCT_DEFECT",
+          "severity": "ERROR",
+          "confidence": "CONFIRMED",
+          "message": "JAVA_BRANCH_TRACE_MISMATCH",
+          "causeEventIds": [],
+          "evidence": {
+            "exceptionClass": "java.io.IOException",
+            "artifactPaths": [
+              "diagnostic-exception.txt",
+              "input-0/branch-replay/expected-control-trace.txt",
+              "input-0/branch-replay/branch-trace.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "1fda27c361d76c33915ea30a957c57cfc602d64df847d31cb2f66030ee8fdb43",
+        "sourceIdentity": "bcb2c1d9d57f0f71fabc6f9d3714c88b0a332ec4cb3304096f556d77be513e41"
+      },
+      "adjacent": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-bcd89098-8970-4847-8677-628a319315e0/run",
+        "codes": [
+          "DIA-002",
+          "EXP-001",
+          "COV-001"
+        ],
+        "validatorAccepted": true,
+        "processPass": true,
+        "sameOriginalJavaBytes": true,
+        "detectorAdjacencyReview": "PENDING"
+      },
+      "missingEvidence": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-final/TRC-004-missing",
+        "removed": "diagnostic-exception.txt",
+        "errors": [
+          "event 1: missing/invalid evidence path",
+          "event 1: missing raw failure receipt"
+        ],
+        "validatorRejected": true
+      },
+      "independentFaultReview": "PENDING",
+      "faultOriginReview": "malformedTraceHasExpectedAndActualEvidence: actual malformed trace injection plus expected mismatch exception",
+      "faultOriginSource": "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java",
+      "faultOriginSourceSha256": "a628f43ff1133c466c5964ad429dcd5fb70fd6a04796462ebcb905be3f5e5264",
+      "specificControl": {
+        "code": "TRC-004",
+        "status": "SCOPED_FAULT_ADJACENT_AND_MISSING_CONTROLS_SAVED;FORMAL_CLOSURE_NOT_CLAIMED",
+        "positive": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-e1092a1b-b39e-4a9b-9c33-6995f0ae07a8/run",
+        "eventId": "20f542d7-0495-4af1-bcc3-373f1422142b/event-001",
+        "sourceSha256": "d71890c4a7dd5d840a1cda806c875e7da29f4e0842f9bbeb5eb581a49d6578fa",
+        "sameOriginalJavaBytes": true,
+        "accessModifierOnlyAdjacent": false,
+        "adjacent": {
+          "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/output",
+          "sourceSha256": "d71890c4a7dd5d840a1cda806c875e7da29f4e0842f9bbeb5eb581a49d6578fa",
+          "receipt": {
+            "command": [
+              "java",
+              "-cp",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/build/target/classes:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/com/microsoft/z3/4.16.0/z3-4.16.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/org.eclipse.jdt.core/3.33.0/org.eclipse.jdt.core-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.resources/3.18.200/org.eclipse.core.resources-3.18.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.expressions/3.8.200/org.eclipse.core.expressions-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.osgi/3.18.300/org.eclipse.osgi-3.18.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.runtime/3.26.100/org.eclipse.core.runtime-3.26.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.common/3.17.0/org.eclipse.equinox.common-3.17.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.jobs/3.13.200/org.eclipse.core.jobs-3.13.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.registry/3.11.200/org.eclipse.equinox.registry-3.11.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.preferences/3.10.100/org.eclipse.equinox.preferences-3.10.100.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/org.osgi.service.prefs/1.1.2/org.osgi.service.prefs-1.1.2.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/osgi/osgi.annotation/8.0.1/osgi.annotation-8.0.1.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.contenttype/3.8.200/org.eclipse.core.contenttype-3.8.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.equinox.app/1.6.200/org.eclipse.equinox.app-1.6.200.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.filesystem/1.9.500/org.eclipse.core.filesystem-1.9.500.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.text/3.12.300/org.eclipse.text-3.12.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/platform/org.eclipse.core.commands/3.10.300/org.eclipse.core.commands-3.10.300.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/eclipse/jdt/ecj/3.33.0/ecj-3.33.0.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/junit/junit/4.12/junit-4.12.jar:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/dependency-cache/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar",
+              "jcat.cli.PrimitiveCheck",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/project",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/project/src/main/java",
+              "Sample#f(I)I",
+              "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-specific-controls/condition/output",
+              "/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+              "BRANCH"
+            ],
+            "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+            "startedEpoch": 1791182197.496821,
+            "durationSeconds": 19.83824896812439,
+            "exitCode": 0,
+            "timedOut": false,
+            "interrupted": false
+          },
+          "codes": [
+            "DIA-002"
+          ]
+        },
+        "missingArtifact": "input-0/branch-replay/branch-trace.txt",
+        "missingErrors": [
+          "event 1: missing/invalid evidence path",
+          "TRC-004 missing or equal expected/actual trace"
+        ],
+        "positiveLedgerSha256": "1fda27c361d76c33915ea30a957c57cfc602d64df847d31cb2f66030ee8fdb43",
+        "review": "Actual test fault receipt; fresh success in same method body/source (DRV-002 changes only private/public); raw artifact deletion rejected. Injection origins remain explicit, not real production incidents."
+      },
+      "formalClosure": "NOT_UPGRADED"
+    }
+  ],
+  "invalidActualReceipts": [
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/diagnostic-2528cc4b-8714-4cf0-a788-8e7a0a3b9368/run",
+      "errors": [
+        "SOL-005 unproved model linkage: raw model/typed model disagreement: LSample;.f(I)I#x#0#0"
+      ],
+      "codes": [
+        "DIA-002",
+        "SOL-005"
+      ]
+    }
+  ],
+  "observedCodes": 15,
+  "DGN_1": "PARTIAL",
+  "policy": "SCOPED_CONTROLS_AND_FAULT_ORIGIN_REVIEW;NO_DGN_OR_CLOSURE_LABEL_UPGRADE",
+  "positiveCandidateCount": 15,
+  "missingPositiveCount": 29,
+  "specificSummary": "p4-specific-controls/summary.json",
+  "linkageControls": {
+    "status": "LINKAGE_CONTROLS_PASS",
+    "checks": [
+      {
+        "label": "raw-decoded-disagreement",
+        "expectedValid": false,
+        "errors": [
+          "SOL-005 unproved model linkage: raw model/typed model disagreement: LSample;.f(I)I#x#0#0"
+        ],
+        "passed": true
+      },
+      {
+        "label": "linked-adjacent-scalar",
+        "expectedValid": true,
+        "errors": [],
+        "passed": true
+      },
+      {
+        "label": "missing-model",
+        "expectedValid": false,
+        "errors": [
+          "event 1: missing/invalid evidence path",
+          "SOL-005 unproved model linkage: missing raw model",
+          "EVD-005 producer manifest omits artifacts",
+          "EVD-005 missing/invalid producer artifact: query-0/model.txt"
+        ],
+        "passed": true
+      },
+      {
+        "label": "missing-typed-input",
+        "expectedValid": false,
+        "errors": [
+          "SOL-005 unproved model linkage: missing typed model"
+        ],
+        "passed": true
+      },
+      {
+        "label": "wrong-query",
+        "expectedValid": false,
+        "errors": [
+          "SOL-005 unproved concrete prefix mismatch",
+          "SOL-005 unproved model linkage: missing raw model"
+        ],
+        "passed": true
+      },
+      {
+        "label": "malformed-model",
+        "expectedValid": false,
+        "errors": [
+          "SOL-005 unproved model linkage: unbalanced raw model"
+        ],
+        "passed": true
+      },
+      {
+        "label": "decoded-concrete-disagreement",
+        "expectedValid": false,
+        "errors": [
+          "SOL-005 unproved model linkage: typed model/concrete input disagreement: LSample;.f(I)I#x#0#0"
+        ],
+        "passed": true
+      },
+      {
+        "label": "truncated-model",
+        "expectedValid": false,
+        "errors": [
+          "SOL-005 unproved model linkage: empty raw model"
+        ],
+        "passed": true
+      },
+      {
+        "label": "decoded-graph-disagreement",
+        "expectedValid": false,
+        "errors": [
+          "SOL-005 unproved model linkage: typed model/input graph disagreement: LSample;.f(I)I#x#0#0"
+        ],
+        "passed": true
+      },
+      {
+        "label": "missing-input-graph",
+        "expectedValid": false,
+        "errors": [
+          "event 1: missing/invalid evidence path",
+          "SOL-005 unproved model linkage: raw model/typed model disagreement: LSample;.f(I)I#x#0#0",
+          "EVD-005 producer manifest omits artifacts",
+          "EVD-005 missing/invalid producer artifact: prefix-input-graph.json"
+        ],
+        "passed": true
+      },
+      {
+        "label": "missing-input-root",
+        "expectedValid": false,
+        "errors": [
+          "SOL-005 unproved model linkage: typed model/input graph root keys differ"
+        ],
+        "passed": true
+      }
+    ],
+    "source": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/final-full/raw-replays/diagnostic-a5c41ceb-c3c9-4610-bd1a-60719a865c5b/run",
+    "sourcePrefixSha256": "a7f4962bec5791cb95320b1a2d5a2f57bc6b368b3e68071a31153ca78d69795b",
+    "scope": "SCALAR_TYPED_RAW_MODEL_JOIN_ONLY;INJECTED_FAULT_NOT_REAL_SOLVER_DEFECT;NO_DGN_LABEL_UPGRADE"
+  },
+  "sourceJavaThreeWay": "MISSING",
+  "sequenceReferenceLinkage": "EXPLICIT_UNSUPPORTED",
+  "originalInjectedWrongModel": "REJECTED_BY_CURRENT_VALIDATOR;NOT_REAL_SOLVER_INCIDENT"
+}

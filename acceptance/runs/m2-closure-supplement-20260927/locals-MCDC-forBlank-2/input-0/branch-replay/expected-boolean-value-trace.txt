@@ -1,0 +1,3 @@
+src/main/java/UninitializedLocals.java:87/boolean-value/0=true
+src/main/java/UninitializedLocals.java:87/boolean-value/0=true
+src/main/java/UninitializedLocals.java:87/boolean-value/0=false

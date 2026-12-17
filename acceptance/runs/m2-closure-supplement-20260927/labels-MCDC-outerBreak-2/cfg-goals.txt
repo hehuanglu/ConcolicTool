@@ -1,0 +1,4 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=OBSERVED_WITNESS_REPORT
+src/main/java/ChainedLabels.java:55/cfg/MCDC/condition/edge/TRUE/0	WITNESSED
+src/main/java/ChainedLabels.java:55/cfg/MCDC/condition/edge/FALSE/1	WITNESSED

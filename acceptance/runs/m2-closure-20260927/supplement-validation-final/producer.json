@@ -1,0 +1,1099 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "run": "da-BRANCH-falseAssignment-1",
+      "artifacts": 239,
+      "semanticFiles": 155,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-falseAssignment-2",
+      "artifacts": 239,
+      "semanticFiles": 155,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-guardedAnd-1",
+      "artifacts": 269,
+      "semanticFiles": 158,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-guardedAnd-2",
+      "artifacts": 269,
+      "semanticFiles": 158,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-guardedOrElse-1",
+      "artifacts": 221,
+      "semanticFiles": 137,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-guardedOrElse-2",
+      "artifacts": 221,
+      "semanticFiles": 137,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-implicitFor-1",
+      "artifacts": 137,
+      "semanticFiles": 80,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-implicitFor-2",
+      "artifacts": 137,
+      "semanticFiles": 80,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-negation-1",
+      "artifacts": 248,
+      "semanticFiles": 164,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-negation-2",
+      "artifacts": 248,
+      "semanticFiles": 164,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-ternaryAssigned-1",
+      "artifacts": 269,
+      "semanticFiles": 158,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-ternaryAssigned-2",
+      "artifacts": 269,
+      "semanticFiles": 158,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-falseAssignment-1",
+      "artifacts": 212,
+      "semanticFiles": 128,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-falseAssignment-2",
+      "artifacts": 212,
+      "semanticFiles": 128,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-guardedAnd-1",
+      "artifacts": 242,
+      "semanticFiles": 131,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-guardedAnd-2",
+      "artifacts": 242,
+      "semanticFiles": 131,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-guardedOrElse-1",
+      "artifacts": 194,
+      "semanticFiles": 110,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-guardedOrElse-2",
+      "artifacts": 194,
+      "semanticFiles": 110,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-implicitFor-1",
+      "artifacts": 137,
+      "semanticFiles": 80,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-implicitFor-2",
+      "artifacts": 137,
+      "semanticFiles": 80,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-negation-1",
+      "artifacts": 194,
+      "semanticFiles": 110,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-negation-2",
+      "artifacts": 194,
+      "semanticFiles": 110,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-ternaryAssigned-1",
+      "artifacts": 269,
+      "semanticFiles": 158,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-ternaryAssigned-2",
+      "artifacts": 269,
+      "semanticFiles": 158,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-doContinue-1",
+      "artifacts": 86,
+      "semanticFiles": 56,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-doContinue-2",
+      "artifacts": 86,
+      "semanticFiles": 56,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-forContinue-1",
+      "artifacts": 104,
+      "semanticFiles": 74,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-forContinue-2",
+      "artifacts": 104,
+      "semanticFiles": 74,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-forDeclContinue-1",
+      "artifacts": 104,
+      "semanticFiles": 74,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-forDeclContinue-2",
+      "artifacts": 104,
+      "semanticFiles": 74,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-initializerOrder-1",
+      "artifacts": 176,
+      "semanticFiles": 119,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-initializerOrder-2",
+      "artifacts": 176,
+      "semanticFiles": 119,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-innerBreak-1",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-innerBreak-2",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-outerBreak-1",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-outerBreak-2",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-whileContinue-1",
+      "artifacts": 146,
+      "semanticFiles": 116,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-whileContinue-2",
+      "artifacts": 146,
+      "semanticFiles": 116,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-doContinue-1",
+      "artifacts": 86,
+      "semanticFiles": 56,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-doContinue-2",
+      "artifacts": 86,
+      "semanticFiles": 56,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-forContinue-1",
+      "artifacts": 104,
+      "semanticFiles": 74,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-forContinue-2",
+      "artifacts": 104,
+      "semanticFiles": 74,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-forDeclContinue-1",
+      "artifacts": 104,
+      "semanticFiles": 74,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-forDeclContinue-2",
+      "artifacts": 104,
+      "semanticFiles": 74,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-initializerOrder-1",
+      "artifacts": 176,
+      "semanticFiles": 119,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-initializerOrder-2",
+      "artifacts": 176,
+      "semanticFiles": 119,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-innerBreak-1",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-innerBreak-2",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-outerBreak-1",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-outerBreak-2",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-whileContinue-1",
+      "artifacts": 146,
+      "semanticFiles": 116,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-whileContinue-2",
+      "artifacts": 146,
+      "semanticFiles": 116,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-blankFinal-1",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-blankFinal-2",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-branch-1",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-branch-2",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-forBlank-1",
+      "artifacts": 92,
+      "semanticFiles": 62,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-forBlank-2",
+      "artifacts": 92,
+      "semanticFiles": 62,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-fragments-1",
+      "artifacts": 74,
+      "semanticFiles": 44,
+      "stages": {
+        "process": "PASS",
+        "solver": "NOT_RUN",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-fragments-2",
+      "artifacts": 74,
+      "semanticFiles": 44,
+      "stages": {
+        "process": "PASS",
+        "solver": "NOT_RUN",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-loopBlank-1",
+      "artifacts": 92,
+      "semanticFiles": 62,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-loopBlank-2",
+      "artifacts": 92,
+      "semanticFiles": 62,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-narrow-1",
+      "artifacts": 158,
+      "semanticFiles": 101,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-narrow-2",
+      "artifacts": 158,
+      "semanticFiles": 101,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-scopes-1",
+      "artifacts": 74,
+      "semanticFiles": 44,
+      "stages": {
+        "process": "PASS",
+        "solver": "NOT_RUN",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-scopes-2",
+      "artifacts": 74,
+      "semanticFiles": 44,
+      "stages": {
+        "process": "PASS",
+        "solver": "NOT_RUN",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-blankFinal-1",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-blankFinal-2",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-branch-1",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-branch-2",
+      "artifacts": 134,
+      "semanticFiles": 77,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-forBlank-1",
+      "artifacts": 92,
+      "semanticFiles": 62,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-forBlank-2",
+      "artifacts": 92,
+      "semanticFiles": 62,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-fragments-1",
+      "artifacts": 74,
+      "semanticFiles": 44,
+      "stages": {
+        "process": "PASS",
+        "solver": "NOT_RUN",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-fragments-2",
+      "artifacts": 74,
+      "semanticFiles": 44,
+      "stages": {
+        "process": "PASS",
+        "solver": "NOT_RUN",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-loopBlank-1",
+      "artifacts": 92,
+      "semanticFiles": 62,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-loopBlank-2",
+      "artifacts": 92,
+      "semanticFiles": 62,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-narrow-1",
+      "artifacts": 158,
+      "semanticFiles": 101,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-narrow-2",
+      "artifacts": 158,
+      "semanticFiles": 101,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-scopes-1",
+      "artifacts": 74,
+      "semanticFiles": 44,
+      "stages": {
+        "process": "PASS",
+        "solver": "NOT_RUN",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-scopes-2",
+      "artifacts": 74,
+      "semanticFiles": 44,
+      "stages": {
+        "process": "PASS",
+        "solver": "NOT_RUN",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "numeric-BRANCH-mixed-1",
+      "artifacts": 152,
+      "semanticFiles": 95,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "numeric-BRANCH-mixed-2",
+      "artifacts": 152,
+      "semanticFiles": 95,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "numeric-MCDC-mixed-1",
+      "artifacts": 152,
+      "semanticFiles": 95,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "numeric-MCDC-mixed-2",
+      "artifacts": 152,
+      "semanticFiles": 95,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    }
+  ],
+  "runs": 84,
+  "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+}

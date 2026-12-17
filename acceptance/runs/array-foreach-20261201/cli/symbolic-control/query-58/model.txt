@@ -1,0 +1,6 @@
+(define-fun |LArrayForEachFixture;.control([I)I/reference-pool/1/length| () (_ BitVec 32)
+  #x00000008)
+(define-fun |LArrayForEachFixture;.control([I)I/reference-pool/1/element/0| () (_ BitVec 32)
+  #x00100000)
+(define-fun |LArrayForEachFixture;.control([I)I#values#0#0| () (_ BitVec 32)
+  #x00000001)

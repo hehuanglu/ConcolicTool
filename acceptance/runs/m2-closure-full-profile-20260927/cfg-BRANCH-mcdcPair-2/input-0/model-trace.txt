@@ -1,0 +1,19 @@
+src/main/java/CfgControls.java:196/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/CfgControls.java:199/cfg/BRANCH/condition
+src/main/java/CfgControls.java:199
+src/main/java/CfgControls.java:200
+src/main/java/CfgControls.java:201
+src/main/java/CfgControls.java:198/expression-logical-false/1/cfg/BRANCH/eval
+src/main/java/CfgControls.java:198/consumer-value/0
+src/main/java/CfgControls.java:198/logical-result-false/0
+src/main/java/CfgControls.java:197/cfg/BRANCH/if
+src/main/java/CfgControls.java:198/consumer-value/0
+src/main/java/CfgControls.java:197/decision-outcome-false/0/cfg/BRANCH/outcome-false
+src/main/java/CfgControls.java:207/cfg/BRANCH/return
+src/main/java/CfgControls.java:208
+src/main/java/CfgControls.java:196/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/CfgControls.java:199/boolean-value/0=false:(BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)])
+src/main/java/CfgControls.java:198/short-circuit/1=false:(BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)])
+src/main/java/CfgControls.java:198/consumer-value/0/boolean-value/0=false:(BOOL const:0)
+src/main/java/CfgControls.java:198/consumer-value/0/boolean-value/0=false:(BOOL const:0)
+src/main/java/CfgControls.java:197=false:(BOOL const:0)

@@ -1,0 +1,16 @@
+src/main/java/TernaryReturn.java:12	src/main/java/TernaryReturn.java:12	source	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	65	26
+src/main/java/TernaryReturn.java:12/cfg-entry/0	src/main/java/TernaryReturn.java:12	cfg-entry	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	65	26
+src/main/java/TernaryReturn.java:12/cfg-exit/0	src/main/java/TernaryReturn.java:12	cfg-exit	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	65	26
+src/main/java/TernaryReturn.java:12/cfg-throw/0	src/main/java/TernaryReturn.java:12	cfg-throw	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	65	26
+src/main/java/TernaryReturn.java:13	src/main/java/TernaryReturn.java:13	source	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	67	22
+src/main/java/TernaryReturn.java:13/expression-value/0	src/main/java/TernaryReturn.java:13	expression-value	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	67	22
+src/main/java/TernaryReturn.java:13/expression-value/1	src/main/java/TernaryReturn.java:13	expression-value	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	67	22
+src/main/java/TernaryReturn.java:13/expression-value/2	src/main/java/TernaryReturn.java:13	expression-value	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	67	22
+src/main/java/TernaryReturn.java:14	src/main/java/TernaryReturn.java:14	source	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	74	14
+src/main/java/TernaryReturn.java:14/ternary-condition-value/0	src/main/java/TernaryReturn.java:14	ternary-condition-value	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	74	14
+src/main/java/TernaryReturn.java:15	src/main/java/TernaryReturn.java:15	source	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	74	5
+src/main/java/TernaryReturn.java:16	src/main/java/TernaryReturn.java:16	source	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	74	1
+src/main/java/TernaryReturn.java:17	src/main/java/TernaryReturn.java:17	source	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	78	1
+src/main/java/TernaryReturn.java:18	src/main/java/TernaryReturn.java:18	source	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	82	1
+src/main/java/TernaryReturn.java:19	src/main/java/TernaryReturn.java:19	source	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	86	2
+src/main/java/TernaryReturn.java:20	src/main/java/TernaryReturn.java:20	source	48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84	src/main/java/TernaryReturn.java	87	1

@@ -1,0 +1,1 @@
+{"schema":"jcat-replay-observation","schemaVersion":3,"returnType":"int","outcomeKind":"TARGET_EXCEPTION","exception":"java.lang.NullPointerException","uncheckedAliasRoots":[],"roots":{"LArrayForEachFixture;.control([I)I#values#0#0":{"type":"int[]","kind":"NULL"}}}

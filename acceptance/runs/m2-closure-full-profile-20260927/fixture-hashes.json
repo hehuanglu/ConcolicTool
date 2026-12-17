@@ -1,0 +1,38 @@
+{
+  "fixture-branches": {
+    "src/main/java/BranchControls.java": "32cda74ef161cee585f2697e1c72b70740bbacf6dd149793cf8ee7e1d9d143c6"
+  },
+  "fixture-cfg": {
+    "src/main/java/CfgControls.java": "49ab6859d439a93826faa6bd770e2d68a8405685eafcd131f0bde1db416ae38c"
+  },
+  "fixture-condition": {
+    "src/main/java/ConditionConsumers.java": "a9f893fc168bcd8a4f610999eaf6ba49e9e68d7a3e9f260158ede4ea972ae9ea"
+  },
+  "fixture-logical-assignment/project": {
+    "src/main/java/LogicalAssignment.java": "156567abd854cbe85f0813444ccd8f15b6925b88445e1d2d165d7ed85fc96b0b"
+  },
+  "fixture-long": {
+    "src/main/java/LongExpressions.java": "918a3bc7e1680dc167498452eb03efa4df714fe694aad689a7d11c61a147baa9"
+  },
+  "fixture-narrowing": {
+    "src/main/java/NarrowingExpressions.java": "17df05254034ac583c87f110308638cb7a65b83453e091183980590cab77aa8f"
+  },
+  "fixture-nested": {
+    "src/main/java/NestedEvaluationOrder.java": "846d58dd746513bb88037de34c6ad8bbbac9d12be83dc9ecfaed9caf1e08c12e"
+  },
+  "fixture-primitive-basic/project": {
+    "src/main/java/PrimitiveBasic.java": "c20c40118bd47abe7c55ff864d40daff0b38472945a118c71394d369b5f648c6"
+  },
+  "fixture-primitive-overflow/project": {
+    "src/main/java/PrimitiveOverflow.java": "4c0b93239a31692fd9d0620438ccbb54c6882885c613498a4be99b04281ce9f3"
+  },
+  "fixture-queue": {
+    "src/main/java/BoundedQueue.java": "da7e8897acd9fa02b2b79e00a157f264dc244c676a61751a4a39eca58ef644a2"
+  },
+  "fixture-storage": {
+    "src/main/java/NarrowStorage.java": "013b394a610c731ae1c47f517a895ceaaa13037b83a2aab661da172b67e929be"
+  },
+  "fixture-ternary-return/project": {
+    "src/main/java/TernaryReturn.java": "e81f11cdd51ca8e4709ea5f301c69581c0887e937350c41acbafff0bc7044f25"
+  }
+}

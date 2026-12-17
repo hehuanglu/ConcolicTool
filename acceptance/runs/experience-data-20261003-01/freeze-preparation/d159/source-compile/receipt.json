@@ -1,0 +1,17 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-preparation/d159/compile-classes",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-preparation/d159/project/String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791106376.281944,
+  "durationSeconds": 0.8531899452209473,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

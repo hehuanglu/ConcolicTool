@@ -1,0 +1,4 @@
+policy=MASKING_SHORT_CIRCUIT
+scope=observed-witness-pairs;not-infeasibility-proof
+WITNESS	Array.GeeksForGeeks/java/LinearSearch.java:18/loop-decision	Array.GeeksForGeeks/java/LinearSearch.java:18/cfg/MCDC/for	input-1	input-2	condition=false->true	decision=false->true	evaluation=0->0
+WITNESS	Array.GeeksForGeeks/java/LinearSearch.java:32/decision	Array.GeeksForGeeks/java/LinearSearch.java:33/cfg/MCDC/condition	input-2	input-3	condition=true->false	decision=true->false	evaluation=0->0

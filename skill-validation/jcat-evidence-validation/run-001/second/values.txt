@@ -1,6 +1,0 @@
-{
-  "result": {
-    "type": "int",
-    "value": 1
-  }
-}

@@ -1,0 +1,2 @@
+src/main/java/ConditionConsumers.java:203/boolean-value/0
+src/main/java/ConditionConsumers.java:209/boolean-value/0

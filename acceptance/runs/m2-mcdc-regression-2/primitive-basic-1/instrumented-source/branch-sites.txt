@@ -1,3 +1,0 @@
-scope=if,ternary,short-circuit,switch-selector;coverage=BRANCH;constant-controls-excluded;not-full-coverage
-src/main/java/PrimitiveBasic.java:16	src/main/java/PrimitiveBasic.java	99	8
-src/main/java/PrimitiveBasic.java:22	src/main/java/PrimitiveBasic.java	134	6

@@ -1,0 +1,11 @@
+{
+  "buildRun": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927",
+  "sourceInventorySha256": "5659c2425b92fba37404a31b34c70fbb88ab46bfa5f708cf80160ea65857f3ac",
+  "testReceiptSha256": "ea455e86006fa4ff851207b242b99a7044d2b05ac2ffcd6208220b07e51974a0",
+  "matrixRun": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-labels-full-profile-20260927",
+  "workers": 2,
+  "selectedRuns": 176,
+  "selection": "FULL_PROFILE",
+  "planOnly": false,
+  "scope": "Isolated validation orchestration, not M6 worker isolation or performance certification"
+}

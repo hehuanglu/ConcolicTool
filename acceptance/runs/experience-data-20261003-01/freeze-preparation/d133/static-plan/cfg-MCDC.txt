@@ -1,0 +1,23 @@
+coverage=MCDC
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=String.LeetCode/java/prob_0521.java:15/cfg-entry/0/cfg/MCDC/entry
+exit=String.LeetCode/java/prob_0521.java:15/cfg-exit/0/cfg/MCDC/exit
+exceptionalExit=String.LeetCode/java/prob_0521.java:15/cfg-throw/0/cfg/MCDC/throw
+NODE	String.LeetCode/java/prob_0521.java:15/cfg-entry/0/cfg/MCDC/entry	ENTRY	String.LeetCode/java/prob_0521.java	67	75	String.LeetCode/java/prob_0521.java:15	cfg-entry
+EDGE	String.LeetCode/java/prob_0521.java:15/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0	String.LeetCode/java/prob_0521.java:15/cfg-entry/0/cfg/MCDC/entry	String.LeetCode/java/prob_0521.java:16/expression-value/2/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0521.java:15/cfg-exit/0/cfg/MCDC/exit	EXIT	String.LeetCode/java/prob_0521.java	67	75	String.LeetCode/java/prob_0521.java:15	cfg-exit
+NODE	String.LeetCode/java/prob_0521.java:15/cfg-throw/0/cfg/MCDC/throw	THROW	String.LeetCode/java/prob_0521.java	67	75	String.LeetCode/java/prob_0521.java:15	cfg-throw
+NODE	String.LeetCode/java/prob_0521.java:16/expression-value/0/cfg/MCDC/return	RETURN	String.LeetCode/java/prob_0521.java	77	59	String.LeetCode/java/prob_0521.java:16	expression-value
+EDGE	String.LeetCode/java/prob_0521.java:16/expression-value/0/cfg/MCDC/return/edge/RETURN/0	String.LeetCode/java/prob_0521.java:16/expression-value/0/cfg/MCDC/return	String.LeetCode/java/prob_0521.java:15/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+EDGE	String.LeetCode/java/prob_0521.java:16/expression-value/0/cfg/MCDC/return/edge/THROW/1	String.LeetCode/java/prob_0521.java:16/expression-value/0/cfg/MCDC/return	String.LeetCode/java/prob_0521.java:15/cfg-throw/0/cfg/MCDC/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0521.java:16/expression-value/1/cfg/MCDC/return	RETURN	String.LeetCode/java/prob_0521.java	77	59	String.LeetCode/java/prob_0521.java:16	expression-value
+EDGE	String.LeetCode/java/prob_0521.java:16/expression-value/1/cfg/MCDC/return/edge/RETURN/0	String.LeetCode/java/prob_0521.java:16/expression-value/1/cfg/MCDC/return	String.LeetCode/java/prob_0521.java:15/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+EDGE	String.LeetCode/java/prob_0521.java:16/expression-value/1/cfg/MCDC/return/edge/THROW/1	String.LeetCode/java/prob_0521.java:16/expression-value/1/cfg/MCDC/return	String.LeetCode/java/prob_0521.java:15/cfg-throw/0/cfg/MCDC/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0521.java:16/expression-value/2/cfg/MCDC/eval	EVAL	String.LeetCode/java/prob_0521.java	77	59	String.LeetCode/java/prob_0521.java:16	expression-value
+EDGE	String.LeetCode/java/prob_0521.java:16/expression-value/2/cfg/MCDC/eval/edge/NORMAL/0	String.LeetCode/java/prob_0521.java:16/expression-value/2/cfg/MCDC/eval	String.LeetCode/java/prob_0521.java:17/cfg/MCDC/ternary-condition	NORMAL	null	goal=false	decisionOutcome=null
+EDGE	String.LeetCode/java/prob_0521.java:16/expression-value/2/cfg/MCDC/eval/edge/THROW/1	String.LeetCode/java/prob_0521.java:16/expression-value/2/cfg/MCDC/eval	String.LeetCode/java/prob_0521.java:15/cfg-throw/0/cfg/MCDC/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0521.java:17/cfg/MCDC/ternary-condition	DECISION	String.LeetCode/java/prob_0521.java	84	51	String.LeetCode/java/prob_0521.java:17	source
+DECISION_SITE	String.LeetCode/java/prob_0521.java:17/cfg/MCDC/ternary-condition	String.LeetCode/java/prob_0521.java:17
+EDGE	String.LeetCode/java/prob_0521.java:17/cfg/MCDC/ternary-condition/edge/TRUE/0	String.LeetCode/java/prob_0521.java:17/cfg/MCDC/ternary-condition	String.LeetCode/java/prob_0521.java:16/expression-value/0/cfg/MCDC/return	TRUE	null	goal=true	decisionOutcome=true
+EDGE	String.LeetCode/java/prob_0521.java:17/cfg/MCDC/ternary-condition/edge/FALSE/1	String.LeetCode/java/prob_0521.java:17/cfg/MCDC/ternary-condition	String.LeetCode/java/prob_0521.java:16/expression-value/1/cfg/MCDC/return	FALSE	null	goal=true	decisionOutcome=false
+DECISION_GROUP	String.LeetCode/java/prob_0521.java:17/expression-decision	String.LeetCode/java/prob_0521.java:16/expression-value/0/cfg/MCDC/return	String.LeetCode/java/prob_0521.java:16/expression-value/1/cfg/MCDC/return	String.LeetCode/java/prob_0521.java:17/cfg/MCDC/ternary-condition

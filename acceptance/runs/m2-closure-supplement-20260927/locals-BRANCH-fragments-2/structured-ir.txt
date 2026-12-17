@@ -1,0 +1,23 @@
+STMT src/main/java/UninitializedLocals.java:39 block
+STMT src/main/java/UninitializedLocals.java:40 block
+STMT src/main/java/UninitializedLocals.java:42 declare
+EXPR src/main/java/UninitializedLocals.java:42 INT32 declare LUninitializedLocals;.fragments(I)I#a 0 storage=int
+STMT src/main/java/UninitializedLocals.java:44 eval
+EXPR src/main/java/UninitializedLocals.java:44 INT32 assign LUninitializedLocals;.fragments(I)I#b 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:46 INT32 +  0 storage=int
+EXPR src/main/java/UninitializedLocals.java:47 INT32 variable LUninitializedLocals;.fragments(I)I#x#0#0 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:48 INT32 literal  1 storage=int
+STMT src/main/java/UninitializedLocals.java:49 declare
+EXPR src/main/java/UninitializedLocals.java:49 INT32 declare LUninitializedLocals;.fragments(I)I#c 0 storage=int
+STMT src/main/java/UninitializedLocals.java:51 eval
+EXPR src/main/java/UninitializedLocals.java:52 INT32 assign LUninitializedLocals;.fragments(I)I#a 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:54 INT32 +  0 storage=int
+EXPR src/main/java/UninitializedLocals.java:55 INT32 variable LUninitializedLocals;.fragments(I)I#b 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:56 INT32 literal  2 storage=int
+STMT src/main/java/UninitializedLocals.java:57 eval
+EXPR src/main/java/UninitializedLocals.java:58 INT32 assign LUninitializedLocals;.fragments(I)I#c 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:60 INT32 +  0 storage=int
+EXPR src/main/java/UninitializedLocals.java:61 INT32 variable LUninitializedLocals;.fragments(I)I#a 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:62 INT32 variable LUninitializedLocals;.fragments(I)I#b 0 storage=int
+STMT src/main/java/UninitializedLocals.java:63 return
+EXPR src/main/java/UninitializedLocals.java:64 INT32 variable LUninitializedLocals;.fragments(I)I#c 0 storage=int

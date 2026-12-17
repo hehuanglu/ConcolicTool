@@ -1,7 +1,0 @@
-{
-  "check": "snapshot",
-  "verdict": "CAPTURED",
-  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-validation-2/m2-cfg-stage-checker-green-seal.json",
-  "sha256": "d215bcf9cff8f51e6a2657c3527e1ff66b84646a694e13468973d4c98325250d",
-  "files": 6
-}

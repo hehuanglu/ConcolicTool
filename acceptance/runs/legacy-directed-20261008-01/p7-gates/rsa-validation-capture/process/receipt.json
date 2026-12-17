@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/checkpoint_validate.py",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/legacy-directed-20261008-01/p7-gates/rsa",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/legacy-directed-20261008-01/p7-gates/rsa-validation",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/profiles/reference-string-array-v1.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791443726.234139,
+  "durationSeconds": 27.950923919677734,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

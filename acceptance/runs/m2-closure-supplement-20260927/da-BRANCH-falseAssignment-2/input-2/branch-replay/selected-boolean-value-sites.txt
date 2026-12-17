@@ -1,0 +1,4 @@
+src/main/java/DefiniteAssignment.java:140/boolean-value/0
+src/main/java/DefiniteAssignment.java:144/boolean-value/0
+src/main/java/DefiniteAssignment.java:146/boolean-value/0
+src/main/java/DefiniteAssignment.java:153/boolean-value/0

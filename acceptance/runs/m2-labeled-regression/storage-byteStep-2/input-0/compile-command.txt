@@ -1,8 +1,0 @@
-javac
---release
-11
--proc:none
--d
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-regression/storage-byteStep-2/input-0/classes
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-regression/storage-byteStep-2/snapshot/src/main/java/NarrowStorage.java
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-regression/storage-byteStep-2/input-0/JcatReplay.java

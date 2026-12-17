@@ -1,0 +1,6 @@
+s:java.lang.String/REFERENCE=0
+begin:int/INT32=0
+end:int/INT32=0
+i:int/INT32=0
+returnType=char
+outcome=java.lang.NullPointerException

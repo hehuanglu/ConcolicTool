@@ -1,5 +1,0 @@
-INVALID_ENVIRONMENT_AND_INTERRUPTED
-
-This diagnostic omitted the required jcat.corpus and jcat.native Maven properties,
-then the invoking command was interrupted before Maven wrote a final exit code.
-It is retained as diagnostic history and is not milestone evidence.

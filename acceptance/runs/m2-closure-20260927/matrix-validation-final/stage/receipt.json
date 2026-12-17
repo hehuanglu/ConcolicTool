@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/validate_stage_reports.py",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-full-profile-20260927",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/matrix-validation-final/stage.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1790459977.053922,
+  "durationSeconds": 1.4439311027526855,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

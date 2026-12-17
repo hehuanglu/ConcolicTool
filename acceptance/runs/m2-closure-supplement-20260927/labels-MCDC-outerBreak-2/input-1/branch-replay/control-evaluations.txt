@@ -1,0 +1,1 @@
+0	src/main/java/ChainedLabels.java:55/mcdc-condition/0=true

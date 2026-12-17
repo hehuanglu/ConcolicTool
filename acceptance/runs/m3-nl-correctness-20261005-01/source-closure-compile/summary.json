@@ -1,0 +1,2644 @@
+{
+  "closures": [
+    {
+      "closureId": "04e41b6d36a9f34d5076b13a9df132639e0bd7fdff10bec6180c067702209f52",
+      "sources": {
+        "Array.GeeksForGeeks/java/LinearSearch.java": "c0869f6ce7b6ff5e0b90f71d9805e10db4cde287be57d2ef7fdd208a872670f2"
+      },
+      "declarations": [
+        {
+          "stableId": "911ffad71b7884102cf4b0000e4f814d8aa49f90b4630ab0a63fe82e6c4e42c6",
+          "selector": "LinearSearch#search([II)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/04e41b6d36a9f34d5076b13a9df132639e0bd7fdff10bec6180c067702209f52/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/04e41b6d36a9f34d5076b13a9df132639e0bd7fdff10bec6180c067702209f52/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/04e41b6d36a9f34d5076b13a9df132639e0bd7fdff10bec6180c067702209f52/source/Array.GeeksForGeeks/java/LinearSearch.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/04e41b6d36a9f34d5076b13a9df132639e0bd7fdff10bec6180c067702209f52",
+        "startedEpoch": 1791189646.722722,
+        "durationSeconds": 1.0867247581481934,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.GeeksForGeeks/java/LinearSearch.java": "c0869f6ce7b6ff5e0b90f71d9805e10db4cde287be57d2ef7fdd208a872670f2"
+      },
+      "classes": {
+        "LinearSearch.class": "69e992a5f25eb475818082518b5473c816d189d89c9f3c2ec4e7dd483bf9228b"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "0a3d578888d8db2db0af009bb28a085abb4ee2b1e63243c2e73b7cfd5877ce89",
+      "sources": {
+        "Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java": "1f84a00a9442f6b9b26e49146a2d2d1e00eb103431a6f0bb65d3f05e25607407"
+      },
+      "declarations": [
+        {
+          "stableId": "57ad9af5cf9087a765f88f873d82adb88e4d536c9a88ed782c2d80ec7f48353b",
+          "selector": "MaximumSumOfNonAdjacentElements#getMaxSumApproach1([I)I"
+        },
+        {
+          "stableId": "bd99ac959244e1ff59ea8dc48de891fde459bd9677cff79534666c43aad2862b",
+          "selector": "MaximumSumOfNonAdjacentElements#getMaxSumApproach2([I)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/0a3d578888d8db2db0af009bb28a085abb4ee2b1e63243c2e73b7cfd5877ce89/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/0a3d578888d8db2db0af009bb28a085abb4ee2b1e63243c2e73b7cfd5877ce89/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/0a3d578888d8db2db0af009bb28a085abb4ee2b1e63243c2e73b7cfd5877ce89/source/Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/0a3d578888d8db2db0af009bb28a085abb4ee2b1e63243c2e73b7cfd5877ce89",
+        "startedEpoch": 1791189647.814722,
+        "durationSeconds": 0.8398189544677734,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java": "1f84a00a9442f6b9b26e49146a2d2d1e00eb103431a6f0bb65d3f05e25607407"
+      },
+      "classes": {
+        "MaximumSumOfNonAdjacentElements.class": "7f140041d643d17180680b47bd816cf658685fbba86a0b8a35dc200839a1f7f6"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "119da11a18f58cf9380567c7bcf133c7ccf79b1d3c990993d6a66f60d897ef19",
+      "sources": {
+        "String.LeetCode/java/prob_0032.java": "c06e9794a903ec68c35b5e303b2e13f04b245e9f3f0f1157e16e185e634a0cc9"
+      },
+      "declarations": [
+        {
+          "stableId": "262573199e621174b7013fb5afd878e3dd0ed3efbf6e08e4be23e5fd2aac7319",
+          "selector": "prob_0032#longestValidParentheses(Ljava/lang/String;)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/119da11a18f58cf9380567c7bcf133c7ccf79b1d3c990993d6a66f60d897ef19/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/119da11a18f58cf9380567c7bcf133c7ccf79b1d3c990993d6a66f60d897ef19/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/119da11a18f58cf9380567c7bcf133c7ccf79b1d3c990993d6a66f60d897ef19/source/String.LeetCode/java/prob_0032.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/119da11a18f58cf9380567c7bcf133c7ccf79b1d3c990993d6a66f60d897ef19",
+        "startedEpoch": 1791189648.6577358,
+        "durationSeconds": 1.2342920303344727,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0032.java": "c06e9794a903ec68c35b5e303b2e13f04b245e9f3f0f1157e16e185e634a0cc9"
+      },
+      "classes": {
+        "prob_0032.class": "64ba05055e738b1825d8ac40847b23eab1928af706c97a4846a7bdf6879b0201"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "154c90ad190a3ee0914366706e641656d63642b15b569855ec93b3fd35786621",
+      "sources": {
+        "String.LeetCode/java/prob_0647.java": "638e3fffbcfe1d3d1379f1a3772a7415b2479f3c7b79c29a4dae883310d617b1"
+      },
+      "declarations": [
+        {
+          "stableId": "de2de63e76d1db81dbd109ce7b947e7be0b6ade5bad0262939f242cd51a81f25",
+          "selector": "prob_0647#countSubstrings(Ljava/lang/String;)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/154c90ad190a3ee0914366706e641656d63642b15b569855ec93b3fd35786621/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/154c90ad190a3ee0914366706e641656d63642b15b569855ec93b3fd35786621/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/154c90ad190a3ee0914366706e641656d63642b15b569855ec93b3fd35786621/source/String.LeetCode/java/prob_0647.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/154c90ad190a3ee0914366706e641656d63642b15b569855ec93b3fd35786621",
+        "startedEpoch": 1791189649.8973818,
+        "durationSeconds": 0.7644963264465332,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0647.java": "638e3fffbcfe1d3d1379f1a3772a7415b2479f3c7b79c29a4dae883310d617b1"
+      },
+      "classes": {
+        "prob_0647.class": "c29607ba0ea2021362f0457e84f7c8340799a47c750e798368e4996bb00d1890"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "1642b86c9229cef95d70b920d329cd90537dbbeeff5987c481d32ea317257587",
+      "sources": {
+        "String.LeetCode/java/prob_0028.java": "d4b21fceae7f64fd3cf44ba11a16e30901d574ae73a1a3d0cb4ae57ab059cf70"
+      },
+      "declarations": [
+        {
+          "stableId": "98b51840453bb00cc08b0dd8e14841e550caad2c250ea2380646a47b05e6e407",
+          "selector": "prob_0028#strStr(Ljava/lang/String;Ljava/lang/String;)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/1642b86c9229cef95d70b920d329cd90537dbbeeff5987c481d32ea317257587/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/1642b86c9229cef95d70b920d329cd90537dbbeeff5987c481d32ea317257587/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/1642b86c9229cef95d70b920d329cd90537dbbeeff5987c481d32ea317257587/source/String.LeetCode/java/prob_0028.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/1642b86c9229cef95d70b920d329cd90537dbbeeff5987c481d32ea317257587",
+        "startedEpoch": 1791189650.665714,
+        "durationSeconds": 0.6675739288330078,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0028.java": "d4b21fceae7f64fd3cf44ba11a16e30901d574ae73a1a3d0cb4ae57ab059cf70"
+      },
+      "classes": {
+        "prob_0028.class": "ba97ff64f167464146d1ccb7579bbdf4fc2266f354244d0777c193cf782faaf1"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "16c1de9bf36964977556ba50662dc8b223b60d6a293b9b16a54ad904f7857714",
+      "sources": {
+        "String.LeetCode/java/prob_0246.java": "18704f3cb327a2e827356ac0e33c6313a7db1d3462aace9207c9d7fa2586c34c"
+      },
+      "declarations": [
+        {
+          "stableId": "0938b78ab3458a523bb2a68ad28a3647edda78dfa2e225c5b3fc09078ebc40ac",
+          "selector": "prob_0246#isStrobogrammatic(Ljava/lang/String;)Z"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/16c1de9bf36964977556ba50662dc8b223b60d6a293b9b16a54ad904f7857714/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/16c1de9bf36964977556ba50662dc8b223b60d6a293b9b16a54ad904f7857714/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/16c1de9bf36964977556ba50662dc8b223b60d6a293b9b16a54ad904f7857714/source/String.LeetCode/java/prob_0246.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/16c1de9bf36964977556ba50662dc8b223b60d6a293b9b16a54ad904f7857714",
+        "startedEpoch": 1791189651.337481,
+        "durationSeconds": 0.974168062210083,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0246.java": "18704f3cb327a2e827356ac0e33c6313a7db1d3462aace9207c9d7fa2586c34c"
+      },
+      "classes": {
+        "prob_0246.class": "69cb92e6aee04ea4b9e56d74bac708b358c58f7c1044e3070fe5cea936144fb2"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "1c804a0b09fe53f8535abcbfa23053be12ebb8528c48f03e3cbf946358702fb5",
+      "sources": {
+        "String.TheAlgorithms/java/com/thealgorithms/strings/ZAlgorithm.java": "d9cce58b190a088fe56d5dc468985b8fc6906ead0393cf75c8d96861f2b88c38"
+      },
+      "declarations": [
+        {
+          "stableId": "b98a0a1b2afcdbddd49e5b2368ddf032497175480cef9a1004185b094a351ae3",
+          "selector": "com.thealgorithms.strings.ZAlgorithm#zFunction(Ljava/lang/String;)[I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/1c804a0b09fe53f8535abcbfa23053be12ebb8528c48f03e3cbf946358702fb5/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/1c804a0b09fe53f8535abcbfa23053be12ebb8528c48f03e3cbf946358702fb5/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/1c804a0b09fe53f8535abcbfa23053be12ebb8528c48f03e3cbf946358702fb5/source/String.TheAlgorithms/java/com/thealgorithms/strings/ZAlgorithm.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/1c804a0b09fe53f8535abcbfa23053be12ebb8528c48f03e3cbf946358702fb5",
+        "startedEpoch": 1791189652.320895,
+        "durationSeconds": 0.9177961349487305,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.TheAlgorithms/java/com/thealgorithms/strings/ZAlgorithm.java": "d9cce58b190a088fe56d5dc468985b8fc6906ead0393cf75c8d96861f2b88c38"
+      },
+      "classes": {
+        "com/thealgorithms/strings/ZAlgorithm.class": "8cb0275bb636f7e23abf768beb582f60e9709680ea6ef01482295585af5a5315"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "1f329e1e7edf02833a18e2171d79d309f6340961de2daa26e489f98d80cbd0ba",
+      "sources": {
+        "Array.TheAlgorithms/java/KadaneAlgorithm.java": "bdf119350754778240aa58b47302fbe4266440acc9a2550fe91b5ca40e20bb80"
+      },
+      "declarations": [
+        {
+          "stableId": "33c5d2d92505be768c9078a7d99ed3ade64a690fb0d03b706d74599fac04f11b",
+          "selector": "KadaneAlgorithm#maxSum([II)Z"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/1f329e1e7edf02833a18e2171d79d309f6340961de2daa26e489f98d80cbd0ba/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/1f329e1e7edf02833a18e2171d79d309f6340961de2daa26e489f98d80cbd0ba/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/1f329e1e7edf02833a18e2171d79d309f6340961de2daa26e489f98d80cbd0ba/source/Array.TheAlgorithms/java/KadaneAlgorithm.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/1f329e1e7edf02833a18e2171d79d309f6340961de2daa26e489f98d80cbd0ba",
+        "startedEpoch": 1791189653.242282,
+        "durationSeconds": 0.703092098236084,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.TheAlgorithms/java/KadaneAlgorithm.java": "bdf119350754778240aa58b47302fbe4266440acc9a2550fe91b5ca40e20bb80"
+      },
+      "classes": {
+        "KadaneAlgorithm.class": "77d2e2af5d48db65e5a352aa25f07c3ae1c97726fb9ff952f32aebff6c5dbed9"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "283858a0256f1d1718c2beeb27bfc92475297a321045056359d79aebf3dd61d8",
+      "sources": {
+        "String.LeetCode/java/prob_0806.java": "9c52cc4bcc05293a1cf26e3cd40d4705224b83a75e15f3642dd5ce9629fac70d"
+      },
+      "declarations": [
+        {
+          "stableId": "05642f81f17623c8f18b0218c9e54908043e53dd769176f7999ee9b24f80c2ea",
+          "selector": "prob_0806#numberOfLines([ILjava/lang/String;)[I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/283858a0256f1d1718c2beeb27bfc92475297a321045056359d79aebf3dd61d8/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/283858a0256f1d1718c2beeb27bfc92475297a321045056359d79aebf3dd61d8/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/283858a0256f1d1718c2beeb27bfc92475297a321045056359d79aebf3dd61d8/source/String.LeetCode/java/prob_0806.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/283858a0256f1d1718c2beeb27bfc92475297a321045056359d79aebf3dd61d8",
+        "startedEpoch": 1791189653.948991,
+        "durationSeconds": 0.8008379936218262,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0806.java": "9c52cc4bcc05293a1cf26e3cd40d4705224b83a75e15f3642dd5ce9629fac70d"
+      },
+      "classes": {
+        "prob_0806.class": "5ab7b891d02ae6b32a141acf439777d037e611d76fdee57ee480d03f1f6f794c"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "2c5b776964b23e68dfffe112ee7ede47a1b34143fe0c2076590492605de79220",
+      "sources": {
+        "Array.LeetCode/java/ConcatenationofArray.java": "9ef6e4ec2a71e3c18b63bb23771d56d2fe40554beab4b602d9a1d9365ac014ab"
+      },
+      "declarations": [
+        {
+          "stableId": "7ce82b84ee9eaa53382a4121bd45d75ffa92c9ce86031f03a67b9ec32b3bfe5e",
+          "selector": "ConcatenationofArray#getConcatenation([I)[I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/2c5b776964b23e68dfffe112ee7ede47a1b34143fe0c2076590492605de79220/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/2c5b776964b23e68dfffe112ee7ede47a1b34143fe0c2076590492605de79220/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/2c5b776964b23e68dfffe112ee7ede47a1b34143fe0c2076590492605de79220/source/Array.LeetCode/java/ConcatenationofArray.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/2c5b776964b23e68dfffe112ee7ede47a1b34143fe0c2076590492605de79220",
+        "startedEpoch": 1791189654.7536352,
+        "durationSeconds": 0.6964428424835205,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.LeetCode/java/ConcatenationofArray.java": "9ef6e4ec2a71e3c18b63bb23771d56d2fe40554beab4b602d9a1d9365ac014ab"
+      },
+      "classes": {
+        "ConcatenationofArray.class": "f9b66e0038f7536ee17859d51d760a176c64cbf25130ea72a5699c133e29cd5f"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "2df31057e67615bdf48947ee8d37e64a51edba1c4b90c064ab7aaab679e5ef46",
+      "sources": {
+        "Array.GeeksForGeeks/java/SelectionSort.java": "7b550a9b2b8cc461cb52ca73fb7c4899d123d511a9a41835ecd8afcdf33c6326"
+      },
+      "declarations": [
+        {
+          "stableId": "0b552351907785569121441432fb4a75e2a6604edb6ce52b72828729bbf0a41f",
+          "selector": "SelectionSort#selectionSort([I)[I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/2df31057e67615bdf48947ee8d37e64a51edba1c4b90c064ab7aaab679e5ef46/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/2df31057e67615bdf48947ee8d37e64a51edba1c4b90c064ab7aaab679e5ef46/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/2df31057e67615bdf48947ee8d37e64a51edba1c4b90c064ab7aaab679e5ef46/source/Array.GeeksForGeeks/java/SelectionSort.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/2df31057e67615bdf48947ee8d37e64a51edba1c4b90c064ab7aaab679e5ef46",
+        "startedEpoch": 1791189655.454924,
+        "durationSeconds": 0.7033679485321045,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.GeeksForGeeks/java/SelectionSort.java": "7b550a9b2b8cc461cb52ca73fb7c4899d123d511a9a41835ecd8afcdf33c6326"
+      },
+      "classes": {
+        "SelectionSort.class": "1a28cb2b662044c33251af48d16de4d2851dcf1eed43bde788e910933bb5a574"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "3336b1038fdf4306c05e0c6fceb3a95a046910c8c3c41bcc35d2bc731da02e3d",
+      "sources": {
+        "String.LeetCode/java/prob_0696.java": "22aaef35128b66c9822607bf81462d07bf8e45bd1edf7eb45c968c0f02df5421"
+      },
+      "declarations": [
+        {
+          "stableId": "3e6c470052f0877477cde891d421f9433a9ba86bf48187676dfa7970455f363d",
+          "selector": "prob_0696#countBinarySubstrings(Ljava/lang/String;)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/3336b1038fdf4306c05e0c6fceb3a95a046910c8c3c41bcc35d2bc731da02e3d/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/3336b1038fdf4306c05e0c6fceb3a95a046910c8c3c41bcc35d2bc731da02e3d/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/3336b1038fdf4306c05e0c6fceb3a95a046910c8c3c41bcc35d2bc731da02e3d/source/String.LeetCode/java/prob_0696.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/3336b1038fdf4306c05e0c6fceb3a95a046910c8c3c41bcc35d2bc731da02e3d",
+        "startedEpoch": 1791189656.1619918,
+        "durationSeconds": 0.8094253540039062,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0696.java": "22aaef35128b66c9822607bf81462d07bf8e45bd1edf7eb45c968c0f02df5421"
+      },
+      "classes": {
+        "prob_0696.class": "d7db2ba3825ab0d8b5c50086b28a44213b910147d9f546ce778050ad6fbf2198"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "3603969d603ac123a9a73f24a59b23cb80ac4fbd6b80153b03fd1fadfe1f0dd8",
+      "sources": {
+        "String.GeeksForGeeks/java/IsomorphicStrings.java": "4298727f72f1f14731b042e19f5596ad79ebf788965233d8bfa76e94c9372405"
+      },
+      "declarations": [
+        {
+          "stableId": "2779ae996cc33ee5003179ef669fe52b16fd8d5fb06d937649b734923963c60c",
+          "selector": "IsomorphicStrings#areIsomorphic1(Ljava/lang/String;Ljava/lang/String;)Z"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/3603969d603ac123a9a73f24a59b23cb80ac4fbd6b80153b03fd1fadfe1f0dd8/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/3603969d603ac123a9a73f24a59b23cb80ac4fbd6b80153b03fd1fadfe1f0dd8/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/3603969d603ac123a9a73f24a59b23cb80ac4fbd6b80153b03fd1fadfe1f0dd8/source/String.GeeksForGeeks/java/IsomorphicStrings.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/3603969d603ac123a9a73f24a59b23cb80ac4fbd6b80153b03fd1fadfe1f0dd8",
+        "startedEpoch": 1791189656.97614,
+        "durationSeconds": 0.8708779811859131,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.GeeksForGeeks/java/IsomorphicStrings.java": "4298727f72f1f14731b042e19f5596ad79ebf788965233d8bfa76e94c9372405"
+      },
+      "classes": {
+        "IsomorphicStrings.class": "f7738467e53cb6edc87cbfbd45c1619ab806656caae6d59670fb457a797599ce"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "368c8255c76cc9ecd4b0c5109125017d9af5727340e0c70c9f8b3f19ca2cd902",
+      "sources": {
+        "Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java": "0dc90f55b8676bea650b2ec9e4098af155f47e1da71dd506693799fb80182aa6"
+      },
+      "declarations": [
+        {
+          "stableId": "32704ff8582c9ba6ac6c711f0cf712d3995f033d7095be8b89681e2b5df89e84",
+          "selector": "CountElementsWithStrictlySmallerandGreaterElements#countElements([I)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/368c8255c76cc9ecd4b0c5109125017d9af5727340e0c70c9f8b3f19ca2cd902/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/368c8255c76cc9ecd4b0c5109125017d9af5727340e0c70c9f8b3f19ca2cd902/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/368c8255c76cc9ecd4b0c5109125017d9af5727340e0c70c9f8b3f19ca2cd902/source/Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/368c8255c76cc9ecd4b0c5109125017d9af5727340e0c70c9f8b3f19ca2cd902",
+        "startedEpoch": 1791189657.8511412,
+        "durationSeconds": 0.8992986679077148,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java": "0dc90f55b8676bea650b2ec9e4098af155f47e1da71dd506693799fb80182aa6"
+      },
+      "classes": {
+        "CountElementsWithStrictlySmallerandGreaterElements.class": "4042f9ac7027dd6b1fdf89d5cdd66cd42fa79232d57ba05ab959cd9eec814f61"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "392ae5473856fc580ea20c127ec002386fda35a5d0f2da7c36fac656b905b622",
+      "sources": {
+        "String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java": "b07a6d2145462aea5be856f77b2fa144c9c4fb55a3fa755e849bc502634a2b62"
+      },
+      "declarations": [
+        {
+          "stableId": "6858be8a8f2c41b5ab581643223a9017c4d684bee78672174f7f0829260e0d89",
+          "selector": "ShortestPath2PrintAStringOnScreen#FindPath(Ljava/lang/String;)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/392ae5473856fc580ea20c127ec002386fda35a5d0f2da7c36fac656b905b622/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/392ae5473856fc580ea20c127ec002386fda35a5d0f2da7c36fac656b905b622/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/392ae5473856fc580ea20c127ec002386fda35a5d0f2da7c36fac656b905b622/source/String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/392ae5473856fc580ea20c127ec002386fda35a5d0f2da7c36fac656b905b622",
+        "startedEpoch": 1791189658.755614,
+        "durationSeconds": 0.7784099578857422,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java": "b07a6d2145462aea5be856f77b2fa144c9c4fb55a3fa755e849bc502634a2b62"
+      },
+      "classes": {
+        "ShortestPath2PrintAStringOnScreen.class": "110e7a6c6ee7f2c88254a49d6add582b4da38fab375f4a74445325f71ab22ea3"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "3f2bf216e786aebf65480a20f92f9f1e4536b589713b34f9d20686eb739e80e0",
+      "sources": {
+        "String.LeetCode/java/prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca"
+      },
+      "declarations": [
+        {
+          "stableId": "a166185df4a362e132091fbf68591ac55190570cd72c3c86afa030fe68318e03",
+          "selector": "prob_0242#isAnagram(Ljava/lang/String;Ljava/lang/String;)Z"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/3f2bf216e786aebf65480a20f92f9f1e4536b589713b34f9d20686eb739e80e0/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/3f2bf216e786aebf65480a20f92f9f1e4536b589713b34f9d20686eb739e80e0/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/3f2bf216e786aebf65480a20f92f9f1e4536b589713b34f9d20686eb739e80e0/source/String.LeetCode/java/prob_0242.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/3f2bf216e786aebf65480a20f92f9f1e4536b589713b34f9d20686eb739e80e0",
+        "startedEpoch": 1791189659.540305,
+        "durationSeconds": 0.9942481517791748,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca"
+      },
+      "classes": {
+        "prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "40263dbfbc3548b6ea2b246fbc9c7e005b55a5294f07a9a95b24fb66bc62841d",
+      "sources": {
+        "String.LeetCode/java/prob_0521.java": "8598fc07e0c89549a5e2d4854c56986406c61978d5bb6965fff8123999a01e4c"
+      },
+      "declarations": [
+        {
+          "stableId": "8a2748c9ff1ca496812445026aca3fd2fce29f6de3a655229c3c2a17106b64ae",
+          "selector": "prob_0521#findLUSlength(Ljava/lang/String;Ljava/lang/String;)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/40263dbfbc3548b6ea2b246fbc9c7e005b55a5294f07a9a95b24fb66bc62841d/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/40263dbfbc3548b6ea2b246fbc9c7e005b55a5294f07a9a95b24fb66bc62841d/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/40263dbfbc3548b6ea2b246fbc9c7e005b55a5294f07a9a95b24fb66bc62841d/source/String.LeetCode/java/prob_0521.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/40263dbfbc3548b6ea2b246fbc9c7e005b55a5294f07a9a95b24fb66bc62841d",
+        "startedEpoch": 1791189660.7648609,
+        "durationSeconds": 0.9662041664123535,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0521.java": "8598fc07e0c89549a5e2d4854c56986406c61978d5bb6965fff8123999a01e4c"
+      },
+      "classes": {
+        "prob_0521.class": "e4d1adc4e1ae30f7a3e2da6026db94525a5c1b137a3d72292e675587af3dd9ee"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "40e202e49033358fbd6407cb4c37debb8cc84c51b2f6b1e1704f33908c19af10",
+      "sources": {
+        "String.LeetCode/java/prob_0777.java": "865ee80d4e9ceee25187fb31936bbdd2cbec52097322b4a162e785bea8346bf8"
+      },
+      "declarations": [
+        {
+          "stableId": "97d65256d6fdaf7c5b269936b334d298c59f7deef8eb190b522a114f1dc83aa3",
+          "selector": "prob_0777#canTransform(Ljava/lang/String;Ljava/lang/String;)Z"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/40e202e49033358fbd6407cb4c37debb8cc84c51b2f6b1e1704f33908c19af10/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/40e202e49033358fbd6407cb4c37debb8cc84c51b2f6b1e1704f33908c19af10/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/40e202e49033358fbd6407cb4c37debb8cc84c51b2f6b1e1704f33908c19af10/source/String.LeetCode/java/prob_0777.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/40e202e49033358fbd6407cb4c37debb8cc84c51b2f6b1e1704f33908c19af10",
+        "startedEpoch": 1791189661.7358358,
+        "durationSeconds": 0.8800430297851562,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0777.java": "865ee80d4e9ceee25187fb31936bbdd2cbec52097322b4a162e785bea8346bf8"
+      },
+      "classes": {
+        "prob_0777.class": "8f665f755b475620c7be4cb0753478dd61fe93b192070b205f440134daca7e13"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "455bc108644c62dfa71ff7bb71bea5565af6da3a41f012fe8573a4f39ee43c81",
+      "sources": {
+        "String.TheAlgorithms/java/com/thealgorithms/strings/LongestRepeatedSubstring.java": "dfb6ef3292fc8e5dcd8056571ea92a5d90fc2c65e6fa6d6f2ed7169f0515816a",
+        "String.TheAlgorithms/java/com/thealgorithms/strings/SuffixArray.java": "5d4c2706636b10d69ff78d3d10fd82b5720af6550abc65db3f5d4e7a5e709659"
+      },
+      "declarations": [
+        {
+          "stableId": "95dffec6e5142220f01d09a92e71fec162868b1113feea8582eb5eebe7d8117f",
+          "selector": "com.thealgorithms.strings.LongestRepeatedSubstring#buildLcpArray(Ljava/lang/String;[I)[I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/455bc108644c62dfa71ff7bb71bea5565af6da3a41f012fe8573a4f39ee43c81/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/455bc108644c62dfa71ff7bb71bea5565af6da3a41f012fe8573a4f39ee43c81/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/455bc108644c62dfa71ff7bb71bea5565af6da3a41f012fe8573a4f39ee43c81/source/String.TheAlgorithms/java/com/thealgorithms/strings/LongestRepeatedSubstring.java",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/455bc108644c62dfa71ff7bb71bea5565af6da3a41f012fe8573a4f39ee43c81/source/String.TheAlgorithms/java/com/thealgorithms/strings/SuffixArray.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/455bc108644c62dfa71ff7bb71bea5565af6da3a41f012fe8573a4f39ee43c81",
+        "startedEpoch": 1791189662.6249542,
+        "durationSeconds": 1.1094226837158203,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.TheAlgorithms/java/com/thealgorithms/strings/SuffixArray.java": "5d4c2706636b10d69ff78d3d10fd82b5720af6550abc65db3f5d4e7a5e709659",
+        "String.TheAlgorithms/java/com/thealgorithms/strings/LongestRepeatedSubstring.java": "dfb6ef3292fc8e5dcd8056571ea92a5d90fc2c65e6fa6d6f2ed7169f0515816a"
+      },
+      "classes": {
+        "com/thealgorithms/strings/LongestRepeatedSubstring.class": "7f7e244bc3a00fb82d570398c7c73acd98d1c5724c545845b671feebc458549e",
+        "com/thealgorithms/strings/SuffixArray.class": "3cd52c8c32061de44b1a62f92a1de89a524ea43251ecc76471dc59be22c246df"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "5973f76eae3e1cb483ca014621a3ace75478b0d905ce4f8f94580a893e7f3be4",
+      "sources": {
+        "Array.TheAlgorithms/java/InterpolationSearch.java": "e7eafe28b448e653fdf8099220b54176ad1a98ccbfc34d3e65460b315ecd7659"
+      },
+      "declarations": [
+        {
+          "stableId": "6e8505e965fa4907966d67cea197674b8e5a0d125052cf9749acfe700545ee8c",
+          "selector": "InterpolationSearch#find([II)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5973f76eae3e1cb483ca014621a3ace75478b0d905ce4f8f94580a893e7f3be4/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5973f76eae3e1cb483ca014621a3ace75478b0d905ce4f8f94580a893e7f3be4/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5973f76eae3e1cb483ca014621a3ace75478b0d905ce4f8f94580a893e7f3be4/source/Array.TheAlgorithms/java/InterpolationSearch.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5973f76eae3e1cb483ca014621a3ace75478b0d905ce4f8f94580a893e7f3be4",
+        "startedEpoch": 1791189663.739008,
+        "durationSeconds": 0.7188749313354492,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.TheAlgorithms/java/InterpolationSearch.java": "e7eafe28b448e653fdf8099220b54176ad1a98ccbfc34d3e65460b315ecd7659"
+      },
+      "classes": {
+        "InterpolationSearch.class": "81960219c81f1c5915990bc299567e6dcaea39490b472d63aa37a98f5275f921"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "5a1df4d7882189e21438fed22e08bf533dc0f7921cb58defa2498ac10487edcf",
+      "sources": {
+        "String.LeetCode/java/prob_0008.java": "4ace30de251be20e683d44e74e3db85e9f38677637170e2e193f051308140c7c"
+      },
+      "declarations": [
+        {
+          "stableId": "0b6e7d928192db72815bf029e2371a0b5b937176d7397cf75660a434ca1ec2db",
+          "selector": "prob_0008#myAtoi(Ljava/lang/String;)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5a1df4d7882189e21438fed22e08bf533dc0f7921cb58defa2498ac10487edcf/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5a1df4d7882189e21438fed22e08bf533dc0f7921cb58defa2498ac10487edcf/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5a1df4d7882189e21438fed22e08bf533dc0f7921cb58defa2498ac10487edcf/source/String.LeetCode/java/prob_0008.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5a1df4d7882189e21438fed22e08bf533dc0f7921cb58defa2498ac10487edcf",
+        "startedEpoch": 1791189664.460584,
+        "durationSeconds": 0.7193310260772705,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0008.java": "4ace30de251be20e683d44e74e3db85e9f38677637170e2e193f051308140c7c"
+      },
+      "classes": {
+        "prob_0008.class": "c85f020f52c1d9c003355689883ecabdca0d99d42cc6e07d89004c36511817af"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "5cda6f92a1e14464e25b5baec52c0a90650e3929e73809f048f76bddac86c526",
+      "sources": {
+        "Array.LeetCode/java/AntontheBoundary.java": "059ba990547de517fae01bd1bd8912d45f6d5cac70d226beb971e6cdbc61f36a"
+      },
+      "declarations": [
+        {
+          "stableId": "7053410402b3325dfa99e6d3bf9fa5a973c82c9ba6b25108609a189901d77322",
+          "selector": "AntontheBoundary#returnToBoundaryCount([I)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5cda6f92a1e14464e25b5baec52c0a90650e3929e73809f048f76bddac86c526/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5cda6f92a1e14464e25b5baec52c0a90650e3929e73809f048f76bddac86c526/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5cda6f92a1e14464e25b5baec52c0a90650e3929e73809f048f76bddac86c526/source/Array.LeetCode/java/AntontheBoundary.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5cda6f92a1e14464e25b5baec52c0a90650e3929e73809f048f76bddac86c526",
+        "startedEpoch": 1791189665.1836731,
+        "durationSeconds": 0.67330002784729,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.LeetCode/java/AntontheBoundary.java": "059ba990547de517fae01bd1bd8912d45f6d5cac70d226beb971e6cdbc61f36a"
+      },
+      "classes": {
+        "AntontheBoundary.class": "08101b035483b97ecfc3886126ed86f9cf202ac6cc94833a9270922bd7e9df4e"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "5d799e770e477774b2bac75c29b1dc64457bdf9e0010db35014e366b87265e29",
+      "sources": {
+        "Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java": "7b3be3f8261e3599be720d18f8ebff53397881125b9a6962e3791c4fb5589dfa"
+      },
+      "declarations": [
+        {
+          "stableId": "13c5b7bf90bd5db2ffd422906b52741938b65672bb89015914e77dd5c11a1b9d",
+          "selector": "OrderAgnosticBinarySearch#binSearchAlgo([IIII)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5d799e770e477774b2bac75c29b1dc64457bdf9e0010db35014e366b87265e29/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5d799e770e477774b2bac75c29b1dc64457bdf9e0010db35014e366b87265e29/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5d799e770e477774b2bac75c29b1dc64457bdf9e0010db35014e366b87265e29/source/Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/5d799e770e477774b2bac75c29b1dc64457bdf9e0010db35014e366b87265e29",
+        "startedEpoch": 1791189665.859885,
+        "durationSeconds": 0.7210850715637207,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java": "7b3be3f8261e3599be720d18f8ebff53397881125b9a6962e3791c4fb5589dfa"
+      },
+      "classes": {
+        "OrderAgnosticBinarySearch.class": "0df7e9d7bca795bb00131ad4a014ff0615c4263f598612a117e92e57ce8410d9"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "60b9ad790706f2f221eab2daeb07e2b6c5610002268c14d7270fb79177eafc97",
+      "sources": {
+        "String.LeetCode/java/prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78"
+      },
+      "declarations": [
+        {
+          "stableId": "48bc5a45765cd854191154c8e80552857e55c1549fc86bb8e19c424c792e0ad8",
+          "selector": "prob_0003#lengthOfLongestSubstring(Ljava/lang/String;)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/60b9ad790706f2f221eab2daeb07e2b6c5610002268c14d7270fb79177eafc97/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/60b9ad790706f2f221eab2daeb07e2b6c5610002268c14d7270fb79177eafc97/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/60b9ad790706f2f221eab2daeb07e2b6c5610002268c14d7270fb79177eafc97/source/String.LeetCode/java/prob_0003.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/60b9ad790706f2f221eab2daeb07e2b6c5610002268c14d7270fb79177eafc97",
+        "startedEpoch": 1791189666.584718,
+        "durationSeconds": 0.7676370143890381,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78"
+      },
+      "classes": {
+        "prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "70de376590e73c9d6c248620441e7fdafc18a3afee4385b78db4047a2f26e148",
+      "sources": {
+        "Array.TheAlgorithms/java/MaxSumKSizeSubarray.java": "60ab953732f48f99fe48aaeb71df9acb9d239d0e42994b874e61b26a8cc08644"
+      },
+      "declarations": [
+        {
+          "stableId": "2b4abac46fa0cefb084d7855ee6915e6256faa0729f382d8d3a24e0f225ae393",
+          "selector": "MaxSumKSizeSubarray#maxSumKSizeSubarray([II)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/70de376590e73c9d6c248620441e7fdafc18a3afee4385b78db4047a2f26e148/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/70de376590e73c9d6c248620441e7fdafc18a3afee4385b78db4047a2f26e148/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/70de376590e73c9d6c248620441e7fdafc18a3afee4385b78db4047a2f26e148/source/Array.TheAlgorithms/java/MaxSumKSizeSubarray.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/70de376590e73c9d6c248620441e7fdafc18a3afee4385b78db4047a2f26e148",
+        "startedEpoch": 1791189667.3550239,
+        "durationSeconds": 0.7869019508361816,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.TheAlgorithms/java/MaxSumKSizeSubarray.java": "60ab953732f48f99fe48aaeb71df9acb9d239d0e42994b874e61b26a8cc08644"
+      },
+      "classes": {
+        "MaxSumKSizeSubarray.class": "c5f2833336b0792c60224374c59bb3bed04e3b2b6f7c0054f777690a95f4e4d4"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "71b7a393b54340c6586a6bce2be6af48dda589bf82a7a71607eb87863d792c44",
+      "sources": {
+        "Array.TheAlgorithms/java/CatalanNumber.java": "15f84a30056fbb8186e2b5b9dbfc2e355f5f6527e5dd04c0bc58b1c8d2cdbdfc"
+      },
+      "declarations": [
+        {
+          "stableId": "cb867b0650bbb61fab0a75d1c1efec89c5bfd335476fee4af0592828ed1382dd",
+          "selector": "CatalanNumber#findNthCatalan(I)J"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/71b7a393b54340c6586a6bce2be6af48dda589bf82a7a71607eb87863d792c44/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/71b7a393b54340c6586a6bce2be6af48dda589bf82a7a71607eb87863d792c44/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/71b7a393b54340c6586a6bce2be6af48dda589bf82a7a71607eb87863d792c44/source/Array.TheAlgorithms/java/CatalanNumber.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/71b7a393b54340c6586a6bce2be6af48dda589bf82a7a71607eb87863d792c44",
+        "startedEpoch": 1791189668.1455019,
+        "durationSeconds": 0.7632801532745361,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.TheAlgorithms/java/CatalanNumber.java": "15f84a30056fbb8186e2b5b9dbfc2e355f5f6527e5dd04c0bc58b1c8d2cdbdfc"
+      },
+      "classes": {
+        "CatalanNumber.class": "f1cc04de7420ea29bc6196b0b8e08ad8d5bce5f291a13d259e54d4c90686afd7"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "71b82822326835c73694848e4ddbc2f852b2c4a85eae4a846e80b38aa1882168",
+      "sources": {
+        "String.TheAlgorithms/java/com/thealgorithms/strings/StringCompression.java": "16d4d13f6e7e692f1952552fb2df8b70d0280b8a38424484937419a5714be8f9"
+      },
+      "declarations": [
+        {
+          "stableId": "5b5a8d147c489d74442f19beb8c7da76b63162b25fcdf29414c4ee9e9a87da7c",
+          "selector": "com.thealgorithms.strings.StringCompression#appendCount(Ljava/lang/String;IC)Ljava/lang/String;"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/71b82822326835c73694848e4ddbc2f852b2c4a85eae4a846e80b38aa1882168/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/71b82822326835c73694848e4ddbc2f852b2c4a85eae4a846e80b38aa1882168/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/71b82822326835c73694848e4ddbc2f852b2c4a85eae4a846e80b38aa1882168/source/String.TheAlgorithms/java/com/thealgorithms/strings/StringCompression.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/71b82822326835c73694848e4ddbc2f852b2c4a85eae4a846e80b38aa1882168",
+        "startedEpoch": 1791189668.912225,
+        "durationSeconds": 0.8868191242218018,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.TheAlgorithms/java/com/thealgorithms/strings/StringCompression.java": "16d4d13f6e7e692f1952552fb2df8b70d0280b8a38424484937419a5714be8f9"
+      },
+      "classes": {
+        "com/thealgorithms/strings/StringCompression.class": "c58eb248cf12124a5da6bda32774e9a78578a80ab6e9b1b75dd3b389fc757cbe"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "74f05689758eb91eef7eb67a8c656f3a5a05498f5348f4eec2f52f4e9459ad54",
+      "sources": {
+        "Array.LeetCode/java/ApplyOperationstoanArray.java": "db36c95f547ad15a9cc8e619ea6255f478839c2b3b897c2e19290500e3c7a924"
+      },
+      "declarations": [
+        {
+          "stableId": "ed7f30b6178f38d98748468fa8263525555a65681c60ceda8e2e7f9aaf6b0d35",
+          "selector": "ApplyOperationstoanArray#applyOperations([I)[I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/74f05689758eb91eef7eb67a8c656f3a5a05498f5348f4eec2f52f4e9459ad54/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/74f05689758eb91eef7eb67a8c656f3a5a05498f5348f4eec2f52f4e9459ad54/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/74f05689758eb91eef7eb67a8c656f3a5a05498f5348f4eec2f52f4e9459ad54/source/Array.LeetCode/java/ApplyOperationstoanArray.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/74f05689758eb91eef7eb67a8c656f3a5a05498f5348f4eec2f52f4e9459ad54",
+        "startedEpoch": 1791189669.804608,
+        "durationSeconds": 0.6644699573516846,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.LeetCode/java/ApplyOperationstoanArray.java": "db36c95f547ad15a9cc8e619ea6255f478839c2b3b897c2e19290500e3c7a924"
+      },
+      "classes": {
+        "ApplyOperationstoanArray.class": "ab4f8893e33c3afd9bfe758e6b8b5ed49bf72f52bfb1643f4c9a7eb181edcad1"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "75ef5a8b09dae2106179df8ee44ead807c109ec2aa892fe985576e8378eb1ea3",
+      "sources": {
+        "String.LeetCode/java/prob_0165.java": "b9b18e5b18306e2bf903c8bfab8896f90578edc4d44bbad875d3f2e34b156278"
+      },
+      "declarations": [
+        {
+          "stableId": "983f8652733ed83e061c0db02cdb71b3f457449d6dfda041472dd84e71b6d50b",
+          "selector": "prob_0165#compareVersion(Ljava/lang/String;Ljava/lang/String;)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/75ef5a8b09dae2106179df8ee44ead807c109ec2aa892fe985576e8378eb1ea3/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/75ef5a8b09dae2106179df8ee44ead807c109ec2aa892fe985576e8378eb1ea3/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/75ef5a8b09dae2106179df8ee44ead807c109ec2aa892fe985576e8378eb1ea3/source/String.LeetCode/java/prob_0165.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/75ef5a8b09dae2106179df8ee44ead807c109ec2aa892fe985576e8378eb1ea3",
+        "startedEpoch": 1791189670.4730082,
+        "durationSeconds": 0.668630838394165,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0165.java": "b9b18e5b18306e2bf903c8bfab8896f90578edc4d44bbad875d3f2e34b156278"
+      },
+      "classes": {
+        "prob_0165.class": "3b62bd119d0282bf4652c279dceb283839e161a801f30b5debd8dd6d649a1ca4"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "77756a9e37c58370b6076116e7038a01b4e1b94e3cfeaccc080f88bce6128e4f",
+      "sources": {
+        "String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java": "a68e7aa35d443e51fefec2d81e44bcf616c711b1b5536f947aa71a38a246b645"
+      },
+      "declarations": [
+        {
+          "stableId": "e6037d53ce89bcd99c95bb427e0c4b7ce04eb2783ee1c685349ad803d5e0819f",
+          "selector": "com.thealgorithms.strings.CharactersSame#isAllCharactersSame(Ljava/lang/String;)Z"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/77756a9e37c58370b6076116e7038a01b4e1b94e3cfeaccc080f88bce6128e4f/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/77756a9e37c58370b6076116e7038a01b4e1b94e3cfeaccc080f88bce6128e4f/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/77756a9e37c58370b6076116e7038a01b4e1b94e3cfeaccc080f88bce6128e4f/source/String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/77756a9e37c58370b6076116e7038a01b4e1b94e3cfeaccc080f88bce6128e4f",
+        "startedEpoch": 1791189671.1458912,
+        "durationSeconds": 0.7707109451293945,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java": "a68e7aa35d443e51fefec2d81e44bcf616c711b1b5536f947aa71a38a246b645"
+      },
+      "classes": {
+        "com/thealgorithms/strings/CharactersSame.class": "a08ab597f278dd74776b4260b7c9584b08813329ef1834c095071becaef1a037"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "8995c96346f70546802073f1bbb66b1da1d25528294ee7b83ba3d116c4d699b8",
+      "sources": {
+        "String.LeetCode/java/prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b"
+      },
+      "declarations": [
+        {
+          "stableId": "6cbfe212fe3080b7e28c5b9ddca84e894c0e4864a3e5d9da864154877c571644",
+          "selector": "prob_0387#firstUniqChar(Ljava/lang/String;)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/8995c96346f70546802073f1bbb66b1da1d25528294ee7b83ba3d116c4d699b8/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/8995c96346f70546802073f1bbb66b1da1d25528294ee7b83ba3d116c4d699b8/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/8995c96346f70546802073f1bbb66b1da1d25528294ee7b83ba3d116c4d699b8/source/String.LeetCode/java/prob_0387.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/8995c96346f70546802073f1bbb66b1da1d25528294ee7b83ba3d116c4d699b8",
+        "startedEpoch": 1791189671.921197,
+        "durationSeconds": 0.7616798877716064,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b"
+      },
+      "classes": {
+        "prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "89aa607e1561f6767797c8ac26ddd51e96135684438c9246c987e2a5ce0ac3d1",
+      "sources": {
+        "String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java": "a276376de2eee089fb73e94f2be233c5e54146498f1d771417dbdfb6ae13c42c"
+      },
+      "declarations": [
+        {
+          "stableId": "572292b0e620e82d8bdc69edca996765f238af2f94c794ed1e23d75a1b08df20",
+          "selector": "SplitStringIntoFourDistinctStrings#isPossible(Ljava/lang/String;)Z"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/89aa607e1561f6767797c8ac26ddd51e96135684438c9246c987e2a5ce0ac3d1/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/89aa607e1561f6767797c8ac26ddd51e96135684438c9246c987e2a5ce0ac3d1/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/89aa607e1561f6767797c8ac26ddd51e96135684438c9246c987e2a5ce0ac3d1/source/String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/89aa607e1561f6767797c8ac26ddd51e96135684438c9246c987e2a5ce0ac3d1",
+        "startedEpoch": 1791189672.69008,
+        "durationSeconds": 1.0064589977264404,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java": "a276376de2eee089fb73e94f2be233c5e54146498f1d771417dbdfb6ae13c42c"
+      },
+      "classes": {
+        "SplitStringIntoFourDistinctStrings.class": "f45a582f0f561c9a107f629317783e9cca65c1a039cbd8bdf5c473d79e42d03d"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "8a50bbcecfdc4769dc481be46478662ad62273f901d240c6447488b8d63a688b",
+      "sources": {
+        "String.GeeksForGeeks/java/CheckForRotation.java": "05b73ef35a873d43222ba37aac035a94c1ee622786887f5c268e5c710f20f855"
+      },
+      "declarations": [
+        {
+          "stableId": "b617293c90b9799669dc0e3ac537933e53dfb605727a2f4bf0a625b8e3ad5dac",
+          "selector": "CheckForRotation#computeLPSArray(Ljava/lang/String;)[I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/8a50bbcecfdc4769dc481be46478662ad62273f901d240c6447488b8d63a688b/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/8a50bbcecfdc4769dc481be46478662ad62273f901d240c6447488b8d63a688b/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/8a50bbcecfdc4769dc481be46478662ad62273f901d240c6447488b8d63a688b/source/String.GeeksForGeeks/java/CheckForRotation.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/8a50bbcecfdc4769dc481be46478662ad62273f901d240c6447488b8d63a688b",
+        "startedEpoch": 1791189673.70068,
+        "durationSeconds": 0.8280739784240723,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.GeeksForGeeks/java/CheckForRotation.java": "05b73ef35a873d43222ba37aac035a94c1ee622786887f5c268e5c710f20f855"
+      },
+      "classes": {
+        "CheckForRotation.class": "e6e636a8135aab5f2b61cebb2d9dec1b39c4e8c729b984bcb851909643f49aa4"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "8aea8d2ed416e3ed9a2563328d59e50b66f7c04ec0fa166b5a479a96b60f9f23",
+      "sources": {
+        "String.LeetCode/java/prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "declarations": [
+        {
+          "stableId": "b1ab52b94f23f7206ef9683b217b89d1061b9a032a53592fb318a47aa16d8773",
+          "selector": "prob_0389#findTheDifference(Ljava/lang/String;Ljava/lang/String;)C"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/8aea8d2ed416e3ed9a2563328d59e50b66f7c04ec0fa166b5a479a96b60f9f23/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/8aea8d2ed416e3ed9a2563328d59e50b66f7c04ec0fa166b5a479a96b60f9f23/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/8aea8d2ed416e3ed9a2563328d59e50b66f7c04ec0fa166b5a479a96b60f9f23/source/String.LeetCode/java/prob_0389.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/8aea8d2ed416e3ed9a2563328d59e50b66f7c04ec0fa166b5a479a96b60f9f23",
+        "startedEpoch": 1791189674.531719,
+        "durationSeconds": 0.726024866104126,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "classes": {
+        "prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "908f40e1cdc2d987146e03214d872f7bb688f1074ff229eaf44b02139f137f70",
+      "sources": {
+        "Array.LeetCode/java/AlternatingGroupsI.java": "b2fa7af23f15370719ce88d5ec2d32ef417854d26ae14e214784b0833a8ed6b8"
+      },
+      "declarations": [
+        {
+          "stableId": "6a38c44ce0efedcf5d35408da080cc08563af9172ea32c7c27f4a5131c6214db",
+          "selector": "AlternatingGroupsI#numberOfAlternatingGroups([I)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/908f40e1cdc2d987146e03214d872f7bb688f1074ff229eaf44b02139f137f70/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/908f40e1cdc2d987146e03214d872f7bb688f1074ff229eaf44b02139f137f70/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/908f40e1cdc2d987146e03214d872f7bb688f1074ff229eaf44b02139f137f70/source/Array.LeetCode/java/AlternatingGroupsI.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/908f40e1cdc2d987146e03214d872f7bb688f1074ff229eaf44b02139f137f70",
+        "startedEpoch": 1791189675.2609541,
+        "durationSeconds": 0.7067079544067383,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.LeetCode/java/AlternatingGroupsI.java": "b2fa7af23f15370719ce88d5ec2d32ef417854d26ae14e214784b0833a8ed6b8"
+      },
+      "classes": {
+        "AlternatingGroupsI.class": "fef537aa3b3a76162b8c303e624aa672887d7ebbb3959b3e0f744743d77d0781"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "9442acae657f1522decc94660af9282b05ef837537025f0672788de529eafa06",
+      "sources": {
+        "String.GeeksForGeeks/java/AlternativelyMergeTwoStrings.java": "8424b3fece475b30a7d61f67cb7aad17aec4e77a8ac9dd0969a1393b6836e9e0"
+      },
+      "declarations": [
+        {
+          "stableId": "02b4d401bb0410f8b021670d3110cc270f75e9afa75f7970a882118641ba9ece",
+          "selector": "AlternativelyMergeTwoStrings#merge(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/9442acae657f1522decc94660af9282b05ef837537025f0672788de529eafa06/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/9442acae657f1522decc94660af9282b05ef837537025f0672788de529eafa06/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/9442acae657f1522decc94660af9282b05ef837537025f0672788de529eafa06/source/String.GeeksForGeeks/java/AlternativelyMergeTwoStrings.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/9442acae657f1522decc94660af9282b05ef837537025f0672788de529eafa06",
+        "startedEpoch": 1791189675.970647,
+        "durationSeconds": 0.6067750453948975,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.GeeksForGeeks/java/AlternativelyMergeTwoStrings.java": "8424b3fece475b30a7d61f67cb7aad17aec4e77a8ac9dd0969a1393b6836e9e0"
+      },
+      "classes": {
+        "AlternativelyMergeTwoStrings.class": "72df8aee1fc7790217716ba3ae261990403f126db6ce936e8e764ddb915c4cf9"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "99743e8825663ba0943daf681616ce3d276ed5b4eb59485e5356b17a76d94108",
+      "sources": {
+        "String.LeetCode/java/prob_0925.java": "f4573e6f879dbb653347aeb0efe0567fbe7b934618050b934be8061f7194329d"
+      },
+      "declarations": [
+        {
+          "stableId": "b6a087440204de0af9eb41cfe766d4a2f8192ce4fcb73f1ca8ef14901b55451a",
+          "selector": "prob_0925#isLongPressedName(Ljava/lang/String;Ljava/lang/String;)Z"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/99743e8825663ba0943daf681616ce3d276ed5b4eb59485e5356b17a76d94108/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/99743e8825663ba0943daf681616ce3d276ed5b4eb59485e5356b17a76d94108/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/99743e8825663ba0943daf681616ce3d276ed5b4eb59485e5356b17a76d94108/source/String.LeetCode/java/prob_0925.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/99743e8825663ba0943daf681616ce3d276ed5b4eb59485e5356b17a76d94108",
+        "startedEpoch": 1791189676.581404,
+        "durationSeconds": 1.0686399936676025,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0925.java": "f4573e6f879dbb653347aeb0efe0567fbe7b934618050b934be8061f7194329d"
+      },
+      "classes": {
+        "prob_0925.class": "add4f17156b942ef8a939186b0167b91bfd65290b5f6a09985ef978bde2db5d0"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "9a2e5ab5ab51cce54124bb3d6d4bc957b40c721311a2fb1f56b288d4d25aca67",
+      "sources": {
+        "String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java": "9722139e3dbb9cef19148585cc58f07b93cf1784b89ea1cb01c07dfad4ca6b4c"
+      },
+      "declarations": [
+        {
+          "stableId": "6bef039a8c3215c7b3b81112f9725d2478893254307df9ad65ac28a40d3edc03",
+          "selector": "com.thealgorithms.strings.LengthOfLastWord#lengthOfLastWord(Ljava/lang/String;)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/9a2e5ab5ab51cce54124bb3d6d4bc957b40c721311a2fb1f56b288d4d25aca67/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/9a2e5ab5ab51cce54124bb3d6d4bc957b40c721311a2fb1f56b288d4d25aca67/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/9a2e5ab5ab51cce54124bb3d6d4bc957b40c721311a2fb1f56b288d4d25aca67/source/String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/9a2e5ab5ab51cce54124bb3d6d4bc957b40c721311a2fb1f56b288d4d25aca67",
+        "startedEpoch": 1791189677.657807,
+        "durationSeconds": 0.9247879981994629,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java": "9722139e3dbb9cef19148585cc58f07b93cf1784b89ea1cb01c07dfad4ca6b4c"
+      },
+      "classes": {
+        "com/thealgorithms/strings/LengthOfLastWord.class": "ed3ad5d8ef74807922ac4b2db01a83471f543f4a6dec238a7d2b6d334d002063"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "a06147932968c44a209864092df97e56baa46977421354b802755508cee63baf",
+      "sources": {
+        "String.LeetCode/java/prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936"
+      },
+      "declarations": [
+        {
+          "stableId": "d66de395e93004c2432177f1a1b063b027a5e6b0f6e6a0b4ce640b38bfd98565",
+          "selector": "prob_0383#canConstruct(Ljava/lang/String;Ljava/lang/String;)Z"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/a06147932968c44a209864092df97e56baa46977421354b802755508cee63baf/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/a06147932968c44a209864092df97e56baa46977421354b802755508cee63baf/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/a06147932968c44a209864092df97e56baa46977421354b802755508cee63baf/source/String.LeetCode/java/prob_0383.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/a06147932968c44a209864092df97e56baa46977421354b802755508cee63baf",
+        "startedEpoch": 1791189678.5859041,
+        "durationSeconds": 0.5519020557403564,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936"
+      },
+      "classes": {
+        "prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "a345432098a7179d3259be3a6d126f973c99baada47cf06388dfde3dad712643",
+      "sources": {
+        "Array.GeeksForGeeks/java/InsertionSort.java": "7c8649ef54bec1becfd9a523eca56983f99064b910356d3edf63f27f7939e135"
+      },
+      "declarations": [
+        {
+          "stableId": "63ea7cb086c05b1249184d60c088efbd547475d7c14810388877699dfec58747",
+          "selector": "InsertionSort#sort([I)[I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/a345432098a7179d3259be3a6d126f973c99baada47cf06388dfde3dad712643/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/a345432098a7179d3259be3a6d126f973c99baada47cf06388dfde3dad712643/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/a345432098a7179d3259be3a6d126f973c99baada47cf06388dfde3dad712643/source/Array.GeeksForGeeks/java/InsertionSort.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/a345432098a7179d3259be3a6d126f973c99baada47cf06388dfde3dad712643",
+        "startedEpoch": 1791189679.14164,
+        "durationSeconds": 0.673518180847168,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.GeeksForGeeks/java/InsertionSort.java": "7c8649ef54bec1becfd9a523eca56983f99064b910356d3edf63f27f7939e135"
+      },
+      "classes": {
+        "InsertionSort.class": "67ebbd2c553bd29d53d8a7e6dc7189f40cbaa40d57a6501cb014766b05144a29"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "a75a1e7971ea9641bf33e7665c4ee15d98fd1117ae4f0ba80620c65a83f892e2",
+      "sources": {
+        "String.GeeksForGeeks/java/KthNonRepeatingCharacter.java": "0f6e8422fa411ef3d2aa22472ed370329edf7b497b5f14cadb21641e540f1e64"
+      },
+      "declarations": [
+        {
+          "stableId": "4c530e30f6b5941ae43c6945fcaccf05afb4bc845db54e6088c22dc0bdbc094f",
+          "selector": "KthNonRepeatingCharacter#kthNonRepeatingChar(Ljava/lang/String;I)C"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/a75a1e7971ea9641bf33e7665c4ee15d98fd1117ae4f0ba80620c65a83f892e2/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/a75a1e7971ea9641bf33e7665c4ee15d98fd1117ae4f0ba80620c65a83f892e2/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/a75a1e7971ea9641bf33e7665c4ee15d98fd1117ae4f0ba80620c65a83f892e2/source/String.GeeksForGeeks/java/KthNonRepeatingCharacter.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/a75a1e7971ea9641bf33e7665c4ee15d98fd1117ae4f0ba80620c65a83f892e2",
+        "startedEpoch": 1791189679.817884,
+        "durationSeconds": 0.6546761989593506,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.GeeksForGeeks/java/KthNonRepeatingCharacter.java": "0f6e8422fa411ef3d2aa22472ed370329edf7b497b5f14cadb21641e540f1e64"
+      },
+      "classes": {
+        "KthNonRepeatingCharacter.class": "2e0405fb2143148fe57113355a5a37c290dae4f4a1830de2dbec1939bef5a6af"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "aa67f7de136439798071e0c4ccdbbd734d057a5ee9af710fc488ab9b18c2129c",
+      "sources": {
+        "String.LeetCode/java/prob_0392.java": "0d268ea3b16b4847253e7036c2696c207bd789d4b10d36395d4ce1af64d58753"
+      },
+      "declarations": [
+        {
+          "stableId": "ac99302960f6cd06a766a9a9cd11f69d380d67dbdbf86158f040eae214a1232f",
+          "selector": "prob_0392#isSubsequence(Ljava/lang/String;Ljava/lang/String;)Z"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/aa67f7de136439798071e0c4ccdbbd734d057a5ee9af710fc488ab9b18c2129c/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/aa67f7de136439798071e0c4ccdbbd734d057a5ee9af710fc488ab9b18c2129c/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/aa67f7de136439798071e0c4ccdbbd734d057a5ee9af710fc488ab9b18c2129c/source/String.LeetCode/java/prob_0392.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/aa67f7de136439798071e0c4ccdbbd734d057a5ee9af710fc488ab9b18c2129c",
+        "startedEpoch": 1791189680.476684,
+        "durationSeconds": 0.6657719612121582,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0392.java": "0d268ea3b16b4847253e7036c2696c207bd789d4b10d36395d4ce1af64d58753"
+      },
+      "classes": {
+        "prob_0392.class": "3de95aae47a2e4ff1a0c8724ac9742039b470dab3b4cb5486c63e37fba856737"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "ab21ec33c2dc86a67c7667a1bbe59e338f84e65667dec444e241ee9f84d57c91",
+      "sources": {
+        "Array.GeeksForGeeks/java/BubbleSort.java": "428c9d32da67e4e8faedcf3fded2fdd7257ab9435cddad780c8adb57e37e0982"
+      },
+      "declarations": [
+        {
+          "stableId": "d8511c0bca773f7f26688623d25b486fe4eb33ec45e3129a8dbab691967a55b0",
+          "selector": "BubbleSort#bubbleSort([I)[I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/ab21ec33c2dc86a67c7667a1bbe59e338f84e65667dec444e241ee9f84d57c91/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/ab21ec33c2dc86a67c7667a1bbe59e338f84e65667dec444e241ee9f84d57c91/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/ab21ec33c2dc86a67c7667a1bbe59e338f84e65667dec444e241ee9f84d57c91/source/Array.GeeksForGeeks/java/BubbleSort.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/ab21ec33c2dc86a67c7667a1bbe59e338f84e65667dec444e241ee9f84d57c91",
+        "startedEpoch": 1791189681.144716,
+        "durationSeconds": 0.6136820316314697,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.GeeksForGeeks/java/BubbleSort.java": "428c9d32da67e4e8faedcf3fded2fdd7257ab9435cddad780c8adb57e37e0982"
+      },
+      "classes": {
+        "BubbleSort.class": "ca1708646c37054a8a9cf57839682d36ac9a202764a304379d302606755d160c"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "abefb3672554f10edc0fdfb87dda2bafcba0f8bb65b0753955ba8d98285847e1",
+      "sources": {
+        "Array.TheAlgorithms/java/CountFriendsPairing.java": "e31a4c88e05f24a20fb45d809a547930d3a1f1b48f9a6eafa1d5f23d295a1850"
+      },
+      "declarations": [
+        {
+          "stableId": "de2475539d0438894feeaf75616404f99f18aa33517139d43e4a7ce1bd0c2019",
+          "selector": "CountFriendsPairing#countFriendsPairing(I[I)Z"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/abefb3672554f10edc0fdfb87dda2bafcba0f8bb65b0753955ba8d98285847e1/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/abefb3672554f10edc0fdfb87dda2bafcba0f8bb65b0753955ba8d98285847e1/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/abefb3672554f10edc0fdfb87dda2bafcba0f8bb65b0753955ba8d98285847e1/source/Array.TheAlgorithms/java/CountFriendsPairing.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/abefb3672554f10edc0fdfb87dda2bafcba0f8bb65b0753955ba8d98285847e1",
+        "startedEpoch": 1791189681.761128,
+        "durationSeconds": 0.6722550392150879,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.TheAlgorithms/java/CountFriendsPairing.java": "e31a4c88e05f24a20fb45d809a547930d3a1f1b48f9a6eafa1d5f23d295a1850"
+      },
+      "classes": {
+        "CountFriendsPairing.class": "9b267282f233726a4d4ae0a07eb466d4c552f8f6c46c07fed97250e57cb35f0d"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "ad303659428a8ce0054d34cd0d4f1a8c3b6094d44788a7a58a594de25d029f9e",
+      "sources": {
+        "Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java": "4a63cd6fcde48bf73ac6f1d42a06f240922c5a0e9925b317ab3a7c9e801eb01d"
+      },
+      "declarations": [
+        {
+          "stableId": "87f052272e99c2f24cec632dd47a5025c6111d60298627528548cccf23ce377a",
+          "selector": "AverageValueofEvenNumbersThatAreDivisiblebyThree#averageValue([I)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/ad303659428a8ce0054d34cd0d4f1a8c3b6094d44788a7a58a594de25d029f9e/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/ad303659428a8ce0054d34cd0d4f1a8c3b6094d44788a7a58a594de25d029f9e/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/ad303659428a8ce0054d34cd0d4f1a8c3b6094d44788a7a58a594de25d029f9e/source/Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/ad303659428a8ce0054d34cd0d4f1a8c3b6094d44788a7a58a594de25d029f9e",
+        "startedEpoch": 1791189682.43579,
+        "durationSeconds": 0.6627929210662842,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java": "4a63cd6fcde48bf73ac6f1d42a06f240922c5a0e9925b317ab3a7c9e801eb01d"
+      },
+      "classes": {
+        "AverageValueofEvenNumbersThatAreDivisiblebyThree.class": "b877d0a621913cc10bce7421c956dc8f469f06b0e3ac7d52cd9366d08a085b69"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "b2d7c6f2bc40c40a5a86af04a5f1b7ce8bb2eacaa9129b45f63a6031aaa7c483",
+      "sources": {
+        "String.LeetCode/java/prob_0856.java": "7eda145f46bc920cbab968379fffe6b13e4e233e5939bfb69247b10ebbb289cd"
+      },
+      "declarations": [
+        {
+          "stableId": "f9ff572e99a132c3ae036caefaafee9523d3ac26c2ab1d4c5dda1cd9b920dbf8",
+          "selector": "prob_0856#scoreOfParentheses(Ljava/lang/String;)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/b2d7c6f2bc40c40a5a86af04a5f1b7ce8bb2eacaa9129b45f63a6031aaa7c483/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/b2d7c6f2bc40c40a5a86af04a5f1b7ce8bb2eacaa9129b45f63a6031aaa7c483/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/b2d7c6f2bc40c40a5a86af04a5f1b7ce8bb2eacaa9129b45f63a6031aaa7c483/source/String.LeetCode/java/prob_0856.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/b2d7c6f2bc40c40a5a86af04a5f1b7ce8bb2eacaa9129b45f63a6031aaa7c483",
+        "startedEpoch": 1791189683.101526,
+        "durationSeconds": 0.5556249618530273,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0856.java": "7eda145f46bc920cbab968379fffe6b13e4e233e5939bfb69247b10ebbb289cd"
+      },
+      "classes": {
+        "prob_0856.class": "9fb38565121e513b0caa681bba71789af781c9bb8cd27ab0513f631352cbb3b6"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "c2765a4759b94a0eb2ecfcdda94779d4b704425dc3d51e2424204a328af6732d",
+      "sources": {
+        "String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java": "ed66f7c5b39d5b5b3725ff02e5d62f610ac0f96a81b0e9e3233478c5cc1a3b65"
+      },
+      "declarations": [
+        {
+          "stableId": "16eb0065a1f6f3c91bf180d6d9a364886c0312c61bb1a79d8c4525b1b35c59f7",
+          "selector": "com.thealgorithms.strings.Palindrome#isPalindromeTwoPointer(Ljava/lang/String;)Z"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/c2765a4759b94a0eb2ecfcdda94779d4b704425dc3d51e2424204a328af6732d/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/c2765a4759b94a0eb2ecfcdda94779d4b704425dc3d51e2424204a328af6732d/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/c2765a4759b94a0eb2ecfcdda94779d4b704425dc3d51e2424204a328af6732d/source/String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/c2765a4759b94a0eb2ecfcdda94779d4b704425dc3d51e2424204a328af6732d",
+        "startedEpoch": 1791189683.6604328,
+        "durationSeconds": 0.6130831241607666,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java": "ed66f7c5b39d5b5b3725ff02e5d62f610ac0f96a81b0e9e3233478c5cc1a3b65"
+      },
+      "classes": {
+        "com/thealgorithms/strings/Palindrome.class": "a792b5e392a707c659217dffe7e2b6612c07b5e08dd924b1176536e98312fe71"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "c66b958a861279f887d1f69c871444f4ea5595e9d6107d98c4f8bf57a9e1becb",
+      "sources": {
+        "String.LeetCode/java/prob_0344.java": "2d0079198859e94370f499820f45f87284c395ba99e1d35638f314c8dac735b8"
+      },
+      "declarations": [
+        {
+          "stableId": "8f9be006eaa5c271ae9d17669d14d15c471bcb12033b5ac4c5dd4c1e25de442a",
+          "selector": "prob_0344#reverseString([C)V"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/c66b958a861279f887d1f69c871444f4ea5595e9d6107d98c4f8bf57a9e1becb/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/c66b958a861279f887d1f69c871444f4ea5595e9d6107d98c4f8bf57a9e1becb/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/c66b958a861279f887d1f69c871444f4ea5595e9d6107d98c4f8bf57a9e1becb/source/String.LeetCode/java/prob_0344.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/c66b958a861279f887d1f69c871444f4ea5595e9d6107d98c4f8bf57a9e1becb",
+        "startedEpoch": 1791189684.276289,
+        "durationSeconds": 0.6109089851379395,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0344.java": "2d0079198859e94370f499820f45f87284c395ba99e1d35638f314c8dac735b8"
+      },
+      "classes": {
+        "prob_0344.class": "6a3322c819451a0c253d878ae18cbd58fb7632234ffced7d58cb07ac61851062"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "c790c38145ceddc2fa78fedbd705c5f3ffa521588e63320d3651664ea1c172b9",
+      "sources": {
+        "Array.TheAlgorithms/java/HowManyTimesRotated.java": "96ca76534a42b730470dfdd36193d1af98e88598d614ba2637f0e3e287d572eb"
+      },
+      "declarations": [
+        {
+          "stableId": "5fd6b093cac0329b56c4f59fa7eb8becb7318a81a391b70eee1e51d009854ce1",
+          "selector": "HowManyTimesRotated#rotated([I)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/c790c38145ceddc2fa78fedbd705c5f3ffa521588e63320d3651664ea1c172b9/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/c790c38145ceddc2fa78fedbd705c5f3ffa521588e63320d3651664ea1c172b9/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/c790c38145ceddc2fa78fedbd705c5f3ffa521588e63320d3651664ea1c172b9/source/Array.TheAlgorithms/java/HowManyTimesRotated.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/c790c38145ceddc2fa78fedbd705c5f3ffa521588e63320d3651664ea1c172b9",
+        "startedEpoch": 1791189684.889958,
+        "durationSeconds": 0.6637001037597656,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.TheAlgorithms/java/HowManyTimesRotated.java": "96ca76534a42b730470dfdd36193d1af98e88598d614ba2637f0e3e287d572eb"
+      },
+      "classes": {
+        "HowManyTimesRotated.class": "496492dac9a36eb945ea0479542d4b9131bfd21bf4c801b386dfb06b4cca14fd"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "ca94e1fcbe8d0d669c50bba6919668d791f50275d47f06b59a1ade38f043b628",
+      "sources": {
+        "String.LeetCode/java/prob_0926.java": "18676427ff66d71aa4025537430b0179efc31070138676c8fe56dc4c255dd8d5"
+      },
+      "declarations": [
+        {
+          "stableId": "d902deb4f05f46af692c554725845a7dfffe89c2ad34de2756af8e5bc61f6c61",
+          "selector": "prob_0926#minFlipsMonoIncr(Ljava/lang/String;)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/ca94e1fcbe8d0d669c50bba6919668d791f50275d47f06b59a1ade38f043b628/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/ca94e1fcbe8d0d669c50bba6919668d791f50275d47f06b59a1ade38f043b628/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/ca94e1fcbe8d0d669c50bba6919668d791f50275d47f06b59a1ade38f043b628/source/String.LeetCode/java/prob_0926.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/ca94e1fcbe8d0d669c50bba6919668d791f50275d47f06b59a1ade38f043b628",
+        "startedEpoch": 1791189685.556284,
+        "durationSeconds": 0.6205549240112305,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0926.java": "18676427ff66d71aa4025537430b0179efc31070138676c8fe56dc4c255dd8d5"
+      },
+      "classes": {
+        "prob_0926.class": "ad98989ea3171ed9a78c824c1ddca455d2d165183de9d771003f83ae7176b5ce"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "cc82d893b008c596883a2e56847bee6d42fe7441e2a2b1584bc5c3a169aaeb31",
+      "sources": {
+        "Array.GeeksForGeeks/java/BinarySearch.java": "988f051790de289af36fe04c656abc296dad1f33089beb5242792d381e4b7ba0"
+      },
+      "declarations": [
+        {
+          "stableId": "64a2f47e131095eb89bf2a3ef88eeffe5a5a0f57f3ad161d2dd399b7bd4e208f",
+          "selector": "BinarySearch#binarySearch([II)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/cc82d893b008c596883a2e56847bee6d42fe7441e2a2b1584bc5c3a169aaeb31/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/cc82d893b008c596883a2e56847bee6d42fe7441e2a2b1584bc5c3a169aaeb31/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/cc82d893b008c596883a2e56847bee6d42fe7441e2a2b1584bc5c3a169aaeb31/source/Array.GeeksForGeeks/java/BinarySearch.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/cc82d893b008c596883a2e56847bee6d42fe7441e2a2b1584bc5c3a169aaeb31",
+        "startedEpoch": 1791189686.179664,
+        "durationSeconds": 0.6638109683990479,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.GeeksForGeeks/java/BinarySearch.java": "988f051790de289af36fe04c656abc296dad1f33089beb5242792d381e4b7ba0"
+      },
+      "classes": {
+        "BinarySearch.class": "c5b0c7c906e4b9e5b6d5e0eb54f2c4aa47548c9cca8450c4b6c5b291341446eb"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "cd440c4edc0a57c26fa62cf8bcb3d9b29181747e57575e728ae40641614856e6",
+      "sources": {
+        "Array.TheAlgorithms/java/MaximumProductSubarray.java": "841fd175406f7e3202c7606bff0256491d19e3ddfc6b4672141fdf351c989df4"
+      },
+      "declarations": [
+        {
+          "stableId": "1233bc5ce01b2b574e7ef12b93c829fc84005f2f53b78fbb520266d0d39c52eb",
+          "selector": "MaximumProductSubarray#maxProduct([I)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/cd440c4edc0a57c26fa62cf8bcb3d9b29181747e57575e728ae40641614856e6/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/cd440c4edc0a57c26fa62cf8bcb3d9b29181747e57575e728ae40641614856e6/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/cd440c4edc0a57c26fa62cf8bcb3d9b29181747e57575e728ae40641614856e6/source/Array.TheAlgorithms/java/MaximumProductSubarray.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/cd440c4edc0a57c26fa62cf8bcb3d9b29181747e57575e728ae40641614856e6",
+        "startedEpoch": 1791189686.8464398,
+        "durationSeconds": 0.6028883457183838,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.TheAlgorithms/java/MaximumProductSubarray.java": "841fd175406f7e3202c7606bff0256491d19e3ddfc6b4672141fdf351c989df4"
+      },
+      "classes": {
+        "MaximumProductSubarray.class": "6205ce651e7586ee74005fcbb9a0c745ef804514fa13b58b9bc3fbe4cb64aa37"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "cdd61b77076101380552bff55d9d2b9f295031bd10d4967ccffe3584dcf370eb",
+      "sources": {
+        "String.LeetCode/java/prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9"
+      },
+      "declarations": [
+        {
+          "stableId": "2e22f29e3a700e1bd09c28c6b1adc9e4973e0a4c19237d57bd71c948a8cf4e7d",
+          "selector": "prob_0424#characterReplacement(Ljava/lang/String;I)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/cdd61b77076101380552bff55d9d2b9f295031bd10d4967ccffe3584dcf370eb/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/cdd61b77076101380552bff55d9d2b9f295031bd10d4967ccffe3584dcf370eb/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/cdd61b77076101380552bff55d9d2b9f295031bd10d4967ccffe3584dcf370eb/source/String.LeetCode/java/prob_0424.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/cdd61b77076101380552bff55d9d2b9f295031bd10d4967ccffe3584dcf370eb",
+        "startedEpoch": 1791189687.452032,
+        "durationSeconds": 0.7249457836151123,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9"
+      },
+      "classes": {
+        "prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "d0ca7205d6f77c825e0a8c15cf5e713431067d6dc7e0de0fcb58d1baf5b56288",
+      "sources": {
+        "Array.TheAlgorithms/java/CountNiceSubarrays.java": "512bd29a43d32770d2ac637b5c35069356fb6ef70b3b43ea1c8520cc12e1b408"
+      },
+      "declarations": [
+        {
+          "stableId": "6678ec9f726d6f531d95b8d9b04547bb6ae5df3da510dbd788e1b72ce0465770",
+          "selector": "CountNiceSubarrays#countNiceSubarrays([II)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/d0ca7205d6f77c825e0a8c15cf5e713431067d6dc7e0de0fcb58d1baf5b56288/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/d0ca7205d6f77c825e0a8c15cf5e713431067d6dc7e0de0fcb58d1baf5b56288/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/d0ca7205d6f77c825e0a8c15cf5e713431067d6dc7e0de0fcb58d1baf5b56288/source/Array.TheAlgorithms/java/CountNiceSubarrays.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/d0ca7205d6f77c825e0a8c15cf5e713431067d6dc7e0de0fcb58d1baf5b56288",
+        "startedEpoch": 1791189688.179442,
+        "durationSeconds": 0.6050229072570801,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.TheAlgorithms/java/CountNiceSubarrays.java": "512bd29a43d32770d2ac637b5c35069356fb6ef70b3b43ea1c8520cc12e1b408"
+      },
+      "classes": {
+        "CountNiceSubarrays.class": "2e994af48bb21193e500c1ff1aabee531956b677c2df5c69f4732e85f2fd9535"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "da219125acb55f72073a8737f9e0f24919fff9df104b387a1d4d1d28719ec583",
+      "sources": {
+        "Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java": "f75bc478dfa72e274337526b7c131f7fcc2eb7f8c16d9f83947c5203f54677fc"
+      },
+      "declarations": [
+        {
+          "stableId": "60e5043690f563f22653d2d882899639f45612f0bc8068347fb56645d75b1aac",
+          "selector": "LongestSubarrayWithSumLessOrEqualToK#longestSubarrayWithSumLEK([II)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/da219125acb55f72073a8737f9e0f24919fff9df104b387a1d4d1d28719ec583/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/da219125acb55f72073a8737f9e0f24919fff9df104b387a1d4d1d28719ec583/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/da219125acb55f72073a8737f9e0f24919fff9df104b387a1d4d1d28719ec583/source/Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/da219125acb55f72073a8737f9e0f24919fff9df104b387a1d4d1d28719ec583",
+        "startedEpoch": 1791189688.7872782,
+        "durationSeconds": 0.5593299865722656,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java": "f75bc478dfa72e274337526b7c131f7fcc2eb7f8c16d9f83947c5203f54677fc"
+      },
+      "classes": {
+        "LongestSubarrayWithSumLessOrEqualToK.class": "bf662f1cbb5d83d8c414589fde78ff8da62e4ffa24614bd984c210308606ef82"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "dda52146ef9a946f04ae3a925cbd1489be22945764d8840ca709a15eade72a50",
+      "sources": {
+        "String.TheAlgorithms/java/com/thealgorithms/strings/Rotation.java": "9761e16b854bd31d2e1609f3a5a16b4b14dc3fc7103ff58c045e427ba30a8c59"
+      },
+      "declarations": [
+        {
+          "stableId": "531d87deaec5d8663fc5fc5ac661769a8405a0c030deb62e502a85e463eb00ea",
+          "selector": "com.thealgorithms.strings.Rotation#rotation(Ljava/lang/String;I)Ljava/lang/String;"
+        },
+        {
+          "stableId": "03a26960273bfaf89bd5950e7053ed1a630cd6df1558b80cded911aa5b6dcaa8",
+          "selector": "com.thealgorithms.strings.Rotation#reverse([CII)V"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/dda52146ef9a946f04ae3a925cbd1489be22945764d8840ca709a15eade72a50/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/dda52146ef9a946f04ae3a925cbd1489be22945764d8840ca709a15eade72a50/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/dda52146ef9a946f04ae3a925cbd1489be22945764d8840ca709a15eade72a50/source/String.TheAlgorithms/java/com/thealgorithms/strings/Rotation.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/dda52146ef9a946f04ae3a925cbd1489be22945764d8840ca709a15eade72a50",
+        "startedEpoch": 1791189689.3509278,
+        "durationSeconds": 0.6132683753967285,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.TheAlgorithms/java/com/thealgorithms/strings/Rotation.java": "9761e16b854bd31d2e1609f3a5a16b4b14dc3fc7103ff58c045e427ba30a8c59"
+      },
+      "classes": {
+        "com/thealgorithms/strings/Rotation.class": "6759c02b101184f4b5cd47a71c14f4a8c161d317384097ccee33a01276252fdf"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "df497b96c9ec8280ae070a0bf2625d7a3ef1fedf043da9b8271388c572a96875",
+      "sources": {
+        "String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java": "7508c45ae85f263fbb697051e7792f011b793d1006b49524099b2d028c588f0e"
+      },
+      "declarations": [
+        {
+          "stableId": "d3005fd16c811a18a6e26bc6960b485e1748488e855bdf106b32ef2649189e46",
+          "selector": "FirstNonRepeatingCharacterOfGivenString#nonRep(Ljava/lang/String;)C"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/df497b96c9ec8280ae070a0bf2625d7a3ef1fedf043da9b8271388c572a96875/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/df497b96c9ec8280ae070a0bf2625d7a3ef1fedf043da9b8271388c572a96875/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/df497b96c9ec8280ae070a0bf2625d7a3ef1fedf043da9b8271388c572a96875/source/String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/df497b96c9ec8280ae070a0bf2625d7a3ef1fedf043da9b8271388c572a96875",
+        "startedEpoch": 1791189689.968201,
+        "durationSeconds": 0.5619211196899414,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java": "7508c45ae85f263fbb697051e7792f011b793d1006b49524099b2d028c588f0e"
+      },
+      "classes": {
+        "FirstNonRepeatingCharacterOfGivenString.class": "c9d07a06378a661c1f69faab99da11fe00e3e6faf2f4147a872ea8c1002742dc"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "e723a0466e742ddad67fbaa788fe0b3b08b490a8255e677faa5a70a32f177fae",
+      "sources": {
+        "Array.TheAlgorithms/java/WineProblem.java": "dc4ef3202bdf0a1cbd2331a5adcfef9cb2f37afe6d7f42ca5d4e6e41aa5cc501"
+      },
+      "declarations": [
+        {
+          "stableId": "3761edbe350ce988021e98880200318aa69ad81104654b8fe940548262c43691",
+          "selector": "WineProblem#isPalindrome([I)Z"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/e723a0466e742ddad67fbaa788fe0b3b08b490a8255e677faa5a70a32f177fae/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/e723a0466e742ddad67fbaa788fe0b3b08b490a8255e677faa5a70a32f177fae/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/e723a0466e742ddad67fbaa788fe0b3b08b490a8255e677faa5a70a32f177fae/source/Array.TheAlgorithms/java/WineProblem.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/e723a0466e742ddad67fbaa788fe0b3b08b490a8255e677faa5a70a32f177fae",
+        "startedEpoch": 1791189690.532685,
+        "durationSeconds": 0.5011699199676514,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.TheAlgorithms/java/WineProblem.java": "dc4ef3202bdf0a1cbd2331a5adcfef9cb2f37afe6d7f42ca5d4e6e41aa5cc501"
+      },
+      "classes": {
+        "WineProblem.class": "b1fa62af4eea90882ff9623f515fd8ed8389f33b9fb244c30a232d9cf4bcccf2"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "f5e7e0b5b31b05e51a8da349119ce332eb6cf5c8bc60ecd8a413657b1174adb7",
+      "sources": {
+        "String.LeetCode/java/prob_0171.java": "b94479d21147a255e4bf1a8847071cdf497c447098b21fd531052350b70ad594"
+      },
+      "declarations": [
+        {
+          "stableId": "f4be3ad2764b01fd8542e49489c988c287659b2ccfdb5a28e693f452feb9ae28",
+          "selector": "prob_0171#titleToNumber(Ljava/lang/String;)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/f5e7e0b5b31b05e51a8da349119ce332eb6cf5c8bc60ecd8a413657b1174adb7/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/f5e7e0b5b31b05e51a8da349119ce332eb6cf5c8bc60ecd8a413657b1174adb7/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/f5e7e0b5b31b05e51a8da349119ce332eb6cf5c8bc60ecd8a413657b1174adb7/source/String.LeetCode/java/prob_0171.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/f5e7e0b5b31b05e51a8da349119ce332eb6cf5c8bc60ecd8a413657b1174adb7",
+        "startedEpoch": 1791189691.0385962,
+        "durationSeconds": 0.7594578266143799,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "String.LeetCode/java/prob_0171.java": "b94479d21147a255e4bf1a8847071cdf497c447098b21fd531052350b70ad594"
+      },
+      "classes": {
+        "prob_0171.class": "fbcce42bc3a078535d5c905af07eeff327761f3c2ba1cdd1b811aad2b2acbe65"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "f819aa4930ce02d0a26c23d130c5fb51ade593ffc1477ca36d8fb8abdd839e4d",
+      "sources": {
+        "Array.TheAlgorithms/java/MinSumKSizeSubarray.java": "21946478844188cdfc49c8152ffe9b081acdb5e895dc941e2bbe66db80ba1be5"
+      },
+      "declarations": [
+        {
+          "stableId": "54c651831b85d5ad9f9ecc66439ef65327cf59b9756b834eaa27012d10cf8f03",
+          "selector": "MinSumKSizeSubarray#minSumKSizeSubarray([II)I"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/f819aa4930ce02d0a26c23d130c5fb51ade593ffc1477ca36d8fb8abdd839e4d/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/f819aa4930ce02d0a26c23d130c5fb51ade593ffc1477ca36d8fb8abdd839e4d/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/f819aa4930ce02d0a26c23d130c5fb51ade593ffc1477ca36d8fb8abdd839e4d/source/Array.TheAlgorithms/java/MinSumKSizeSubarray.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/f819aa4930ce02d0a26c23d130c5fb51ade593ffc1477ca36d8fb8abdd839e4d",
+        "startedEpoch": 1791189691.800603,
+        "durationSeconds": 0.6006100177764893,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.TheAlgorithms/java/MinSumKSizeSubarray.java": "21946478844188cdfc49c8152ffe9b081acdb5e895dc941e2bbe66db80ba1be5"
+      },
+      "classes": {
+        "MinSumKSizeSubarray.class": "353f54ebd3ffe3260bc50a097f5e6d3d174702067f4387360d6b72075e07e276"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    },
+    {
+      "closureId": "fad6b58faacad6b2af22a5c9daaabd1acfcd8b1783b11f6b7d62ae3a7a5fe324",
+      "sources": {
+        "Array.TheAlgorithms/java/NewManShanksPrime.java": "c01d97586a0b0c2ec6e3c926674663c1c51e8763046eb7eff43eaccdbb6f8b76"
+      },
+      "declarations": [
+        {
+          "stableId": "5818647aba3ba2ccc4ddf758999567d6561530a339f19e632d27133d1d7a4a7e",
+          "selector": "NewManShanksPrime#nthManShanksPrime(II)Z"
+        }
+      ],
+      "receipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-implicit:none",
+          "-sourcepath",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/fad6b58faacad6b2af22a5c9daaabd1acfcd8b1783b11f6b7d62ae3a7a5fe324/empty-sourcepath",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/fad6b58faacad6b2af22a5c9daaabd1acfcd8b1783b11f6b7d62ae3a7a5fe324/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/fad6b58faacad6b2af22a5c9daaabd1acfcd8b1783b11f6b7d62ae3a7a5fe324/source/Array.TheAlgorithms/java/NewManShanksPrime.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/fad6b58faacad6b2af22a5c9daaabd1acfcd8b1783b11f6b7d62ae3a7a5fe324",
+        "startedEpoch": 1791189692.4037209,
+        "durationSeconds": 0.6541042327880859,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceHashes": {
+        "Array.TheAlgorithms/java/NewManShanksPrime.java": "c01d97586a0b0c2ec6e3c926674663c1c51e8763046eb7eff43eaccdbb6f8b76"
+      },
+      "classes": {
+        "NewManShanksPrime.class": "7e48ad10c3fd41d75ce178159e7856faa4a116bf3a4b8b0e3404c69ec0d07f33"
+      },
+      "status": "JAVA11_CLOSURE_COMPILED",
+      "limitations": [
+        "Compilation only; no behavior/helper execution proof",
+        "No generated SAT coverage or source-initialization semantics certification"
+      ]
+    }
+  ],
+  "totalClosures": 61,
+  "declarations": 63,
+  "compiled": 63,
+  "durationSeconds": 46.338535916002,
+  "policy": "PREREQUISITE_ONLY_NO_TARGET_EXECUTION;SCOPE63_RETAINED;NO_HELPER_SUPPORT_ADDED"
+}

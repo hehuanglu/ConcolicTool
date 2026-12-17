@@ -1,1 +1,0 @@
-public class JcatReplay {public static void main(String[] args) {if (NarrowStorage.guarded((short)(16384),(char)(0)) != (16385)) throw new AssertionError("REPLAY_MISMATCH");System.out.println("JAVA_REPLAY_PASS");}}

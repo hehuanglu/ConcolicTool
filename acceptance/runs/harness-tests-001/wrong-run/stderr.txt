@@ -1,2 +1,0 @@
-Exception in thread "main" java.lang.AssertionError: saturating oracle wrong
-	at Wrong.main(Wrong.java:1)

@@ -152,6 +152,25 @@ User đã trả lời nguyên văn **“approve all”** tại **2026-09-03T11:0
 
 ## Ghi nhận sự cố
 
+### Ủy quyền quyết định kỹ thuật M2 — 27/09/2026
+
+Nguồn: message role `user`, **2026-09-26T20:12:32.463Z** (03:12:32 ngày
+27/09/2026, Asia/Ho_Chi_Minh),
+[log gốc dòng 757](/Users/hahoangloc/.codex/sessions/2026/09/27/rollout-2026-09-27T02-45-59-01a0df40-c574-7fb1-a04f-da0bc42631a1.jsonl:757),
+ordinal 756, message `msg_01a0df59-154e-7e72-b2e3-7bd1505e05f2`.
+Đã đối chiếu record gốc; không suy đoán danh tính người gửi.
+
+> bạn được quyền quyết định các decisions và giới hạn để phù hợp với tiêu chí M2. mục tiêu là xây dựng CFG đúng với source code (java 11). tiếp tục quy trình M2
+
+Ghi nhận **ủy quyền cho assistant quyết định kỹ thuật, expectation và giới hạn
+trong M2 phù hợp tiêu chí hiện hành và Java 11**, rồi tiếp tục triển khai/kiểm
+định. Quyết định cụ thể phải có nguồn JLS/source và evidence; không cần xin lại
+approval cho từng routine technical decision trong phạm vi đã ủy quyền.
+Đây không phải user review nguyên văn từng candidate trước đó, chứng nhận
+engine đúng, nghiệm thu M2 hoặc quyền M6–M7/merge/deploy/project thật.
+Các quyết định thực dùng được ghi tại
+[M2_CFG_DECISIONS_20260927.md](acceptance/M2_CFG_DECISIONS_20260927.md).
+
 Ngày kiểm tra/sửa hồ sơ: **2026-09-03**; đây không phải ngày phê duyệt.
 
 Bản hồ sơ trước dùng việc 17 ô trả lời còn trống để mô tả tình trạng chưa ghi nhận quyết định, nhưng chưa kèm đối chiếu lịch sử gốc. Sau câu hỏi của người dùng ở dòng 969, assistant đã trả lời tại **2026-09-03T07:29:37.463Z**, [dòng 972](/Users/hahoangloc/.codex/sessions/2026/09/02/rollout-2026-09-02T20-49-53-01a06262-21b7-7653-83f0-d48249ae0098.jsonl:972):
@@ -169,3 +188,135 @@ Cách sửa: đối chiếu tất cả message người dùng trong log gốc đ
 Cập nhật lịch sử sau sửa, đến dòng 1024: nhận phản hồi `approve` tại 2026-09-03T08:13:06.964Z, ghi tại sổ xác nhận cách sửa ở trên. Khi đó Mức A/B cùng các ô quyết định D01–D17 chưa được điền; không chạy M0 hoặc công việc kỹ thuật.
 
 Cập nhật khi chuẩn bị cache ngày 2026-09-03: đối chiếu lại message user gốc dòng 1047, timestamp 2026-09-03T08:15:18.974Z, ghi nhận nguyên văn phê duyệt Mức A và cập nhật D01–D17. Hồ sơ đã chậm đồng bộ câu phê duyệt rõ ràng này; đã sửa trạng thái hiện tại, không xóa kết quả kiểm tra cũ hoặc dùng approval mới để biện minh cho phát biểu sai trước đó. Mức B vẫn chưa xin duyệt. Lượt cache không triển khai engine hoặc nghiệm thu M0.
+
+
+## Phê duyệt quy trình và tự chủ kỹ thuật M3 — 28/09/2026
+
+Người phê duyệt: người gửi message role `user`, không suy đoán tên.
+Trích dẫn nguyên văn: **“approve”** (content gốc có newline cuối).
+Thời điểm: **2026-09-27T18:39:13.839Z** (01:39:13 ngày 28/09/2026,
+Asia/Ho_Chi_Minh).
+Nguồn: [log gốc dòng 76](/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76),
+message `msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a`.
+Đã đối chiếu record gốc và kế hoạch assistant ngay trước câu trả lời.
+
+Phạm vi tương đương: duyệt `m3-workflow-v1` đã trình trong chat này;
+triển khai đến closure report M3, sửa code/tests/harness/docs, chạy
+build/replay/validation; assistant quyết định kỹ thuật và review oracle bổ sung
+trong phạm vi M3 theo Java 11 với nguồn và evidence. Đây là duyệt quy trình và
+ủy quyền review, không phải user đã review từng oracle bổ sung chưa được viết.
+Giữ D01–D17/bounds; không tự ghi M2/M3 user acceptance hoặc chuyển M4.
+Không cấp quyền M6–M7, project thật, merge/deploy/cutover.
+Workflow thực hiện: [M3_WORKFLOW.md](acceptance/M3_WORKFLOW.md).
+
+
+## Ủy quyền contract M3-NL heap/loop — 05/10/2026
+
+Người gửi message role `user`; không suy đoán danh tính.
+Timestamp: **2026-10-05T09:39:39.088Z**. Nguồn: [msg_01a10b6e-e3cf-7443-9873-ef28f39d800c](/Users/hahoangloc/.codex/sessions/2026/10/05/rollout-2026-10-05T16-39-29-01a10b6e-bcfc-79c0-842f-4592d1d7b4e2.jsonl:12).
+
+> Tôi ủy quyền review và chốt contract revision trong phạm vi:
+> 1. Tách generated-input bound khỏi internal allocation/heap budget để hỗ trợ các mảng nội bộ26/128 của six contexts đã giữ trong scope.
+> 2. Điều chỉnh loop policy hữu hạn cho các contexts này khi Java source witnesses chứng minh loop3 chặn outcome bắt buộc, gồm vòng kiểm tra26 ô của isAnagram.
+> Phải chọn giới hạn cụ thể dựa trên source, semantics và measurements; không mặc nhiên coi candidate128/256/16 đã đủ hoặc tối ưu. Giữ generated-input container8, String16 UTF-16 và các query/job/path/depth budgets khác, trừ khi có chỉ thị mới.
+> Quyền này không mở APIs/helpers/fields/List, không chấp nhận residual resource limits, không nghiệm thu milestone và không cho phép merge/deploy/cutover/project thật.
+> Ghi chỉ thị mới bằng lời user nguyên văn, timestamp và vị trí log thực; không suy diễn approval khác.
+
+Review kỹ thuật được giao trong phạm vi trên; không là nghiệm thu, residual-resource acceptance, Mức B hoặc quyền merge/deploy/cutover/project thật. Delta cụ thể và evidence: `acceptance/runs/m3-nl-bounds-20261005-01/CONTRACT.md`.
+
+
+## Chỉ thị ngân sách exploration và frontend — 08/10/2026
+
+Người gửi message role `user`, không suy đoán danh tính. Timestamp **2026-10-07T21:12:31.293Z**. Nguồn: [msg_01a11835-f33d-79a2-863b-a142701574a5](/Users/hahoangloc/.codex/sessions/2026/10/07/rollout-2026-10-07T11-20-59-01a11497-ddcd-75e3-98f8-c5758f5ecf65.jsonl:707).
+
+> back-end:
+> 
+> - set time limit 120s cho thuật toán default
+> - hết thời gian thì hiển thị kết qua, không coi là timeout compile nữa
+> 
+> front-end:
+> 
+> - phải nêu rõ kết quả test được sinh ra, ví dụ ("ABC", 0) thay vì (3, 0) như hiện tại. tương tự với các kiểu dữ liệu khác
+> - cần thêm khả năng để người dùng phóng to, thu nhỏ CFG để tiện sử dụng (thao tác 2 ngón trên touch pad như phóng to thu nhỏ trên điện thoại)
+
+Phạm vi: thay ngân sách exploration mặc định thành120s, trả kết quả đã xác minh khi hết ngân sách; hiển thị concrete input và pinch zoom CFG. Các giới hạn query/path/depth/heap/input khác giữ nguyên. Test đang được xác minh dùng allowance riêng60000ms, mỗi subprocess vẫn tối đa15000ms; không gán lỗi compiler thật thành thành công. Caller-supplied facade deadlines giữ nguyên. Không là nghiệm thu milestone/Mức B/merge/deploy/cutover/project thật. Chi tiết/evidence: `acceptance/runs/frontend-budget-20261008-01/PLAN.md`.
+
+## Ủy quyền legacy-coverage-directed — 08/10/2026
+
+Người gửi message role `user`; không suy đoán danh tính. Timestamp:
+**2026-10-08T02:54:53.858Z** (09:54:53 Asia/Ho_Chi_Minh).
+Nguồn: [log gốc dòng12](/Users/hahoangloc/.codex/sessions/2026/10/08/rollout-2026-10-08T09-54-50-01a1196f-59c1-74e2-a940-e04c416a4064.jsonl:12).
+Đã đối chiếu record gốc; toàn bộ message được giữ trong
+[authority.json](acceptance/runs/legacy-directed-20261008-01/authority.json).
+
+> Tôi cho phép triển khai thuật toán và các tích hợp, tests, kiểm định, benchmark trên fixtures/local copies thuộc phạm vi kế hoạch. Bạn được quyết định các chi tiết kỹ thuật thường quy trong phạm vi đó; không cần xin lại xác nhận cho từng bước. Không đổi thuật toán mặc định, mở rộng Java semantics/scope, sửa oracle để làm tests xanh, merge/deploy/cutover hoặc chạy project thật ngoài quyền đã cấp.
+
+Phạm vi: P0–P6 trong `LEGACY_COVERAGE_DIRECTED_EXPLORATION_PLAN_20261008.md`,
+ID mới cạnh prefix-negation, localhost selection và evidence/benchmark trên
+fixtures/local copies. Đây không là Mức B, milestone acceptance, scope/oracle
+expansion hoặc quyền merge/deploy/cutover/project thật. Contract implementation
+và dispositions giữ tại `acceptance/runs/legacy-directed-20261008-01/CONTRACT.md`.
+
+## Chấp thuận quy trình evidence tinh gọn — 30/11/2026
+
+Người gửi message role `user`, không suy đoán danh tính. Timestamp
+**2026-11-30T12:03:00.943Z** (19:03:00 Asia/Ho_Chi_Minh). Nguồn:
+[log gốc dòng 91](/Users/hahoangloc/.codex/sessions/2026/11/30/rollout-2026-11-30T17-58-02-01a22c1a-c7b8-7e10-a27f-68b953662cc1.jsonl:91),
+message `msg_01a22c56-44cf-7250-af3c-426c5f2854b7`.
+
+> chấp thuận đề xuất.
+> thực hiện sau đó báo cáo dung lượng sau khi làm sạch
+
+Đối tượng là đề xuất ngay trước lời user: tinh gọn quy trình và khảo sát lưu trữ
+trùng lặp, giữ các gate và saved evidence như đã nêu trong đề xuất. Không ghi đây
+là milestone acceptance, sửa oracle, giảm gate hoặc quyền Mức B. Quy trình:
+[EVIDENCE_LEAN_POLICY_20261130.md](acceptance/EVIDENCE_LEAN_POLICY_20261130.md).
+
+## Chỉ thị giảm evidence lịch sử — 30/11/2026
+
+Người gửi message role `user`, không suy đoán danh tính. Timestamp
+**2026-11-30T12:25:17.987Z** (19:25:17 Asia/Ho_Chi_Minh),
+[log gốc dòng 306](/Users/hahoangloc/.codex/sessions/2026/11/30/rollout-2026-11-30T17-58-02-01a22c1a-c7b8-7e10-a27f-68b953662cc1.jsonl:306),
+message `msg_01a22c6a-aba3-7202-a34d-f1a697884e2c`:
+
+> tôi nghĩ cần xoá bớt ấy, vì chúng ta đã vận hành khá tốt rồi. việc giữ lại evidence không còn quá nhiều giá trị
+
+Thực hiện bước đầu bằng cách archive lossless bốn solver logs lịch sử và xóa bản
+chưa nén. Các bản gzip sau đó được xóa theo chỉ thị bên dưới. Chi tiết tác động
+tới snapshot và validator nằm trong [báo cáo dọn evidence](acceptance/EVIDENCE_RETENTION_20261130.md).
+
+### Chỉ thị giữ evidence có giá trị cao — 30/11/2026
+
+Người gửi message role `user`. Timestamp **2026-11-30T12:30:53.365Z**
+(19:30:53 Asia/Ho_Chi_Minh), [log gốc dòng 13](/Users/hahoangloc/.codex/sessions/2026/11/30/rollout-2026-11-30T19-30-49-01a22c6f-b925-7590-8674-cdc40d6fb03e.jsonl:13),
+message `msg_01a22c6f-c9b5-7c10-a150-4e8fb87e01a4`.
+
+> kiểm tra lại evidence của dự án này, chúng ta đang lưu quá nhiều thứ không cần thiết trong khi app đã cơ bản hoàn thiện và chạy khá tốt.&#x20;
+> chỉ giữ lại những evidence có giá trị lớn, tránh việc giữ lại cả rất nhiều loại evidence tương tự nhau
+> còn lại xoá hết
+
+Phạm vi là lưu trữ evidence dự án. Oracle, tiêu chí gate, milestone acceptance
+và quyền Mức B tiếp tục theo các quyết định hiện hành.
+
+## Chỉ thị triển khai mảng int nhiều chiều — 01/12/2026
+
+Người gửi message role `user`. Timestamp **2026-12-01T09:46:10.194Z** (16:46:10 Asia/Ho_Chi_Minh).
+Nguồn [log gốc dòng 52](/Users/hahoangloc/.codex/sessions/2026/12/01/rollout-2026-12-01T16-43-37-01a230fd-01a9-7ad2-9c4d-33c17e27e772.jsonl:52),
+message `msg_01a230ff-5792-7fd0-b95f-484bac94d343`.
+
+> implement đi. mục tiêu là tool vận hành được với mảng nhiều chiều (dữ liệu int)
+> khi test, chỉ cần sử dụng một bộ test nhỏ, vừa vặn với scope cần kiểm thử. không yêu cầu test toàn bộ
+
+Chỉ thị bổ sung cho D10/v1 về triển khai và kiểm thử tập trung mảng nhiều chiều có
+phần tử cơ sở Java `int`. [Hợp đồng](JAVA_SEMANTICS_PROFILE.md#mảng-int-nhiều-chiều--01122026).
+
+## Chỉ thị bổ sung mảng long và boolean — 01/12/2026
+
+Người gửi message role `user`. Timestamp **2026-12-01T10:03:11.797Z** (17:03:11 Asia/Ho_Chi_Minh).
+Nguồn [log gốc dòng 334](/Users/hahoangloc/.codex/sessions/2026/12/01/rollout-2026-12-01T16-43-37-01a230fd-01a9-7ad2-9c4d-33c17e27e772.jsonl:334),
+message `msg_01a2310e-ee35-7873-a437-b1a47990e0f8`. Nội dung gốc có một dấu cách và một newline ở cuối.
+
+> xử lý thêm với các kiểu dữ liệu cơ bản như long, bool
+
+Chỉ thị mở rộng hỗ trợ mảng sang hai kiểu Java `long` và `boolean`.
+[Hợp đồng và kiểm thử](JAVA_SEMANTICS_PROFILE.md#mảng-long-và-boolean--01122026).

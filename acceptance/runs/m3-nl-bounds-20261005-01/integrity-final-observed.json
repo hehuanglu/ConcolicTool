@@ -1,0 +1,315 @@
+{
+  "rows": [
+    {
+      "path": "acceptance/runs/m2-casts-red/build/target/classes/jcat/solver/Z3Solver.class",
+      "exists": true,
+      "sha256": "f1c3add20a95242ecdc958a3bde3fbecd7172b500a776078a2d162b04ea7ba5a",
+      "mtimeEpoch": 1791194796.7976391,
+      "beforeSha256": "a6cc0e150209e49ec610f772573da1f000fb604716d9b679a920365353d5812c",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/Z3Vars/Z3VariableWrapper.class",
+      "exists": true,
+      "sha256": "90e8d13b0eb8a8fdb0c22bb3f35553836ba6cf8f13c8e1775b320c20d9ba0e4e",
+      "mtimeEpoch": 1791194789.3744226,
+      "beforeSha256": "11516a513b0320f8e74604d8ceafe4aeeec038b1d78f28e4a98f05b2bab16459",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Array/ArrayAccessNode.class",
+      "exists": true,
+      "sha256": "046e65ce34505ec5a9c21d4c856eee6a8f2f884fadd05509682dc32c62e32a12",
+      "mtimeEpoch": 1791194789.3818326,
+      "beforeSha256": "81671d5baf049b2c4d57d84b8a7ce5476b1a4ca82fb1cde9d4dc6808ab3a0345",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/AssignmentNode.class",
+      "exists": true,
+      "sha256": "c7a7a65d2073cafdd52cc21a5fd26169d4ff3d0cbd0fc10cac86a05231ea41e0",
+      "mtimeEpoch": 1791194789.42484,
+      "beforeSha256": "3013aa09ba9802bc6f0582d8f5ab9a5984fb631bd1b06a6a1321eeaec0af2edf",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Method/CharacterMethodNode.class",
+      "exists": true,
+      "sha256": "999540772a5aa35f322195055218a4d95fdcc50763fa0b1c2f16845dfe8995f1",
+      "mtimeEpoch": 1791194789.516574,
+      "beforeSha256": "685bcfab7f3c473d67f1d2e6017a63ff0cbbb24b074796ba00ffcb968ee88f36",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Method/IntegerMethodNode.class",
+      "exists": true,
+      "sha256": "550843f0b2333547827957646afc01b6869422863713beee57598cf7132b65cf",
+      "mtimeEpoch": 1791194789.5401328,
+      "beforeSha256": "3b0da7874441d1c406d56e92aed5dfb5c22940594d707dd4584fec2ef2f3bc96",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Method/MathMethodNode.class",
+      "exists": true,
+      "sha256": "a13128ffd499b15ca0eaba86489a012e8aa821a951c0ae1f6a364c28f9cd02b1",
+      "mtimeEpoch": 1791194789.5600226,
+      "beforeSha256": "404a80eca0303be8eed93937029e5d41ed94a991e74d1fcbf7066a1c833e0843",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Method/MethodInvocationNode.class",
+      "exists": true,
+      "sha256": "7eae460c87dd3223b74e9b4c4acdbbfab098fee45a135506cb1954e1a72c4177",
+      "mtimeEpoch": 1791194789.5811656,
+      "beforeSha256": "419d8ed7cb9ab648daea295ffbd8ae1c78d5bb934fbdcb26e1ffc549dc2bcb2f",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Method/StringBuilderMethodAdapter.class",
+      "exists": true,
+      "sha256": "bf96ed9f6b2a165ec493a4e8adeae7e2b4b4cc66d83f2d2b539c17c52018b50c",
+      "mtimeEpoch": 1791194789.596743,
+      "beforeSha256": "52c821763ee401497e365cee206445905106f5747f4d9b7303a03590ea509f35",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Method/StringMethodNode$CharPredicateZ3.class",
+      "exists": true,
+      "sha256": "6a0dfd40cbe98172819dcb3cd3fc0b2799ca2e1c0e94611e77835a3ef9c65eac",
+      "mtimeEpoch": 1791194789.635637,
+      "beforeSha256": "9a6d04e44065442f6d5f0ed45543422c6ee02a8f6585167efa54512c21bdb98a",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Method/StringMethodNode.class",
+      "exists": true,
+      "sha256": "d7d903793fe6188f9f80dd0f2811005f7113242a5e15874a09e110d6e84644b7",
+      "mtimeEpoch": 1791194789.6356568,
+      "beforeSha256": "c1ee9a7c3c258d9da0d5985d44689d4721d13746ea6c7b6e2334875fa8ad6363",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/OperationExpression/CastExpressionNode.class",
+      "exists": true,
+      "sha256": "d1c0e88c083c137953d54980c8ac4111c47a1561b4494030b4e24c5adce1eba7",
+      "mtimeEpoch": 1791194789.6447148,
+      "beforeSha256": "e2c05c421d865cfc96363f97bd818a36819adb67277471dd260a06e354233b07",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/OperationExpression/InfixExpressionNode.class",
+      "exists": true,
+      "sha256": "7a276d4223c0fff815af9732caa51b07a9a28f15876dc529e1021c6a4a2fe31c",
+      "mtimeEpoch": 1791194789.6720846,
+      "beforeSha256": "a13d78789308d91982b00f95895247203dd00c9e88bc7a0d88a219f023e11d0b",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/OperationExpression/OperationExpressionNode.class",
+      "exists": true,
+      "sha256": "5321720ea31c52b068965ef594c91d738f246a411333441f0f2fdc29ddc9a690",
+      "mtimeEpoch": 1791194789.6746984,
+      "beforeSha256": "ef68db36dd5535702c94ed438cd3799ed7e4b8ddfcabddcecf14eb0dd15969da",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/OperationExpression/ParenthesizedExpressionNode.class",
+      "exists": true,
+      "sha256": "e8727f4fe630bb1c3030cc34bc2543c4005b320f51d69860cba95a3a08b094ca",
+      "mtimeEpoch": 1791194789.676252,
+      "beforeSha256": "013eab9df93805bbb7c3ee20889893b4edb521757aa560bc89a627972dceacea",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/OperationExpression/PostfixExpressionNode.class",
+      "exists": true,
+      "sha256": "ddceb5fe6606b6f62384a2c0f6a680faa5598da421c4044300c0c273a795add5",
+      "mtimeEpoch": 1791194789.6811311,
+      "beforeSha256": "4d7d0690cc477039b276b1c46730662a34499b1837f84de787607639580b7428",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Expression/OperationExpression/PrefixExpressionNode.class",
+      "exists": true,
+      "sha256": "0fd01abc02f2a082f1888c555e6dceb1807e12321c2bbd30f493b9b9c56711f1",
+      "mtimeEpoch": 1791194789.6838408,
+      "beforeSha256": "03717edf7f358c949b47f173287134e80b5d34a1bd3c3caa14bf146e1eb1d8f0",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/Type/AnnotatableType/SimpleTypeNode.class",
+      "exists": true,
+      "sha256": "1939e19429badc081918c00350ee709b18675edf7306d9f9e0cd13da4db76767",
+      "mtimeEpoch": 1791194789.695232,
+      "beforeSha256": "2b4a0d120da415abe785017195ad58b6e1b248c4a52aa4c020409ab4c87129ac",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/ast/VariableDeclaration/VariableDeclarationFragmentNode.class",
+      "exists": true,
+      "sha256": "6ae4228d9cbaf5a2d2e34e4cf5dab2642fe56a2072acaaf435e1db20e4870a09",
+      "mtimeEpoch": 1791194789.7044911,
+      "beforeSha256": "17c79bfed601ac6d9451fa4e77c05ec81596a53e2815c05c9797f542b309b29d",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/symbolicExecution/ReflectionStubHelper.class",
+      "exists": true,
+      "sha256": "e2d35f848a1ad98628178e709afe5175887ec2b1e4061abc37fcbe80590fcce6",
+      "mtimeEpoch": 1791194790.130577,
+      "beforeSha256": "c7026daea076ced3b405157be6172124d95629768e41056636dde156e692f478",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/symbolicExecution/SymbolicExecution.class",
+      "exists": true,
+      "sha256": "d62f3d6ceeb7da95e61e9ec27250a96130767d721afafc78194b066e924951ca",
+      "mtimeEpoch": 1791194790.1535406,
+      "beforeSha256": "13611c3d5ec0e8e51c04e6b92ed099d141f603352f267b412714b62d7b5dab56",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/symbolicExecution/SymbolicExecutionRewrite$ArrayParameterAccessVisitor.class",
+      "exists": true,
+      "sha256": "0693991bf10fd7e92b5d48571d5cbca45c8f5e096d5fa00d2bc6cbf7b37fcdc3",
+      "mtimeEpoch": 1791194790.2326849,
+      "beforeSha256": "ccfaea6304dc876cef43ec31da7de9bdeab8467018b32a06e453fe1d72257833",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/symbolicExecution/SymbolicExecutionRewrite$MockInfo.class",
+      "exists": true,
+      "sha256": "e39db3a3138a5682b9f26ca50a718160e70c9db61340bbd193546f2fb1009357",
+      "mtimeEpoch": 1791194790.233116,
+      "beforeSha256": "9182d61e959f4815dc0324ea2f8a031965f10ce35b5b7e19da612d6b5bae2980",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/symbolicExecution/SymbolicExecutionRewrite.class",
+      "exists": true,
+      "sha256": "fbfafc000a88816bc48bee3c8dc78731757dc8557f12182c47bc669a59844f03",
+      "mtimeEpoch": 1791194790.2331629,
+      "beforeSha256": "7279f6ef993603040eb30b5909ca7a0a05b69989ecf9657040a1acc27131daec",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/testGeneration/ConcolicTestGeneration/ConcolicTesting.class",
+      "exists": true,
+      "sha256": "15f87002d5a2ebec7f95f2da8b291d6ce5e59c8011519e6bb7aefbe1a5bf121a",
+      "mtimeEpoch": 1791194790.2994788,
+      "beforeSha256": "c569b1b01d6139a9b791b679df041562a5f1d24c699f21784876f72b2a677a5a",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/testGeneration/NTDTestGeneration/NTDPairwiseTesting/GetParameterList.class",
+      "exists": true,
+      "sha256": "17390cd6495d5acc462b5054db4f4d2d9ea83b6799b3c5880bfc88946caab0ca",
+      "mtimeEpoch": 1791194790.4444203,
+      "beforeSha256": "a1cfbe3ca8843244c2798268ab924e267b4b74f0c16a08989dfd28b49b28c5c7",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/testGeneration/NTDTestGeneration/NTDPairwiseTesting/NTDPairwiseTesting.class",
+      "exists": true,
+      "sha256": "87a022d8a59b2658151ded046ba7b86a9aff653691aa856c1322f1e5cee99df5",
+      "mtimeEpoch": 1791194790.4595602,
+      "beforeSha256": "7b50b2674ad60e20197073cbc9b824b2ad05be21ab502081a194f1dfd7414265",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/testGeneration/NTDTestGeneration/NTDTesting.class",
+      "exists": true,
+      "sha256": "fe7fd22973ae6aea224d5d3777d8f20359c4a958dade4c9c152dcde3a4a7fca5",
+      "mtimeEpoch": 1791194790.4866927,
+      "beforeSha256": "b59433f4922bf28faef96d5875ee82b908c193ca91bc6c7f3d0d9db200679d8e",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/variable/PrimitiveTypeVariable.class",
+      "exists": true,
+      "sha256": "44e0a28f73f52b1efbae4f27aa5ac1289cb71625541252fdfdae94a3bfdf561f",
+      "mtimeEpoch": 1791194790.6253898,
+      "beforeSha256": "45832f1ebf3385993000ffd46cb088259780f5d53b3cdc5bc5de7c60fd4ea9f7",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/variable/SimpleTypeVariable.class",
+      "exists": true,
+      "sha256": "c0e5572744575ebd3c0d53efe2298210037bc5c157a60a26e55a9b36442bbe45",
+      "mtimeEpoch": 1791194790.6270382,
+      "beforeSha256": "8671567818db3a51f7de1212bafbe461d82b9851ec96bcc9e1d5bf9c9160fad1",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/variable/Variable.class",
+      "exists": true,
+      "sha256": "787a8175fc0155eddf63cc7dcc07415a4b3be63f15758c133c373b90df6a03f6",
+      "mtimeEpoch": 1791194790.6275296,
+      "beforeSha256": "25ca4e0f9ba559ef4080bcb72b5a8457fb0e730b51686bbacbea6024292f9b47",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/symbolicExecution/SymbolicExecutionRewrite$1.class",
+      "exists": false,
+      "sha256": null,
+      "mtimeEpoch": null,
+      "beforeSha256": "90de4e0eb18b9001dca78820b68fcfabb1d5147794b1329d2c8c197df7c036d3",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    },
+    {
+      "path": "original-tool/core-engine/cfg/target/classes/core/symbolicExecution/SymbolicExecutionRewrite$2.class",
+      "exists": false,
+      "sha256": null,
+      "mtimeEpoch": null,
+      "beforeSha256": "186d4555a1a79c96c72df78ef12fe9cffce4fab962a08f0ad88f6cff3e9c690b",
+      "originalBytes": "MISSING_IN_REVIEWED_INVENTORIES",
+      "matchesObservedAfter": true
+    }
+  ],
+  "actor": "NOT_INFERRED",
+  "cause": "UNRESOLVED",
+  "restored": false,
+  "historicalStatus": "VIOLATION",
+  "currentInterval": {
+    "beforeSha256": "0a39eed20dbdd69f0c1c9bb840270de01a2786bafe4550c4e516330826582a41",
+    "afterSha256": "a6776de3a361d78f1a13a358238eb681d4ad6ed65b9a996946c86616fd894892",
+    "afterInventoryFiles": 2122509,
+    "status": "UNCHANGED",
+    "durationSeconds": 401.6780123330009,
+    "added": [],
+    "removed": [],
+    "changed": []
+  }
+}

@@ -1,0 +1,3 @@
+0	src/main/java/UninitializedLocals.java:79=true
+1	src/main/java/UninitializedLocals.java:79=true
+2	src/main/java/UninitializedLocals.java:79=false

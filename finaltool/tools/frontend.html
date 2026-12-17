@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JCAT — Chạy kiểm thử Java</title>
+<style>
+body{font:16px system-ui,sans-serif;max-width:1100px;margin:32px auto;padding:0 20px;color:#202020}label{display:block;margin:18px 0 6px}button,select,input{font:inherit;padding:7px}select{max-width:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f4f4;padding:12px}table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}th,td{border:1px solid #ccc;padding:8px;text-align:left;overflow-wrap:anywhere}a{margin-right:14px}.note{color:#555}#status{white-space:pre-wrap}details{margin-top:16px}.cfg-source-panel{margin:18px 0 10px;padding:14px 16px;border:1px solid #e1e7ef;border-radius:14px;background:#f8fafc}.cfg-source-panel h3{margin:0 0 10px;font-size:15px;color:#334155}.cfg-source-panel pre{max-height:340px;overflow:auto;margin:0;border:1px solid #e2e8f0;border-radius:9px;background:#fff;color:#263246;font:12px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre}.cfg-source-panel code{overflow-wrap:normal}.cfg-container{position:relative;border:1px solid #e1e7ef;border-radius:16px;padding:12px;margin:16px 0;overflow:auto;max-height:600px;background:radial-gradient(#dde7f4 1px,transparent 1px),#fbfcff;background-size:15px 15px}.cfg-container svg{min-width:0;max-width:none;display:block;margin:0}.cfg-node{cursor:pointer;transition:filter .15s}.cfg-node:hover{filter:drop-shadow(0 3px 5px #4c668955)}.cfg-edge{cursor:pointer}.cfg-edge:hover{stroke-width:4}.cfg-tooltip{position:fixed;z-index:5;max-width:330px;padding:10px 12px;border:1px solid #cbd9e8;border-radius:10px;background:#172033;color:#f8fafc;box-shadow:0 8px 24px #17203344;font-size:12px;line-height:1.45;pointer-events:none;white-space:pre-wrap}.cfg-tooltip[hidden]{display:none}.cfg-legend{display:flex;flex-wrap:wrap;gap:12px;padding:5px 6px 0;font-size:12px;color:#526174}.cfg-key{display:inline-flex;align-items:center;gap:5px}.cfg-key i{display:inline-block;width:17px;border-top:3px solid #94a3b8}.cfg-key .covered{border-color:#0f9d72}.cfg-key .missed{border-color:#e05454;border-top-style:dashed}.cfg-key .node{width:11px;height:11px;border:0;border-radius:50%;background:#8d7de8}
+</style>
+<h1>JCAT — Chạy kiểm thử Java</h1>
+<p>Chọn một file Java, chọn method và loại test, rồi bấm Run.</p>
+<p class="note">Khả năng chạy được kiểm tra riêng cho từng method theo profile hiện hành; giới hạn hoặc feature chưa hỗ trợ được ghi dưới method. File cần tự biên dịch được, không phụ thuộc file khác. Exploration mặc định tối đa 120 giây; khi hết ngân sách, kết quả đã xác minh được hiển thị với trạng thái partial. Độ phủ tính riêng method đã chọn.</p>
+<label for="file">File Java</label><input id="file" type="file" accept=".java">
+<button id="example" type="button">Nạp ví dụ chạy được</button>
+<button id="instance-example" type="button">Nạp ví dụ void/instance</button>
+<p id="source" class="note"></p>
+<label for="method">Method</label><select id="method" disabled><option>Chọn file trước</option></select>
+<p id="limitation" class="note"></p>
+<label for="exploration">Thuật toán exploration</label><select id="exploration" disabled><option>Đang đọc danh sách…</option></select>
+<label for="coverage">Loại test</label><select id="coverage"><option value="BRANCH">BRANCH</option><option value="MCDC">MCDC — masking short-circuit</option></select>
+<p><button id="run" type="button" disabled>Run</button></p>
+<p id="status" role="status" aria-live="polite">Chưa chạy.</p>
+<section id="result"></section>
+<script src="/frontend.js"></script>
+</html>

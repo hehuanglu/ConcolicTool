@@ -1,7 +1,0 @@
-{
-  "check": "snapshot",
-  "verdict": "CAPTURED",
-  "output": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/baseline/spike.json",
-  "sha256": "836a2140dace537b93b632e5102202b464b7bd399fa2c0b4eebfbcb8ef896ef9",
-  "files": 72
-}

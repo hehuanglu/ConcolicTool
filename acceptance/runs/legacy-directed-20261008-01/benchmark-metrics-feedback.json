@@ -1,0 +1,128 @@
+{
+  "scope": "METRIC_EXTRACTOR_FEEDBACK_NOT_FINAL_BENCHMARK",
+  "result": {
+    "algorithm": "legacy-coverage-directed",
+    "queries": {
+      "UNSAT": 1,
+      "SAT": 2
+    },
+    "verifiedInputs": 3,
+    "uniqueTypedInputs": 3,
+    "totalEdgeGoals": 4,
+    "totalPairGoals": 2,
+    "witnessedEdgeGoals": 4,
+    "witnessedPairGoals": 2,
+    "missingEdgeGoals": [],
+    "missingPairGoals": [],
+    "boundedAttempts": 0,
+    "stages": {
+      "process": "PASS",
+      "solver": "PASS",
+      "materialization": "PASS",
+      "driver": "PASS",
+      "oracle": "PARTIAL"
+    },
+    "exploration": "EXHAUSTED_MODEL_ALTERNATIVES",
+    "stop": "GOALS_WITNESSED",
+    "newGoalsByProducerQuery": {
+      "-1": 1,
+      "1": 3,
+      "2": 2
+    },
+    "newGoalsPerSolverQuery": 1.6666666666666667,
+    "firstGoalNanos": 1352650250,
+    "goalThresholdNanos": {
+      "25": 2634931000,
+      "50": 2634931000,
+      "75": 3898953333,
+      "100": 3898953333
+    },
+    "phaseNanos": {
+      "cfg": 5311250,
+      "encoding": 8536583,
+      "frontend": 615826792,
+      "initialArtifactIO": 20589667,
+      "instrumentation": 10211541,
+      "lowering": 5327667,
+      "materializationAndDriverIO": 14203459,
+      "modelDecode": 2737542,
+      "solve": 1799792
+    },
+    "compileReplayNanos": {
+      "compile": 3157557292,
+      "replay": 661007500
+    },
+    "telemetryLastNanos": 3898953333,
+    "processReceipt": {},
+    "directedLedger": {
+      "event": "FINISH",
+      "goals": [
+        {
+          "lastDisposition": "UNSAT",
+          "goal": "src/main/java/demo/Calculator.java:18/decision|src/main/java/demo/Calculator.java:20/cfg/MCDC/condition",
+          "kind": "MCDC_PAIR",
+          "attempts": 1,
+          "round": 0,
+          "stopDisposition": "WITNESSED",
+          "status": "WITNESSED"
+        },
+        {
+          "lastDisposition": "NOT_WITNESSED",
+          "goal": "src/main/java/demo/Calculator.java:20/cfg/MCDC/condition/edge/FALSE/1",
+          "kind": "EDGE",
+          "attempts": 0,
+          "round": 0,
+          "stopDisposition": "WITNESSED",
+          "status": "WITNESSED"
+        },
+        {
+          "lastDisposition": "TARGET_WITNESSED",
+          "goal": "src/main/java/demo/Calculator.java:20/cfg/MCDC/condition/edge/TRUE/0",
+          "kind": "EDGE",
+          "attempts": 1,
+          "round": 0,
+          "stopDisposition": "WITNESSED",
+          "status": "WITNESSED"
+        },
+        {
+          "lastDisposition": "NOT_WITNESSED",
+          "goal": "src/main/java/demo/Calculator.java:24/cfg/MCDC/ternary-condition/edge/FALSE/1",
+          "kind": "EDGE",
+          "attempts": 0,
+          "round": 0,
+          "stopDisposition": "WITNESSED",
+          "status": "WITNESSED"
+        },
+        {
+          "lastDisposition": "TARGET_WITNESSED",
+          "goal": "src/main/java/demo/Calculator.java:24/cfg/MCDC/ternary-condition/edge/TRUE/0",
+          "kind": "EDGE",
+          "attempts": 1,
+          "round": 0,
+          "stopDisposition": "WITNESSED",
+          "status": "WITNESSED"
+        },
+        {
+          "lastDisposition": "NOT_WITNESSED",
+          "goal": "src/main/java/demo/Calculator.java:24/expression-decision|src/main/java/demo/Calculator.java:24/cfg/MCDC/ternary-condition",
+          "kind": "MCDC_PAIR",
+          "attempts": 0,
+          "round": 0,
+          "stopDisposition": "WITNESSED",
+          "status": "WITNESSED"
+        }
+      ],
+      "partial": false,
+      "penalties": {
+        "src/main/java/demo/Calculator.java:17/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0": 1
+      },
+      "queryCache": {
+        "[(BOOL ! [(BOOL ! [(BOOL var:Ldemo/Calculator;.classify(IZ)I#enabled#0#1)])])]": "SAT",
+        "[(BOOL ! [(BOOL var:Ldemo/Calculator;.classify(IZ)I#enabled#0#1)]), (BOOL ! [(BOOL ! [(BOOL var:Ldemo/Calculator;.classify(IZ)I#enabled#0#1)])])]": "UNSAT",
+        "[(BOOL var:Ldemo/Calculator;.classify(IZ)I#enabled#0#1), (BOOL var:Ldemo/Calculator;.classify(IZ)I#enabled#0#1), (BOOL ! [(BOOL ! [(BOOL > [(INT32 var:Ldemo/Calculator;.classify(IZ)I#value#0#0), (INT32 const:10)])])])]": "SAT"
+      },
+      "sequence": 13,
+      "stopReason": "GOALS_WITNESSED"
+    }
+  }
+}

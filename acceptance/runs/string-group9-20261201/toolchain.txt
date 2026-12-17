@@ -1,0 +1,8 @@
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: /opt/homebrew/Cellar/maven/3.9.11/libexec
+Java version: 11.0.27, vendor: Oracle Corporation, runtime: /Library/Java/JavaVirtualMachines/jdk-11.0.27.jdk/Contents/Home
+Default locale: en_VN, platform encoding: UTF-8
+OS name: "mac os x", version: "26.7", arch: "aarch64", family: "mac"
+752e7241ea570da619daf1fd4e5974c2638f5e83a2c19977ac2aa622bcc139c2  /Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3.dylib
+fecc8c48ee6e6ae1fde11b21fad7b50cacebd10ddb1e397d2d57d7dc9643e014  /Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3java.dylib
+7cae02802e29e4a523433f629f27a19dd4fb1c9b2ec1255fc46100f623e3841d  /tmp/jcat-group9.ojyYaO/maven-cache/com/microsoft/z3/4.16.0/z3-4.16.0.jar

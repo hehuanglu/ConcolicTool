@@ -1,0 +1,6 @@
+src/main/java/DefiniteAssignment.java:42/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+src/main/java/DefiniteAssignment.java:45/cfg/MCDC/declare/edge/NORMAL/0
+src/main/java/DefiniteAssignment.java:49/cfg/MCDC/condition/edge/FALSE/1
+src/main/java/DefiniteAssignment.java:52/cfg/MCDC/condition/edge/TRUE/0
+src/main/java/DefiniteAssignment.java:47/decision-outcome-true/0/cfg/MCDC/outcome-true/edge/NORMAL/0
+src/main/java/DefiniteAssignment.java:60/cfg/MCDC/return/edge/RETURN/0

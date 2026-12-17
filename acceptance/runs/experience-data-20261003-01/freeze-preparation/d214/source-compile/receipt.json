@@ -1,0 +1,17 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-preparation/d214/compile-classes",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-preparation/d214/project/String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791106382.193784,
+  "durationSeconds": 0.7580790519714355,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

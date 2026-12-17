@@ -1,4 +1,0 @@
-src/main/java/CfgControls.java:118/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
-src/main/java/CfgControls.java:121/cfg/MCDC/eval/edge/NORMAL/0
-src/main/java/CfgControls.java:124/cfg/MCDC/switch/edge/NO_MATCH/1
-src/main/java/CfgControls.java:132/cfg/MCDC/return/edge/RETURN/0

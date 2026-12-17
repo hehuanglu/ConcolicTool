@@ -1,0 +1,22 @@
+src/main/java/demo/Calculator.java:17/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/demo/Calculator.java:18/cfg/BRANCH/if
+src/main/java/demo/Calculator.java:19
+src/main/java/demo/Calculator.java:20
+src/main/java/demo/Calculator.java:18/decision-outcome-false/0/cfg/BRANCH/outcome-false
+src/main/java/demo/Calculator.java:23/expression-value/2/cfg/BRANCH/eval
+src/main/java/demo/Calculator.java:24/ternary-condition-value/0
+src/main/java/demo/Calculator.java:25
+src/main/java/demo/Calculator.java:26
+src/main/java/demo/Calculator.java:27
+src/main/java/demo/Calculator.java:24/cfg/BRANCH/ternary-condition
+src/main/java/demo/Calculator.java:24/ternary-condition-value/0
+src/main/java/demo/Calculator.java:23/expression-value/1/cfg/BRANCH/return
+src/main/java/demo/Calculator.java:29
+src/main/java/demo/Calculator.java:17/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/demo/Calculator.java:20/boolean-value/0=true:(BOOL var:Ldemo/Calculator;.classify(IZ)I#enabled#0#1)
+src/main/java/demo/Calculator.java:19/boolean-value/0=false:(BOOL ! [(BOOL var:Ldemo/Calculator;.classify(IZ)I#enabled#0#1)])
+src/main/java/demo/Calculator.java:18=false:(BOOL ! [(BOOL var:Ldemo/Calculator;.classify(IZ)I#enabled#0#1)])
+src/main/java/demo/Calculator.java:25/boolean-value/0=false:(BOOL > [(INT32 var:Ldemo/Calculator;.classify(IZ)I#value#0#0), (INT32 const:10)])
+src/main/java/demo/Calculator.java:24/ternary-condition-value/0/boolean-value/0=false:(BOOL > [(INT32 var:Ldemo/Calculator;.classify(IZ)I#value#0#0), (INT32 const:10)])
+src/main/java/demo/Calculator.java:24/ternary-condition-value/0/boolean-value/0=false:(BOOL > [(INT32 var:Ldemo/Calculator;.classify(IZ)I#value#0#0), (INT32 const:10)])
+src/main/java/demo/Calculator.java:24=false:(BOOL > [(INT32 var:Ldemo/Calculator;.classify(IZ)I#value#0#0), (INT32 const:10)])

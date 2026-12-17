@@ -1,7 +1,0 @@
-(declare-fun |LNarrowStorage;.guarded(SC)C#x#0#0| () (_ BitVec 32))
-(declare-fun |LNarrowStorage;.guarded(SC)C#c#0#1| () (_ BitVec 32))
-(assert (bvsge |LNarrowStorage;.guarded(SC)C#x#0#0| #xffff8000))
-(assert (bvsle |LNarrowStorage;.guarded(SC)C#x#0#0| #x00007fff))
-(assert (bvsge |LNarrowStorage;.guarded(SC)C#c#0#1| #x00000000))
-(assert (bvsle |LNarrowStorage;.guarded(SC)C#c#0#1| #x0000ffff))
-(assert (not (not (= |LNarrowStorage;.guarded(SC)C#x#0#0| #x00000000))))

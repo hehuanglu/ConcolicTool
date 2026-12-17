@@ -1,0 +1,43 @@
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: /opt/homebrew/Cellar/maven/3.9.11/libexec
+Java version: 11.0.27, vendor: Oracle Corporation, runtime: /Library/Java/JavaVirtualMachines/jdk-11.0.27.jdk/Contents/Home
+Default locale: en_VN, platform encoding: UTF-8
+OS name: "mac os x", version: "26.7", arch: "aarch64", family: "mac"
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< org.jcat:finaltool >-------------------------
+[INFO] Building finaltool 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finaltool ---
+[INFO] skip non existing resourceDirectory /Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finaltool ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ finaltool ---
+[INFO] Skipped writing classpath file '/Users/hahoangloc/Working/ConcolicTool/finaltool/target/runtime-classpath.txt'.  No changes found.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.844 s
+[INFO] Finished at: 2026-09-27T05:47:27+07:00
+[INFO] ------------------------------------------------------------------------
+OUTPUT=/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/manual-demo.9nlfKM/result
+REPLAYS=4 PARTIAL=false
+replays=4
+partial=false
+originalBranchTrace=PARTIAL_CONTROL_DECISIONS
+mcdc=NOT_APPLICABLE
+fullM2=NOT_COMPLETE
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=NOT_APPLICABLE
+src/main/java/demo/Calculator.java:18/cfg/BRANCH/if/edge/TRUE/0	WITNESSED
+src/main/java/demo/Calculator.java:18/cfg/BRANCH/if/edge/FALSE/1	WITNESSED
+src/main/java/demo/Calculator.java:24/cfg/BRANCH/ternary-condition/edge/TRUE/0	WITNESSED
+src/main/java/demo/Calculator.java:24/cfg/BRANCH/ternary-condition/edge/FALSE/1	WITNESSED
+value:int/INT32=0
+enabled:boolean/BOOL=0
+returnType=int
+outcome=0

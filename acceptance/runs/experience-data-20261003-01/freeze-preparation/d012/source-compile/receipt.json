@@ -1,0 +1,17 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-preparation/d012/compile-classes",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-preparation/d012/project/Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791106296.7063732,
+  "durationSeconds": 0.6637208461761475,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

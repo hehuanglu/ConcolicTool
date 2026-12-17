@@ -1,2 +1,0 @@
-(define-fun |LLongExpressions;.division(J)J#x#0#0| () (_ BitVec 64)
-  #x0000000000000000)

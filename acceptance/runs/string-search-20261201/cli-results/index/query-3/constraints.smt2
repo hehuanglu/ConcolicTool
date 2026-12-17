@@ -1,0 +1,20 @@
+(declare-fun |LSearchCli;.index(Ljava/lang/String;)Z#text#0#0| () (_ BitVec 32))
+(declare-fun |LSearchCli;.index(Ljava/lang/String;)Z/reference-pool/1/content|
+             ()
+             (Seq (_ BitVec 16)))
+(assert (or (= |LSearchCli;.index(Ljava/lang/String;)Z#text#0#0| #x00000000)
+    (= |LSearchCli;.index(Ljava/lang/String;)Z#text#0#0| #x00000001)))
+(assert (<= (seq.len |LSearchCli;.index(Ljava/lang/String;)Z/reference-pool/1/content|)
+    16))
+(assert (not (= |LSearchCli;.index(Ljava/lang/String;)Z#text#0#0| #x00000000)))
+(assert (not (= #xffffffff #x00000000)))
+(assert (let ((a!1 (seq.indexof (ite (= |LSearchCli;.index(Ljava/lang/String;)Z#text#0#0|
+                                #x00000001)
+                             |LSearchCli;.index(Ljava/lang/String;)Z/reference-pool/1/content|
+                             (as seq.empty (Seq (_ BitVec 16))))
+                        (seq.++ (as seq.empty (Seq (_ BitVec 16)))
+                                (seq.unit #x0061))
+                        (ite (bvslt #x00000000 #x00000000)
+                             (- (ubv_to_int #x00000000) 4294967296)
+                             (ubv_to_int #x00000000)))))
+  (not (not (= ((_ int_to_bv 32) a!1) #x00000001)))))

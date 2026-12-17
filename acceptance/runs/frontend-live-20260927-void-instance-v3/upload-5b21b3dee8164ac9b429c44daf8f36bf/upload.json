@@ -1,0 +1,22 @@
+{
+  "id": "5b21b3dee8164ac9b429c44daf8f36bf",
+  "filename": "FibonacciNumbers.java",
+  "sha256": "f0381f9ae3a652ecc3263df34f1c17f03696646bb0dd2fceaafb3e6e8d655a12",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-live-20260927-void-instance-v3/upload-5b21b3dee8164ac9b429c44daf8f36bf/upload/FibonacciNumbers.java",
+  "methods": [
+    {
+      "signature": "demo.FibonacciNumbers#getRecursive(J)J",
+      "label": "demo.FibonacciNumbers.getRecursive(long) → long",
+      "limitation": "UNSUPPORTED_M2_TYPE: void"
+    },
+    {
+      "signature": "demo.FibonacciNumbers#validateInput(J)V",
+      "label": "demo.FibonacciNumbers.validateInput(long) → void",
+      "limitation": "INSTANCE_ACCESS_UNSUPPORTED"
+    }
+  ],
+  "diagnostics": [
+    "UNSUPPORTED_IMPLICIT_RECEIVER: demo.FibonacciNumbers#validateInput(J)V",
+    "UNSUPPORTED_IMPLICIT_RECEIVER: demo.FibonacciNumbers#getRecursive(J)J"
+  ]
+}

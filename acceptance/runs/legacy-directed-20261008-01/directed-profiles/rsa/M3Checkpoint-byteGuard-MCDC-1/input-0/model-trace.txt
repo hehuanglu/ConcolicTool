@@ -1,0 +1,10 @@
+src/main/java/M3Checkpoint.java:339/cfg-entry/0/cfg/MCDC/entry
+src/main/java/M3Checkpoint.java:344/cfg/MCDC/condition
+src/main/java/M3Checkpoint.java:344
+src/main/java/M3Checkpoint.java:345
+src/main/java/M3Checkpoint.java:346
+src/main/java/M3Checkpoint.java:340/expression-logical-false/1/cfg/MCDC/return
+src/main/java/M3Checkpoint.java:341/logical-result-false/0
+src/main/java/M3Checkpoint.java:339/cfg-exit/0/cfg/MCDC/exit
+src/main/java/M3Checkpoint.java:344/boolean-value/0=false:(BOOL != [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#a#0#0), (INT32 const:0)])
+src/main/java/M3Checkpoint.java:344/mcdc-condition/0=false:(BOOL != [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#a#0#0), (INT32 const:0)])

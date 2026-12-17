@@ -1,0 +1,8 @@
+BOOLEAN_VALUE	src/main/java/ArrayForEachFixture.java:155/boolean-value/0=true
+CONTROL	src/main/java/ArrayForEachFixture.java:154=true
+BOOLEAN_VALUE	src/main/java/ArrayForEachFixture.java:155/boolean-value/0=true
+CONTROL	src/main/java/ArrayForEachFixture.java:154=true
+BOOLEAN_VALUE	src/main/java/ArrayForEachFixture.java:155/boolean-value/0=false
+CONTROL	src/main/java/ArrayForEachFixture.java:154=false
+BOOLEAN_VALUE	src/main/java/ArrayForEachFixture.java:160/boolean-value/0=false
+CONTROL	src/main/java/ArrayForEachFixture.java:159=false

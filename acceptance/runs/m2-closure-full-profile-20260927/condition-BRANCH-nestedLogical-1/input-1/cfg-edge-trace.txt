@@ -1,0 +1,12 @@
+src/main/java/ConditionConsumers.java:303/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:309/cfg/BRANCH/condition/edge/TRUE/0
+src/main/java/ConditionConsumers.java:312/cfg/BRANCH/condition/edge/TRUE/0
+src/main/java/ConditionConsumers.java:308/expression-logical-true/7/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:308/cfg/BRANCH/condition/edge/TRUE/0
+src/main/java/ConditionConsumers.java:316/expression-value/6/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:316/cfg/BRANCH/ternary-condition/edge/TRUE/0
+src/main/java/ConditionConsumers.java:316/expression-value/4/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:316/cfg/BRANCH/condition/edge/TRUE/0
+src/main/java/ConditionConsumers.java:304/expression-logical-true/2/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:305/cfg/BRANCH/ternary-condition/edge/TRUE/0
+src/main/java/ConditionConsumers.java:304/expression-value/0/cfg/BRANCH/return/edge/RETURN/0

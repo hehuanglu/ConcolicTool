@@ -1,0 +1,2 @@
+0	Array.GeeksForGeeks/java/BinarySearch.java:29=true
+1	Array.GeeksForGeeks/java/BinarySearch.java:47/mcdc-condition/0=true

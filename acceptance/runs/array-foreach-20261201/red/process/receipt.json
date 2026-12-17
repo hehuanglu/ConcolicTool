@@ -1,0 +1,17 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-Dmaven.repo.local=/tmp/jcat-string-search.88io7O/maven-cache",
+    "-f",
+    "/tmp/jcat-array-foreach.hxiVhP/build/pom.xml",
+    "-Dtest=ArrayForEachTest#arrayExpressionRunsOnceEvenForAnEmptyRow",
+    "test"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1796121476.644456,
+  "durationSeconds": 8.640489101409912,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

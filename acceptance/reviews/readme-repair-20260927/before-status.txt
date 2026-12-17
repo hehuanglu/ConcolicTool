@@ -1,0 +1,230 @@
+ M AGENTS.md
+ M FINAL_APPROVAL.md
+ M IMPLEMENTATION_PLAN.md
+ M JAVA_SEMANTICS_PROFILE.md
+ M M2_CONTEXT_HANDOFF.md
+ M PROPOSED_ARCHITECTURE.md
+ M README.md
+ M VALIDATION_INDEX.md
+ M acceptance/harness/run_m2.py
+ M acceptance/harness/summarize_m2.py
+ M acceptance/harness/test_cfg_evidence.py
+ M acceptance/harness/test_mcdc_evidence.py
+ M acceptance/harness/validate_cfg_run.py
+ M acceptance/harness/validate_stage_reports.py
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/cli/PrimitiveCheck$1.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/cli/PrimitiveCheck.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/ConcolicExplorer$Exploration.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/ConcolicExplorer$ReplayCheck.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/ConcolicExplorer$TestInput.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/ConcolicExplorer.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/PrimitiveExecution$Decision.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/PrimitiveExecution$Outcome.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/PrimitiveExecution$State.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/PrimitiveExecution$TargetException.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/PrimitiveExecution$Value.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/PrimitiveExecution.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/PrimitiveIr$Expr.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/PrimitiveIr$Method.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/PrimitiveIr$Parameter.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/PrimitiveIr$Stmt.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/PrimitiveIr.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/Semantics$Diagnostic.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/Semantics$Index.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/Semantics$InvocationKind.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/Semantics$MethodRef.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/Semantics$SourceRef.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/Semantics$TypedInvoke.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/Semantics$ValueRef.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/Semantics.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/SolverContract$ModelValue.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/SolverContract$Result.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/SolverContract$Sort.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/SolverContract$Status.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/SolverContract$Term.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/SolverContract.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/domain/Terms.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/driver/JavaReplay.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/frontend/JdtFrontend$1.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/frontend/JdtFrontend$2.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/frontend/JdtFrontend$3.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/frontend/JdtFrontend$Result.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/frontend/JdtFrontend.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/frontend/PrimitiveLowerer.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/frontend/ProjectEnvironment.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/frontend/SourceRegistry$1.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/frontend/SourceRegistry.class
+ M acceptance/runs/m2-casts-red/build/target/classes/jcat/solver/Z3Solver.class
+ M acceptance/runs/m2-casts-red/build/target/test-classes/jcat/domain/PrimitiveSliceTest$1.class
+ M acceptance/runs/m2-casts-red/build/target/test-classes/jcat/domain/PrimitiveSliceTest.class
+ M acceptance/runs/m2-casts-red/build/target/test-classes/jcat/frontend/JdtFrontendTest.class
+ M finaltool/src/main/java/jcat/cli/PrimitiveCheck.java
+ M finaltool/src/main/java/jcat/domain/ConcolicExplorer.java
+ M finaltool/src/main/java/jcat/domain/ControlFlowGraph.java
+ M finaltool/src/main/java/jcat/domain/McDcReport.java
+ M finaltool/src/main/java/jcat/domain/PrimitiveExecution.java
+ M finaltool/src/main/java/jcat/domain/PrimitiveIr.java
+ M finaltool/src/main/java/jcat/domain/Semantics.java
+ M finaltool/src/main/java/jcat/driver/JavaBranchReplay.java
+ M finaltool/src/main/java/jcat/driver/JavaReplay.java
+ M finaltool/src/main/java/jcat/frontend/BranchInstrumentation.java
+ M finaltool/src/main/java/jcat/frontend/PrimitiveLowerer.java
+ M finaltool/src/main/java/jcat/frontend/SourceRegistry.java
+ M finaltool/src/main/java/jcat/reporting/RunReport.java
+ M finaltool/src/main/java/jcat/solver/Z3Solver.java
+ M finaltool/src/test/java/jcat/cli/StageReportingTest.java
+ M finaltool/src/test/java/jcat/domain/BranchReplayTest.java
+ M finaltool/src/test/java/jcat/domain/CfgTest.java
+ M finaltool/src/test/java/jcat/frontend/JdtFrontendTest.java
+ M skills/jcat-evidence-validation/SKILL.md
+ M skills/jcat-semantic-change/SKILL.md
+?? .vscode/
+?? acceptance/LEVEL_A_PROGRESS_20260908.md
+?? acceptance/M2_A03_EXPANSION_CHANGE.md
+?? acceptance/M2_A03_PROFILE_CHANGE.md
+?? acceptance/M2_A03_VALUE_CHANGE.md
+?? acceptance/M2_CFG_DECISIONS_20260927.md
+?? acceptance/M2_CLOSURE_CHANGE.md
+?? acceptance/M2_CLOSURE_RESULTS_20260927.md
+?? acceptance/M2_CONDITIONS_CHANGE.md
+?? acceptance/M2_CURRENT_AUDIT_20260927.md
+?? acceptance/M2_EMISSION_CHANGE.md
+?? acceptance/M2_LABELS_INITIALIZERS_CHANGE.md
+?? acceptance/M2_PROGRESS_AUDIT_20260927.md
+?? acceptance/M2_QUEUE_CHANGE.md
+?? acceptance/M2_WORKFLOW.md
+?? acceptance/M2_WORKFLOW_CAPTURE_20260927.md
+?? acceptance/M2_WORKFLOW_REVIEW_20260927.md
+?? acceptance/fixtures/BoundedQueue.java
+?? acceptance/fixtures/ChainedLabels.java
+?? acceptance/fixtures/ConditionConsumers.java
+?? acceptance/fixtures/DefiniteAssignment.java
+?? acceptance/fixtures/NestedEvaluationOrder.java
+?? acceptance/fixtures/NumericCompositions.java
+?? acceptance/fixtures/UninitializedLocals.java
+?? acceptance/harness/BoundedFailureCapture.java
+?? acceptance/harness/SourceWitness.java
+?? acceptance/harness/audit_m2_workflow.py
+?? acceptance/harness/change_session.py
+?? acceptance/harness/m2_bounded_source_oracle.py
+?? acceptance/harness/m2_closure_finish.py
+?? acceptance/harness/m2_closure_goldens.py
+?? acceptance/harness/m2_closure_oracle.py
+?? acceptance/harness/m2_closure_session.py
+?? acceptance/harness/m2_closure_supplement.py
+?? acceptance/harness/m2_closure_validate.py
+?? acceptance/harness/m2_gap_disposition.py
+?? acceptance/harness/m2_repeat_profile.py
+?? acceptance/harness/m2_reviewed_profile.py
+?? acceptance/harness/m2_source_witness.py
+?? acceptance/harness/run_emission_controls.py
+?? acceptance/harness/run_m2_profile.py
+?? acceptance/harness/run_nested_order.py
+?? acceptance/harness/test_a03_profile.py
+?? acceptance/harness/test_a03_trace_order.py
+?? acceptance/harness/test_a03_value_patterns.py
+?? acceptance/harness/test_bounded_evidence.py
+?? acceptance/harness/test_change_session.py
+?? acceptance/harness/test_emission_evidence.py
+?? acceptance/harness/test_m2_build_only.py
+?? acceptance/harness/test_m2_evaluation_trace.py
+?? acceptance/harness/test_m2_gap_disposition.py
+?? acceptance/harness/test_m2_new_artifact_repeat.py
+?? acceptance/harness/test_m2_producer_bundle.py
+?? acceptance/harness/test_m2_profile_planning.py
+?? acceptance/harness/validate_a03_profile.py
+?? acceptance/harness/validate_arithmetic_trace.py
+?? acceptance/harness/validate_producer_bundle.py
+?? acceptance/profiles/
+?? acceptance/reviews/readme-repair-20260927/
+?? acceptance/runs/m2-a03-20260927/
+?? acceptance/runs/m2-a03-cfg-decisions-20260927/
+?? acceptance/runs/m2-a03-controls-final-20260927/
+?? acceptance/runs/m2-a03-controls-green-20260927/
+?? acceptance/runs/m2-a03-controls-red-20260927/
+?? acceptance/runs/m2-a03-expand-20260927/
+?? acceptance/runs/m2-a03-expand-controls-final-20260927/
+?? acceptance/runs/m2-a03-expand-controls-green-20260927/
+?? acceptance/runs/m2-a03-expand-controls-v2-20260927/
+?? acceptance/runs/m2-a03-expand-fresh-20260927/
+?? acceptance/runs/m2-a03-expand-v1-regression-20260927/
+?? acceptance/runs/m2-a03-fresh-20260927/
+?? acceptance/runs/m2-a03-values-20260927/
+?? acceptance/runs/m2-a03-values-controls-20260927/
+?? acceptance/runs/m2-a03-values-fresh-20260927/
+?? acceptance/runs/m2-closure-20260927/
+?? acceptance/runs/m2-closure-cfg-controls-ready-20260927/
+?? acceptance/runs/m2-closure-evaluation-controls-20260927/
+?? acceptance/runs/m2-closure-evaluation-controls-fixed-20260927/
+?? acceptance/runs/m2-closure-final-20260927/
+?? acceptance/runs/m2-closure-final-v2-20260927/
+?? acceptance/runs/m2-closure-full-profile-20260927/
+?? acceptance/runs/m2-closure-golden-profile-controls-20260927/
+?? acceptance/runs/m2-closure-producer-controls-20260927/
+?? acceptance/runs/m2-closure-source-witness-20260927/
+?? acceptance/runs/m2-closure-supplement-20260927/
+?? acceptance/runs/m2-conditions-20260908/
+?? acceptance/runs/m2-conditions-cfg-controls/
+?? acceptance/runs/m2-conditions-full-20260908/
+?? acceptance/runs/m2-conditions-mcdc-controls/
+?? acceptance/runs/m2-conditions-trace-controls/
+?? acceptance/runs/m2-conditions-validation-20260922/
+?? acceptance/runs/m2-current-audit-20260926T183051Z/
+?? acceptance/runs/m2-emission-20260927/
+?? acceptance/runs/m2-emission-bounded-checker-controls-20260927/
+?? acceptance/runs/m2-emission-cfg-checker-controls-20260927/
+?? acceptance/runs/m2-emission-controls-20260927/
+?? acceptance/runs/m2-emission-evidence-controls-20260927/
+?? acceptance/runs/m2-emission-final-20260927/
+?? acceptance/runs/m2-emission-mcdc-checker-controls-20260927/
+?? acceptance/runs/m2-emission-profile-20260927/
+?? acceptance/runs/m2-emission-validation-20260927/
+?? acceptance/runs/m2-final-cfg-controls-20260922/
+?? acceptance/runs/m2-final-mcdc-controls-20260922/
+?? acceptance/runs/m2-final-stage-controls-20260922/
+?? acceptance/runs/m2-final-trace-controls-20260922/
+?? acceptance/runs/m2-labels-final-20260927/
+?? acceptance/runs/m2-labels-full-profile-20260927/
+?? acceptance/runs/m2-labels-profile-20260927/
+?? acceptance/runs/m2-level-a-order-20260908/
+?? acceptance/runs/m2-nested-order-cli-20260908/
+?? acceptance/runs/m2-progress-audit-20260927/
+?? acceptance/runs/m2-queue-20260922/
+?? acceptance/runs/m2-queue-20260927/
+?? acceptance/runs/m2-queue-budget-controls-20260927/
+?? acceptance/runs/m2-queue-cli-20260927/
+?? acceptance/runs/m2-queue-controls-20260927/
+?? acceptance/runs/m2-queue-final-20260927/
+?? acceptance/runs/m2-queue-final-bounded-controls-20260927/
+?? acceptance/runs/m2-queue-final-cfg-controls-20260927/
+?? acceptance/runs/m2-queue-final-mcdc-controls-20260927/
+?? acceptance/runs/m2-queue-final-stage-controls-20260927/
+?? acceptance/runs/m2-queue-final-trace-controls-20260927/
+?? acceptance/runs/m2-queue-full-20260927/
+?? acceptance/runs/m2-queue-validation-20260927/
+?? acceptance/runs/m2-queue-validation-final-20260927/
+?? acceptance/runs/m2-user-frontend-demo/
+?? acceptance/runs/workflow-audit-20260927/
+?? acceptance/runs/workflow-audit-final-20260927/
+?? acceptance/runs/workflow-build-only-controls-20260927/
+?? acceptance/runs/workflow-build-only-controls-fixed-20260927/
+?? acceptance/runs/workflow-capture-20260927/
+?? acceptance/runs/workflow-change-20260927/
+?? acceptance/runs/workflow-planner-tests-20260927/
+?? acceptance/runs/workflow-planning-empty-intersection-754853923f/
+?? acceptance/runs/workflow-planning-first-691f76648a/
+?? acceptance/runs/workflow-planning-full-b74323854c/
+?? acceptance/runs/workflow-planning-queue-dcc5fc95d3/
+?? acceptance/runs/workflow-planning-union-d6005e588a/
+?? acceptance/runs/workflow-planning-unmatched-28b80a7313/
+?? acceptance/runs/workflow-profile-smoke-20260927/
+?? finaltool/src/main/java/jcat/codec/
+?? finaltool/src/main/java/jcat/reporting/ProducerBundle.java
+?? finaltool/src/test/java/jcat/cli/PrimitiveBundleTest.java
+?? finaltool/src/test/java/jcat/domain/ArithmeticTraceTest.java
+?? finaltool/src/test/java/jcat/domain/BooleanTraceTest.java
+?? finaltool/src/test/java/jcat/domain/DefiniteAssignmentTraceTest.java
+?? finaltool/src/test/java/jcat/domain/NumericCompositionTest.java
+?? finaltool/src/test/java/jcat/domain/PrimitiveCodecTest.java
+?? finaltool/src/test/java/jcat/domain/UninitializedLocalTest.java
+?? finaltool/src/test/java/jcat/solver/

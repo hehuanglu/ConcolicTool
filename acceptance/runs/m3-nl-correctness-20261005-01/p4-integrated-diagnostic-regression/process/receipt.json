@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "acceptance/harness",
+    "-p",
+    "test_diagnostic*.py"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791191315.258097,
+  "durationSeconds": 1.931757926940918,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

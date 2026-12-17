@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "revision": "experience-small-v1",
+  "reviewStatus": "ASSISTANT_TECHNICAL_REVIEW_UNDER_EXISTING_M2_M3_AND_LIVE_REQUEST",
+  "cases": [
+    {
+      "id": "ExperienceSmall-constantInt-BRANCH",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#constantInt(I)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-constantInt-MCDC",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#constantInt(I)I",
+      "mode": "MCDC",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-constantKinds-BRANCH",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#constantKinds()J",
+      "mode": "BRANCH",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-constantKinds-MCDC",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#constantKinds()J",
+      "mode": "MCDC",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-shadow-BRANCH",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#shadow(I)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-shadow-MCDC",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#shadow(I)I",
+      "mode": "MCDC",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-empty-BRANCH",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#empty(Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-empty-MCDC",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#empty(Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-emptyBranch-BRANCH",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#emptyBranch(Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-emptyBranch-MCDC",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#emptyBranch(Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-tail-BRANCH",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#tail(Ljava/lang/String;I)Ljava/lang/String;",
+      "mode": "BRANCH",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-tail-MCDC",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#tail(Ljava/lang/String;I)Ljava/lang/String;",
+      "mode": "MCDC",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-tailContent-BRANCH",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#tailContent(Ljava/lang/String;ILjava/lang/String;)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-tailContent-MCDC",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#tailContent(Ljava/lang/String;ILjava/lang/String;)Z",
+      "mode": "MCDC",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-tailOrder-BRANCH",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#tailOrder(Ljava/lang/String;[I)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    },
+    {
+      "id": "ExperienceSmall-tailOrder-MCDC",
+      "fixture": "acceptance/fixtures/ExperienceSmall.java",
+      "fixtureSha256": "67b31f5f9d42e7f4876f41eb23e3bc3c689ee9b19f9dbef4f5f75fb144e4c4b6",
+      "method": "ExperienceSmall#tailOrder(Ljava/lang/String;[I)I",
+      "mode": "MCDC",
+      "goals": "Every emitted edge/condition retained; observed witnesses only; no infeasibility from bounds"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java:110	String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java	1711	28
+String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java:111/short-circuit/1	String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java	1711	9
+String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java:115/mcdc-condition/0	String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java	1724	15
+String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java:112/boolean-value/0	String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java	1711	9
+String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java:115/boolean-value/0	String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java	1724	15
+String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java:123	String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java	1822	5
+String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java:136/boolean-value/0	String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java	1822	5
+String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java:144	String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java	1857	26
+String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java:145/boolean-value/0	String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java	1857	26

@@ -1,2 +1,0 @@
-x:INT32=0
-outcome=0

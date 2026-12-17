@@ -1,0 +1,3 @@
+src/main/java/NarrowStorage.java:137/boolean-value/0=true
+src/main/java/NarrowStorage.java:140/boolean-value/0=true
+src/main/java/NarrowStorage.java:145/boolean-value/0=true

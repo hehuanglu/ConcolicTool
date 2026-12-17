@@ -1,4 +1,0 @@
-java
--cp
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-regression/cfg-BRANCH-grouped-1/input-0/branch-replay/classes
-JcatReplay

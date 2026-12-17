@@ -1,8 +1,0 @@
--------------------------------------------------------------------------------
-Test set: jcat.domain.BranchReplayTest
--------------------------------------------------------------------------------
-Tests run: 5, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 7.566 s <<< FAILURE! - in jcat.domain.BranchReplayTest
-extendedAndPreservesSideEffectsAndOriginalBytes(jcat.domain.BranchReplayTest)  Time elapsed: 2.174 s  <<< FAILURE!
-java.lang.AssertionError: expected:<2> but was:<3>
-	at jcat.domain.BranchReplayTest.extendedAndPreservesSideEffectsAndOriginalBytes(BranchReplayTest.java:59)
-

@@ -1,7 +1,0 @@
-{
-  "runId": "run-2",
-  "caseId": "synthetic",
-  "verdict": "PASS",
-  "sourceSha256": "2f6c7b09147084657493f8d50af01ee51754495abd8bb69ec8ed060bb29a7d78",
-  "oracleSha256": "6898e287e12bd3c73292ab320954398df32a0904f066d525d3f5ae2b7c26bc29"
-}

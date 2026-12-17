@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JCAT review authority sidecar v1; independent of legacy evidence v1",
+  "type": "object",
+  "required": ["schema", "schemaVersion", "humanWorkflowApproval", "currentContractReview", "milestoneAcceptance"],
+  "properties": {
+    "schema": {"const": "jcat-review-authority-sidecar"},
+    "schemaVersion": {"const": 1},
+    "milestoneAcceptance": {"const": false},
+    "humanWorkflowApproval": {
+      "type": "object",
+      "required": ["kind", "quote", "location", "timestamp", "messageId", "scope"],
+      "properties": {
+        "kind": {"const": "USER_APPROVAL"},
+        "quote": {"type": "string", "minLength": 1},
+        "location": {"type": "string", "minLength": 1},
+        "timestamp": {"type": "string", "minLength": 1},
+        "scope": {"type": "string", "minLength": 1}
+      }
+    },
+    "currentContractReview": {
+      "type": "object",
+      "required": ["kind", "delegation", "reviewer", "subjectSha256", "subjectPath", "scope", "oracleAssets", "oracleAssetStatus"],
+      "properties": {
+        "kind": {"const": "DELEGATED_TECHNICAL_REVIEW"},
+        "subjectSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "subjectPath": {"type": "string", "minLength": 1},
+        "reviewer": {"const": "assistant"},
+        "quote": false,
+        "delegation": {
+          "type": "object",
+          "required": ["ledger", "location", "timestamp", "messageId"]
+        },
+        "oracleAssets": {
+          "type": "object",
+          "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        }
+      }
+    }
+  }
+}

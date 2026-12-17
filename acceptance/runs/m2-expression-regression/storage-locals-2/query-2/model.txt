@@ -1,2 +1,0 @@
-(define-fun |LNarrowStorage;.locals(I)I#x#0#0| () (_ BitVec 32)
-  #x000000fc)

@@ -8,14 +8,33 @@ import xml.etree.ElementTree as ET
 run = Path(sys.argv[1]).resolve()
 report = Path(sys.argv[2]).resolve()
 cases = ['primitive-basic', 'primitive-overflow', 'ternary-return', 'logical-assignment']
-cases += sys.argv[3:]
-patterns = ['structured-ir.txt', 'queries.txt', 'result.txt', 'method.txt', 'run-status.json',
+extra = sys.argv[3:]
+# A focused fixture run can use the same checker without inventing corpus aliases.
+if extra[:1] == ['--only']:
+    cases = extra[1:]
+else:
+    cases += extra
+if not cases:
+    raise ValueError('At least one comparison case is required')
+patterns = ['producer-exploration.json','directed-events.jsonl','directed-goals.json','structured-ir.txt', 'queries.txt', 'result.txt', 'method.txt', 'run-status.json', 'run-status-canonical.json',
             'cfg-*.txt', 'coverage-config.txt', 'mcdc-witnesses.txt', 'input-*/cfg-edge-trace.txt',
             'instrumented-source/**/*.java', 'instrumented-source/branch-sites.txt',
             'input-*/branch-replay/branch-trace.txt', 'input-*/branch-replay/expected-control-trace.txt',
             'input-*/branch-replay/trace-verdict.txt', 'input-*/branch-replay/JcatReplay.java',
+            'input-*/branch-replay/selected-control-sites.txt',
+            'input-*/branch-replay/arithmetic-trace.txt', 'input-*/branch-replay/expected-arithmetic-trace.txt',
+            'input-*/branch-replay/selected-arithmetic-sites.txt', 'input-*/branch-replay/arithmetic-evaluations.txt',
+            'input-*/branch-replay/control-evaluations.txt', 'input-*/branch-replay/boolean-value-trace.txt',
+            'input-*/branch-replay/expected-boolean-value-trace.txt', 'input-*/branch-replay/selected-boolean-value-sites.txt',
+            'input-*/branch-replay/evaluation-trace.txt', 'input-*/branch-replay/expected-evaluation-trace.txt',
+            'input-*/branch-replay/evaluation-ordinals.txt', 'input-*/typed-values.jsonl', 'bounded-*/typed-values.jsonl',
+            'input-*/**/pre-input-graph.json', 'input-*/**/expected-post-graph.json',
+            'input-*/**/pre-input-contract.json', 'input-*/**/actual-pre-state.json',
+            'input-*/**/replay-contract.json', 'input-*/**/actual-post-state.json', 'input-*/**/post-state-verdict.txt',
+            'producer-semantic.json', 'producer-config.json', 'producer-source.json', 'producer-oracle.json', 'producer-toolchain.json',
             'query-*/constraints.smt2', 'query-*/model.txt', 'query-*/status.txt',
-            'input-*/values.txt', 'input-*/JcatReplay.java', 'input-*/model-trace.txt']
+            'input-*/input-parameters.json', 'input-*/values.txt', 'input-*/JcatReplay.java', 'input-*/model-trace.txt',
+            'bounded-*/values.txt', 'bounded-*/model-trace.txt', 'bounded-*/cfg-edge-trace.txt', 'bounded-*/bound.txt']
 results = []
 trace_statuses = set()
 for case in cases:
@@ -28,7 +47,8 @@ for case in cases:
             if not (base / required).is_file():
                 raise ValueError(f'Missing comparison input: {base / required}')
         inventories.append({str(p.relative_to(base)): hashlib.sha256(p.read_bytes()).hexdigest()
-                            for pattern in patterns for p in sorted(base.glob(pattern))})
+                            for pattern in patterns for p in sorted(base.glob(pattern))
+                            if p.name!='run-status.json' or not (base/'run-status-canonical.json').exists()})
     a, b = inventories
     differences = [p for p in sorted(a.keys() | b.keys()) if a.get(p) != b.get(p)]
     results.append(dict(case=case, filesCompared=len(a), differences=differences,

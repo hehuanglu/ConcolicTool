@@ -1,0 +1,4 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=NOT_APPLICABLE
+src/main/java/UninitializedLocals.java:79/cfg/BRANCH/for/edge/TRUE/0	WITNESSED
+src/main/java/UninitializedLocals.java:79/cfg/BRANCH/for/edge/FALSE/1	WITNESSED

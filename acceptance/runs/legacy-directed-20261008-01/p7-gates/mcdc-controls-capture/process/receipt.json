@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/test_mcdc_evidence.py",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/legacy-directed-20261008-01/p7-gates/m2/matrix",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/legacy-directed-20261008-01/p7-gates/mcdc-controls"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791443785.409482,
+  "durationSeconds": 0.7921159267425537,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

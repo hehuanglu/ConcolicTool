@@ -1,0 +1,7 @@
+bcabd9f484945f1d4cb540afb3e1cd4dd6ca89c4c743be588b2b1315f3781db0
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:src/main/java
+src/main/java/ChainedLabels.java:51ba38d1587ccba03029010b3cc533851a7f37bfef6bd494da42e015402a4e30
+src/main/java/DefiniteAssignment.java:e144d14bdbc6a19ff191c727f2c462ab9d491d7bee7abeac354b39daf7e9105f
+src/main/java/NumericCompositions.java:be7fd93369e489a4a1bf13684b3c9e533598a16fb754b961a5c8d2150d0f13ee
+src/main/java/UninitializedLocals.java:263ccaf70139b67d451f9b8cc7cfd524f77674c3bda2ffb94b2084b1f9e0b96f

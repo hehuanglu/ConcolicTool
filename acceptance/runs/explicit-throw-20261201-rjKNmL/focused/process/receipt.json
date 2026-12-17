@@ -1,0 +1,19 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-Dmaven.repo.local=/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/dependency-cache",
+    "-f",
+    "/var/folders/75/6_tyjkx53z18r176lxlb7xv80000gn/T//jcat-explicit-throw-ezgqSS/pom.xml",
+    "test",
+    "-Djcat.corpus=/Users/hahoangloc/Working/ConcolicTool/corpus",
+    "-Dtest=ExplicitThrowTest,CfgTest#extendedDivisionThrowsBeforeLaterControl+arithmeticExceptionUsesDedicatedEdgeAndExit,BranchReplayTest#targetExceptionKeepsOnlyEventsActuallyReached,TypedInvocationReplayTest",
+    "-Djcat.native=/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1796123517.4823198,
+  "durationSeconds": 31.61643123626709,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

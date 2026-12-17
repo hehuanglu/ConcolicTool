@@ -1,0 +1,9 @@
+src/main/java/SearchCli.java:62/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/SearchCli.java:63/cfg/BRANCH/return
+src/main/java/SearchCli.java:64
+src/main/java/SearchCli.java:65
+src/main/java/SearchCli.java:67
+src/main/java/SearchCli.java:62/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/SearchCli.java:64/receiver-nonnull/0=true:(BOOL != [(INT32 var:LSearchCli;.ends(Ljava/lang/String;)Z#text#0#0), (INT32 const:0)])
+src/main/java/SearchCli.java:64/string-search-argument/0/receiver-nonnull/0=true:(BOOL != [(INT32 const:-1), (INT32 const:0)])
+src/main/java/SearchCli.java:64/boolean-value/0=true:(BOOL seq-suffix [(STRING_SEQ ite [(BOOL == [(INT32 var:LSearchCli;.ends(Ljava/lang/String;)Z#text#0#0), (INT32 const:1)]), (STRING_SEQ var:LSearchCli;.ends(Ljava/lang/String;)Z/reference-pool/1/content), (STRING_SEQ seq-literal:)]), (STRING_SEQ seq-literal:0061)])

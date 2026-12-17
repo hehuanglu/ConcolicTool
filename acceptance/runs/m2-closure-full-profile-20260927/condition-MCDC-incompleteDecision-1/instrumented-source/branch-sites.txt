@@ -1,0 +1,6 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+src/main/java/ConditionConsumers.java:230/mcdc-condition/0	src/main/java/ConditionConsumers.java	974	3
+src/main/java/ConditionConsumers.java:233/mcdc-condition/0	src/main/java/ConditionConsumers.java	981	10
+src/main/java/ConditionConsumers.java:230/boolean-value/0	src/main/java/ConditionConsumers.java	974	3
+src/main/java/ConditionConsumers.java:233/boolean-value/0	src/main/java/ConditionConsumers.java	981	10
+src/main/java/ConditionConsumers.java:234/operator/1/divisor-nonzero/0	src/main/java/ConditionConsumers.java	984	5

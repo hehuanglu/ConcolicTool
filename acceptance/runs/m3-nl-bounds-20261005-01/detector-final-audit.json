@@ -1,0 +1,771 @@
+{
+  "detectors": 44,
+  "exactBuildPositiveCandidates": 17,
+  "missingPositiveCodes": [
+    "CFG-001",
+    "CFG-004",
+    "DIA-001",
+    "DIA-003",
+    "DRV-001",
+    "DRV-003",
+    "EVD-003",
+    "EVD-005",
+    "EXP-003",
+    "FRT-002",
+    "LOW-003",
+    "MAT-001",
+    "MAT-003",
+    "MEM-001",
+    "MEM-002",
+    "MEM-003",
+    "MEM-004",
+    "SOL-001",
+    "SOL-002",
+    "SOL-004",
+    "SOL-005",
+    "SYM-001",
+    "SYM-002",
+    "SYM-003",
+    "SYM-004",
+    "SYS-002",
+    "TRC-001"
+  ],
+  "rows": [
+    {
+      "code": "CFG-001",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "CFG-004",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "COV-001",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-7122ae78-d6b1-4bdc-99bf-0a51ed9e0b56/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "9b33822a-1458-4a14-85fa-c473b388051b/event-002",
+          "runId": "9b33822a-1458-4a14-85fa-c473b388051b",
+          "stage": "COVERAGE",
+          "code": "COV-001",
+          "verdict": "PARTIAL",
+          "classification": "DIAGNOSTIC_INSUFFICIENT_EVIDENCE",
+          "severity": "WARNING",
+          "confidence": "CONFIRMED",
+          "message": "Coverage goals not witnessed",
+          "causeEventIds": [],
+          "evidence": {
+            "missingMcdc": [],
+            "missingGoals": [
+              "src/main/java/Sample.java:14/cfg/BRANCH/ternary-condition/edge/TRUE/0"
+            ],
+            "artifactPaths": [
+              "cfg-goals.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "c9d41c839ea8036053253aeaf7e2229834f4b4943992bdf1dc9b6a8472499129",
+        "sourceIdentity": "bcb2c1d9d57f0f71fabc6f9d3714c88b0a332ec4cb3304096f556d77be513e41"
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "COV-002",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-b0636a7b-62eb-43ed-9baf-7d82bca705ad/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "a30dbae2-6dd8-4cb7-9bf0-40268baeb07c/event-003",
+          "runId": "a30dbae2-6dd8-4cb7-9bf0-40268baeb07c",
+          "stage": "COVERAGE",
+          "code": "COV-002",
+          "verdict": "PARTIAL",
+          "classification": "ALGORITHM_LIMITATION_SUSPECTED",
+          "severity": "WARNING",
+          "confidence": "CONFIRMED",
+          "message": "Bounded paths receive no coverage credit",
+          "causeEventIds": [],
+          "evidence": {
+            "artifactPaths": [
+              "cfg-goals.txt",
+              "bounded-0/bound.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "e08e670dc64994dabb800a9f0205517220ba960d04ae537883ebbd3352409d81",
+        "sourceIdentity": "7fe2db8575da7d69c4c9860adfbd8adc9791425b57eac6e4ca6073075bf33082"
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "DIA-001",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "DIA-002",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/cli-graph-fbf517b1-a4f6-4463-aed9-e84cb8a9ae7e/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "b6b1a86c-be18-4bf7-bae0-903e85088e96/event-000",
+          "runId": "b6b1a86c-be18-4bf7-bae0-903e85088e96",
+          "stage": "EVIDENCE",
+          "code": "DIA-002",
+          "verdict": "PARTIAL",
+          "classification": "DIAGNOSTIC_INSUFFICIENT_EVIDENCE",
+          "severity": "WARNING",
+          "confidence": "INSUFFICIENT",
+          "message": "Independent golden oracle review not attached",
+          "causeEventIds": [],
+          "evidence": {
+            "artifactPaths": [
+              "producer-oracle.json"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "864b26e5c305e3a381c1a9012597966f11fd26e2e9477fa19e5725b5b3cca9d4",
+        "sourceIdentity": "55ebe81b888636e190de7aadd885ce63adc9b4c41748477e2e9236acef128eb4"
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "DIA-003",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "DRV-001",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "DRV-002",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-29c8a076-4311-4680-9602-f3f4634aef31/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "57caa884-cca0-4c8f-a8ac-dbc44fd2fd16/event-000",
+          "runId": "57caa884-cca0-4c8f-a8ac-dbc44fd2fd16",
+          "stage": "DRIVER",
+          "code": "DRV-002",
+          "verdict": "FAIL",
+          "classification": "PRODUCT_DEFECT",
+          "severity": "ERROR",
+          "confidence": "CONFIRMED",
+          "message": "JAVA_COMPILE_FAILED: EXIT_NONZERO: /Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-29c8a076-4311-4680-9602-f3f4634aef31/run/input-0",
+          "causeEventIds": [],
+          "evidence": {
+            "exceptionClass": "jcat.driver.JavaReplay$ProcessFailure",
+            "artifactPaths": [
+              "diagnostic-exception.txt",
+              "input-0/compile-command.txt",
+              "input-0/compile-receipt.txt",
+              "input-0/compile-stdout.txt",
+              "input-0/compile-stderr.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "6db199d9414d9f2b772282e97748af7f5dc10c45a7280ff76601764a3a182372",
+        "sourceIdentity": "e9c8ee24a62c6d819d93f2c4d66a3f60f2f385d4c86d06fee9982ae5b33aac6e"
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "DRV-003",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EVD-001",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-1ea2bd6b-261e-46a2-9240-46c1aa1066f9/run.diagnostic-68c2f584-295a-489c-bbf9-c8af943699fe",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "f1f92cd2-47d3-4d5c-9321-9efb7157a3de/event-000",
+          "runId": "f1f92cd2-47d3-4d5c-9321-9efb7157a3de",
+          "stage": "EVIDENCE",
+          "code": "EVD-001",
+          "verdict": "FAIL",
+          "classification": "SYSTEM_FAILURE",
+          "severity": "ERROR",
+          "confidence": "CONFIRMED",
+          "message": "Requested output directory could not be created",
+          "causeEventIds": [],
+          "evidence": {
+            "requestedOutput": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-1ea2bd6b-261e-46a2-9240-46c1aa1066f9/run",
+            "exceptionClass": "java.nio.file.FileAlreadyExistsException",
+            "artifactPaths": [
+              "output-create-exception.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "e4ad8261e4917de0cfb5a819ff1c610a842e229a93834cd3790cefcd1156885a",
+        "sourceIdentity": null
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EVD-002",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-27780db5-8504-41dd-852d-406a02ecce03/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "a57b56fe-d68d-4bd2-9326-0b2da72186db/event-001",
+          "runId": "a57b56fe-d68d-4bd2-9326-0b2da72186db",
+          "stage": "EVIDENCE",
+          "code": "EVD-002",
+          "verdict": "FAIL",
+          "classification": "PRODUCT_DEFECT",
+          "severity": "ERROR",
+          "confidence": "CONFIRMED",
+          "message": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-27780db5-8504-41dd-852d-406a02ecce03/run/queries.txt",
+          "causeEventIds": [],
+          "evidence": {
+            "exceptionClass": "java.nio.file.FileAlreadyExistsException",
+            "artifactPaths": [
+              "diagnostic-exception.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "821d939a746d4205e719a7e6625f40bbf63d2873bdf8ab1ea8ebb60837caf413",
+        "sourceIdentity": "ad16d2b1c37b00b95307a539cfbf9176574eded37b9f94f9153e04f43e26706a"
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EVD-003",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EVD-005",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EXP-001",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-7122ae78-d6b1-4bdc-99bf-0a51ed9e0b56/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "9b33822a-1458-4a14-85fa-c473b388051b/event-001",
+          "runId": "9b33822a-1458-4a14-85fa-c473b388051b",
+          "stage": "EXPLORATION",
+          "code": "EXP-001",
+          "verdict": "PARTIAL",
+          "classification": "ALGORITHM_LIMITATION_SUSPECTED",
+          "severity": "WARNING",
+          "confidence": "CONFIRMED",
+          "message": "Path limit reached",
+          "causeEventIds": [],
+          "evidence": {
+            "artifactPaths": [
+              "exploration-receipt.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "c9d41c839ea8036053253aeaf7e2229834f4b4943992bdf1dc9b6a8472499129",
+        "sourceIdentity": "bcb2c1d9d57f0f71fabc6f9d3714c88b0a332ec4cb3304096f556d77be513e41"
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EXP-002",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-b0636a7b-62eb-43ed-9baf-7d82bca705ad/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "a30dbae2-6dd8-4cb7-9bf0-40268baeb07c/event-001",
+          "runId": "a30dbae2-6dd8-4cb7-9bf0-40268baeb07c",
+          "inputId": "bounded-0",
+          "queryId": "query-8",
+          "stage": "EXPLORATION",
+          "code": "EXP-002",
+          "verdict": "PARTIAL",
+          "classification": "ALGORITHM_LIMITATION_SUSPECTED",
+          "severity": "WARNING",
+          "confidence": "CONFIRMED",
+          "message": "LOOP_BOUND reached",
+          "causeEventIds": [],
+          "evidence": {
+            "cfgNodeId": "src/main/java/Sample.java:18/cfg/BRANCH/while",
+            "artifactPaths": [
+              "bounded-0/bound.txt",
+              "bounded-0/model-trace.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "e08e670dc64994dabb800a9f0205517220ba960d04ae537883ebbd3352409d81",
+        "sourceIdentity": "7fe2db8575da7d69c4c9860adfbd8adc9791425b57eac6e4ca6073075bf33082"
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EXP-003",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "EXP-005",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-b0636a7b-62eb-43ed-9baf-7d82bca705ad/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "a30dbae2-6dd8-4cb7-9bf0-40268baeb07c/event-004",
+          "runId": "a30dbae2-6dd8-4cb7-9bf0-40268baeb07c",
+          "stage": "EXPLORATION",
+          "code": "EXP-005",
+          "verdict": "PARTIAL",
+          "classification": "ALGORITHM_LIMITATION_SUSPECTED",
+          "severity": "WARNING",
+          "confidence": "SUSPECTED",
+          "message": "Loop bound and reachable missing goal; independent witness not attached",
+          "causeEventIds": [],
+          "evidence": {
+            "missingGoal": "src/main/java/Sample.java:26/cfg/BRANCH/ternary-condition/edge/TRUE/0",
+            "cfgNodeId": "src/main/java/Sample.java:18/cfg/BRANCH/while",
+            "artifactPaths": [
+              "cfg-goals.txt",
+              "bounded-0/bound.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "e08e670dc64994dabb800a9f0205517220ba960d04ae537883ebbd3352409d81",
+        "sourceIdentity": "7fe2db8575da7d69c4c9860adfbd8adc9791425b57eac6e4ca6073075bf33082"
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "FRT-001",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-98bb4f20-6cae-45ee-9ed1-1bd19d3c0a8e/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "91588d55-483e-4751-874d-280c7991f444/event-000",
+          "runId": "91588d55-483e-4751-874d-280c7991f444",
+          "stage": "FRONTEND",
+          "code": "FRT-001",
+          "verdict": "FAIL",
+          "classification": "PRODUCT_DEFECT",
+          "severity": "ERROR",
+          "confidence": "CONFIRMED",
+          "message": "FRONTEND_DIAGNOSTICS: src/main/java/Sample.java:1: missing cannot be resolved to a variable",
+          "causeEventIds": [],
+          "evidence": {
+            "exceptionClass": "java.lang.IllegalArgumentException",
+            "artifactPaths": [
+              "diagnostic-exception.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "4da752543daf47598a90b03fc0a4d00bf583595b2f3b6d092f11a650a3c130aa",
+        "sourceIdentity": "1d6affe583cd30beea99752fe515465a8f88583a20248f971bac21bece8496ab"
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "FRT-002",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "LOW-001",
+      "exactBuildCandidate": null,
+      "status": "ACTUAL_EXTRA_CONTROL_TRIPLE_REVIEWABLE",
+      "extraTriple": {
+        "code": "LOW-001",
+        "positive": "acceptance/runs/m3-nl-bounds-20261005-01/detector-specific-stable/unsupported",
+        "positiveLedgerSha256": "833441d43d1ec4f8f4161f6277bd6317f779b9171aa9613a506b4ee7e5d49127",
+        "actualEmitter": "INTEGRATED_CLI_REAL_FAILURE_PATH",
+        "fault": "KNOWN_UNSUPPORTED_ENHANCED_FOR_REAL_LOWERER",
+        "healthy": "acceptance/runs/m3-nl-bounds-20261005-01/detector-specific-stable/healthy",
+        "sameOriginalJavaBytes": {
+          "snapshot.txt": "823e91e561c122cdb97c227f9a8f0c5896459c75171c2b1f3c819ed3155086e0",
+          "src/DetectorControl.java": "19aeb3bb9fc4f895bbbabbe33586b52e3813747cdd5402fcd72040b673a670d7"
+        },
+        "adjacency": "SYS001_EXACT_SAME_SELECTOR_AND_SOURCE_NORMAL_PATH;LOW001_SUPPORTED_NEIGHBOR_SAME_SOURCE_DIFFERENT_SELECTOR",
+        "missingControl": "acceptance/runs/m3-nl-bounds-20261005-01/detector-specific-stable/unsupported-missing-control",
+        "removed": "diagnostic-exception.txt",
+        "rejected": [
+          "event 0: missing/invalid evidence path"
+        ],
+        "missingKind": "SYNTHETIC_CHECKER_CONTROL_NOT_EMITTER_POSITIVE",
+        "independentOriginalJavaOracle": "oracle-runtime",
+        "milestoneClosure": "NOT_UPGRADED"
+      },
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "LOW-003",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "MAT-001",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "MAT-003",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "MEM-001",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "MEM-002",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "MEM-003",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "MEM-004",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SOL-001",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SOL-002",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SOL-003",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-7c5a357d-4b33-4118-8d32-a3659e0e9e34/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "a1f7430b-294a-4416-acc4-ee6dc0137da8/event-000",
+          "runId": "a1f7430b-294a-4416-acc4-ee6dc0137da8",
+          "queryId": "query-0",
+          "stage": "SOLVER",
+          "code": "SOL-003",
+          "verdict": "PARTIAL",
+          "classification": "DIAGNOSTIC_INSUFFICIENT_EVIDENCE",
+          "severity": "WARNING",
+          "confidence": "CONFIRMED",
+          "message": "CANCELLED",
+          "causeEventIds": [],
+          "evidence": {
+            "artifactPaths": [
+              "query-0/status.txt",
+              "query-0/constraints.smt2",
+              "query-0/model.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "dd23aabd5344c09dd7d87bde8fc088e602071265446c3b3eb9222844b06408ae",
+        "sourceIdentity": "ad16d2b1c37b00b95307a539cfbf9176574eded37b9f94f9153e04f43e26706a"
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SOL-004",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SOL-005",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYM-001",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYM-002",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYM-003",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYM-004",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYS-001",
+      "exactBuildCandidate": null,
+      "status": "ACTUAL_EXTRA_CONTROL_TRIPLE_REVIEWABLE",
+      "extraTriple": {
+        "code": "SYS-001",
+        "positive": "acceptance/runs/m3-nl-bounds-20261005-01/detector-specific-stable/start-failed",
+        "positiveLedgerSha256": "769d9636ddf2e077b387bc2e2f54387d92742be6af57be7908679940a57cc4c8",
+        "actualEmitter": "INTEGRATED_CLI_REAL_FAILURE_PATH",
+        "fault": "EMPTY_EXECUTABLE_SEARCH_PATH_PROCESS_START_FAILURE",
+        "healthy": "acceptance/runs/m3-nl-bounds-20261005-01/detector-specific-stable/healthy",
+        "sameOriginalJavaBytes": {
+          "snapshot.txt": "823e91e561c122cdb97c227f9a8f0c5896459c75171c2b1f3c819ed3155086e0",
+          "src/DetectorControl.java": "19aeb3bb9fc4f895bbbabbe33586b52e3813747cdd5402fcd72040b673a670d7"
+        },
+        "adjacency": "SYS001_EXACT_SAME_SELECTOR_AND_SOURCE_NORMAL_PATH;LOW001_SUPPORTED_NEIGHBOR_SAME_SOURCE_DIFFERENT_SELECTOR",
+        "missingControl": "acceptance/runs/m3-nl-bounds-20261005-01/detector-specific-stable/start-failed-missing-control",
+        "removed": "input-0/compile-receipt.txt",
+        "rejected": [
+          "event 0: missing/invalid evidence path"
+        ],
+        "missingKind": "SYNTHETIC_CHECKER_CONTROL_NOT_EMITTER_POSITIVE",
+        "independentOriginalJavaOracle": "oracle-runtime",
+        "milestoneClosure": "NOT_UPGRADED"
+      },
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYS-002",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYS-003",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-38d73ba4-9d71-4c1d-9d77-136c961913c7/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "b56c9073-b9e8-4103-95b8-871fa32d93fd/event-000",
+          "runId": "b56c9073-b9e8-4103-95b8-871fa32d93fd",
+          "stage": "SYSTEM",
+          "code": "SYS-003",
+          "verdict": "PARTIAL",
+          "classification": "SYSTEM_FAILURE",
+          "severity": "WARNING",
+          "confidence": "CONFIRMED",
+          "message": "JAVA_COMPILE_FAILED: DEADLINE: /Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-38d73ba4-9d71-4c1d-9d77-136c961913c7/run/resource-control",
+          "causeEventIds": [],
+          "evidence": {
+            "exceptionClass": "jcat.driver.JavaReplay$ProcessFailure",
+            "artifactPaths": [
+              "diagnostic-exception.txt",
+              "resource-control/compile-command.txt",
+              "resource-control/compile-receipt.txt",
+              "system-receipt.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "a3a130e4444876a5bfc120d71979848f9df913745524984b6edded7af84a2057",
+        "sourceIdentity": "7594dcfaf64fe953fa4d9541bd2553e4cf00e39de1c068d09934ad87a3b554b7"
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "SYS-004",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-30e04ae2-7d6d-40ad-858a-243bbc6e8af1/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "efde988f-82ae-4dc6-89eb-9ee3675b0b99/event-000",
+          "runId": "efde988f-82ae-4dc6-89eb-9ee3675b0b99",
+          "stage": "SYSTEM",
+          "code": "SYS-004",
+          "verdict": "PARTIAL",
+          "classification": "SYSTEM_FAILURE",
+          "severity": "WARNING",
+          "confidence": "CONFIRMED",
+          "message": "JAVA_COMPILE_FAILED: CANCELLED: /Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-30e04ae2-7d6d-40ad-858a-243bbc6e8af1/run/resource-control",
+          "causeEventIds": [],
+          "evidence": {
+            "exceptionClass": "jcat.driver.JavaReplay$ProcessFailure",
+            "artifactPaths": [
+              "diagnostic-exception.txt",
+              "resource-control/compile-command.txt",
+              "resource-control/compile-receipt.txt",
+              "system-receipt.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "fc524607592024b2e2a9fc78e37bc812a549aaf8ceea6a1c3b176b64f709ab48",
+        "sourceIdentity": "7594dcfaf64fe953fa4d9541bd2553e4cf00e39de1c068d09934ad87a3b554b7"
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "TRC-001",
+      "exactBuildCandidate": null,
+      "status": "MISSING_POSITIVE_RECEIPT",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "TRC-002",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-3a89de80-72b2-4fee-99c5-fad54ca9915d/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "454f2337-56a8-464a-9e9a-00acfc3a5c3e/event-001",
+          "runId": "454f2337-56a8-464a-9e9a-00acfc3a5c3e",
+          "stage": "TRACE",
+          "code": "TRC-002",
+          "verdict": "FAIL",
+          "classification": "PRODUCT_DEFECT",
+          "severity": "ERROR",
+          "confidence": "CONFIRMED",
+          "message": "TRACE_MISSING",
+          "causeEventIds": [],
+          "evidence": {
+            "exceptionClass": "java.io.IOException",
+            "artifactPaths": [
+              "diagnostic-exception.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "0ffdef58038d99b310e96ab72b2a7f4c8f23751ef1cc8f2a162e8e326cfc0121",
+        "sourceIdentity": "bcb2c1d9d57f0f71fabc6f9d3714c88b0a332ec4cb3304096f556d77be513e41"
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    },
+    {
+      "code": "TRC-004",
+      "exactBuildCandidate": {
+        "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable/raw-replays/diagnostic-cdaba8b2-527a-4e0e-b3a3-4bfed637323d/run",
+        "event": {
+          "schemaVersion": 1,
+          "eventId": "4713c839-141a-4324-b888-470e18bf32f5/event-001",
+          "runId": "4713c839-141a-4324-b888-470e18bf32f5",
+          "stage": "TRACE",
+          "code": "TRC-004",
+          "verdict": "FAIL",
+          "classification": "PRODUCT_DEFECT",
+          "severity": "ERROR",
+          "confidence": "CONFIRMED",
+          "message": "JAVA_BRANCH_TRACE_MISMATCH",
+          "causeEventIds": [],
+          "evidence": {
+            "exceptionClass": "java.io.IOException",
+            "artifactPaths": [
+              "diagnostic-exception.txt",
+              "input-0/branch-replay/expected-control-trace.txt",
+              "input-0/branch-replay/branch-trace.txt"
+            ]
+          },
+          "detectorVersion": "failure-taxonomy-v1"
+        },
+        "eventLedgerSha256": "211bbf277dfff69334720f7fb2ad3fd4440341e311e590ff4d181b3cad589d1f",
+        "sourceIdentity": "bcb2c1d9d57f0f71fabc6f9d3714c88b0a332ec4cb3304096f556d77be513e41"
+      },
+      "status": "ACTUAL_RECEIPT_AND_VALIDATOR_CONTROL_CANDIDATES;INDEPENDENT_TRIPLE_REVIEW_PENDING",
+      "extraTriple": null,
+      "formalClosure": "NOT_UPGRADED"
+    }
+  ],
+  "reusedAuditSha256": "05b179002412cec4df283e97c4e956be0700f4619495f2653ee8d64b380b57ea",
+  "newSpecificControls": [
+    "SYS-001",
+    "LOW-001"
+  ],
+  "DGN_1": "PARTIAL",
+  "policy": "ACTUAL_EMITTER_CANDIDATES_AND_DETECTOR_SPECIFIC_CHECKER_NEGATIVES_DISTINCT;NO_FORMAL_MATRIX_CLOSURE"
+}

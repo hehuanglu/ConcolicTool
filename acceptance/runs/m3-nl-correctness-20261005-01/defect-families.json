@@ -1,0 +1,108 @@
+{
+  "revision": "m3-nl-correctness-v1",
+  "families": [
+    {
+      "id": "P4_SCALAR_IDENTITY_ONLY",
+      "kind": "HARNESS/EVIDENCE_DEFECT",
+      "status": "REPAIRED_SCOPED_CHECKER",
+      "proof": "p4-application-integrated/summary.json",
+      "limits": "NO_FALSE_UNSAT_OR_SOURCE_ENCODING_EQUIVALENCE_PROOF"
+    },
+    {
+      "id": "P4_REFERENCE_UTF16_ALIAS_LINK",
+      "kind": "HARNESS/EVIDENCE_DEFECT",
+      "status": "REPAIRED_SCOPED_CHECKER",
+      "proof": "p4-integrated-heap-neighbors/process/receipt.json",
+      "limits": "UNSUPPORTED_SEEDS_HAVE_NO_SAT_MODEL"
+    },
+    {
+      "id": "P4_COMPLETE_INPUT_FAILED_JOB_JOIN",
+      "kind": "HARNESS/EVIDENCE_DEFECT",
+      "status": "REPAIRED_PER_INPUT_ONLY",
+      "count": 114,
+      "proof": "p4-partial-input-red/process/receipt.json",
+      "limits": "SAVED_FAILED_RUN_AND_MISSING_FINAL_GOALS_UNCHANGED"
+    },
+    {
+      "id": "REQUIRED_POST_STATE_MISSING",
+      "kind": "HARNESS/EVIDENCE_DEFECT",
+      "status": "OPEN",
+      "count": 37,
+      "proof": "missing-input-observations.json"
+    },
+    {
+      "id": "DGN_DETECTOR_POSITIVES",
+      "kind": "HARNESS/EVIDENCE_DEFECT",
+      "status": "OPEN",
+      "missingPositive": 29,
+      "total": 44,
+      "specificTriplesRetained": 8,
+      "proof": "detector-reuse.json"
+    },
+    {
+      "id": "D110_REJECTED_PREFIX_INTERNAL_PROBE",
+      "kind": "HARNESS/EVIDENCE_DEFECT",
+      "status": "OPEN",
+      "proof": "p4-saved-d110-linked-packet/packet.json",
+      "limits": "JAVA_SELECTED_ENCLOSING_CONTROL_ONLY"
+    },
+    {
+      "id": "INTERNAL_ARRAY26_128",
+      "kind": "BOUND_LIMIT",
+      "status": "CONTRACT_DELTA_CANDIDATE_ONLY",
+      "count": 6,
+      "proof": "bounds-source-witness/summary.json"
+    },
+    {
+      "id": "IS_ANAGRAM_TRUE_SCAN26",
+      "kind": "BOUND_LIMIT",
+      "status": "OPEN_D08_LOOP3",
+      "proof": "bounds-source-witness/summary.json"
+    },
+    {
+      "id": "REPLAY_COMPILE_UNFINISHED",
+      "kind": "RESOURCE_LIMIT",
+      "status": "OPEN",
+      "historicalModes": 17,
+      "proof": "resource-review.json",
+      "limits": "TIMEOUT_RECEIPTS_NOT_OOM_CAUSAL_PROOF"
+    },
+    {
+      "id": "HISTORICAL_SOLVER_UNKNOWN",
+      "kind": "RESOURCE_LIMIT",
+      "status": "OPEN",
+      "count": 2,
+      "proof": "resource-review.json",
+      "limits": "NO_INFEASIBILITY_OR_FALSE_UNSAT_CLAIM"
+    },
+    {
+      "id": "CURRENT_REPEAT_DIFFERENCES",
+      "kind": "UNRESOLVED",
+      "status": "OPEN",
+      "cases": [
+        "M3WrapperMath-boolCondition-BRANCH",
+        "ZAlgorithm-BRANCH"
+      ],
+      "limits": "DEADLINE_PARTIAL_DIFFERENCES_RETAINED_NOT_NORMALIZED"
+    },
+    {
+      "id": "ALL_SOURCE_ENCODING_MISSING_PATHS",
+      "kind": "UNRESOLVED",
+      "status": "OPEN",
+      "limits": "SAT_ASSIGNMENT_PROOF_NOT_JAVA_EQUIVALENCE;NO_ALL_GOAL_DISPOSITIONS"
+    },
+    {
+      "id": "HISTORICAL_D064_D110_D133_SEMANTIC_FAMILIES",
+      "kind": "TECHNICAL_DEFECT",
+      "status": "PRIOR_SCOPED_FIXES_RETAINED_NOT_NEW_GENERAL_CLOSURE",
+      "limits": "SEE_PRIOR_CONTEXTS_REPORT;PRODUCT_UNCHANGED"
+    },
+    {
+      "id": "PREPARED_DRIVER_COST_CORRECTNESS",
+      "kind": "UNRESOLVED",
+      "status": "DESIGN_ONLY_NOT_INTEGRATED",
+      "limits": "SPLIT_REJECTED;COLD_WARM_CPU_RSS_MISSING"
+    }
+  ],
+  "classificationNotClosure": true
+}

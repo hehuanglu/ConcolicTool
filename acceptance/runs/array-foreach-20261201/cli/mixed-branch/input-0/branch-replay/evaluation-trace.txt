@@ -1,0 +1,15 @@
+BOOLEAN_VALUE	src/main/java/ArrayForEachFixture.java:1105/boolean-value/0=false
+CONTROL	src/main/java/ArrayForEachFixture.java:1103/short-circuit/1=true
+BOOLEAN_VALUE	src/main/java/ArrayForEachFixture.java:1106/boolean-value/0=false
+CONTROL	src/main/java/ArrayForEachFixture.java:1106/mcdc-condition/0=false
+CONTROL	src/main/java/ArrayForEachFixture.java:1102=false
+BOOLEAN_VALUE	src/main/java/ArrayForEachFixture.java:1105/boolean-value/0=false
+CONTROL	src/main/java/ArrayForEachFixture.java:1103/short-circuit/1=true
+BOOLEAN_VALUE	src/main/java/ArrayForEachFixture.java:1106/boolean-value/0=false
+CONTROL	src/main/java/ArrayForEachFixture.java:1106/mcdc-condition/0=false
+CONTROL	src/main/java/ArrayForEachFixture.java:1102=false
+BOOLEAN_VALUE	src/main/java/ArrayForEachFixture.java:1105/boolean-value/0=false
+CONTROL	src/main/java/ArrayForEachFixture.java:1103/short-circuit/1=true
+BOOLEAN_VALUE	src/main/java/ArrayForEachFixture.java:1106/boolean-value/0=true
+CONTROL	src/main/java/ArrayForEachFixture.java:1106/mcdc-condition/0=true
+CONTROL	src/main/java/ArrayForEachFixture.java:1102=true

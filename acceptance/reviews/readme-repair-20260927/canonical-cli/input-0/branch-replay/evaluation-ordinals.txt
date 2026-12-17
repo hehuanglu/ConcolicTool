@@ -1,0 +1,2 @@
+0	BOOLEAN_VALUE	src/main/java/demo/Calculator.java:20/boolean-value/0=false
+1	CONTROL	src/main/java/demo/Calculator.java:18=true

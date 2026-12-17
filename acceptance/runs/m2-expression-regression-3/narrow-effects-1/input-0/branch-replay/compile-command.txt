@@ -1,9 +1,0 @@
-javac
---release
-11
--proc:none
--d
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression-3/narrow-effects-1/input-0/branch-replay/classes
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression-3/narrow-effects-1/instrumented-source/NarrowingExpressions.java
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression-3/narrow-effects-1/instrumented-source/__jcat_trace_f666ead022d8feef/Recorder.java
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression-3/narrow-effects-1/input-0/branch-replay/JcatReplay.java

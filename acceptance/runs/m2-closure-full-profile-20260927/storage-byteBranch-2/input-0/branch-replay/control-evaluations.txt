@@ -1,0 +1,2 @@
+0	src/main/java/NarrowStorage.java:37=false
+1	src/main/java/NarrowStorage.java:44=false

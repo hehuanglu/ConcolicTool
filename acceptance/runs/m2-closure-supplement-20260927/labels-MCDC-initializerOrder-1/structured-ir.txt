@@ -1,0 +1,36 @@
+STMT src/main/java/ChainedLabels.java:253 block
+STMT src/main/java/ChainedLabels.java:254 block
+STMT src/main/java/ChainedLabels.java:256 eval
+EXPR src/main/java/ChainedLabels.java:256 INT32 assign LChainedLabels;.initializerOrder(I)I#r 0 storage=int
+EXPR src/main/java/ChainedLabels.java:258 INT32 literal  0 storage=int
+STMT src/main/java/ChainedLabels.java:259 for
+EXPR src/main/java/ChainedLabels.java:276 BOOL <  0 storage=boolean
+EXPR src/main/java/ChainedLabels.java:277 INT32 variable LChainedLabels;.initializerOrder(I)I#0#i 0 storage=int
+EXPR src/main/java/ChainedLabels.java:278 INT32 literal  2 storage=int
+STMT src/main/java/ChainedLabels.java:259/for.init/0 block
+STMT src/main/java/ChainedLabels.java:260 block
+STMT src/main/java/ChainedLabels.java:262 eval
+EXPR src/main/java/ChainedLabels.java:262 INT32 assign LChainedLabels;.initializerOrder(I)I#0#i 0 storage=int
+EXPR src/main/java/ChainedLabels.java:265 INT32 ?:  0 storage=int
+EXPR src/main/java/ChainedLabels.java:266 BOOL >  0 storage=boolean
+EXPR src/main/java/ChainedLabels.java:267 INT32 variable LChainedLabels;.initializerOrder(I)I#x#0#0 0 storage=int
+EXPR src/main/java/ChainedLabels.java:268 INT32 literal  0 storage=int
+EXPR src/main/java/ChainedLabels.java:269 INT32 literal  1 storage=int
+EXPR src/main/java/ChainedLabels.java:270 INT32 literal  0 storage=int
+STMT src/main/java/ChainedLabels.java:271 eval
+EXPR src/main/java/ChainedLabels.java:271 INT32 assign LChainedLabels;.initializerOrder(I)I#0#j 0 storage=int
+EXPR src/main/java/ChainedLabels.java:273 INT32 +  0 storage=int
+EXPR src/main/java/ChainedLabels.java:274 INT32 variable LChainedLabels;.initializerOrder(I)I#0#i 0 storage=int
+EXPR src/main/java/ChainedLabels.java:275 INT32 literal  1 storage=int
+STMT src/main/java/ChainedLabels.java:284 block
+STMT src/main/java/ChainedLabels.java:285 eval
+EXPR src/main/java/ChainedLabels.java:286 INT32 += LChainedLabels;.initializerOrder(I)I#r 0 storage=int
+EXPR src/main/java/ChainedLabels.java:288 INT32 variable LChainedLabels;.initializerOrder(I)I#0#j 0 storage=int
+STMT src/main/java/ChainedLabels.java:259/for.update/0 block
+STMT src/main/java/ChainedLabels.java:279 eval
+EXPR src/main/java/ChainedLabels.java:279 INT32 post++ LChainedLabels;.initializerOrder(I)I#0#i 0 storage=int
+STMT src/main/java/ChainedLabels.java:281 eval
+EXPR src/main/java/ChainedLabels.java:281 INT32 += LChainedLabels;.initializerOrder(I)I#0#j 0 storage=int
+EXPR src/main/java/ChainedLabels.java:283 INT32 literal  2 storage=int
+STMT src/main/java/ChainedLabels.java:289 return
+EXPR src/main/java/ChainedLabels.java:290 INT32 variable LChainedLabels;.initializerOrder(I)I#r 0 storage=int

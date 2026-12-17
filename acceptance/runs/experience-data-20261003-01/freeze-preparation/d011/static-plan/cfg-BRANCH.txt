@@ -1,0 +1,29 @@
+coverage=BRANCH
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=Array.LeetCode/java/ConcatenationofArray.java:14/cfg-entry/0/cfg/BRANCH/entry
+exit=Array.LeetCode/java/ConcatenationofArray.java:14/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=Array.LeetCode/java/ConcatenationofArray.java:14/cfg-throw/0/cfg/BRANCH/throw
+NODE	Array.LeetCode/java/ConcatenationofArray.java:14/cfg-entry/0/cfg/BRANCH/entry	ENTRY	Array.LeetCode/java/ConcatenationofArray.java	74	160	Array.LeetCode/java/ConcatenationofArray.java:14	cfg-entry
+EDGE	Array.LeetCode/java/ConcatenationofArray.java:14/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	Array.LeetCode/java/ConcatenationofArray.java:14/cfg-entry/0/cfg/BRANCH/entry	Array.LeetCode/java/ConcatenationofArray.java:19/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	Array.LeetCode/java/ConcatenationofArray.java:14/cfg-exit/0/cfg/BRANCH/exit	EXIT	Array.LeetCode/java/ConcatenationofArray.java	74	160	Array.LeetCode/java/ConcatenationofArray.java:14	cfg-exit
+NODE	Array.LeetCode/java/ConcatenationofArray.java:14/cfg-throw/0/cfg/BRANCH/throw	THROW	Array.LeetCode/java/ConcatenationofArray.java	74	160	Array.LeetCode/java/ConcatenationofArray.java:14	cfg-throw
+NODE	Array.LeetCode/java/ConcatenationofArray.java:19/cfg/BRANCH/eval	EVAL	Array.LeetCode/java/ConcatenationofArray.java	86	30	Array.LeetCode/java/ConcatenationofArray.java:19	source
+EDGE	Array.LeetCode/java/ConcatenationofArray.java:19/cfg/BRANCH/eval/edge/NORMAL/0	Array.LeetCode/java/ConcatenationofArray.java:19/cfg/BRANCH/eval	Array.LeetCode/java/ConcatenationofArray.java:33/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+EDGE	Array.LeetCode/java/ConcatenationofArray.java:19/cfg/BRANCH/eval/edge/THROW/1	Array.LeetCode/java/ConcatenationofArray.java:19/cfg/BRANCH/eval	Array.LeetCode/java/ConcatenationofArray.java:14/cfg-throw/0/cfg/BRANCH/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	Array.LeetCode/java/ConcatenationofArray.java:30/cfg/BRANCH/for	LOOP	Array.LeetCode/java/ConcatenationofArray.java	122	92	Array.LeetCode/java/ConcatenationofArray.java:30	source
+DECISION_SITE	Array.LeetCode/java/ConcatenationofArray.java:30/cfg/BRANCH/for	Array.LeetCode/java/ConcatenationofArray.java:30
+EDGE	Array.LeetCode/java/ConcatenationofArray.java:30/cfg/BRANCH/for/edge/TRUE/0	Array.LeetCode/java/ConcatenationofArray.java:30/cfg/BRANCH/for	Array.LeetCode/java/ConcatenationofArray.java:44/cfg/BRANCH/eval	TRUE	null	goal=true	decisionOutcome=true
+EDGE	Array.LeetCode/java/ConcatenationofArray.java:30/cfg/BRANCH/for/edge/FALSE/1	Array.LeetCode/java/ConcatenationofArray.java:30/cfg/BRANCH/for	Array.LeetCode/java/ConcatenationofArray.java:60/cfg/BRANCH/return	FALSE	null	goal=true	decisionOutcome=false
+EDGE	Array.LeetCode/java/ConcatenationofArray.java:30/cfg/BRANCH/for/edge/THROW/2	Array.LeetCode/java/ConcatenationofArray.java:30/cfg/BRANCH/for	Array.LeetCode/java/ConcatenationofArray.java:14/cfg-throw/0/cfg/BRANCH/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	Array.LeetCode/java/ConcatenationofArray.java:30/for.back/0/cfg/BRANCH/back	JUMP	Array.LeetCode/java/ConcatenationofArray.java	122	92	Array.LeetCode/java/ConcatenationofArray.java:30	for.back
+EDGE	Array.LeetCode/java/ConcatenationofArray.java:30/for.back/0/cfg/BRANCH/back/edge/BACK/0	Array.LeetCode/java/ConcatenationofArray.java:30/for.back/0/cfg/BRANCH/back	Array.LeetCode/java/ConcatenationofArray.java:30/cfg/BRANCH/for	BACK	null	goal=false	decisionOutcome=null
+NODE	Array.LeetCode/java/ConcatenationofArray.java:33/cfg/BRANCH/eval	EVAL	Array.LeetCode/java/ConcatenationofArray.java	131	5	Array.LeetCode/java/ConcatenationofArray.java:33	source
+EDGE	Array.LeetCode/java/ConcatenationofArray.java:33/cfg/BRANCH/eval/edge/NORMAL/0	Array.LeetCode/java/ConcatenationofArray.java:33/cfg/BRANCH/eval	Array.LeetCode/java/ConcatenationofArray.java:30/cfg/BRANCH/for	NORMAL	null	goal=false	decisionOutcome=null
+NODE	Array.LeetCode/java/ConcatenationofArray.java:41/cfg/BRANCH/eval	EVAL	Array.LeetCode/java/ConcatenationofArray.java	155	3	Array.LeetCode/java/ConcatenationofArray.java:41	source
+EDGE	Array.LeetCode/java/ConcatenationofArray.java:41/cfg/BRANCH/eval/edge/NORMAL/0	Array.LeetCode/java/ConcatenationofArray.java:41/cfg/BRANCH/eval	Array.LeetCode/java/ConcatenationofArray.java:30/for.back/0/cfg/BRANCH/back	NORMAL	null	goal=false	decisionOutcome=null
+NODE	Array.LeetCode/java/ConcatenationofArray.java:44/cfg/BRANCH/eval	EVAL	Array.LeetCode/java/ConcatenationofArray.java	168	40	Array.LeetCode/java/ConcatenationofArray.java:44	source
+EDGE	Array.LeetCode/java/ConcatenationofArray.java:44/cfg/BRANCH/eval/edge/NORMAL/0	Array.LeetCode/java/ConcatenationofArray.java:44/cfg/BRANCH/eval	Array.LeetCode/java/ConcatenationofArray.java:41/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+EDGE	Array.LeetCode/java/ConcatenationofArray.java:44/cfg/BRANCH/eval/edge/THROW/1	Array.LeetCode/java/ConcatenationofArray.java:44/cfg/BRANCH/eval	Array.LeetCode/java/ConcatenationofArray.java:14/cfg-throw/0/cfg/BRANCH/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	Array.LeetCode/java/ConcatenationofArray.java:60/cfg/BRANCH/return	RETURN	Array.LeetCode/java/ConcatenationofArray.java	219	11	Array.LeetCode/java/ConcatenationofArray.java:60	source
+EDGE	Array.LeetCode/java/ConcatenationofArray.java:60/cfg/BRANCH/return/edge/RETURN/0	Array.LeetCode/java/ConcatenationofArray.java:60/cfg/BRANCH/return	Array.LeetCode/java/ConcatenationofArray.java:14/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	Array.LeetCode/java/ConcatenationofArray.java:30/loop-decision	Array.LeetCode/java/ConcatenationofArray.java:44/cfg/BRANCH/eval	Array.LeetCode/java/ConcatenationofArray.java:60/cfg/BRANCH/return	Array.LeetCode/java/ConcatenationofArray.java:30/cfg/BRANCH/for

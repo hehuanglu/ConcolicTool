@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "run": "da-BRANCH-falseAssignment-1",
+      "inputs": 3,
+      "arithmeticEvents": 0,
+      "booleanEvents": 8,
+      "evaluationEvents": 17,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-falseAssignment-2",
+      "inputs": 3,
+      "arithmeticEvents": 0,
+      "booleanEvents": 8,
+      "evaluationEvents": 17,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-guardedAnd-1",
+      "inputs": 4,
+      "arithmeticEvents": 0,
+      "booleanEvents": 7,
+      "evaluationEvents": 18,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-guardedAnd-2",
+      "inputs": 4,
+      "arithmeticEvents": 0,
+      "booleanEvents": 7,
+      "evaluationEvents": 18,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-guardedOrElse-1",
+      "inputs": 3,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 13,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-guardedOrElse-2",
+      "inputs": 3,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 13,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-implicitFor-1",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-implicitFor-2",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-negation-1",
+      "inputs": 3,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 13,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-negation-2",
+      "inputs": 3,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 13,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-ternaryAssigned-1",
+      "inputs": 4,
+      "arithmeticEvents": 0,
+      "booleanEvents": 7,
+      "evaluationEvents": 18,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-BRANCH-ternaryAssigned-2",
+      "inputs": 4,
+      "arithmeticEvents": 0,
+      "booleanEvents": 7,
+      "evaluationEvents": 18,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-falseAssignment-1",
+      "inputs": 3,
+      "arithmeticEvents": 0,
+      "booleanEvents": 8,
+      "evaluationEvents": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-falseAssignment-2",
+      "inputs": 3,
+      "arithmeticEvents": 0,
+      "booleanEvents": 8,
+      "evaluationEvents": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-guardedAnd-1",
+      "inputs": 4,
+      "arithmeticEvents": 0,
+      "booleanEvents": 7,
+      "evaluationEvents": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-guardedAnd-2",
+      "inputs": 4,
+      "arithmeticEvents": 0,
+      "booleanEvents": 7,
+      "evaluationEvents": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-guardedOrElse-1",
+      "inputs": 3,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-guardedOrElse-2",
+      "inputs": 3,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-implicitFor-1",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-implicitFor-2",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-negation-1",
+      "inputs": 3,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-negation-2",
+      "inputs": 3,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-ternaryAssigned-1",
+      "inputs": 4,
+      "arithmeticEvents": 0,
+      "booleanEvents": 7,
+      "evaluationEvents": 18,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "da-MCDC-ternaryAssigned-2",
+      "inputs": 4,
+      "arithmeticEvents": 0,
+      "booleanEvents": 7,
+      "evaluationEvents": 18,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-doContinue-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-doContinue-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-forContinue-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-forContinue-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-forDeclContinue-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-forDeclContinue-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-initializerOrder-1",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 7,
+      "evaluationEvents": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-initializerOrder-2",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 7,
+      "evaluationEvents": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-innerBreak-1",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-innerBreak-2",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-outerBreak-1",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-outerBreak-2",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-whileContinue-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 6,
+      "evaluationEvents": 12,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-BRANCH-whileContinue-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 6,
+      "evaluationEvents": 12,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-doContinue-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-doContinue-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-forContinue-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-forContinue-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-forDeclContinue-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-forDeclContinue-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 5,
+      "evaluationEvents": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-initializerOrder-1",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 7,
+      "evaluationEvents": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-initializerOrder-2",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 7,
+      "evaluationEvents": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-innerBreak-1",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-innerBreak-2",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-outerBreak-1",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-outerBreak-2",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-whileContinue-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 6,
+      "evaluationEvents": 12,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "labels-MCDC-whileContinue-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 6,
+      "evaluationEvents": 12,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-blankFinal-1",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-blankFinal-2",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-branch-1",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-branch-2",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-forBlank-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 3,
+      "evaluationEvents": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-forBlank-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 3,
+      "evaluationEvents": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-fragments-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 0,
+      "evaluationEvents": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-fragments-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 0,
+      "evaluationEvents": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-loopBlank-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 3,
+      "evaluationEvents": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-loopBlank-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 3,
+      "evaluationEvents": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-narrow-1",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 6,
+      "evaluationEvents": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-narrow-2",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 6,
+      "evaluationEvents": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-scopes-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 0,
+      "evaluationEvents": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-BRANCH-scopes-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 0,
+      "evaluationEvents": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-blankFinal-1",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-blankFinal-2",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-branch-1",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-branch-2",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 2,
+      "evaluationEvents": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-forBlank-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 3,
+      "evaluationEvents": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-forBlank-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 3,
+      "evaluationEvents": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-fragments-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 0,
+      "evaluationEvents": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-fragments-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 0,
+      "evaluationEvents": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-loopBlank-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 3,
+      "evaluationEvents": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-loopBlank-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 3,
+      "evaluationEvents": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-narrow-1",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 6,
+      "evaluationEvents": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-narrow-2",
+      "inputs": 2,
+      "arithmeticEvents": 0,
+      "booleanEvents": 6,
+      "evaluationEvents": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-scopes-1",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 0,
+      "evaluationEvents": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "locals-MCDC-scopes-2",
+      "inputs": 1,
+      "arithmeticEvents": 0,
+      "booleanEvents": 0,
+      "evaluationEvents": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "numeric-BRANCH-mixed-1",
+      "inputs": 2,
+      "arithmeticEvents": 2,
+      "booleanEvents": 2,
+      "evaluationEvents": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "numeric-BRANCH-mixed-2",
+      "inputs": 2,
+      "arithmeticEvents": 2,
+      "booleanEvents": 2,
+      "evaluationEvents": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "numeric-MCDC-mixed-1",
+      "inputs": 2,
+      "arithmeticEvents": 2,
+      "booleanEvents": 2,
+      "evaluationEvents": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "numeric-MCDC-mixed-2",
+      "inputs": 2,
+      "arithmeticEvents": 2,
+      "booleanEvents": 2,
+      "evaluationEvents": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    }
+  ],
+  "runs": 84,
+  "arithmeticEvents": 8,
+  "booleanEvents": 324,
+  "evaluationEvents": 674,
+  "checkerSha256": "8a485c4d3b59c61244893170f1bd1e83b344492659ea24f945c9da292f050ff2",
+  "verdict": "CONSISTENT_NOT_CERTIFIED"
+}

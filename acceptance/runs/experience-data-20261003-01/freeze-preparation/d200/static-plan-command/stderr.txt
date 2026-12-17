@@ -1,0 +1,2 @@
+Exception in thread "main" java.lang.IllegalArgumentException: REQUIRED_FRONTEND_DIAGNOSTIC: JAVA_COMPILE_ERROR String.TheAlgorithms/java/com/thealgorithms/strings/LongestRepeatedSubstring.java:31: SuffixArray cannot be resolved
+	at jcat.frontend.ExperienceFreeze.main(ExperienceFreeze.java:15)

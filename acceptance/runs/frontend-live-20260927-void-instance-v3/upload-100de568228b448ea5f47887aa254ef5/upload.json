@@ -1,0 +1,14 @@
+{
+  "id": "100de568228b448ea5f47887aa254ef5",
+  "filename": "NeedsArg.java",
+  "sha256": "c31910d2ec0ee7ac480ee0c0d0b02b684eb83bdc021daecd7574106a02347b2d",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-live-20260927-void-instance-v3/upload-100de568228b448ea5f47887aa254ef5/upload/NeedsArg.java",
+  "methods": [
+    {
+      "signature": "NeedsArg#f(I)I",
+      "label": "NeedsArg.f(int) → int",
+      "limitation": "INSTANCE_CONSTRUCTOR_UNSUPPORTED: accessible no-arg constructor required"
+    }
+  ],
+  "diagnostics": []
+}

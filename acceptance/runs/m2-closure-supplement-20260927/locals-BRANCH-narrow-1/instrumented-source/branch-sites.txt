@@ -1,0 +1,5 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/UninitializedLocals.java:148/boolean-value/0	src/main/java/UninitializedLocals.java	382	8
+src/main/java/UninitializedLocals.java:150/boolean-value/0	src/main/java/UninitializedLocals.java	387	3
+src/main/java/UninitializedLocals.java:159	src/main/java/UninitializedLocals.java	405	4
+src/main/java/UninitializedLocals.java:160/boolean-value/0	src/main/java/UninitializedLocals.java	405	4

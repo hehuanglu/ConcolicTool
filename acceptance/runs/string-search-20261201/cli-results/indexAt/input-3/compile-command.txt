@@ -1,0 +1,10 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/string-search-20261201/cli-results/indexAt/input-3/classes
+-cp
+/private/tmp/jcat-string-search.88io7O/full-build/target/classes
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/string-search-20261201/cli-results/indexAt/snapshot/src/main/java/SearchCli.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/string-search-20261201/cli-results/indexAt/input-3/JcatReplay.java

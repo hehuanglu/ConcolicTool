@@ -1,0 +1,4 @@
+0	BOOLEAN_VALUE	src/main/java/BoundedQueue.java:14/boolean-value/0=false
+1	CONTROL	src/main/java/BoundedQueue.java:13=false
+2	BOOLEAN_VALUE	src/main/java/BoundedQueue.java:34/boolean-value/0=false
+3	CONTROL	src/main/java/BoundedQueue.java:33=false

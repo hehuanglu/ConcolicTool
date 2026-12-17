@@ -1,0 +1,21 @@
+src/main/java/ArrayForEachFixture.java:142/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/ArrayForEachFixture.java:145/cfg/BRANCH/eval
+src/main/java/ArrayForEachFixture.java:145
+src/main/java/ArrayForEachFixture.java:147
+src/main/java/ArrayForEachFixture.java:148/foreach.capture/0/cfg/BRANCH/eval
+src/main/java/ArrayForEachFixture.java:148/foreach.capture/0
+src/main/java/ArrayForEachFixture.java:152
+src/main/java/ArrayForEachFixture.java:148/foreach.index/0/cfg/BRANCH/eval
+src/main/java/ArrayForEachFixture.java:148/foreach.index/0
+src/main/java/ArrayForEachFixture.java:148/foreach.index/0/zero/0
+src/main/java/ArrayForEachFixture.java:148/cfg/BRANCH/for
+src/main/java/ArrayForEachFixture.java:148/foreach.condition/0
+src/main/java/ArrayForEachFixture.java:148/foreach.condition/0/index/0
+src/main/java/ArrayForEachFixture.java:148/foreach.condition/0/length/0
+src/main/java/ArrayForEachFixture.java:148/foreach.condition/0/array/0
+src/main/java/ArrayForEachFixture.java:168/cfg/BRANCH/return
+src/main/java/ArrayForEachFixture.java:169
+src/main/java/ArrayForEachFixture.java:142/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/ArrayForEachFixture.java:148/foreach.condition/0/length/0/receiver-nonnull/0=true:(BOOL != [(INT32 var:LArrayForEachFixture;.control([I)I#values#0#0), (INT32 const:0)])
+src/main/java/ArrayForEachFixture.java:148/foreach.condition/0/boolean-value/0=false:(BOOL < [(INT32 const:0), (INT32 ite [(BOOL == [(INT32 var:LArrayForEachFixture;.control([I)I#values#0#0), (INT32 const:1)]), (INT32 var:LArrayForEachFixture;.control([I)I/reference-pool/1/length), (INT32 const:0)])])
+src/main/java/ArrayForEachFixture.java:148=false:(BOOL < [(INT32 const:0), (INT32 ite [(BOOL == [(INT32 var:LArrayForEachFixture;.control([I)I#values#0#0), (INT32 const:1)]), (INT32 var:LArrayForEachFixture;.control([I)I/reference-pool/1/length), (INT32 const:0)])])

@@ -1,0 +1,4 @@
+text:java.lang.String/REFERENCE=1
+offset:int/INT32=0
+returnType=boolean
+outcome=0

@@ -1,0 +1,34 @@
+src/main/java/M3Checkpoint.java:339/cfg-entry/0/cfg/MCDC/entry
+src/main/java/M3Checkpoint.java:344/cfg/MCDC/condition
+src/main/java/M3Checkpoint.java:344
+src/main/java/M3Checkpoint.java:345
+src/main/java/M3Checkpoint.java:346
+src/main/java/M3Checkpoint.java:347/cfg/MCDC/condition
+src/main/java/M3Checkpoint.java:347
+src/main/java/M3Checkpoint.java:348
+src/main/java/M3Checkpoint.java:349
+src/main/java/M3Checkpoint.java:350/cfg/MCDC/condition
+src/main/java/M3Checkpoint.java:350
+src/main/java/M3Checkpoint.java:351
+src/main/java/M3Checkpoint.java:352
+src/main/java/M3Checkpoint.java:353
+src/main/java/M3Checkpoint.java:355/cfg/MCDC/condition
+src/main/java/M3Checkpoint.java:355
+src/main/java/M3Checkpoint.java:356
+src/main/java/M3Checkpoint.java:357
+src/main/java/M3Checkpoint.java:358
+src/main/java/M3Checkpoint.java:359
+src/main/java/M3Checkpoint.java:340/expression-logical-false/1/cfg/MCDC/return
+src/main/java/M3Checkpoint.java:341/logical-result-false/0
+src/main/java/M3Checkpoint.java:339/cfg-exit/0/cfg/MCDC/exit
+src/main/java/M3Checkpoint.java:344/boolean-value/0=true:(BOOL != [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#a#0#0), (INT32 const:0)])
+src/main/java/M3Checkpoint.java:344/mcdc-condition/0=true:(BOOL != [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#a#0#0), (INT32 const:0)])
+src/main/java/M3Checkpoint.java:347/boolean-value/0=true:(BOOL >= [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#i#0#1), (INT32 const:0)])
+src/main/java/M3Checkpoint.java:347/mcdc-condition/0=true:(BOOL >= [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#i#0#1), (INT32 const:0)])
+src/main/java/M3Checkpoint.java:352/receiver-nonnull/0=true:(BOOL != [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#a#0#0), (INT32 const:0)])
+src/main/java/M3Checkpoint.java:350/boolean-value/0=true:(BOOL < [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#i#0#1), (INT32 ite [(BOOL == [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#a#0#0), (INT32 const:1)]), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/length), (INT32 const:0)])])
+src/main/java/M3Checkpoint.java:350/mcdc-condition/0=true:(BOOL < [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#i#0#1), (INT32 ite [(BOOL == [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#a#0#0), (INT32 const:1)]), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/length), (INT32 const:0)])])
+src/main/java/M3Checkpoint.java:356/receiver-nonnull/0=true:(BOOL != [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#a#0#0), (INT32 const:0)])
+src/main/java/M3Checkpoint.java:356/index-in-bounds/0=true:(BOOL & [(BOOL >= [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#i#0#1), (INT32 const:0)]), (BOOL < [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#i#0#1), (INT32 ite [(BOOL == [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#a#0#0), (INT32 const:1)]), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/length), (INT32 const:0)])])])
+src/main/java/M3Checkpoint.java:355/boolean-value/0=false:(BOOL != [(INT32 array-select [(INT32_ARRAY array-ite [(BOOL == [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#a#0#0), (INT32 const:1)]), (INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/0)]), (INT32 const:1), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/1)]), (INT32 const:2), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/2)]), (INT32 const:3), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/3)]), (INT32 const:4), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/4)]), (INT32 const:5), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/5)]), (INT32 const:6), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/6)]), (INT32 const:7), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/7)]), (INT32_ARRAY array-zero)]), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z#i#0#1)]), (INT32 const:0)])
+src/main/java/M3Checkpoint.java:355/mcdc-condition/0=false:(BOOL != [(INT32 array-select [(INT32_ARRAY array-ite [(BOOL == [(INT32 var:LM3Checkpoint;.byteGuard([BI)Z#a#0#0), (INT32 const:1)]), (INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/0)]), (INT32 const:1), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/1)]), (INT32 const:2), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/2)]), (INT32 const:3), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/3)]), (INT32 const:4), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/4)]), (INT32 const:5), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/5)]), (INT32 const:6), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/6)]), (INT32 const:7), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z/reference-pool/1/element/7)]), (INT32_ARRAY array-zero)]), (INT32 var:LM3Checkpoint;.byteGuard([BI)Z#i#0#1)]), (INT32 const:0)])

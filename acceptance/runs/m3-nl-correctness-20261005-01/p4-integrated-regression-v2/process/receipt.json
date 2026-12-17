@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "acceptance/harness",
+    "-p",
+    "test_nl_smt_check.py"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791191362.87989,
+  "durationSeconds": 2.283560037612915,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

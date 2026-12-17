@@ -1,1 +1,0 @@
-public class JcatReplay {public static void main(String[] args) {boolean caught=false; try {LongExpressions.division(0L);} catch (ArithmeticException expected) {caught=true;} if(!caught) throw new AssertionError("EXPECTED_ARITHMETIC_EXCEPTION");System.out.println("JAVA_REPLAY_PASS");}}

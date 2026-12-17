@@ -1,0 +1,7 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/LogicalAssignment.java:20/short-circuit/1	src/main/java/LogicalAssignment.java	108	6
+src/main/java/LogicalAssignment.java:24/mcdc-condition/0	src/main/java/LogicalAssignment.java	118	12
+src/main/java/LogicalAssignment.java:21/boolean-value/0	src/main/java/LogicalAssignment.java	108	6
+src/main/java/LogicalAssignment.java:24/boolean-value/0	src/main/java/LogicalAssignment.java	118	12
+src/main/java/LogicalAssignment.java:26/operator/1/divisor-nonzero/0	src/main/java/LogicalAssignment.java	124	1
+src/main/java/LogicalAssignment.java:31/boolean-value/0	src/main/java/LogicalAssignment.java	147	8

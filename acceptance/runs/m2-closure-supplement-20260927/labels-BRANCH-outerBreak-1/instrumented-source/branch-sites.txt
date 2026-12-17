@@ -1,0 +1,3 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/ChainedLabels.java:54	src/main/java/ChainedLabels.java	329	3
+src/main/java/ChainedLabels.java:55/boolean-value/0	src/main/java/ChainedLabels.java	329	3

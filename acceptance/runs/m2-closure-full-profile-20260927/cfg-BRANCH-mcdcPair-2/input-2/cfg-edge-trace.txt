@@ -1,0 +1,7 @@
+src/main/java/CfgControls.java:196/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/CfgControls.java:199/cfg/BRANCH/condition/edge/TRUE/0
+src/main/java/CfgControls.java:202/cfg/BRANCH/condition/edge/FALSE/1
+src/main/java/CfgControls.java:198/expression-logical-false/1/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/CfgControls.java:197/cfg/BRANCH/if/edge/FALSE/1
+src/main/java/CfgControls.java:197/decision-outcome-false/0/cfg/BRANCH/outcome-false/edge/NORMAL/0
+src/main/java/CfgControls.java:207/cfg/BRANCH/return/edge/RETURN/0

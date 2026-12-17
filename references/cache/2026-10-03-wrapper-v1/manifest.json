@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "revision": "java11-wrapper-v1",
+  "sources": [
+    {
+      "file": "Boolean.html",
+      "url": "https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Boolean.html",
+      "effectiveUrl": "https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Boolean.html",
+      "status": 200,
+      "fetchedUtc": "2026-10-03T08:17:02.756927+00:00",
+      "bytes": 41065,
+      "sha256": "34ede21247d2bede5a207064a1728b9bc1b88d356a37ef848235707a69ca9fa5"
+    },
+    {
+      "file": "Character.html",
+      "url": "https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Character.html",
+      "effectiveUrl": "https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Character.html",
+      "status": 200,
+      "fetchedUtc": "2026-10-03T08:17:03.283800+00:00",
+      "bytes": 275669,
+      "sha256": "ecc0161e50e1793d9987b1b1998e1f60593b53e3cc80f549349862b6c802b17c"
+    },
+    {
+      "file": "Math.html",
+      "url": "https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Math.html",
+      "effectiveUrl": "https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Math.html",
+      "status": 200,
+      "fetchedUtc": "2026-10-03T08:17:03.812827+00:00",
+      "bytes": 148877,
+      "sha256": "b2dd8e2b5ba33256e062c7f4b15f5265b7d10b70e047df361f52b5d11cef2437"
+    },
+    {
+      "file": "Integer.java",
+      "origin": "/Library/Java/JavaVirtualMachines/jdk-11.0.27.jdk/Contents/Home/lib/src.zip",
+      "archiveSha256": "e5044b267c803ef0231ba9a2e252077f574b09be35c716d00af44b7a9fb38d23",
+      "entry": "java.base/java/lang/Integer.java",
+      "bytes": 70485,
+      "sha256": "6a2060e23c71529615a1dfad445a56ae090d17692439b9d552fda454849078cd"
+    },
+    {
+      "file": "Boolean.java",
+      "origin": "/Library/Java/JavaVirtualMachines/jdk-11.0.27.jdk/Contents/Home/lib/src.zip",
+      "archiveSha256": "e5044b267c803ef0231ba9a2e252077f574b09be35c716d00af44b7a9fb38d23",
+      "entry": "java.base/java/lang/Boolean.java",
+      "bytes": 11306,
+      "sha256": "1300382ec04036be3b3f4e0b2bbc1063f29a7a90e1c51baaf33d609210138548"
+    },
+    {
+      "file": "Character.java",
+      "origin": "/Library/Java/JavaVirtualMachines/jdk-11.0.27.jdk/Contents/Home/lib/src.zip",
+      "archiveSha256": "e5044b267c803ef0231ba9a2e252077f574b09be35c716d00af44b7a9fb38d23",
+      "entry": "java.base/java/lang/Character.java",
+      "bytes": 427765,
+      "sha256": "c27a6b3b919e1378f467d3c0068685d93f2469c434d4c4bdca13c131103dc533"
+    },
+    {
+      "file": "Math.java",
+      "origin": "/Library/Java/JavaVirtualMachines/jdk-11.0.27.jdk/Contents/Home/lib/src.zip",
+      "archiveSha256": "e5044b267c803ef0231ba9a2e252077f574b09be35c716d00af44b7a9fb38d23",
+      "entry": "java.base/java/lang/Math.java",
+      "bytes": 105489,
+      "sha256": "e8f946ec3c828d129c6e2bfa89ef6766fde0fb454ccd212d021d68573725828b"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+STMT src/main/java/ConditionConsumers.java:12 block
+STMT src/main/java/ConditionConsumers.java:13 block
+STMT src/main/java/ConditionConsumers.java:15 eval
+EXPR src/main/java/ConditionConsumers.java:15 INT32 assign LConditionConsumers;.ifLeaf(I)I#r 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:17 INT32 literal  0 storage=int
+STMT src/main/java/ConditionConsumers.java:18 if
+EXPR src/main/java/ConditionConsumers.java:19 BOOL &&  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:20 BOOL >  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:22 INT32 ?:  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:23 BOOL >  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:24 INT32 variable LConditionConsumers;.ifLeaf(I)I#x#0#0 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:25 INT32 literal  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:26 INT32 pre++ LConditionConsumers;.ifLeaf(I)I#r 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:28 INT32 pre-- LConditionConsumers;.ifLeaf(I)I#r 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:30 INT32 literal  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:31 BOOL >  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:33 INT32 ?:  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:34 BOOL <  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:35 INT32 variable LConditionConsumers;.ifLeaf(I)I#x#0#0 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:36 INT32 literal  2 storage=int
+EXPR src/main/java/ConditionConsumers.java:37 INT32 pre++ LConditionConsumers;.ifLeaf(I)I#r 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:39 INT32 pre-- LConditionConsumers;.ifLeaf(I)I#r 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:41 INT32 literal  0 storage=int
+STMT src/main/java/ConditionConsumers.java:42 return
+EXPR src/main/java/ConditionConsumers.java:43 INT32 variable LConditionConsumers;.ifLeaf(I)I#r 0 storage=int
+STMT src/main/java/ConditionConsumers.java:18/else.empty/0 block
+STMT src/main/java/ConditionConsumers.java:44 return
+EXPR src/main/java/ConditionConsumers.java:45 INT32 +  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:46 INT32 variable LConditionConsumers;.ifLeaf(I)I#r 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:47 INT32 literal  10 storage=int

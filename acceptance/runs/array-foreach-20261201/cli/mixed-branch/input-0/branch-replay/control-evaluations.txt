@@ -1,0 +1,9 @@
+0	src/main/java/ArrayForEachFixture.java:1103/short-circuit/1=true
+1	src/main/java/ArrayForEachFixture.java:1106/mcdc-condition/0=false
+2	src/main/java/ArrayForEachFixture.java:1102=false
+3	src/main/java/ArrayForEachFixture.java:1103/short-circuit/1=true
+4	src/main/java/ArrayForEachFixture.java:1106/mcdc-condition/0=false
+5	src/main/java/ArrayForEachFixture.java:1102=false
+6	src/main/java/ArrayForEachFixture.java:1103/short-circuit/1=true
+7	src/main/java/ArrayForEachFixture.java:1106/mcdc-condition/0=true
+8	src/main/java/ArrayForEachFixture.java:1102=true

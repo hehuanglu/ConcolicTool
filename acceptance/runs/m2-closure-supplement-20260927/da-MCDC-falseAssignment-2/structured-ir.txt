@@ -1,0 +1,21 @@
+STMT src/main/java/DefiniteAssignment.java:133 block
+STMT src/main/java/DefiniteAssignment.java:134 block
+STMT src/main/java/DefiniteAssignment.java:136 declare
+EXPR src/main/java/DefiniteAssignment.java:136 BOOL declare LDefiniteAssignment;.falseAssignment(I)I#b 0 storage=boolean
+STMT src/main/java/DefiniteAssignment.java:138 if
+EXPR src/main/java/DefiniteAssignment.java:139 BOOL ||  0 storage=boolean
+EXPR src/main/java/DefiniteAssignment.java:140 BOOL >  0 storage=boolean
+EXPR src/main/java/DefiniteAssignment.java:141 INT32 variable LDefiniteAssignment;.falseAssignment(I)I#x#0#0 0 storage=int
+EXPR src/main/java/DefiniteAssignment.java:142 INT32 literal  0 storage=int
+EXPR src/main/java/DefiniteAssignment.java:144 BOOL assign LDefiniteAssignment;.falseAssignment(I)I#b 0 storage=boolean
+EXPR src/main/java/DefiniteAssignment.java:146 BOOL <  0 storage=boolean
+EXPR src/main/java/DefiniteAssignment.java:147 INT32 variable LDefiniteAssignment;.falseAssignment(I)I#x#0#0 0 storage=int
+EXPR src/main/java/DefiniteAssignment.java:148 INT32 literal  0 storage=int
+STMT src/main/java/DefiniteAssignment.java:149 return
+EXPR src/main/java/DefiniteAssignment.java:150 INT32 literal  1 storage=int
+STMT src/main/java/DefiniteAssignment.java:138/else.empty/0 block
+STMT src/main/java/DefiniteAssignment.java:151 return
+EXPR src/main/java/DefiniteAssignment.java:152 INT32 ?:  0 storage=int
+EXPR src/main/java/DefiniteAssignment.java:153 BOOL variable LDefiniteAssignment;.falseAssignment(I)I#b 0 storage=boolean
+EXPR src/main/java/DefiniteAssignment.java:154 INT32 literal  2 storage=int
+EXPR src/main/java/DefiniteAssignment.java:155 INT32 literal  0 storage=int

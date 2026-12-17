@@ -1,0 +1,4 @@
+ccb150b865bee98893a8e5c4cc254cc93a4e2fe1e1504eeb51adb44ea8868a3f
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.TheAlgorithms/java
+Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java:f75bc478dfa72e274337526b7c131f7fcc2eb7f8c16d9f83947c5203f54677fc

@@ -1,0 +1,37 @@
+{
+  "id": "0e534b12cd8743ae88d9cbec92df2bf8",
+  "filename": "FibonacciNumbers.java",
+  "sha256": "91dfa93709b9d1068ff2b7e562efd202a8b5a045343d6ad6a8d281f99982bb3e",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-live-20260927-fibonacci-fix/upload-0e534b12cd8743ae88d9cbec92df2bf8/upload/FibonacciNumbers.java",
+  "methods": [
+    {
+      "signature": "com.github.pedrovgs.problem7.FibonacciNumbers#getIterative(J)J",
+      "label": "com.github.pedrovgs.problem7.FibonacciNumbers.getIterative(long) → long",
+      "limitation": "UNSUPPORTED_M2: MethodDeclaration @ 1931"
+    },
+    {
+      "signature": "com.github.pedrovgs.problem7.FibonacciNumbers#getRecursive(J)J",
+      "label": "com.github.pedrovgs.problem7.FibonacciNumbers.getRecursive(long) → long",
+      "limitation": "UNSUPPORTED_M2: MethodDeclaration @ 1401"
+    },
+    {
+      "signature": "com.github.pedrovgs.problem7.FibonacciNumbers#getRecursiveWithCaching(I)J",
+      "label": "com.github.pedrovgs.problem7.FibonacciNumbers.getRecursiveWithCaching(int) → long",
+      "limitation": "UNSUPPORTED_M2: MethodDeclaration @ 2505"
+    },
+    {
+      "signature": "com.github.pedrovgs.problem7.FibonacciNumbers#validateInput(J)V",
+      "label": "com.github.pedrovgs.problem7.FibonacciNumbers.validateInput(long) → void",
+      "limitation": "UNSUPPORTED_M2: MethodDeclaration @ 3603"
+    }
+  ],
+  "diagnostics": [
+    "UNSUPPORTED_IMPLICIT_RECEIVER: com.github.pedrovgs.problem7.FibonacciNumbers#validateInput(J)V",
+    "UNSUPPORTED_IMPLICIT_RECEIVER: com.github.pedrovgs.problem7.FibonacciNumbers#getRecursive(J)J",
+    "UNSUPPORTED_IMPLICIT_RECEIVER: com.github.pedrovgs.problem7.FibonacciNumbers#getRecursive(J)J",
+    "UNSUPPORTED_IMPLICIT_RECEIVER: com.github.pedrovgs.problem7.FibonacciNumbers#validateInput(J)V",
+    "UNSUPPORTED_IMPLICIT_RECEIVER: com.github.pedrovgs.problem7.FibonacciNumbers#validateInput(J)V",
+    "UNSUPPORTED_IMPLICIT_RECEIVER: com.github.pedrovgs.problem7.FibonacciNumbers#getRecursiveWithCaching(I)J",
+    "UNSUPPORTED_IMPLICIT_RECEIVER: com.github.pedrovgs.problem7.FibonacciNumbers#getRecursiveWithCaching(I)J"
+  ]
+}

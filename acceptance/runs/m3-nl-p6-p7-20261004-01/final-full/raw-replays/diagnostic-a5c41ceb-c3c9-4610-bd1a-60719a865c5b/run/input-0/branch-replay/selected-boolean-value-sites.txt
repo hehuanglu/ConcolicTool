@@ -1,0 +1,1 @@
+src/main/java/Sample.java:15/boolean-value/0

@@ -1,0 +1,45 @@
+{
+  "verdict": "NO_DIRECT_REFERENCES_FOUND",
+  "files": [
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/main/java/jcat/domain/ConcolicExplorer.java",
+      "sha256": "b87fe71809c02d3099909d61903f57414602bea80a0fbee99b9ddceaad5bceed"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/main/java/jcat/domain/ControlFlowGraph.java",
+      "sha256": "18ef8245b3f1b5377b3351019d8864849d6f6e924ef28a5648ed442bcca987f1"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/main/java/jcat/domain/JavaPrimitive.java",
+      "sha256": "e5d8c66b90b882bfb77e178168f9857deec1a45e428ebddf5b818fe1164e6589"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/main/java/jcat/domain/McDcReport.java",
+      "sha256": "d0708d8fc552e5436bccf0dc4130ecd8978651a7583ff50bb4afa74987fea197"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/main/java/jcat/domain/PrimitiveExecution.java",
+      "sha256": "dcad386070ed3cf8fab364423e58575a6bfbdb1c0bb06d742a2d29c98e411570"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/main/java/jcat/domain/PrimitiveIr.java",
+      "sha256": "bcfdc4d9bd30965b4e198c85d8d9fffa651fcb16913b0145e94239ca1e43e60a"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/main/java/jcat/domain/Semantics.java",
+      "sha256": "4f03f40f111f2c4d7a933842aade5c8fa458178b6e55de53e9c3a15bc62da8f5"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/main/java/jcat/domain/SolverContract.java",
+      "sha256": "176c97b0ffec812ee881318fff39b426e1d9e59847e0969393118564822a790e"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/main/java/jcat/domain/Terms.java",
+      "sha256": "4442c19815b8c2b7bccd59e3e1b4d49295aa44e5d76a613bb515e077351a4a17"
+    }
+  ],
+  "violations": [],
+  "inconclusive": [],
+  "semanticCorrectness": "NOT_CERTIFIED",
+  "transitiveDependencies": "NOT_CHECKED"
+}

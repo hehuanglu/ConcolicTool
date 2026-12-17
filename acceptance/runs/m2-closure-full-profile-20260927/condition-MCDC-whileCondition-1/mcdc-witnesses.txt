@@ -1,0 +1,4 @@
+policy=MASKING_SHORT_CIRCUIT
+scope=observed-witness-pairs;not-infeasibility-proof
+NOT_WITNESSED	src/main/java/ConditionConsumers.java:65/loop-decision	src/main/java/ConditionConsumers.java:65/cfg/MCDC/while
+NOT_WITNESSED	src/main/java/ConditionConsumers.java:68/expression-decision	src/main/java/ConditionConsumers.java:68/cfg/MCDC/ternary-condition

@@ -1,0 +1,1336 @@
+{
+  "schemaVersion": 1,
+  "status": "COMPLETE_MANIFEST_REPORT_REVIEW",
+  "rawSummarySha256": "24aa9f799ff03a22611894b59d89341730f6b371844c8a08cf611dbb5ef84906",
+  "replayIntegrityAuditSha256": "52f5f31f2baab7c635036aa13518b1b3dee6e2429234b2410d4c369106e3b1f9",
+  "rawAttemptCounts": {
+    "ERROR": 31,
+    "OBSERVED_BOUNDED_COVERAGE": 69
+  },
+  "reportAttemptCounts": {
+    "ERROR": 33,
+    "OBSERVED_BOUNDED_COVERAGE": 67
+  },
+  "additionalErrorAttempts": [
+    "d064-BRANCH",
+    "d064-MCDC"
+  ],
+  "attempts": [
+    {
+      "attemptId": "d000-BRANCH",
+      "declarationId": "Array.GeeksForGeeks/java/BinarySearch.java:33",
+      "selector": "BinarySearch#binarySearch([II)I",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "EVIDENCE_ERROR: AssertionError()"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d000-BRANCH/output"
+    },
+    {
+      "attemptId": "d000-MCDC",
+      "declarationId": "Array.GeeksForGeeks/java/BinarySearch.java:33",
+      "selector": "BinarySearch#binarySearch([II)I",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "EVIDENCE_ERROR: AssertionError()"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d000-MCDC/output"
+    },
+    {
+      "attemptId": "d001-BRANCH",
+      "declarationId": "Array.GeeksForGeeks/java/BubbleSort.java:75",
+      "selector": "BubbleSort#bubbleSort([I)[I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "12.50%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "12.50%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d001-BRANCH/output"
+    },
+    {
+      "attemptId": "d001-MCDC",
+      "declarationId": "Array.GeeksForGeeks/java/BubbleSort.java:75",
+      "selector": "BubbleSort#bubbleSort([I)[I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d001-MCDC/output"
+    },
+    {
+      "attemptId": "d003-BRANCH",
+      "declarationId": "Array.GeeksForGeeks/java/InsertionSort.java:38",
+      "selector": "InsertionSort#sort([I)[I",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "EVIDENCE_ERROR: AssertionError()"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d003-BRANCH/output"
+    },
+    {
+      "attemptId": "d003-MCDC",
+      "declarationId": "Array.GeeksForGeeks/java/InsertionSort.java:38",
+      "selector": "InsertionSort#sort([I)[I",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "EVIDENCE_ERROR: AssertionError()"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d003-MCDC/output"
+    },
+    {
+      "attemptId": "d004-BRANCH",
+      "declarationId": "Array.GeeksForGeeks/java/LinearSearch.java:34",
+      "selector": "LinearSearch#search([II)I",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "EVIDENCE_ERROR: AssertionError()"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d004-BRANCH/output"
+    },
+    {
+      "attemptId": "d004-MCDC",
+      "declarationId": "Array.GeeksForGeeks/java/LinearSearch.java:34",
+      "selector": "LinearSearch#search([II)I",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "EVIDENCE_ERROR: AssertionError()"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d004-MCDC/output"
+    },
+    {
+      "attemptId": "d005-BRANCH",
+      "declarationId": "Array.GeeksForGeeks/java/SelectionSort.java:37",
+      "selector": "SelectionSort#selectionSort([I)[I",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "EVIDENCE_ERROR: AssertionError()"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d005-BRANCH/output"
+    },
+    {
+      "attemptId": "d005-MCDC",
+      "declarationId": "Array.GeeksForGeeks/java/SelectionSort.java:37",
+      "selector": "SelectionSort#selectionSort([I)[I",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "EVIDENCE_ERROR: AssertionError()"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d005-MCDC/output"
+    },
+    {
+      "attemptId": "d006-BRANCH",
+      "declarationId": "Array.LeetCode/java/AlternatingGroupsI.java:31",
+      "selector": "AlternatingGroupsI#numberOfAlternatingGroups([I)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "55.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "55.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d006-BRANCH/output"
+    },
+    {
+      "attemptId": "d006-MCDC",
+      "declarationId": "Array.LeetCode/java/AlternatingGroupsI.java:31",
+      "selector": "AlternatingGroupsI#numberOfAlternatingGroups([I)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "28.57%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "28.57%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d006-MCDC/output"
+    },
+    {
+      "attemptId": "d007-BRANCH",
+      "declarationId": "Array.LeetCode/java/AntontheBoundary.java:29",
+      "selector": "AntontheBoundary#returnToBoundaryCount([I)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "25.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "25.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d007-BRANCH/output"
+    },
+    {
+      "attemptId": "d007-MCDC",
+      "declarationId": "Array.LeetCode/java/AntontheBoundary.java:29",
+      "selector": "AntontheBoundary#returnToBoundaryCount([I)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d007-MCDC/output"
+    },
+    {
+      "attemptId": "d010-BRANCH",
+      "declarationId": "Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:60",
+      "selector": "AverageValueofEvenNumbersThatAreDivisiblebyThree#averageValue([I)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "20.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "20.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d010-BRANCH/output"
+    },
+    {
+      "attemptId": "d010-MCDC",
+      "declarationId": "Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:60",
+      "selector": "AverageValueofEvenNumbersThatAreDivisiblebyThree#averageValue([I)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d010-MCDC/output"
+    },
+    {
+      "attemptId": "d011-BRANCH",
+      "declarationId": "Array.LeetCode/java/ConcatenationofArray.java:32",
+      "selector": "ConcatenationofArray#getConcatenation([I)[I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "50.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "50.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d011-BRANCH/output"
+    },
+    {
+      "attemptId": "d011-MCDC",
+      "declarationId": "Array.LeetCode/java/ConcatenationofArray.java:32",
+      "selector": "ConcatenationofArray#getConcatenation([I)[I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d011-MCDC/output"
+    },
+    {
+      "attemptId": "d012-BRANCH",
+      "declarationId": "Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java:62",
+      "selector": "CountElementsWithStrictlySmallerandGreaterElements#countElements([I)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d012-BRANCH/output"
+    },
+    {
+      "attemptId": "d012-MCDC",
+      "declarationId": "Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java:62",
+      "selector": "CountElementsWithStrictlySmallerandGreaterElements#countElements([I)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d012-MCDC/output"
+    },
+    {
+      "attemptId": "d024-BRANCH",
+      "declarationId": "Array.TheAlgorithms/java/CountFriendsPairing.java:464",
+      "selector": "CountFriendsPairing#countFriendsPairing(I[I)Z",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "33.33%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "33.33%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d024-BRANCH/output"
+    },
+    {
+      "attemptId": "d024-MCDC",
+      "declarationId": "Array.TheAlgorithms/java/CountFriendsPairing.java:464",
+      "selector": "CountFriendsPairing#countFriendsPairing(I[I)Z",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d024-MCDC/output"
+    },
+    {
+      "attemptId": "d026-BRANCH",
+      "declarationId": "Array.TheAlgorithms/java/CountNiceSubarrays.java:469",
+      "selector": "CountNiceSubarrays#countNiceSubarrays([II)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "8.33%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "8.33%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d026-BRANCH/output"
+    },
+    {
+      "attemptId": "d026-MCDC",
+      "declarationId": "Array.TheAlgorithms/java/CountNiceSubarrays.java:469",
+      "selector": "CountNiceSubarrays#countNiceSubarrays([II)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d026-MCDC/output"
+    },
+    {
+      "attemptId": "d039-BRANCH",
+      "declarationId": "Array.TheAlgorithms/java/HowManyTimesRotated.java:1447",
+      "selector": "HowManyTimesRotated#rotated([I)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "5.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "5.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d039-BRANCH/output"
+    },
+    {
+      "attemptId": "d039-MCDC",
+      "declarationId": "Array.TheAlgorithms/java/HowManyTimesRotated.java:1447",
+      "selector": "HowManyTimesRotated#rotated([I)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d039-MCDC/output"
+    },
+    {
+      "attemptId": "d040-BRANCH",
+      "declarationId": "Array.TheAlgorithms/java/InterpolationSearch.java:916",
+      "selector": "InterpolationSearch#find([II)I",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "SOLVER_UNKNOWN_OR_ERROR"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d040-BRANCH/output"
+    },
+    {
+      "attemptId": "d040-MCDC",
+      "declarationId": "Array.TheAlgorithms/java/InterpolationSearch.java:916",
+      "selector": "InterpolationSearch#find([II)I",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d040-MCDC/output"
+    },
+    {
+      "attemptId": "d042-BRANCH",
+      "declarationId": "Array.TheAlgorithms/java/KadaneAlgorithm.java:383",
+      "selector": "KadaneAlgorithm#maxSum([II)Z",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d042-BRANCH/output"
+    },
+    {
+      "attemptId": "d042-MCDC",
+      "declarationId": "Array.TheAlgorithms/java/KadaneAlgorithm.java:383",
+      "selector": "KadaneAlgorithm#maxSum([II)Z",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d042-MCDC/output"
+    },
+    {
+      "attemptId": "d051-BRANCH",
+      "declarationId": "Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java:505",
+      "selector": "LongestSubarrayWithSumLessOrEqualToK#longestSubarrayWithSumLEK([II)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "12.50%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "12.50%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d051-BRANCH/output"
+    },
+    {
+      "attemptId": "d051-MCDC",
+      "declarationId": "Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java:505",
+      "selector": "LongestSubarrayWithSumLessOrEqualToK#longestSubarrayWithSumLEK([II)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d051-MCDC/output"
+    },
+    {
+      "attemptId": "d053-BRANCH",
+      "declarationId": "Array.TheAlgorithms/java/MaxSumKSizeSubarray.java:441",
+      "selector": "MaxSumKSizeSubarray#maxSumKSizeSubarray([II)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "83.33%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "83.33%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d053-BRANCH/output"
+    },
+    {
+      "attemptId": "d053-MCDC",
+      "declarationId": "Array.TheAlgorithms/java/MaxSumKSizeSubarray.java:441",
+      "selector": "MaxSumKSizeSubarray#maxSumKSizeSubarray([II)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "66.67%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "66.67%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d053-MCDC/output"
+    },
+    {
+      "attemptId": "d055-BRANCH",
+      "declarationId": "Array.TheAlgorithms/java/MaximumProductSubarray.java:837",
+      "selector": "MaximumProductSubarray#maxProduct([I)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "40.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "40.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d055-BRANCH/output"
+    },
+    {
+      "attemptId": "d055-MCDC",
+      "declarationId": "Array.TheAlgorithms/java/MaximumProductSubarray.java:837",
+      "selector": "MaximumProductSubarray#maxProduct([I)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d055-MCDC/output"
+    },
+    {
+      "attemptId": "d057-BRANCH",
+      "declarationId": "Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java:419",
+      "selector": "MaximumSumOfNonAdjacentElements#getMaxSumApproach1([I)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "16.67%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "16.67%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d057-BRANCH/output"
+    },
+    {
+      "attemptId": "d057-MCDC",
+      "declarationId": "Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java:419",
+      "selector": "MaximumSumOfNonAdjacentElements#getMaxSumApproach1([I)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d057-MCDC/output"
+    },
+    {
+      "attemptId": "d058-BRANCH",
+      "declarationId": "Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java:1635",
+      "selector": "MaximumSumOfNonAdjacentElements#getMaxSumApproach2([I)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "16.67%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "16.67%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d058-BRANCH/output"
+    },
+    {
+      "attemptId": "d058-MCDC",
+      "declarationId": "Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java:1635",
+      "selector": "MaximumSumOfNonAdjacentElements#getMaxSumApproach2([I)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d058-MCDC/output"
+    },
+    {
+      "attemptId": "d060-BRANCH",
+      "declarationId": "Array.TheAlgorithms/java/MinSumKSizeSubarray.java:557",
+      "selector": "MinSumKSizeSubarray#minSumKSizeSubarray([II)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "83.33%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "83.33%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d060-BRANCH/output"
+    },
+    {
+      "attemptId": "d060-MCDC",
+      "declarationId": "Array.TheAlgorithms/java/MinSumKSizeSubarray.java:557",
+      "selector": "MinSumKSizeSubarray#minSumKSizeSubarray([II)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "66.67%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "66.67%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d060-MCDC/output"
+    },
+    {
+      "attemptId": "d064-BRANCH",
+      "declarationId": "Array.TheAlgorithms/java/NewManShanksPrime.java:757",
+      "selector": "NewManShanksPrime#nthManShanksPrime(II)Z",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "MISSING_ACTUAL_TYPED_OUTCOME_RECORD; primitive-only replay has assertions/marker but no independent typed observation artifact"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d064-BRANCH/output"
+    },
+    {
+      "attemptId": "d064-MCDC",
+      "declarationId": "Array.TheAlgorithms/java/NewManShanksPrime.java:757",
+      "selector": "NewManShanksPrime#nthManShanksPrime(II)Z",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "MISSING_ACTUAL_TYPED_OUTCOME_RECORD; primitive-only replay has assertions/marker but no independent typed observation artifact"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d064-MCDC/output"
+    },
+    {
+      "attemptId": "d066-BRANCH",
+      "declarationId": "Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java:741",
+      "selector": "OrderAgnosticBinarySearch#binSearchAlgo([IIII)I",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d066-BRANCH/output"
+    },
+    {
+      "attemptId": "d066-MCDC",
+      "declarationId": "Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java:741",
+      "selector": "OrderAgnosticBinarySearch#binSearchAlgo([IIII)I",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "NO_COMPLETE_TYPED_REPLAY",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d066-MCDC/output"
+    },
+    {
+      "attemptId": "d092-BRANCH",
+      "declarationId": "Array.TheAlgorithms/java/WineProblem.java:3933",
+      "selector": "WineProblem#isPalindrome([I)Z",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "40.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "40.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d092-BRANCH/output"
+    },
+    {
+      "attemptId": "d092-MCDC",
+      "declarationId": "Array.TheAlgorithms/java/WineProblem.java:3933",
+      "selector": "WineProblem#isPalindrome([I)Z",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d092-MCDC/output"
+    },
+    {
+      "attemptId": "d094-BRANCH",
+      "declarationId": "String.GeeksForGeeks/java/CheckForRotation.java:36",
+      "selector": "CheckForRotation#computeLPSArray(Ljava/lang/String;)[I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "83.33%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "83.33%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d094-BRANCH/output"
+    },
+    {
+      "attemptId": "d094-MCDC",
+      "declarationId": "String.GeeksForGeeks/java/CheckForRotation.java:36",
+      "selector": "CheckForRotation#computeLPSArray(Ljava/lang/String;)[I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "66.67%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "66.67%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d094-MCDC/output"
+    },
+    {
+      "attemptId": "d096-BRANCH",
+      "declarationId": "String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java:59",
+      "selector": "FirstNonRepeatingCharacterOfGivenString#nonRep(Ljava/lang/String;)C",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d096-BRANCH/output"
+    },
+    {
+      "attemptId": "d096-MCDC",
+      "declarationId": "String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java:59",
+      "selector": "FirstNonRepeatingCharacterOfGivenString#nonRep(Ljava/lang/String;)C",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d096-MCDC/output"
+    },
+    {
+      "attemptId": "d098-BRANCH",
+      "declarationId": "String.GeeksForGeeks/java/IsomorphicStrings.java:37",
+      "selector": "IsomorphicStrings#areIsomorphic1(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "62.50%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "62.50%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d098-BRANCH/output"
+    },
+    {
+      "attemptId": "d098-MCDC",
+      "declarationId": "String.GeeksForGeeks/java/IsomorphicStrings.java:37",
+      "selector": "IsomorphicStrings#areIsomorphic1(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "16.67%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "16.67%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d098-MCDC/output"
+    },
+    {
+      "attemptId": "d100-BRANCH",
+      "declarationId": "String.GeeksForGeeks/java/KthNonRepeatingCharacter.java:44",
+      "selector": "KthNonRepeatingCharacter#kthNonRepeatingChar(Ljava/lang/String;I)C",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "NO_COMPLETE_TYPED_REPLAY",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d100-BRANCH/output"
+    },
+    {
+      "attemptId": "d100-MCDC",
+      "declarationId": "String.GeeksForGeeks/java/KthNonRepeatingCharacter.java:44",
+      "selector": "KthNonRepeatingCharacter#kthNonRepeatingChar(Ljava/lang/String;I)C",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "NO_COMPLETE_TYPED_REPLAY",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d100-MCDC/output"
+    },
+    {
+      "attemptId": "d104-BRANCH",
+      "declarationId": "String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java:53",
+      "selector": "ShortestPath2PrintAStringOnScreen#FindPath(Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "10.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "10.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d104-BRANCH/output"
+    },
+    {
+      "attemptId": "d104-MCDC",
+      "declarationId": "String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java:53",
+      "selector": "ShortestPath2PrintAStringOnScreen#FindPath(Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d104-MCDC/output"
+    },
+    {
+      "attemptId": "d105-BRANCH",
+      "declarationId": "String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:54",
+      "selector": "SplitStringIntoFourDistinctStrings#isPossible(Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d105-BRANCH/output"
+    },
+    {
+      "attemptId": "d105-MCDC",
+      "declarationId": "String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:54",
+      "selector": "SplitStringIntoFourDistinctStrings#isPossible(Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d105-MCDC/output"
+    },
+    {
+      "attemptId": "d108-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0008.java:22",
+      "selector": "prob_0008#myAtoi(Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d108-BRANCH/output"
+    },
+    {
+      "attemptId": "d108-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0008.java:22",
+      "selector": "prob_0008#myAtoi(Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d108-MCDC/output"
+    },
+    {
+      "attemptId": "d110-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0028.java:22",
+      "selector": "prob_0028#strStr(Ljava/lang/String;Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "EVIDENCE_ERROR: AssertionError()"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d110-BRANCH/output"
+    },
+    {
+      "attemptId": "d110-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0028.java:22",
+      "selector": "prob_0028#strStr(Ljava/lang/String;Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "EVIDENCE_ERROR: AssertionError()"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d110-MCDC/output"
+    },
+    {
+      "attemptId": "d111-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0032.java:22",
+      "selector": "prob_0032#longestValidParentheses(Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "83.33%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "83.33%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d111-BRANCH/output"
+    },
+    {
+      "attemptId": "d111-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0032.java:22",
+      "selector": "prob_0032#longestValidParentheses(Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "60.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "60.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d111-MCDC/output"
+    },
+    {
+      "attemptId": "d116-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0165.java:22",
+      "selector": "prob_0165#compareVersion(Ljava/lang/String;Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "SOLVER_UNKNOWN_OR_ERROR"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d116-BRANCH/output"
+    },
+    {
+      "attemptId": "d116-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0165.java:22",
+      "selector": "prob_0165#compareVersion(Ljava/lang/String;Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "NO_COMPLETE_TYPED_REPLAY",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d116-MCDC/output"
+    },
+    {
+      "attemptId": "d117-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0171.java:22",
+      "selector": "prob_0171#titleToNumber(Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d117-BRANCH/output"
+    },
+    {
+      "attemptId": "d117-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0171.java:22",
+      "selector": "prob_0171#titleToNumber(Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d117-MCDC/output"
+    },
+    {
+      "attemptId": "d122-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0246.java:22",
+      "selector": "prob_0246#isStrobogrammatic(Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d122-BRANCH/output"
+    },
+    {
+      "attemptId": "d122-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0246.java:22",
+      "selector": "prob_0246#isStrobogrammatic(Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d122-MCDC/output"
+    },
+    {
+      "attemptId": "d124-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0344.java:22",
+      "selector": "prob_0344#reverseString([C)V",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "50.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "50.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d124-BRANCH/output"
+    },
+    {
+      "attemptId": "d124-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0344.java:22",
+      "selector": "prob_0344#reverseString([C)V",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "0.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "0.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d124-MCDC/output"
+    },
+    {
+      "attemptId": "d128-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0392.java:22",
+      "selector": "prob_0392#isSubsequence(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d128-BRANCH/output"
+    },
+    {
+      "attemptId": "d128-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0392.java:22",
+      "selector": "prob_0392#isSubsequence(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "NO_COMPLETE_TYPED_REPLAY",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d128-MCDC/output"
+    },
+    {
+      "attemptId": "d133-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0521.java:22",
+      "selector": "prob_0521#findLUSlength(Ljava/lang/String;Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "EVIDENCE_ERROR: AssertionError()"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d133-BRANCH/output"
+    },
+    {
+      "attemptId": "d133-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0521.java:22",
+      "selector": "prob_0521#findLUSlength(Ljava/lang/String;Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "EVIDENCE_ERROR: AssertionError()"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d133-MCDC/output"
+    },
+    {
+      "attemptId": "d137-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0647.java:22",
+      "selector": "prob_0647#countSubstrings(Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d137-BRANCH/output"
+    },
+    {
+      "attemptId": "d137-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0647.java:22",
+      "selector": "prob_0647#countSubstrings(Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d137-MCDC/output"
+    },
+    {
+      "attemptId": "d140-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0696.java:22",
+      "selector": "prob_0696#countBinarySubstrings(Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d140-BRANCH/output"
+    },
+    {
+      "attemptId": "d140-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0696.java:22",
+      "selector": "prob_0696#countBinarySubstrings(Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "NO_COMPLETE_TYPED_REPLAY",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d140-MCDC/output"
+    },
+    {
+      "attemptId": "d141-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0777.java:22",
+      "selector": "prob_0777#canTransform(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d141-BRANCH/output"
+    },
+    {
+      "attemptId": "d141-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0777.java:22",
+      "selector": "prob_0777#canTransform(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d141-MCDC/output"
+    },
+    {
+      "attemptId": "d142-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0806.java:22",
+      "selector": "prob_0806#numberOfLines([ILjava/lang/String;)[I",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d142-BRANCH/output"
+    },
+    {
+      "attemptId": "d142-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0806.java:22",
+      "selector": "prob_0806#numberOfLines([ILjava/lang/String;)[I",
+      "mode": "MCDC",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d142-MCDC/output"
+    },
+    {
+      "attemptId": "d143-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0856.java:22",
+      "selector": "prob_0856#scoreOfParentheses(Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d143-BRANCH/output"
+    },
+    {
+      "attemptId": "d143-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0856.java:22",
+      "selector": "prob_0856#scoreOfParentheses(Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d143-MCDC/output"
+    },
+    {
+      "attemptId": "d146-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0925.java:22",
+      "selector": "prob_0925#isLongPressedName(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "rawStatus": "ERROR",
+      "rawDisplay": null,
+      "status": "ERROR",
+      "display": null,
+      "errors": [
+        "PROCESS_ATTEMPT_FAILED",
+        "PROCESS_FAIL",
+        "NO_COMPLETE_TYPED_REPLAY",
+        "EVIDENCE_ERROR: FileNotFoundError(2, 'No such file or directory')"
+      ],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d146-BRANCH/output"
+    },
+    {
+      "attemptId": "d146-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0925.java:22",
+      "selector": "prob_0925#isLongPressedName(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d146-MCDC/output"
+    },
+    {
+      "attemptId": "d147-BRANCH",
+      "declarationId": "String.LeetCode/java/prob_0926.java:22",
+      "selector": "prob_0926#minFlipsMonoIncr(Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d147-BRANCH/output"
+    },
+    {
+      "attemptId": "d147-MCDC",
+      "declarationId": "String.LeetCode/java/prob_0926.java:22",
+      "selector": "prob_0926#minFlipsMonoIncr(Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d147-MCDC/output"
+    },
+    {
+      "attemptId": "d159-BRANCH",
+      "declarationId": "String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java:114",
+      "selector": "com.thealgorithms.strings.CharactersSame#isAllCharactersSame(Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d159-BRANCH/output"
+    },
+    {
+      "attemptId": "d159-MCDC",
+      "declarationId": "String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java:114",
+      "selector": "com.thealgorithms.strings.CharactersSame#isAllCharactersSame(Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d159-MCDC/output"
+    },
+    {
+      "attemptId": "d188-BRANCH",
+      "declarationId": "String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java:853",
+      "selector": "com.thealgorithms.strings.LengthOfLastWord#lengthOfLastWord(Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d188-BRANCH/output"
+    },
+    {
+      "attemptId": "d188-MCDC",
+      "declarationId": "String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java:853",
+      "selector": "com.thealgorithms.strings.LengthOfLastWord#lengthOfLastWord(Ljava/lang/String;)I",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d188-MCDC/output"
+    },
+    {
+      "attemptId": "d214-BRANCH",
+      "declarationId": "String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java:1414",
+      "selector": "com.thealgorithms.strings.Palindrome#isPalindromeTwoPointer(Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d214-BRANCH/output"
+    },
+    {
+      "attemptId": "d214-MCDC",
+      "declarationId": "String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java:1414",
+      "selector": "com.thealgorithms.strings.Palindrome#isPalindromeTwoPointer(Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d214-MCDC/output"
+    },
+    {
+      "attemptId": "d245-BRANCH",
+      "declarationId": "String.TheAlgorithms/java/com/thealgorithms/strings/Rotation.java:1438",
+      "selector": "com.thealgorithms.strings.Rotation#reverse([CII)V",
+      "mode": "BRANCH",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d245-BRANCH/output"
+    },
+    {
+      "attemptId": "d245-MCDC",
+      "declarationId": "String.TheAlgorithms/java/com/thealgorithms/strings/Rotation.java:1438",
+      "selector": "com.thealgorithms.strings.Rotation#reverse([CII)V",
+      "mode": "MCDC",
+      "rawStatus": "OBSERVED_BOUNDED_COVERAGE",
+      "rawDisplay": "100.00%",
+      "status": "OBSERVED_BOUNDED_COVERAGE",
+      "display": "100.00%",
+      "errors": [],
+      "rawEvidence": "acceptance/runs/experience-data-20261003-01/evaluation/d245-MCDC/output"
+    }
+  ],
+  "policy": "READ_ONLY_REVIEW;NO_RAW_ORACLE_PARTIAL_REWRITE;NO_RAW_AUDIT_OR_PRODUCER_MUTATION;NO_RETRY_OR_SYNTHETIC_ACTUAL_OBSERVATION;ONLY_STRICTER_REPORT_DISPLAY"
+}

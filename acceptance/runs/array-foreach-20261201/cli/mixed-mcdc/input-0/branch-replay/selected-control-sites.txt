@@ -1,0 +1,2 @@
+src/main/java/ArrayForEachFixture.java:1105/mcdc-condition/0
+src/main/java/ArrayForEachFixture.java:1106/mcdc-condition/0

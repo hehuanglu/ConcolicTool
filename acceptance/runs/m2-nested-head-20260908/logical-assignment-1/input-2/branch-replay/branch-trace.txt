@@ -1,2 +1,0 @@
-src/main/java/LogicalAssignment.java:21/mcdc-condition/0=true
-src/main/java/LogicalAssignment.java:24/mcdc-condition/0=true

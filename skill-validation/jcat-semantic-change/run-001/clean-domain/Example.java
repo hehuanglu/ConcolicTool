@@ -1,1 +1,0 @@
-package domain; class Example { int n; }

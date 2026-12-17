@@ -1,0 +1,2 @@
+0	BOOLEAN_VALUE	src/main/java/Guard.java:15/boolean-value/0=true
+1	CONTROL	src/main/java/Guard.java:15/mcdc-condition/0=true

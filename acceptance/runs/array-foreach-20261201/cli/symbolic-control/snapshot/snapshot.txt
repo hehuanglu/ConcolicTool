@@ -1,0 +1,4 @@
+2914abafda4ce97fe3d05b0c2122befd89e141eaca7f044421ba7281e0e00dd5
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:src/main/java
+src/main/java/ArrayForEachFixture.java:fc00f9ed7c892af89a50a5c339e1e1a6cfdc8fd114da40411577fd23e394e46f

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "java",
+    "-cp",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/bounded-source-oracle/bad-classes:/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/bounded-source-oracle/classes",
+    "BadOracle"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1790458809.279735,
+  "durationSeconds": 0.1275777816772461,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

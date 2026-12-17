@@ -1,0 +1,8 @@
+(define-fun |Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I/reference-pool/1/content| () (Seq (_ BitVec 16))
+  (as seq.empty (Seq (_ BitVec 16))))
+(define-fun |Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#haystack#0#0| () (_ BitVec 32)
+  #x00000001)
+(define-fun |Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#needle#0#1| () (_ BitVec 32)
+  #x00000000)
+(define-fun |Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I/reference-pool/2/content| () (Seq (_ BitVec 16))
+  (as seq.empty (Seq (_ BitVec 16))))

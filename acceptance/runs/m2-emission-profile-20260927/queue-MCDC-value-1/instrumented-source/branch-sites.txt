@@ -1,0 +1,4 @@
+scope=if,ternary,short-circuit,switch-selector;coverage=MCDC;constant-controls-excluded;not-full-coverage
+src/main/java/BoundedQueue.java:14/mcdc-condition/0	src/main/java/BoundedQueue.java	157	5
+src/main/java/BoundedQueue.java:23	src/main/java/BoundedQueue.java	208	5
+src/main/java/BoundedQueue.java:34/mcdc-condition/0	src/main/java/BoundedQueue.java	265	5

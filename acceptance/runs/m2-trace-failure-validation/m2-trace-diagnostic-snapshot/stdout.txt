@@ -1,7 +1,0 @@
-{
-  "check": "snapshot",
-  "verdict": "CAPTURED",
-  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-diagnostic-seal.json",
-  "sha256": "3923ad5c531632cec5fc6b5472ecfd63ff9440dddb4598ff314b0257621ae2ec",
-  "files": 114
-}

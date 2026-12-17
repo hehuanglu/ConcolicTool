@@ -1,0 +1,16 @@
+src/main/java/Sample.java:12/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/Sample.java:13/expression-value/2/cfg/BRANCH/eval
+src/main/java/Sample.java:14/ternary-condition-value/0
+src/main/java/Sample.java:15
+src/main/java/Sample.java:16
+src/main/java/Sample.java:17
+src/main/java/Sample.java:14/cfg/BRANCH/ternary-condition
+src/main/java/Sample.java:14/ternary-condition-value/0
+src/main/java/Sample.java:13/expression-value/1/cfg/BRANCH/return
+src/main/java/Sample.java:14/conditional-promotion/0
+src/main/java/Sample.java:19
+src/main/java/Sample.java:12/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/Sample.java:15/boolean-value/0=false:(BOOL > [(INT32 var:LSample;.f(I)I#x#0#0), (INT32 const:0)])
+src/main/java/Sample.java:14/ternary-condition-value/0/boolean-value/0=false:(BOOL > [(INT32 var:LSample;.f(I)I#x#0#0), (INT32 const:0)])
+src/main/java/Sample.java:14/ternary-condition-value/0/boolean-value/0=false:(BOOL > [(INT32 var:LSample;.f(I)I#x#0#0), (INT32 const:0)])
+src/main/java/Sample.java:14=false:(BOOL > [(INT32 var:LSample;.f(I)I#x#0#0), (INT32 const:0)])

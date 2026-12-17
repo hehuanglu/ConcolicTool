@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/skills/jcat-evidence-validation/scripts/evidence.py",
+    "snapshot",
+    "/Users/hahoangloc/Working/ConcolicTool/original-tool/core-engine/cfg/src",
+    "--output",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/baseline/legacy.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1790458512.80414,
+  "durationSeconds": 0.20776700973510742,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

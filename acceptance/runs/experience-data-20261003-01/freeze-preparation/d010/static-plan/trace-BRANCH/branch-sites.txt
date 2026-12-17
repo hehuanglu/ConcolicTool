@@ -1,0 +1,13 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:23	Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java	156	15
+Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:29/boolean-value/0	Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java	156	15
+Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:44	Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java	215	28
+Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:45/short-circuit/1	Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java	215	12
+Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:51/mcdc-condition/0	Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java	231	12
+Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:46/boolean-value/0	Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java	215	12
+Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:47/operator/1/divisor-nonzero/0	Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java	221	1
+Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:51/boolean-value/0	Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java	231	12
+Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:52/operator/1/divisor-nonzero/0	Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java	237	1
+Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:65	Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java	311	10
+Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:66/boolean-value/0	Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java	311	10
+Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:70/operator/1/divisor-nonzero/0	Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java	336	5

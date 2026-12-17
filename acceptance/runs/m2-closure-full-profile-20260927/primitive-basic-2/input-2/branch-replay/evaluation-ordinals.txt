@@ -1,0 +1,4 @@
+0	BOOLEAN_VALUE	src/main/java/PrimitiveBasic.java:18/boolean-value/0=true
+1	CONTROL	src/main/java/PrimitiveBasic.java:16=false
+2	BOOLEAN_VALUE	src/main/java/PrimitiveBasic.java:23/boolean-value/0=true
+3	CONTROL	src/main/java/PrimitiveBasic.java:22=true

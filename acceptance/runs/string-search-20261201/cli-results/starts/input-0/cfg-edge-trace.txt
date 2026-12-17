@@ -1,0 +1,2 @@
+src/main/java/SearchCli.java:28/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/SearchCli.java:29/cfg/BRANCH/return/edge/THROW/1

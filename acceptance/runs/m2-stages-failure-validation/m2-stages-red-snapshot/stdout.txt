@@ -1,7 +1,0 @@
-{
-  "check": "snapshot",
-  "verdict": "CAPTURED",
-  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-red-seal.json",
-  "sha256": "10b1ab9d0656badc91336249aab0aab3aed31f4246a05cc214855b3529aff9e1",
-  "files": 159
-}

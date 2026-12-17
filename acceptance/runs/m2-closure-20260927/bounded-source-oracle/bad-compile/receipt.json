@@ -1,0 +1,19 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-cp",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/bounded-source-oracle/classes",
+    "-d",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/bounded-source-oracle/bad-classes",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/bounded-source-oracle/BadOracle.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1790458807.9230552,
+  "durationSeconds": 1.3558218479156494,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

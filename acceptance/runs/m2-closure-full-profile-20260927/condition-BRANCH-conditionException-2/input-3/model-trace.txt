@@ -1,0 +1,45 @@
+src/main/java/ConditionConsumers.java:201/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/ConditionConsumers.java:203/expression-value/6/cfg/BRANCH/eval
+src/main/java/ConditionConsumers.java:204/left-associative/2/nested-value/3
+src/main/java/ConditionConsumers.java:204/left-associative/1
+src/main/java/ConditionConsumers.java:205
+src/main/java/ConditionConsumers.java:206
+src/main/java/ConditionConsumers.java:203/expression-value/5/cfg/BRANCH/eval
+src/main/java/ConditionConsumers.java:208/ternary-condition-value/5
+src/main/java/ConditionConsumers.java:209
+src/main/java/ConditionConsumers.java:210
+src/main/java/ConditionConsumers.java:211
+src/main/java/ConditionConsumers.java:208/cfg/BRANCH/ternary-condition
+src/main/java/ConditionConsumers.java:208/ternary-condition-value/5
+src/main/java/ConditionConsumers.java:203/expression-value/4/cfg/BRANCH/eval
+src/main/java/ConditionConsumers.java:204/left-associative/2/nested-value/4
+src/main/java/ConditionConsumers.java:213
+src/main/java/ConditionConsumers.java:203/expression-value/2/cfg/BRANCH/eval
+src/main/java/ConditionConsumers.java:203/nested-value/1
+src/main/java/ConditionConsumers.java:204/left-associative/2
+src/main/java/ConditionConsumers.java:204/left-associative/2/nested-value/3
+src/main/java/ConditionConsumers.java:204/left-associative/2/nested-value/4
+src/main/java/ConditionConsumers.java:203/expression-value/1/cfg/BRANCH/eval
+src/main/java/ConditionConsumers.java:203/nested-value/2
+src/main/java/ConditionConsumers.java:214
+src/main/java/ConditionConsumers.java:203/expression-value/0/cfg/BRANCH/eval
+src/main/java/ConditionConsumers.java:203/consumer-value/0
+src/main/java/ConditionConsumers.java:203
+src/main/java/ConditionConsumers.java:203/nested-value/1
+src/main/java/ConditionConsumers.java:203/nested-value/2
+src/main/java/ConditionConsumers.java:202/cfg/BRANCH/if
+src/main/java/ConditionConsumers.java:203/consumer-value/0
+src/main/java/ConditionConsumers.java:202/decision-outcome-false/0/cfg/BRANCH/outcome-false
+src/main/java/ConditionConsumers.java:217/cfg/BRANCH/return
+src/main/java/ConditionConsumers.java:218
+src/main/java/ConditionConsumers.java:201/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/ConditionConsumers.java:204/operator/1/divisor-nonzero/0=true:(BOOL != [(INT32 var:LConditionConsumers;.conditionException(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:209/boolean-value/0=false:(BOOL > [(INT32 var:LConditionConsumers;.conditionException(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:208/ternary-condition-value/5/boolean-value/0=false:(BOOL > [(INT32 var:LConditionConsumers;.conditionException(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:208/ternary-condition-value/5/boolean-value/0=false:(BOOL > [(INT32 var:LConditionConsumers;.conditionException(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:208=false:(BOOL > [(INT32 var:LConditionConsumers;.conditionException(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:204/operator/2/divisor-nonzero/0=true:(BOOL != [(INT32 const:2), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:203/boolean-value/0=false:(BOOL > [(INT32 / [(INT32 / [(INT32 const:10), (INT32 var:LConditionConsumers;.conditionException(I)I#x#0#0)]), (INT32 const:2)]), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:203/consumer-value/0/boolean-value/0=false:(BOOL > [(INT32 / [(INT32 / [(INT32 const:10), (INT32 var:LConditionConsumers;.conditionException(I)I#x#0#0)]), (INT32 const:2)]), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:203/consumer-value/0/boolean-value/0=false:(BOOL > [(INT32 / [(INT32 / [(INT32 const:10), (INT32 var:LConditionConsumers;.conditionException(I)I#x#0#0)]), (INT32 const:2)]), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:202=false:(BOOL > [(INT32 / [(INT32 / [(INT32 const:10), (INT32 var:LConditionConsumers;.conditionException(I)I#x#0#0)]), (INT32 const:2)]), (INT32 const:0)])

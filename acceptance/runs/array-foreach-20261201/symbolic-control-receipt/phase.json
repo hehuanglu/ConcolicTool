@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "kind": "DECLARED_INPUT_CAPTURE_NOT_CERTIFIED",
+  "repository": "/Users/hahoangloc/Working/ConcolicTool",
+  "command": [
+    "/Library/Java/JavaVirtualMachines/jdk-11.0.27.jdk/Contents/Home/bin/java",
+    "-cp",
+    "/tmp/jcat-array-foreach.hxiVhP/final-build/target/test-classes:/tmp/jcat-array-foreach.hxiVhP/final-build/target/classes:/tmp/jcat-string-search.88io7O/maven-cache/com/microsoft/z3/4.16.0/z3-4.16.0.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/jdt/org.eclipse.jdt.core/3.33.0/org.eclipse.jdt.core-3.33.0.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.core.resources/3.18.200/org.eclipse.core.resources-3.18.200.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.core.expressions/3.8.200/org.eclipse.core.expressions-3.8.200.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.osgi/3.18.300/org.eclipse.osgi-3.18.300.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.core.runtime/3.26.100/org.eclipse.core.runtime-3.26.100.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.equinox.common/3.17.0/org.eclipse.equinox.common-3.17.0.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.core.jobs/3.13.200/org.eclipse.core.jobs-3.13.200.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.equinox.registry/3.11.200/org.eclipse.equinox.registry-3.11.200.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.equinox.preferences/3.10.100/org.eclipse.equinox.preferences-3.10.100.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/osgi/org.osgi.service.prefs/1.1.2/org.osgi.service.prefs-1.1.2.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/osgi/osgi.annotation/8.0.1/osgi.annotation-8.0.1.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.core.contenttype/3.8.200/org.eclipse.core.contenttype-3.8.200.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.equinox.app/1.6.200/org.eclipse.equinox.app-1.6.200.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.core.filesystem/1.9.500/org.eclipse.core.filesystem-1.9.500.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.text/3.12.300/org.eclipse.text-3.12.300.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.core.commands/3.10.300/org.eclipse.core.commands-3.10.300.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/jdt/ecj/3.33.0/ecj-3.33.0.jar:/tmp/jcat-string-search.88io7O/maven-cache/junit/junit/4.12/junit-4.12.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:",
+    "jcat.cli.PrimitiveCheck",
+    "/tmp/jcat-array-foreach.hxiVhP/cli-project",
+    "/tmp/jcat-array-foreach.hxiVhP/cli-project/src/main/java",
+    "ArrayForEachFixture#control([I)I",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/array-foreach-20261201/cli/symbolic-control",
+    "/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+    "BRANCH"
+  ],
+  "before": {
+    "acceptance/runs/array-foreach-20261201/build-inputs.sha256": "938f330912b55146f97acf214ad291cbaefa94a880a3b879b576e682560ff491",
+    "finaltool/src/test/resources/jcat/ArrayForEachFixture.java": "fc00f9ed7c892af89a50a5c339e1e1a6cfdc8fd114da40411577fd23e394e46f",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+  },
+  "after": {
+    "acceptance/runs/array-foreach-20261201/build-inputs.sha256": "938f330912b55146f97acf214ad291cbaefa94a880a3b879b576e682560ff491",
+    "finaltool/src/test/resources/jcat/ArrayForEachFixture.java": "fc00f9ed7c892af89a50a5c339e1e1a6cfdc8fd114da40411577fd23e394e46f",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+  },
+  "changedDuringRun": [],
+  "process": {
+    "command": [
+      "/Library/Java/JavaVirtualMachines/jdk-11.0.27.jdk/Contents/Home/bin/java",
+      "-cp",
+      "/tmp/jcat-array-foreach.hxiVhP/final-build/target/test-classes:/tmp/jcat-array-foreach.hxiVhP/final-build/target/classes:/tmp/jcat-string-search.88io7O/maven-cache/com/microsoft/z3/4.16.0/z3-4.16.0.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/jdt/org.eclipse.jdt.core/3.33.0/org.eclipse.jdt.core-3.33.0.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.core.resources/3.18.200/org.eclipse.core.resources-3.18.200.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.core.expressions/3.8.200/org.eclipse.core.expressions-3.8.200.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.osgi/3.18.300/org.eclipse.osgi-3.18.300.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.core.runtime/3.26.100/org.eclipse.core.runtime-3.26.100.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.equinox.common/3.17.0/org.eclipse.equinox.common-3.17.0.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.core.jobs/3.13.200/org.eclipse.core.jobs-3.13.200.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.equinox.registry/3.11.200/org.eclipse.equinox.registry-3.11.200.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.equinox.preferences/3.10.100/org.eclipse.equinox.preferences-3.10.100.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/osgi/org.osgi.service.prefs/1.1.2/org.osgi.service.prefs-1.1.2.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/osgi/osgi.annotation/8.0.1/osgi.annotation-8.0.1.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.core.contenttype/3.8.200/org.eclipse.core.contenttype-3.8.200.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.equinox.app/1.6.200/org.eclipse.equinox.app-1.6.200.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.core.filesystem/1.9.500/org.eclipse.core.filesystem-1.9.500.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.text/3.12.300/org.eclipse.text-3.12.300.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/platform/org.eclipse.core.commands/3.10.300/org.eclipse.core.commands-3.10.300.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/eclipse/jdt/ecj/3.33.0/ecj-3.33.0.jar:/tmp/jcat-string-search.88io7O/maven-cache/junit/junit/4.12/junit-4.12.jar:/tmp/jcat-string-search.88io7O/maven-cache/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:",
+      "jcat.cli.PrimitiveCheck",
+      "/tmp/jcat-array-foreach.hxiVhP/cli-project",
+      "/tmp/jcat-array-foreach.hxiVhP/cli-project/src/main/java",
+      "ArrayForEachFixture#control([I)I",
+      "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/array-foreach-20261201/cli/symbolic-control",
+      "/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+      "BRANCH"
+    ],
+    "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+    "startedEpoch": 1796121681.532951,
+    "durationSeconds": 133.93142867088318,
+    "exitCode": 0,
+    "timedOut": false,
+    "interrupted": false
+  },
+  "captureError": null,
+  "status": "CAPTURED"
+}

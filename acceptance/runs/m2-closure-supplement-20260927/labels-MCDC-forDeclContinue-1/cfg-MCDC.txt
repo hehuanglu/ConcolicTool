@@ -1,0 +1,45 @@
+coverage=MCDC
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/ChainedLabels.java:201/cfg-entry/0/cfg/MCDC/entry
+exit=src/main/java/ChainedLabels.java:201/cfg-exit/0/cfg/MCDC/exit
+exceptionalExit=src/main/java/ChainedLabels.java:201/cfg-throw/0/cfg/MCDC/throw
+NODE	src/main/java/ChainedLabels.java:201/cfg-entry/0/cfg/MCDC/entry	ENTRY	src/main/java/ChainedLabels.java	896	129	src/main/java/ChainedLabels.java:201	cfg-entry
+EDGE	src/main/java/ChainedLabels.java:201/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0	src/main/java/ChainedLabels.java:201/cfg-entry/0/cfg/MCDC/entry	src/main/java/ChainedLabels.java:204/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:201/cfg-exit/0/cfg/MCDC/exit	EXIT	src/main/java/ChainedLabels.java	896	129	src/main/java/ChainedLabels.java:201	cfg-exit
+NODE	src/main/java/ChainedLabels.java:201/cfg-throw/0/cfg/MCDC/throw	THROW	src/main/java/ChainedLabels.java	896	129	src/main/java/ChainedLabels.java:201	cfg-throw
+NODE	src/main/java/ChainedLabels.java:204/cfg/MCDC/eval	EVAL	src/main/java/ChainedLabels.java	910	3	src/main/java/ChainedLabels.java:204	source
+EDGE	src/main/java/ChainedLabels.java:204/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/ChainedLabels.java:204/cfg/MCDC/eval	src/main/java/ChainedLabels.java:207/cfg/MCDC/label	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:207/cfg/MCDC/label	JUMP	src/main/java/ChainedLabels.java	923	76	src/main/java/ChainedLabels.java:207	source
+EDGE	src/main/java/ChainedLabels.java:207/cfg/MCDC/label/edge/NORMAL/0	src/main/java/ChainedLabels.java:207/cfg/MCDC/label	src/main/java/ChainedLabels.java:209/cfg/MCDC/label	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:209/cfg/MCDC/label	JUMP	src/main/java/ChainedLabels.java	930	69	src/main/java/ChainedLabels.java:209	source
+EDGE	src/main/java/ChainedLabels.java:209/cfg/MCDC/label/edge/NORMAL/0	src/main/java/ChainedLabels.java:209/cfg/MCDC/label	src/main/java/ChainedLabels.java:214/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:211/cfg/MCDC/for	LOOP	src/main/java/ChainedLabels.java	937	62	src/main/java/ChainedLabels.java:211	source
+DECISION_SITE	src/main/java/ChainedLabels.java:211/cfg/MCDC/for	src/main/java/ChainedLabels.java:211
+EDGE	src/main/java/ChainedLabels.java:211/cfg/MCDC/for/edge/TRUE/0	src/main/java/ChainedLabels.java:211/cfg/MCDC/for	src/main/java/ChainedLabels.java:232/cfg/MCDC/condition	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/ChainedLabels.java:211/cfg/MCDC/for/edge/FALSE/1	src/main/java/ChainedLabels.java:211/cfg/MCDC/for	src/main/java/ChainedLabels.java:241/cfg/MCDC/return	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/ChainedLabels.java:211/for.back/0/cfg/MCDC/back	JUMP	src/main/java/ChainedLabels.java	937	62	src/main/java/ChainedLabels.java:211	for.back
+EDGE	src/main/java/ChainedLabels.java:211/for.back/0/cfg/MCDC/back/edge/BACK/0	src/main/java/ChainedLabels.java:211/for.back/0/cfg/MCDC/back	src/main/java/ChainedLabels.java:211/cfg/MCDC/for	BACK	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:214/cfg/MCDC/eval	EVAL	src/main/java/ChainedLabels.java	945	3	src/main/java/ChainedLabels.java:214	source
+EDGE	src/main/java/ChainedLabels.java:214/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/ChainedLabels.java:214/cfg/MCDC/eval	src/main/java/ChainedLabels.java:217/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:217/cfg/MCDC/eval	EVAL	src/main/java/ChainedLabels.java	949	5	src/main/java/ChainedLabels.java:217	source
+EDGE	src/main/java/ChainedLabels.java:217/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/ChainedLabels.java:217/cfg/MCDC/eval	src/main/java/ChainedLabels.java:211/cfg/MCDC/for	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:225/cfg/MCDC/eval	EVAL	src/main/java/ChainedLabels.java	959	3	src/main/java/ChainedLabels.java:225	source
+EDGE	src/main/java/ChainedLabels.java:225/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/ChainedLabels.java:225/cfg/MCDC/eval	src/main/java/ChainedLabels.java:227/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:227/cfg/MCDC/eval	EVAL	src/main/java/ChainedLabels.java	963	4	src/main/java/ChainedLabels.java:227	source
+EDGE	src/main/java/ChainedLabels.java:227/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/ChainedLabels.java:227/cfg/MCDC/eval	src/main/java/ChainedLabels.java:211/for.back/0/cfg/MCDC/back	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:231/decision-outcome-false/0/cfg/MCDC/outcome-false	JUMP	src/main/java/ChainedLabels.java	970	23	src/main/java/ChainedLabels.java:231	decision-outcome-false
+EDGE	src/main/java/ChainedLabels.java:231/decision-outcome-false/0/cfg/MCDC/outcome-false/edge/NORMAL/0	src/main/java/ChainedLabels.java:231/decision-outcome-false/0/cfg/MCDC/outcome-false	src/main/java/ChainedLabels.java:237/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:231/decision-outcome-true/0/cfg/MCDC/outcome-true	JUMP	src/main/java/ChainedLabels.java	970	23	src/main/java/ChainedLabels.java:231	decision-outcome-true
+EDGE	src/main/java/ChainedLabels.java:231/decision-outcome-true/0/cfg/MCDC/outcome-true/edge/NORMAL/0	src/main/java/ChainedLabels.java:231/decision-outcome-true/0/cfg/MCDC/outcome-true	src/main/java/ChainedLabels.java:235/cfg/MCDC/continue	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:232/cfg/MCDC/condition	DECISION	src/main/java/ChainedLabels.java	973	4	src/main/java/ChainedLabels.java:232	source
+DECISION_SITE	src/main/java/ChainedLabels.java:232/cfg/MCDC/condition	src/main/java/ChainedLabels.java:232/mcdc-condition/0
+EDGE	src/main/java/ChainedLabels.java:232/cfg/MCDC/condition/edge/TRUE/0	src/main/java/ChainedLabels.java:232/cfg/MCDC/condition	src/main/java/ChainedLabels.java:231/decision-outcome-true/0/cfg/MCDC/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/ChainedLabels.java:232/cfg/MCDC/condition/edge/FALSE/1	src/main/java/ChainedLabels.java:232/cfg/MCDC/condition	src/main/java/ChainedLabels.java:231/decision-outcome-false/0/cfg/MCDC/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/ChainedLabels.java:235/cfg/MCDC/continue	JUMP	src/main/java/ChainedLabels.java	978	15	src/main/java/ChainedLabels.java:235	source
+EDGE	src/main/java/ChainedLabels.java:235/cfg/MCDC/continue/edge/CONTINUE/0	src/main/java/ChainedLabels.java:235/cfg/MCDC/continue	src/main/java/ChainedLabels.java:225/cfg/MCDC/eval	CONTINUE	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:237/cfg/MCDC/eval	EVAL	src/main/java/ChainedLabels.java	993	5	src/main/java/ChainedLabels.java:237	source
+EDGE	src/main/java/ChainedLabels.java:237/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/ChainedLabels.java:237/cfg/MCDC/eval	src/main/java/ChainedLabels.java:225/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:241/cfg/MCDC/return	RETURN	src/main/java/ChainedLabels.java	1008	11	src/main/java/ChainedLabels.java:241	source
+EDGE	src/main/java/ChainedLabels.java:241/cfg/MCDC/return/edge/RETURN/0	src/main/java/ChainedLabels.java:241/cfg/MCDC/return	src/main/java/ChainedLabels.java:201/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/ChainedLabels.java:211/loop-decision	src/main/java/ChainedLabels.java:232/cfg/MCDC/condition	src/main/java/ChainedLabels.java:241/cfg/MCDC/return	src/main/java/ChainedLabels.java:211/cfg/MCDC/for
+DECISION_GROUP	src/main/java/ChainedLabels.java:231/decision	src/main/java/ChainedLabels.java:231/decision-outcome-true/0/cfg/MCDC/outcome-true	src/main/java/ChainedLabels.java:231/decision-outcome-false/0/cfg/MCDC/outcome-false	src/main/java/ChainedLabels.java:232/cfg/MCDC/condition

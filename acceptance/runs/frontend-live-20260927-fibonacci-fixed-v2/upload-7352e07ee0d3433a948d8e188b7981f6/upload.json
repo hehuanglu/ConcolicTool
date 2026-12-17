@@ -1,0 +1,33 @@
+{
+  "id": "7352e07ee0d3433a948d8e188b7981f6",
+  "filename": "FibonacciNumbers.java",
+  "sha256": "91dfa93709b9d1068ff2b7e562efd202a8b5a045343d6ad6a8d281f99982bb3e",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-live-20260927-fibonacci-fixed-v2/upload-7352e07ee0d3433a948d8e188b7981f6/upload/FibonacciNumbers.java",
+  "methods": [
+    {
+      "signature": "com.github.pedrovgs.problem7.FibonacciNumbers#getIterative(J)J",
+      "label": "com.github.pedrovgs.problem7.FibonacciNumbers.getIterative(long) → long",
+      "limitation": "INSTANCE_METHOD_UNSUPPORTED: engine hiện chỉ chạy static method"
+    },
+    {
+      "signature": "com.github.pedrovgs.problem7.FibonacciNumbers#getRecursive(J)J",
+      "label": "com.github.pedrovgs.problem7.FibonacciNumbers.getRecursive(long) → long",
+      "limitation": "INSTANCE_METHOD_UNSUPPORTED: engine hiện chỉ chạy static method"
+    },
+    {
+      "signature": "com.github.pedrovgs.problem7.FibonacciNumbers#getRecursiveWithCaching(I)J",
+      "label": "com.github.pedrovgs.problem7.FibonacciNumbers.getRecursiveWithCaching(int) → long",
+      "limitation": "INSTANCE_METHOD_UNSUPPORTED: engine hiện chỉ chạy static method"
+    },
+    {
+      "signature": "com.github.pedrovgs.problem7.FibonacciNumbers#validateInput(J)V",
+      "label": "com.github.pedrovgs.problem7.FibonacciNumbers.validateInput(long) → void",
+      "limitation": "INSTANCE_METHOD_UNSUPPORTED: engine hiện chỉ chạy static method"
+    }
+  ],
+  "diagnostics": [
+    "UNSUPPORTED_IMPLICIT_RECEIVER: com.github.pedrovgs.problem7.FibonacciNumbers#validateInput(J)V",
+    "UNSUPPORTED_IMPLICIT_RECEIVER: com.github.pedrovgs.problem7.FibonacciNumbers#getRecursive(J)J",
+    "UNSUPPORTED_IMPLICIT_RECEIVER: com.github.pedrovgs.problem7.FibonacciNumbers#getRecursiveWithCaching(I)J"
+  ]
+}

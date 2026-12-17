@@ -1,2 +1,0 @@
-ERROR
-java.lang.IllegalArgumentException: UNSUPPORTED_OPERATOR: &&

@@ -1,0 +1,2 @@
+src/main/java/ConditionConsumers.java:204/operator/1/divisor-nonzero/0
+src/main/java/ConditionConsumers.java:204/operator/2/divisor-nonzero/0

@@ -1,0 +1,4 @@
+Array.GeeksForGeeks/java/LinearSearch.java:17/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+Array.GeeksForGeeks/java/LinearSearch.java:21/cfg/MCDC/eval/edge/NORMAL/0
+Array.GeeksForGeeks/java/LinearSearch.java:18/cfg/MCDC/for/edge/FALSE/1
+Array.GeeksForGeeks/java/LinearSearch.java:40/cfg/MCDC/return/edge/RETURN/0

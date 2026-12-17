@@ -1,8 +1,0 @@
-javac
---release
-11
--proc:none
--d
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression/cfg-BRANCH-nested-1/input-1/classes
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression/cfg-BRANCH-nested-1/snapshot/src/main/java/CfgControls.java
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression/cfg-BRANCH-nested-1/input-1/JcatReplay.java

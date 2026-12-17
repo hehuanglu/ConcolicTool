@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: jcat.domain.ExperienceSmallTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 125.585 s - in jcat.domain.ExperienceSmallTest

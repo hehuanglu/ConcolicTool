@@ -1,0 +1,3 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+String.LeetCode/java/prob_0171.java:17	String.LeetCode/java/prob_0171.java	114	24
+String.LeetCode/java/prob_0171.java:23/boolean-value/0	String.LeetCode/java/prob_0171.java	114	24

@@ -1,2 +1,0 @@
-src/main/java/NarrowStorage.java:140/mcdc-condition/0=true
-src/main/java/NarrowStorage.java:144=true

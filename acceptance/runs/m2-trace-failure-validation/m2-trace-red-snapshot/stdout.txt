@@ -1,7 +1,0 @@
-{
-  "check": "snapshot",
-  "verdict": "CAPTURED",
-  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-red-seal.json",
-  "sha256": "860d40ff804b39f988da5f375105b08718419f23d2f7e98b54d73832d5b9298a",
-  "files": 175
-}

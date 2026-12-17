@@ -1,0 +1,4 @@
+policy=MASKING_SHORT_CIRCUIT
+scope=observed-witness-pairs;not-infeasibility-proof
+WITNESS	src/main/java/ChainedLabels.java:259/loop-decision	src/main/java/ChainedLabels.java:259/cfg/MCDC/for	input-0	input-1	condition=true->false	decision=true->false	evaluation=0->1
+WITNESS	src/main/java/ChainedLabels.java:265/expression-decision	src/main/java/ChainedLabels.java:265/cfg/MCDC/ternary-condition	input-0	input-1	condition=false->true	decision=false->true	evaluation=0->0

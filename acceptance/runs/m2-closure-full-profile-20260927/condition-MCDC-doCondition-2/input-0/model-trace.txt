@@ -1,0 +1,72 @@
+src/main/java/ConditionConsumers.java:95/cfg-entry/0/cfg/MCDC/entry
+src/main/java/ConditionConsumers.java:98/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:98
+src/main/java/ConditionConsumers.java:100
+src/main/java/ConditionConsumers.java:103/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:104
+src/main/java/ConditionConsumers.java:106/cfg/MCDC/continue
+src/main/java/ConditionConsumers.java:107/expression-value/4/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:109/ternary-condition-value/3
+src/main/java/ConditionConsumers.java:110
+src/main/java/ConditionConsumers.java:111
+src/main/java/ConditionConsumers.java:112
+src/main/java/ConditionConsumers.java:109/cfg/MCDC/ternary-condition
+src/main/java/ConditionConsumers.java:109/ternary-condition-value/3
+src/main/java/ConditionConsumers.java:107/expression-value/2/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:107/nested-value/1
+src/main/java/ConditionConsumers.java:113
+src/main/java/ConditionConsumers.java:107/expression-value/1/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:107/nested-value/2
+src/main/java/ConditionConsumers.java:115
+src/main/java/ConditionConsumers.java:107/expression-value/0/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:107/consumer-value/0
+src/main/java/ConditionConsumers.java:107
+src/main/java/ConditionConsumers.java:107/nested-value/1
+src/main/java/ConditionConsumers.java:107/nested-value/2
+src/main/java/ConditionConsumers.java:101/cfg/MCDC/do
+src/main/java/ConditionConsumers.java:107/consumer-value/0
+src/main/java/ConditionConsumers.java:101/do.back/0/cfg/MCDC/back
+src/main/java/ConditionConsumers.java:103/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:104
+src/main/java/ConditionConsumers.java:106/cfg/MCDC/continue
+src/main/java/ConditionConsumers.java:107/expression-value/4/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:109/ternary-condition-value/3
+src/main/java/ConditionConsumers.java:110
+src/main/java/ConditionConsumers.java:111
+src/main/java/ConditionConsumers.java:112
+src/main/java/ConditionConsumers.java:109/cfg/MCDC/ternary-condition
+src/main/java/ConditionConsumers.java:109/ternary-condition-value/3
+src/main/java/ConditionConsumers.java:107/expression-value/3/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:107/nested-value/1
+src/main/java/ConditionConsumers.java:114
+src/main/java/ConditionConsumers.java:107/expression-value/1/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:107/nested-value/2
+src/main/java/ConditionConsumers.java:115
+src/main/java/ConditionConsumers.java:107/expression-value/0/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:107/consumer-value/0
+src/main/java/ConditionConsumers.java:107
+src/main/java/ConditionConsumers.java:107/nested-value/1
+src/main/java/ConditionConsumers.java:107/nested-value/2
+src/main/java/ConditionConsumers.java:101/cfg/MCDC/do
+src/main/java/ConditionConsumers.java:107/consumer-value/0
+src/main/java/ConditionConsumers.java:116/cfg/MCDC/return
+src/main/java/ConditionConsumers.java:117
+src/main/java/ConditionConsumers.java:118
+src/main/java/ConditionConsumers.java:119
+src/main/java/ConditionConsumers.java:95/cfg-exit/0/cfg/MCDC/exit
+src/main/java/ConditionConsumers.java:110/boolean-value/0=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/ConditionConsumers.java:109/ternary-condition-value/3/boolean-value/0=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/ConditionConsumers.java:109/ternary-condition-value/3/boolean-value/0=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/ConditionConsumers.java:109=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/ConditionConsumers.java:107/boolean-value/0=true:(BOOL > [(INT32 const:1), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:107/consumer-value/0/boolean-value/0=true:(BOOL > [(INT32 const:1), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:107/consumer-value/0/boolean-value/0=true:(BOOL > [(INT32 const:1), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:101=true:(BOOL > [(INT32 const:1), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:110/boolean-value/0=false:(BOOL < [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/ConditionConsumers.java:109/ternary-condition-value/3/boolean-value/0=false:(BOOL < [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/ConditionConsumers.java:109/ternary-condition-value/3/boolean-value/0=false:(BOOL < [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/ConditionConsumers.java:109=false:(BOOL < [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/ConditionConsumers.java:107/boolean-value/0=false:(BOOL > [(INT32 const:0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:107/consumer-value/0/boolean-value/0=false:(BOOL > [(INT32 const:0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:107/consumer-value/0/boolean-value/0=false:(BOOL > [(INT32 const:0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:101=false:(BOOL > [(INT32 const:0), (INT32 const:0)])

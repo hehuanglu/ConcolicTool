@@ -1,0 +1,42 @@
+{
+  "checks": [
+    {
+      "target": "corpus",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "target": "spike-results",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "target": "CORPUS_MANIFEST.md",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "target": "original-tool/core-engine/cfg/src",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "target": "acceptance/runs/m2-casts-red",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "target": "acceptance/runs/m2-labels-full-profile-20260927",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "target": "acceptance/profiles/m2-a03-candidate-v3.json",
+      "exitCode": 0,
+      "timedOut": false
+    }
+  ],
+  "sourceEqualsTested": true,
+  "runtimeHashesMatch": true,
+  "scope": "PROTECTED_INTERVAL_AND_FINAL_REVISION;NOT_SEMANTIC_OR_MILESTONE_SIGNOFF"
+}

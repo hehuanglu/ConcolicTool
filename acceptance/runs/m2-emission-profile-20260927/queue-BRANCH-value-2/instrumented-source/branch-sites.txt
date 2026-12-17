@@ -1,0 +1,4 @@
+scope=if,ternary,short-circuit,switch-selector;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/BoundedQueue.java:13	src/main/java/BoundedQueue.java	157	5
+src/main/java/BoundedQueue.java:23	src/main/java/BoundedQueue.java	208	5
+src/main/java/BoundedQueue.java:33	src/main/java/BoundedQueue.java	265	5

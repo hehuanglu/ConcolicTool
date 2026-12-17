@@ -1,0 +1,10 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=NOT_APPLICABLE
+Array.GeeksForGeeks/java/InsertionSort.java:22/cfg/BRANCH/for/edge/TRUE/0	NOT_WITNESSED
+Array.GeeksForGeeks/java/InsertionSort.java:22/cfg/BRANCH/for/edge/FALSE/1	WITNESSED
+Array.GeeksForGeeks/java/InsertionSort.java:48/cfg/BRANCH/while/edge/TRUE/0	NOT_WITNESSED
+Array.GeeksForGeeks/java/InsertionSort.java:48/cfg/BRANCH/while/edge/FALSE/1	NOT_WITNESSED
+Array.GeeksForGeeks/java/InsertionSort.java:50/cfg/BRANCH/condition/edge/TRUE/0	NOT_WITNESSED
+Array.GeeksForGeeks/java/InsertionSort.java:50/cfg/BRANCH/condition/edge/FALSE/1	NOT_WITNESSED
+Array.GeeksForGeeks/java/InsertionSort.java:53/cfg/BRANCH/condition/edge/TRUE/0	NOT_WITNESSED
+Array.GeeksForGeeks/java/InsertionSort.java:53/cfg/BRANCH/condition/edge/FALSE/1	NOT_WITNESSED

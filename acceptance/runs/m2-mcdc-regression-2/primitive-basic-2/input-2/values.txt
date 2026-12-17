@@ -1,4 +1,0 @@
-x:int/INT32=11
-enabled:boolean/BOOL=1
-returnType=int
-outcome=1

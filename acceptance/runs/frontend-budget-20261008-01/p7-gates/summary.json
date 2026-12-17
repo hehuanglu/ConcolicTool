@@ -1,0 +1,307 @@
+{
+  "status": "SCOPED_PROFILE_GATES_PASS",
+  "checks": [
+    {
+      "label": "isolated-d110",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/isolated-d110-capture/process/receipt.json"
+    },
+    {
+      "label": "domain-compile",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/domain-compile-capture/process/receipt.json"
+    },
+    {
+      "label": "domain-scan",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/domain-scan-capture/process/receipt.json"
+    },
+    {
+      "label": "m2",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/m2-capture/process/receipt.json"
+    },
+    {
+      "label": "rsa",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/rsa-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/wrapper-capture/process/receipt.json"
+    },
+    {
+      "label": "additive",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/additive-capture/process/receipt.json"
+    },
+    {
+      "label": "matrix-validation",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/matrix-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "supplement-validation",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/supplement-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "rsa-validation",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/rsa-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper-validation",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/wrapper-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "additive-raw-validation",
+      "exitCode": 1,
+      "expectedExit": 1,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/additive-raw-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "oracle-compile",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/oracle-compile-capture/process/receipt.json"
+    },
+    {
+      "label": "additive-dispositions",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/additive-dispositions-capture/process/receipt.json"
+    },
+    {
+      "label": "primitive-producer-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/primitive-producer-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "reference-exception-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/reference-exception-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "rsa-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/rsa-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/wrapper-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "cfg-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/cfg-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "mcdc-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/mcdc-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "extractor-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/extractor-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "bounded-extractor",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/bounded-extractor-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper-typed-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/wrapper-typed-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "bounded-source",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/bounded-source-capture/process/receipt.json"
+    },
+    {
+      "label": "reference-array-codecs",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/reference-array-codecs-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper-codecs",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/wrapper-codecs-capture/process/receipt.json"
+    },
+    {
+      "label": "reference-source-witness",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/reference-source-witness-capture/process/receipt.json"
+    },
+    {
+      "label": "m2-source-witness",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/m2-source-witness-capture/process/receipt.json"
+    },
+    {
+      "label": "packet-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/packet-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "witness-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/witness-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "diagnostic-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/diagnostic-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "replay-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/replay-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "counted-witness",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/counted-witness-capture/process/receipt.json"
+    },
+    {
+      "label": "counted-producer-validation",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/counted-producer-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "isolated-d110-repeat",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/isolated-d110-repeat-capture/process/receipt.json"
+    },
+    {
+      "label": "string-bound-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/string-bound-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "scalar-parser-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/p7-gates/scalar-parser-controls-capture/process/receipt.json"
+    }
+  ],
+  "build": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-budget-20261008-01/final-full-v2",
+  "sourceInventorySha256": "c19cbf9e8b212868931bb412c336ccd03b9ed9597cae28ba77e8dac0da090b55",
+  "fullJUnitReceiptSha256": "60cc851e3edec0ddd90c7f256bb9abcd7789c70808fee654dd658b6de6fef8c5",
+  "scopeLedgerSha256": "6eebb986c9b704b47e0e76523512c7765b9f0af22c8051fb704edecaf55b115b",
+  "campaign": "NOT_STARTED_DGN_CONTEXT_BOUND_AND_D110_BLOCKERS",
+  "milestoneAcceptance": "NOT_CLAIMED"
+}

@@ -1,0 +1,1 @@
+public class Bad { public static int f( { }

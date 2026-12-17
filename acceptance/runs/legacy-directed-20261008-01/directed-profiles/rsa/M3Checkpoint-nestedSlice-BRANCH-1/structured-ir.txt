@@ -1,0 +1,8 @@
+STMT src/main/java/M3Checkpoint.java:81 block
+STMT src/main/java/M3Checkpoint.java:82 return
+EXPR src/main/java/M3Checkpoint.java:83 INT32 lib:STRING_CHAR_AT java.lang.String 0 storage=char
+EXPR src/main/java/M3Checkpoint.java:84 REFERENCE lib:STRING_SUBSTRING java.lang.String 0 storage=java.lang.String
+EXPR src/main/java/M3Checkpoint.java:85 REFERENCE variable LM3Checkpoint;.nestedSlice(Ljava/lang/String;III)C#s#0#0 0 storage=java.lang.String
+EXPR src/main/java/M3Checkpoint.java:87 INT32 variable LM3Checkpoint;.nestedSlice(Ljava/lang/String;III)C#begin#0#1 0 storage=int
+EXPR src/main/java/M3Checkpoint.java:88 INT32 variable LM3Checkpoint;.nestedSlice(Ljava/lang/String;III)C#end#0#2 0 storage=int
+EXPR src/main/java/M3Checkpoint.java:90 INT32 variable LM3Checkpoint;.nestedSlice(Ljava/lang/String;III)C#i#0#3 0 storage=int

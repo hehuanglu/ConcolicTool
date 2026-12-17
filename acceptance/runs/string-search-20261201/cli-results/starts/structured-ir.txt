@@ -1,0 +1,5 @@
+STMT src/main/java/SearchCli.java:28 block
+STMT src/main/java/SearchCli.java:29 return
+EXPR src/main/java/SearchCli.java:30 BOOL lib:STRING_STARTS_WITH java.lang.String 0 storage=boolean
+EXPR src/main/java/SearchCli.java:31 REFERENCE variable LSearchCli;.starts(Ljava/lang/String;)Z#text#0#0 0 storage=java.lang.String
+EXPR src/main/java/SearchCli.java:33 REFERENCE string-literal a 0 storage=java.lang.String

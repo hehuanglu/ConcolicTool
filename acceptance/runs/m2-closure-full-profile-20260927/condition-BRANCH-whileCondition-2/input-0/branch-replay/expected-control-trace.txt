@@ -1,0 +1,6 @@
+src/main/java/ConditionConsumers.java:68=true
+src/main/java/ConditionConsumers.java:65=true
+src/main/java/ConditionConsumers.java:68=true
+src/main/java/ConditionConsumers.java:65=true
+src/main/java/ConditionConsumers.java:68=false
+src/main/java/ConditionConsumers.java:65=false

@@ -1,0 +1,1934 @@
+{
+  "schema": "jcat-m2-a03-profile",
+  "schemaVersion": 1,
+  "revision": "m2-a03-closure-v4",
+  "reviewStatus": "CANDIDATE_NOT_APPROVED",
+  "scope": "Source-derived structural contracts across all 88 pinned primitive configurations; not full graph equivalence",
+  "javaRelease": 11,
+  "loopBound": 3,
+  "mcdcPolicy": "MASKING_SHORT_CIRCUIT",
+  "oracleRevision": "approval-v1 unchanged; structural candidate requires review",
+  "deferred": [
+    "Full graph equivalence",
+    "Unwitnessed goals without source proof",
+    "Enhanced-for/heap in M4",
+    "References/null in M3"
+  ],
+  "cases": [
+    {
+      "id": "switch-default-position",
+      "selector": "cfg-*-defaults-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#defaults(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.11"
+      ],
+      "nodes": [
+        {
+          "kind": "SWITCH",
+          "contains": "switch(x)",
+          "outgoing": [
+            "CASE",
+            "CASE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short-circuit-side-effects",
+      "selector": "cfg-*-shortCircuit-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#shortCircuit(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 15.7",
+        "JLS 15.23",
+        "JLS 15.24"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x>0",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        },
+        {
+          "kind": "DECISION",
+          "exact": "++r>0",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        },
+        {
+          "kind": "DECISION",
+          "exact": "++r>1",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x>0",
+        "++r>0",
+        "++r>1"
+      ]
+    },
+    {
+      "id": "while-break-continue",
+      "selector": "cfg-*-whileFlow-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#whileFlow(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.12",
+        "JLS 14.15",
+        "JLS 14.16"
+      ],
+      "nodes": [
+        {
+          "kind": "LOOP",
+          "contains": "while(r<3)",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "CONTINUE",
+          "fromExact": "continue;",
+          "toKind": "LOOP",
+          "toContains": "while(r<3)"
+        },
+        {
+          "edge": "BREAK",
+          "fromExact": "break;",
+          "toKind": "RETURN",
+          "toExact": "return r+x;"
+        }
+      ]
+    },
+    {
+      "id": "do-while",
+      "selector": "cfg-*-doFlow-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#doFlow(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.13"
+      ],
+      "nodes": [
+        {
+          "kind": "DO_LOOP",
+          "contains": "do {r++;} while(r<3);",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "for-continue-update",
+      "selector": "cfg-*-forFlow-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#forFlow(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.14.1",
+        "JLS 14.16"
+      ],
+      "nodes": [
+        {
+          "kind": "LOOP",
+          "contains": "for(;i<3;i++)",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "CONTINUE",
+          "fromExact": "continue;",
+          "toKind": "EVAL",
+          "toExact": "i++"
+        }
+      ]
+    },
+    {
+      "id": "labeled-break",
+      "selector": "cfg-*-labeledBlock-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#labeledBlock(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.7",
+        "JLS 14.15"
+      ],
+      "connections": [
+        {
+          "edge": "BREAK",
+          "fromExact": "break block;",
+          "toKind": "RETURN",
+          "toExact": "return x;"
+        }
+      ]
+    },
+    {
+      "id": "nested-ternary-condition",
+      "selector": "condition-*-ifLeaf-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#ifLeaf(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 15.7",
+        "JLS 15.23",
+        "JLS 15.25"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x>0?++r:--r",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        },
+        {
+          "kind": "DECISION",
+          "exact": "x<2?++r:--r",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x>0",
+        "x<2"
+      ],
+      "traceOrder": [
+        "x>0",
+        "x<2"
+      ],
+      "traceOrderScope": "SINGLE_EVALUATION"
+    },
+    {
+      "id": "nested-switch-selector",
+      "selector": "condition-*-selector-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#selector(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.11",
+        "JLS 15.7",
+        "JLS 15.25"
+      ],
+      "nodes": [
+        {
+          "kind": "SWITCH",
+          "contains": "switch((x>0?++x:--x)+1)",
+          "outgoing": [
+            "CASE",
+            "DEFAULT"
+          ]
+        },
+        {
+          "kind": "DECISION",
+          "exact": "x>0?++x:--x",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x>0"
+      ]
+    },
+    {
+      "id": "division-before-condition",
+      "selector": "condition-*-conditionException-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#conditionException(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 15.7",
+        "JLS 15.17.2",
+        "JLS 15.25"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x>0?1:2",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "minThrowEdges": 2,
+      "measuredPredicates": [
+        "x>0"
+      ]
+    },
+    {
+      "id": "constant-preservation",
+      "selector": "branch-constants-*",
+      "source": "acceptance/fixtures/BranchControls.java",
+      "method": "BranchControls#constants(I)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 5.2",
+        "JLS 15.25",
+        "JLS 15.28"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "flag?1:2",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        },
+        {
+          "kind": "DECISION",
+          "exact": "if(flag)return b;",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "excludedConstantSites": 2
+    },
+    {
+      "id": "switch-fall-through",
+      "selector": "cfg-*-fallThrough-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#fallThrough(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.11"
+      ],
+      "nodes": [
+        {
+          "kind": "SWITCH",
+          "contains": "switch(x)",
+          "outgoing": [
+            "CASE",
+            "CASE",
+            "DEFAULT"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "NORMAL",
+          "fromExact": "r++;",
+          "toKind": "CASE",
+          "toExact": "case 2:"
+        }
+      ]
+    },
+    {
+      "id": "switch-grouped-labels",
+      "selector": "cfg-*-grouped-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#grouped(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.11"
+      ],
+      "nodes": [
+        {
+          "kind": "SWITCH",
+          "contains": "switch(x++)",
+          "outgoing": [
+            "CASE",
+            "CASE",
+            "DEFAULT"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "NORMAL",
+          "fromExact": "case 1:",
+          "toKind": "CASE",
+          "toExact": "case 2:"
+        },
+        {
+          "edge": "NORMAL",
+          "fromExact": "case 2:",
+          "toKind": "EVAL",
+          "toExact": "r=10;"
+        }
+      ]
+    },
+    {
+      "id": "switch-no-default",
+      "selector": "cfg-*-noDefault-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#noDefault(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.11"
+      ],
+      "nodes": [
+        {
+          "kind": "SWITCH",
+          "contains": "switch(x)",
+          "outgoing": [
+            "CASE",
+            "NO_MATCH"
+          ]
+        }
+      ],
+      "connections": []
+    },
+    {
+      "id": "labeled-continue-outer",
+      "selector": "cfg-*-labeledLoop-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#labeledLoop(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.7",
+        "JLS 14.12",
+        "JLS 14.16"
+      ],
+      "nodes": [
+        {
+          "kind": "LOOP",
+          "contains": "while(i<2)",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "CONTINUE",
+          "fromExact": "continue outer;",
+          "toKind": "LOOP",
+          "toContains": "while(i<2)"
+        }
+      ]
+    },
+    {
+      "id": "nested-while-condition",
+      "selector": "condition-*-whileCondition-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#whileCondition(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.12",
+        "JLS 14.16",
+        "JLS 15.25"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "contains": "i<2?++i:0",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "CONTINUE",
+          "fromExact": "continue;",
+          "toKind": "EVAL",
+          "toExact": "(i<2?++i:0)>0"
+        }
+      ],
+      "measuredPredicates": [
+        "i<2"
+      ]
+    },
+    {
+      "id": "nested-do-condition",
+      "selector": "condition-*-doCondition-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#doCondition(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.13",
+        "JLS 14.16",
+        "JLS 15.25"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "contains": "i<2?1:0",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "CONTINUE",
+          "fromExact": "continue;",
+          "toKind": "EVAL",
+          "toExact": "(i<2?1:0)>0"
+        }
+      ],
+      "measuredPredicates": [
+        "i<2"
+      ]
+    },
+    {
+      "id": "nested-for-condition",
+      "selector": "condition-*-forCondition-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#forCondition(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.14.1",
+        "JLS 14.16",
+        "JLS 15.25"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "contains": "i<2?1:0",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "CONTINUE",
+          "fromExact": "continue outer;",
+          "toKind": "EVAL",
+          "toExact": "i++"
+        }
+      ],
+      "measuredPredicates": [
+        "i<2"
+      ]
+    },
+    {
+      "id": "value-returnedAssignment",
+      "selector": "nested-*-returnedAssignment-*",
+      "source": "acceptance/fixtures/NestedEvaluationOrder.java",
+      "method": "NestedEvaluationOrder#returnedAssignment(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 15.7",
+        "JLS 15.25",
+        "JLS 15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x > 0 ? 7 : 9",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x > 0"
+      ],
+      "tracePatterns": [
+        {
+          "events": [
+            {
+              "predicate": "x > 0",
+              "value": true
+            }
+          ],
+          "outcome": "7"
+        },
+        {
+          "events": [
+            {
+              "predicate": "x > 0",
+              "value": false
+            }
+          ],
+          "outcome": "9"
+        }
+      ],
+      "tracePatternScope": "PROJECTED_SINGLE_EVALUATION"
+    },
+    {
+      "id": "value-compoundAssignment",
+      "selector": "nested-*-compoundAssignment-*",
+      "source": "acceptance/fixtures/NestedEvaluationOrder.java",
+      "method": "NestedEvaluationOrder#compoundAssignment(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 15.7",
+        "JLS 15.25",
+        "JLS 15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x > 0 ? (y = 5) : 2",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x > 0"
+      ],
+      "tracePatterns": [
+        {
+          "events": [
+            {
+              "predicate": "x > 0",
+              "value": true
+            }
+          ],
+          "outcome": "8"
+        },
+        {
+          "events": [
+            {
+              "predicate": "x > 0",
+              "value": false
+            }
+          ],
+          "outcome": "5"
+        }
+      ],
+      "tracePatternScope": "PROJECTED_SINGLE_EVALUATION"
+    },
+    {
+      "id": "value-promotion",
+      "selector": "nested-*-promotion-*",
+      "source": "acceptance/fixtures/NestedEvaluationOrder.java",
+      "method": "NestedEvaluationOrder#promotion(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 15.7",
+        "JLS 15.25",
+        "JLS 15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x > 0 ? -2 : 0L",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x > 0"
+      ],
+      "tracePatterns": [
+        {
+          "events": [
+            {
+              "predicate": "x > 0",
+              "value": true
+            }
+          ],
+          "outcome": "-1"
+        },
+        {
+          "events": [
+            {
+              "predicate": "x > 0",
+              "value": false
+            }
+          ],
+          "outcome": "0"
+        }
+      ],
+      "tracePatternScope": "PROJECTED_SINGLE_EVALUATION"
+    },
+    {
+      "id": "value-narrowing",
+      "selector": "nested-*-narrowing-*",
+      "source": "acceptance/fixtures/NestedEvaluationOrder.java",
+      "method": "NestedEvaluationOrder#narrowing(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 15.7",
+        "JLS 15.25",
+        "JLS 15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x > 0 ? (y = 2) : 0",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x > 0"
+      ],
+      "tracePatterns": [
+        {
+          "events": [
+            {
+              "predicate": "x > 0",
+              "value": true
+            }
+          ],
+          "outcome": "-127"
+        },
+        {
+          "events": [
+            {
+              "predicate": "x > 0",
+              "value": false
+            }
+          ],
+          "outcome": "127"
+        }
+      ],
+      "tracePatternScope": "PROJECTED_SINGLE_EVALUATION"
+    },
+    {
+      "id": "value-returnedCompound",
+      "selector": "nested-*-returnedCompound-*",
+      "source": "acceptance/fixtures/NestedEvaluationOrder.java",
+      "method": "NestedEvaluationOrder#returnedCompound(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 15.7",
+        "JLS 15.25",
+        "JLS 15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x > 0 ? (y = 5) : 2",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x > 0"
+      ],
+      "tracePatterns": [
+        {
+          "events": [
+            {
+              "predicate": "x > 0",
+              "value": true
+            }
+          ],
+          "outcome": "8"
+        },
+        {
+          "events": [
+            {
+              "predicate": "x > 0",
+              "value": false
+            }
+          ],
+          "outcome": "5"
+        }
+      ],
+      "tracePatternScope": "PROJECTED_SINGLE_EVALUATION"
+    },
+    {
+      "id": "value-divisionOrder",
+      "selector": "nested-*-divisionOrder-*",
+      "source": "acceptance/fixtures/NestedEvaluationOrder.java",
+      "method": "NestedEvaluationOrder#divisionOrder(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 15.7.1",
+        "JLS 15.17.2",
+        "JLS 15.25"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x > 0 ? 1 : 2",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x > 0"
+      ],
+      "tracePatterns": [
+        {
+          "events": [
+            {
+              "predicate": "x > 0",
+              "value": true
+            }
+          ]
+        },
+        {
+          "events": [
+            {
+              "predicate": "x > 0",
+              "value": false
+            }
+          ]
+        },
+        {
+          "events": [],
+          "outcome": "java.lang.ArithmeticException"
+        }
+      ],
+      "tracePatternScope": "PROJECTED_SINGLE_EVALUATION"
+    },
+    {
+      "id": "value-ternary-return",
+      "selector": "ternary-return-*",
+      "source": "corpus/ternary-logical/ternary-return/input.java",
+      "method": "TernaryReturn#choose(I)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 15.7",
+        "JLS 15.25",
+        "JLS 15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x > 0 ? x : -x",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x > 0"
+      ],
+      "tracePatterns": [
+        {
+          "events": [
+            {
+              "predicate": "x > 0",
+              "value": true
+            }
+          ]
+        },
+        {
+          "events": [
+            {
+              "predicate": "x > 0",
+              "value": false
+            }
+          ]
+        }
+      ],
+      "tracePatternScope": "PROJECTED_SINGLE_EVALUATION"
+    },
+    {
+      "id": "value-logical-assignment",
+      "selector": "logical-assignment-*",
+      "source": "corpus/ternary-logical/logical-assignment/input.java",
+      "method": "LogicalAssignment#check(II)Z",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 15.7",
+        "JLS 15.23",
+        "JLS 15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x != 0",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x != 0",
+        "(10 / x) > y"
+      ],
+      "tracePatterns": [
+        {
+          "events": [
+            {
+              "predicate": "x != 0",
+              "value": false
+            }
+          ],
+          "outcome": "0"
+        },
+        {
+          "events": [
+            {
+              "predicate": "x != 0",
+              "value": true
+            },
+            {
+              "predicate": "(10 / x) > y",
+              "value": true
+            }
+          ],
+          "outcome": "1"
+        },
+        {
+          "events": [
+            {
+              "predicate": "x != 0",
+              "value": true
+            },
+            {
+              "predicate": "(10 / x) > y",
+              "value": false
+            }
+          ],
+          "outcome": "0"
+        }
+      ],
+      "tracePatternScope": "PROJECTED_SINGLE_EVALUATION"
+    },
+    {
+      "id": "value-short-circuit-effects",
+      "selector": "branch-effects-*",
+      "source": "acceptance/fixtures/BranchControls.java",
+      "method": "BranchControls#effects(I)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 15.7",
+        "JLS 15.14.2",
+        "JLS 15.15.1",
+        "JLS 15.23"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x!=0",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x!=0",
+        "++a>0",
+        "a++>0"
+      ],
+      "tracePatterns": [
+        {
+          "events": [
+            {
+              "predicate": "x!=0",
+              "value": false
+            }
+          ],
+          "outcome": "0"
+        },
+        {
+          "events": [
+            {
+              "predicate": "x!=0",
+              "value": true
+            },
+            {
+              "predicate": "++a>0",
+              "value": true
+            },
+            {
+              "predicate": "a++>0",
+              "value": true
+            }
+          ],
+          "outcome": "2"
+        }
+      ],
+      "tracePatternScope": "PROJECTED_SINGLE_EVALUATION"
+    },
+    {
+      "id": "value-same-output",
+      "selector": "branch-sameOutput-*",
+      "source": "acceptance/fixtures/BranchControls.java",
+      "method": "BranchControls#sameOutput(I)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14.9"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "if(x>0)return 1;else return 1;",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x>0"
+      ],
+      "tracePatterns": [
+        {
+          "events": [
+            {
+              "predicate": "x>0",
+              "value": true
+            }
+          ],
+          "outcome": "1"
+        },
+        {
+          "events": [
+            {
+              "predicate": "x>0",
+              "value": false
+            }
+          ],
+          "outcome": "1"
+        }
+      ],
+      "tracePatternScope": "PROJECTED_SINGLE_EVALUATION"
+    },
+    {
+      "id": "closure-branch-nested",
+      "selector": "branch-nested-*",
+      "source": "acceptance/fixtures/BranchControls.java",
+      "method": "BranchControls#nested(I)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "(x>0 || ++a>0 || ++a>5) ? (a==0?7:a):9",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-mcdc-pair-BRANCH",
+      "selector": "cfg-BRANCH-mcdcPair-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#mcdcPair(I)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "if (x > 0 && x < 10) return 1;",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-mcdc-pair-MCDC",
+      "selector": "cfg-MCDC-mcdcPair-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#mcdcPair(I)I",
+      "modes": [
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x > 0",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        },
+        {
+          "kind": "DECISION",
+          "exact": "x < 10",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x > 0",
+        "x < 10"
+      ],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-cfg-sameOutput",
+      "selector": "cfg-*-sameOutput-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#sameOutput(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "SWITCH",
+          "exact": "switch(x) {case 1:return 1;default:return 1;}",
+          "outgoing": [
+            "CASE",
+            "DEFAULT"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-cfg-nested",
+      "selector": "cfg-*-nested-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#nested(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "SWITCH",
+          "contains": "switch(x)",
+          "outgoing": [
+            "CASE",
+            "DEFAULT"
+          ]
+        },
+        {
+          "kind": "SWITCH",
+          "exact": "switch(x+1) {case 2:r=4;break;default:return 99;}",
+          "outgoing": [
+            "CASE",
+            "DEFAULT"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-cfg-selectorException",
+      "selector": "cfg-*-selectorException-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#selectorException(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "SWITCH",
+          "contains": "switch(10/x)",
+          "outgoing": [
+            "CASE",
+            "DEFAULT",
+            "THROW"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 1
+    },
+    {
+      "id": "closure-condition-incompleteDecision",
+      "selector": "condition-*-incompleteDecision-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#incompleteDecision(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "10/(x-1)>0",
+          "outgoing": [
+            "TRUE",
+            "FALSE",
+            "THROW"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x>0",
+        "10/(x-1)>0"
+      ],
+      "minThrowEdges": 1
+    },
+    {
+      "id": "closure-condition-logicalNegation",
+      "selector": "condition-*-logicalNegation-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#logicalNegation(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "RETURN",
+          "exact": "return 7;",
+          "outgoing": [
+            "RETURN"
+          ]
+        },
+        {
+          "kind": "RETURN",
+          "exact": "return 9;",
+          "outgoing": [
+            "RETURN"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-condition-nestedLogical",
+      "selector": "condition-*-nestedLogical-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#nestedLogical(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "(x>0 && x<3 && (x==1?true:false))?7:9",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-condition-ternaryCondition",
+      "selector": "condition-*-ternaryCondition-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#ternaryCondition(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "(x>0?1:0)>0?7:9",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        },
+        {
+          "kind": "DECISION",
+          "exact": "x>0?1:0",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x>0"
+      ],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-long-overflow",
+      "selector": "long-overflow-*",
+      "source": "acceptance/fixtures/LongExpressions.java",
+      "method": "LongExpressions#overflow(J)Z",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "RETURN",
+          "exact": "return x + 1 < x;",
+          "outgoing": [
+            "RETURN"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-long-mixed",
+      "selector": "long-mixed-*",
+      "source": "acceptance/fixtures/LongExpressions.java",
+      "method": "LongExpressions#mixed(IJ)J",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "RETURN",
+          "exact": "return x + 1 + y;",
+          "outgoing": [
+            "RETURN"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-long-division",
+      "selector": "long-division-*",
+      "source": "acceptance/fixtures/LongExpressions.java",
+      "method": "LongExpressions#division(J)J",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "RETURN",
+          "exact": "return -9223372036854775808L / x;",
+          "outgoing": [
+            "RETURN",
+            "THROW"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 1
+    },
+    {
+      "id": "closure-long-shift",
+      "selector": "long-shift-*",
+      "source": "acceptance/fixtures/LongExpressions.java",
+      "method": "LongExpressions#shift(JI)J",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "RETURN",
+          "exact": "return x >>> distance;",
+          "outgoing": [
+            "RETURN"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-long-narrowing",
+      "selector": "long-narrowing-*",
+      "source": "acceptance/fixtures/LongExpressions.java",
+      "method": "LongExpressions#narrowing(J)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "y < 0 ? (byte)y : (char)y",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-long-conditional",
+      "selector": "long-conditional-*",
+      "source": "acceptance/fixtures/LongExpressions.java",
+      "method": "LongExpressions#conditional(IJ)J",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x > 0 ? x : y",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-narrow-byteBranch",
+      "selector": "narrow-byteBranch-*",
+      "source": "acceptance/fixtures/NarrowingExpressions.java",
+      "method": "NarrowingExpressions#byteBranch(I)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "(byte)x < 0 ? 1 : 0",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-narrow-shortBranch",
+      "selector": "narrow-shortBranch-*",
+      "source": "acceptance/fixtures/NarrowingExpressions.java",
+      "method": "NarrowingExpressions#shortBranch(I)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "(short)x < 0 ? 1 : 0",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-narrow-charBranch",
+      "selector": "narrow-charBranch-*",
+      "source": "acceptance/fixtures/NarrowingExpressions.java",
+      "method": "NarrowingExpressions#charBranch(I)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "(char)x > 32767 ? 1 : 0",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-narrow-effects",
+      "selector": "narrow-effects-*",
+      "source": "acceptance/fixtures/NarrowingExpressions.java",
+      "method": "NarrowingExpressions#effects(I)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "result > 32767 ? result + x : result - x",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-primitive-basic",
+      "selector": "primitive-basic-*",
+      "source": "corpus/primitive/primitive-basic/input.java",
+      "method": "PrimitiveBasic#classify(IZ)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x > 10 ? 1 : -1",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-primitive-overflow",
+      "selector": "primitive-overflow-*",
+      "source": "corpus/primitive/primitive-overflow/input.java",
+      "method": "PrimitiveOverflow#overflow(I)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "y < x ? 1 : 0",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-queue-value",
+      "selector": "queue-*-value-*",
+      "source": "acceptance/fixtures/BoundedQueue.java",
+      "method": "BoundedQueue#value(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "LOOP",
+          "exact": "while (i < 4) i++;",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-queue-exception",
+      "selector": "queue-*-exception-*",
+      "source": "acceptance/fixtures/BoundedQueue.java",
+      "method": "BoundedQueue#exception(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "LOOP",
+          "exact": "while (i < 4) i++;",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-storage-byteStep",
+      "selector": "storage-byteStep-*",
+      "source": "acceptance/fixtures/NarrowStorage.java",
+      "method": "NarrowStorage#byteStep(B)B",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "RETURN",
+          "exact": "return ++x;",
+          "outgoing": [
+            "RETURN"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-storage-byteBranch",
+      "selector": "storage-byteBranch-*",
+      "source": "acceptance/fixtures/NarrowStorage.java",
+      "method": "NarrowStorage#byteBranch(B)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "++x < 0 ? 1 : 0",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-storage-shortStep",
+      "selector": "storage-shortStep-*",
+      "source": "acceptance/fixtures/NarrowStorage.java",
+      "method": "NarrowStorage#shortStep(S)S",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "RETURN",
+          "exact": "return x;",
+          "outgoing": [
+            "RETURN"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-storage-charStep",
+      "selector": "storage-charStep-*",
+      "source": "acceptance/fixtures/NarrowStorage.java",
+      "method": "NarrowStorage#charStep(C)C",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "RETURN",
+          "exact": "return x;",
+          "outgoing": [
+            "RETURN"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-storage-locals",
+      "selector": "storage-locals-*",
+      "source": "acceptance/fixtures/NarrowStorage.java",
+      "method": "NarrowStorage#locals(I)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "b < 0 ? before + b : before - b",
+          "outgoing": [
+            "TRUE",
+            "FALSE"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    },
+    {
+      "id": "closure-storage-guarded",
+      "selector": "storage-guarded-*",
+      "source": "acceptance/fixtures/NarrowStorage.java",
+      "method": "NarrowStorage#guarded(SC)C",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 14",
+        "JLS 15.7",
+        "JLS 15.17-15.26"
+      ],
+      "nodes": [
+        {
+          "kind": "RETURN",
+          "exact": "return c;",
+          "outgoing": [
+            "RETURN"
+          ]
+        }
+      ],
+      "measuredPredicates": [],
+      "minThrowEdges": 0
+    }
+  ],
+  "sourceHashes": {
+    "acceptance/fixtures/BoundedQueue.java": "da7e8897acd9fa02b2b79e00a157f264dc244c676a61751a4a39eca58ef644a2",
+    "acceptance/fixtures/BranchControls.java": "32cda74ef161cee585f2697e1c72b70740bbacf6dd149793cf8ee7e1d9d143c6",
+    "acceptance/fixtures/CfgControls.java": "49ab6859d439a93826faa6bd770e2d68a8405685eafcd131f0bde1db416ae38c",
+    "acceptance/fixtures/ConditionConsumers.java": "a9f893fc168bcd8a4f610999eaf6ba49e9e68d7a3e9f260158ede4ea972ae9ea",
+    "acceptance/fixtures/LongExpressions.java": "918a3bc7e1680dc167498452eb03efa4df714fe694aad689a7d11c61a147baa9",
+    "acceptance/fixtures/NarrowStorage.java": "013b394a610c731ae1c47f517a895ceaaa13037b83a2aab661da172b67e929be",
+    "acceptance/fixtures/NarrowingExpressions.java": "17df05254034ac583c87f110308638cb7a65b83453e091183980590cab77aa8f",
+    "acceptance/fixtures/NestedEvaluationOrder.java": "846d58dd746513bb88037de34c6ad8bbbac9d12be83dc9ecfaed9caf1e08c12e",
+    "corpus/primitive/primitive-basic/input.java": "c20c40118bd47abe7c55ff864d40daff0b38472945a118c71394d369b5f648c6",
+    "corpus/primitive/primitive-overflow/input.java": "4c0b93239a31692fd9d0620438ccbb54c6882885c613498a4be99b04281ce9f3",
+    "corpus/ternary-logical/logical-assignment/input.java": "156567abd854cbe85f0813444ccd8f15b6925b88445e1d2d165d7ed85fc96b0b",
+    "corpus/ternary-logical/ternary-return/input.java": "e81f11cdd51ca8e4709ea5f301c69581c0887e937350c41acbafff0bc7044f25"
+  },
+  "baseOracleSha256": "cdc8145b63bb09f777f3d845b9b49877d379ed361a4303f5220f5ee42c7cba28",
+  "baseApprovalSha256": "60fe4839e8e6dbca9ec812138d392cc85414310bf71a852f2f86c9b168b27d62",
+  "technicalReview": "ASSISTANT_REVIEWED_UNDER_USER_DELEGATION",
+  "decisionSource": "acceptance/M2_CLOSURE_CHANGE.md",
+  "decisionSha256": "acc21cd33ae832fdfe399832c09784efa35743df031d434a8c7a551b8eaafcd9"
+}

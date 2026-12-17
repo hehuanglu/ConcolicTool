@@ -1,0 +1,33 @@
+coverage=BRANCH
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/Guard.java:13/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/Guard.java:13/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=src/main/java/Guard.java:13/cfg-throw/0/cfg/BRANCH/throw
+NODE	src/main/java/Guard.java:13/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/Guard.java	66	136	src/main/java/Guard.java:13	cfg-entry
+EDGE	src/main/java/Guard.java:13/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/Guard.java:13/cfg-entry/0/cfg/BRANCH/entry	src/main/java/Guard.java:14/cfg/BRANCH/if	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/Guard.java:13/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/Guard.java	66	136	src/main/java/Guard.java:13	cfg-exit
+NODE	src/main/java/Guard.java:13/cfg-throw/0/cfg/BRANCH/throw	THROW	src/main/java/Guard.java	66	136	src/main/java/Guard.java:13	cfg-throw
+NODE	src/main/java/Guard.java:14/cfg/BRANCH/if	DECISION	src/main/java/Guard.java	76	62	src/main/java/Guard.java:14	source
+DECISION_SITE	src/main/java/Guard.java:14/cfg/BRANCH/if	src/main/java/Guard.java:14
+EDGE	src/main/java/Guard.java:14/cfg/BRANCH/if/edge/TRUE/0	src/main/java/Guard.java:14/cfg/BRANCH/if	src/main/java/Guard.java:14/decision-outcome-true/0/cfg/BRANCH/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/Guard.java:14/cfg/BRANCH/if/edge/FALSE/1	src/main/java/Guard.java:14/cfg/BRANCH/if	src/main/java/Guard.java:14/decision-outcome-false/0/cfg/BRANCH/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/Guard.java:14/decision-outcome-false/0/cfg/BRANCH/outcome-false	JUMP	src/main/java/Guard.java	76	62	src/main/java/Guard.java:14	decision-outcome-false
+EDGE	src/main/java/Guard.java:14/decision-outcome-false/0/cfg/BRANCH/outcome-false/edge/NORMAL/0	src/main/java/Guard.java:14/decision-outcome-false/0/cfg/BRANCH/outcome-false	src/main/java/Guard.java:23/cfg/BRANCH/if	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/Guard.java:14/decision-outcome-true/0/cfg/BRANCH/outcome-true	JUMP	src/main/java/Guard.java	76	62	src/main/java/Guard.java:14	decision-outcome-true
+EDGE	src/main/java/Guard.java:14/decision-outcome-true/0/cfg/BRANCH/outcome-true/edge/NORMAL/0	src/main/java/Guard.java:14/decision-outcome-true/0/cfg/BRANCH/outcome-true	src/main/java/Guard.java:18/cfg/BRANCH/throw	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/Guard.java:18/cfg/BRANCH/throw	THROW_STATEMENT	src/main/java/Guard.java	91	47	src/main/java/Guard.java:18	source
+EDGE	src/main/java/Guard.java:18/cfg/BRANCH/throw/edge/THROW/0	src/main/java/Guard.java:18/cfg/BRANCH/throw	src/main/java/Guard.java:13/cfg-throw/0/cfg/BRANCH/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	src/main/java/Guard.java:23/cfg/BRANCH/if	DECISION	src/main/java/Guard.java	147	27	src/main/java/Guard.java:23	source
+DECISION_SITE	src/main/java/Guard.java:23/cfg/BRANCH/if	src/main/java/Guard.java:23
+EDGE	src/main/java/Guard.java:23/cfg/BRANCH/if/edge/TRUE/0	src/main/java/Guard.java:23/cfg/BRANCH/if	src/main/java/Guard.java:23/decision-outcome-true/0/cfg/BRANCH/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/Guard.java:23/cfg/BRANCH/if/edge/FALSE/1	src/main/java/Guard.java:23/cfg/BRANCH/if	src/main/java/Guard.java:23/decision-outcome-false/0/cfg/BRANCH/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/Guard.java:23/decision-outcome-false/0/cfg/BRANCH/outcome-false	JUMP	src/main/java/Guard.java	147	27	src/main/java/Guard.java:23	decision-outcome-false
+EDGE	src/main/java/Guard.java:23/decision-outcome-false/0/cfg/BRANCH/outcome-false/edge/NORMAL/0	src/main/java/Guard.java:23/decision-outcome-false/0/cfg/BRANCH/outcome-false	src/main/java/Guard.java:29/cfg/BRANCH/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/Guard.java:23/decision-outcome-true/0/cfg/BRANCH/outcome-true	JUMP	src/main/java/Guard.java	147	27	src/main/java/Guard.java:23	decision-outcome-true
+EDGE	src/main/java/Guard.java:23/decision-outcome-true/0/cfg/BRANCH/outcome-true/edge/NORMAL/0	src/main/java/Guard.java:23/decision-outcome-true/0/cfg/BRANCH/outcome-true	src/main/java/Guard.java:27/cfg/BRANCH/throw	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/Guard.java:27/cfg/BRANCH/throw	THROW_STATEMENT	src/main/java/Guard.java	163	11	src/main/java/Guard.java:27	source
+EDGE	src/main/java/Guard.java:27/cfg/BRANCH/throw/edge/THROW/0	src/main/java/Guard.java:27/cfg/BRANCH/throw	src/main/java/Guard.java:13/cfg-throw/0/cfg/BRANCH/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	src/main/java/Guard.java:29/cfg/BRANCH/return	RETURN	src/main/java/Guard.java	183	13	src/main/java/Guard.java:29	source
+EDGE	src/main/java/Guard.java:29/cfg/BRANCH/return/edge/RETURN/0	src/main/java/Guard.java:29/cfg/BRANCH/return	src/main/java/Guard.java:13/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/Guard.java:14/decision	src/main/java/Guard.java:14/decision-outcome-true/0/cfg/BRANCH/outcome-true	src/main/java/Guard.java:14/decision-outcome-false/0/cfg/BRANCH/outcome-false	src/main/java/Guard.java:14/cfg/BRANCH/if
+DECISION_GROUP	src/main/java/Guard.java:23/decision	src/main/java/Guard.java:23/decision-outcome-true/0/cfg/BRANCH/outcome-true	src/main/java/Guard.java:23/decision-outcome-false/0/cfg/BRANCH/outcome-false	src/main/java/Guard.java:23/cfg/BRANCH/if

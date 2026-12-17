@@ -1,0 +1,2 @@
+(define-fun |LDefiniteAssignment;.guardedAnd(I)I#x#0#0| () (_ BitVec 32)
+  #x0000000a)

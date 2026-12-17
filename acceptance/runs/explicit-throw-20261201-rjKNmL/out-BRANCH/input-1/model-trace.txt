@@ -1,0 +1,11 @@
+src/main/java/Guard.java:13/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/Guard.java:14/cfg/BRANCH/if
+src/main/java/Guard.java:15
+src/main/java/Guard.java:16
+src/main/java/Guard.java:17
+src/main/java/Guard.java:14/decision-outcome-true/0/cfg/BRANCH/outcome-true
+src/main/java/Guard.java:18/cfg/BRANCH/throw
+src/main/java/Guard.java:22
+src/main/java/Guard.java:13/cfg-throw/0/cfg/BRANCH/throw
+src/main/java/Guard.java:15/boolean-value/0=true:(BOOL < [(INT32 var:LGuard;.parse(I)I#input#0#0), (INT32 const:0)])
+src/main/java/Guard.java:14=true:(BOOL < [(INT32 var:LGuard;.parse(I)I#input#0#0), (INT32 const:0)])

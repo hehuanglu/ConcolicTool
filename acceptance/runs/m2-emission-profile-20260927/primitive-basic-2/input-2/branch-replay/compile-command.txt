@@ -1,0 +1,9 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-emission-profile-20260927/primitive-basic-2/input-2/branch-replay/classes
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-emission-profile-20260927/primitive-basic-2/instrumented-source/PrimitiveBasic.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-emission-profile-20260927/primitive-basic-2/instrumented-source/__jcat_trace_aa9505e420667dc3/Recorder.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-emission-profile-20260927/primitive-basic-2/input-2/branch-replay/JcatReplay.java

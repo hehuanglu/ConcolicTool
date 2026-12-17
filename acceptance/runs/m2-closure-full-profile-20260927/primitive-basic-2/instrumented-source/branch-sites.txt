@@ -1,0 +1,5 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/PrimitiveBasic.java:16	src/main/java/PrimitiveBasic.java	99	8
+src/main/java/PrimitiveBasic.java:18/boolean-value/0	src/main/java/PrimitiveBasic.java	100	7
+src/main/java/PrimitiveBasic.java:22	src/main/java/PrimitiveBasic.java	134	6
+src/main/java/PrimitiveBasic.java:23/boolean-value/0	src/main/java/PrimitiveBasic.java	134	6

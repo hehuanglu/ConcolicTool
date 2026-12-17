@@ -1,0 +1,3 @@
+BOOLEAN_VALUE	src/main/java/ConditionConsumers.java:230/boolean-value/0=false
+CONTROL	src/main/java/ConditionConsumers.java:229/short-circuit/1=false
+CONTROL	src/main/java/ConditionConsumers.java:228=false

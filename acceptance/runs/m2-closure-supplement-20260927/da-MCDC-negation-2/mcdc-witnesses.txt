@@ -1,0 +1,4 @@
+policy=MASKING_SHORT_CIRCUIT
+scope=observed-witness-pairs;not-infeasibility-proof
+WITNESS	src/main/java/DefiniteAssignment.java:106/decision	src/main/java/DefiniteAssignment.java:110/cfg/MCDC/condition	input-0	input-1	condition=false->true	decision=true->false	evaluation=0->0
+WITNESS	src/main/java/DefiniteAssignment.java:106/decision	src/main/java/DefiniteAssignment.java:113/cfg/MCDC/condition	input-0	input-2	condition=false->true	decision=true->false	evaluation=0->0

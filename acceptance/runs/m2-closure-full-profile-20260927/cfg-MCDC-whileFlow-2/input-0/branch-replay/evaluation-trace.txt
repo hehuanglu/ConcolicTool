@@ -1,0 +1,16 @@
+BOOLEAN_VALUE	src/main/java/CfgControls.java:285/boolean-value/0=true
+CONTROL	src/main/java/CfgControls.java:284=true
+BOOLEAN_VALUE	src/main/java/CfgControls.java:293/boolean-value/0=false
+CONTROL	src/main/java/CfgControls.java:293/mcdc-condition/0=false
+BOOLEAN_VALUE	src/main/java/CfgControls.java:298/boolean-value/0=false
+CONTROL	src/main/java/CfgControls.java:298/mcdc-condition/0=false
+BOOLEAN_VALUE	src/main/java/CfgControls.java:285/boolean-value/0=true
+CONTROL	src/main/java/CfgControls.java:284=true
+BOOLEAN_VALUE	src/main/java/CfgControls.java:293/boolean-value/0=true
+CONTROL	src/main/java/CfgControls.java:293/mcdc-condition/0=true
+BOOLEAN_VALUE	src/main/java/CfgControls.java:285/boolean-value/0=true
+CONTROL	src/main/java/CfgControls.java:284=true
+BOOLEAN_VALUE	src/main/java/CfgControls.java:293/boolean-value/0=false
+CONTROL	src/main/java/CfgControls.java:293/mcdc-condition/0=false
+BOOLEAN_VALUE	src/main/java/CfgControls.java:298/boolean-value/0=true
+CONTROL	src/main/java/CfgControls.java:298/mcdc-condition/0=true

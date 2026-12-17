@@ -1,0 +1,2468 @@
+{
+  "schemaVersion": 1,
+  "scope": "PLAN_ONLY_STATIC_LEXICAL_SCAN; no binding resolution, Java execution or engine modification",
+  "date": "2026-10-03",
+  "datasetRoot": "/Users/hahoangloc/Working/ConcolicTool/original-tool/experienceData",
+  "fileCount": 163,
+  "javaFileCount": 141,
+  "javaByGroup": {
+    "Array.GeeksForGeeks": 5,
+    "Array.LeetCode": 7,
+    "Array.TheAlgorithms": 35,
+    "String.GeeksForGeeks": 12,
+    "String.LeetCode": 40,
+    "String.TheAlgorithms": 42
+  },
+  "staticCallCandidateOccurrences": {
+    "Math": {
+      "min": 18,
+      "max": 26,
+      "sqrt": 4,
+      "random": 1,
+      "pow": 1,
+      "abs": 2
+    },
+    "Character": {
+      "toString": 1,
+      "isLetterOrDigit": 3,
+      "toLowerCase": 6,
+      "isDigit": 1,
+      "isLetter": 4,
+      "isWhitespace": 2,
+      "isUpperCase": 2,
+      "toUpperCase": 2,
+      "isLowerCase": 1
+    },
+    "Integer": {
+      "toString": 1,
+      "valueOf": 1,
+      "compare": 2
+    }
+  },
+  "dotCallCandidateFileCounts": {
+    "length": 79,
+    "charAt": 73,
+    "max": 22,
+    "toString": 19,
+    "min": 17,
+    "isEmpty": 16,
+    "toCharArray": 15,
+    "append": 14,
+    "substring": 14,
+    "equals": 13,
+    "toLowerCase": 9,
+    "add": 7,
+    "get": 5,
+    "put": 5,
+    "sort": 5,
+    "reverse": 5,
+    "contains": 5,
+    "trim": 4,
+    "size": 4,
+    "println": 3,
+    "getOrDefault": 3,
+    "valueOf": 3,
+    "indexOf": 3,
+    "stream": 3,
+    "isLetter": 3,
+    "containsKey": 3,
+    "of": 3,
+    "close": 2,
+    "nextInt": 2,
+    "sqrt": 2,
+    "isLetterOrDigit": 2,
+    "abs": 2,
+    "replaceAll": 2,
+    "isWhitespace": 2,
+    "split": 2,
+    "deleteCharAt": 2,
+    "isUpperCase": 2,
+    "arraycopy": 2,
+    "toUpperCase": 2,
+    "print": 1,
+    "random": 1,
+    "pow": 1,
+    "setCharAt": 1,
+    "format": 1,
+    "isDigit": 1,
+    "lastIndexOf": 1,
+    "sum": 1,
+    "repeat": 1,
+    "isBlank": 1,
+    "allMatch": 1,
+    "values": 1,
+    "computeIfAbsent": 1,
+    "addAll": 1,
+    "singletonList": 1,
+    "buildSuffixArray": 1,
+    "pop": 1,
+    "push": 1,
+    "asList": 1,
+    "join": 1,
+    "consume": 1,
+    "getState": 1,
+    "compare": 1,
+    "mapToInt": 1,
+    "toArray": 1,
+    "keySet": 1,
+    "naturalOrder": 1,
+    "reversed": 1,
+    "subList": 1,
+    "thenComparing": 1,
+    "isLowerCase": 1,
+    "offer": 1,
+    "poll": 1,
+    "remove": 1
+  },
+  "files": [
+    {
+      "path": ".DS_Store",
+      "sha256": "1f6966c862f152580d2c64aaf1e28e78330c957670f61a7dfd101ef64e241305",
+      "bytes": 10244
+    },
+    {
+      "path": "Array.GeeksForGeeks/java/BinarySearch.java",
+      "sha256": "988f051790de289af36fe04c656abc296dad1f33089beb5242792d381e4b7ba0",
+      "bytes": 639,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.GeeksForGeeks/java/BubbleSort.java",
+      "sha256": "428c9d32da67e4e8faedcf3fded2fdd7257ab9435cddad780c8adb57e37e0982",
+      "bytes": 1025,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "print",
+        "println"
+      ]
+    },
+    {
+      "path": "Array.GeeksForGeeks/java/InsertionSort.java",
+      "sha256": "7c8649ef54bec1becfd9a523eca56983f99064b910356d3edf63f27f7939e135",
+      "bytes": 555,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.GeeksForGeeks/java/LinearSearch.java",
+      "sha256": "c0869f6ce7b6ff5e0b90f71d9805e10db4cde287be57d2ef7fdd208a872670f2",
+      "bytes": 305,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.GeeksForGeeks/java/SelectionSort.java",
+      "sha256": "7b550a9b2b8cc461cb52ca73fb7c4899d123d511a9a41835ecd8afcdf33c6326",
+      "bytes": 883,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.LeetCode/.DS_Store",
+      "sha256": "7b31b447bf625403f09e92e6d7387987a15eb5c3e6ff52b34af06358d3bde39b",
+      "bytes": 6148
+    },
+    {
+      "path": "Array.LeetCode/java/AlternatingGroupsI.java",
+      "sha256": "b2fa7af23f15370719ce88d5ec2d32ef417854d26ae14e214784b0833a8ed6b8",
+      "bytes": 550,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.LeetCode/java/AntontheBoundary.java",
+      "sha256": "059ba990547de517fae01bd1bd8912d45f6d5cac70d226beb971e6cdbc61f36a",
+      "bytes": 330,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.LeetCode/java/ApplyOperationstoanArray.java",
+      "sha256": "db36c95f547ad15a9cc8e619ea6255f478839c2b3b897c2e19290500e3c7a924",
+      "bytes": 537,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.LeetCode/java/AverageSalaryExcludingtheMinimumandMaximumSalary.java",
+      "sha256": "70061bb1f5a6b16488332c32df0ee03f8533dfa269bd7968f06236a84b5c1d46",
+      "bytes": 496,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 8
+        },
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 9
+        }
+      ],
+      "lexicalDotCallNames": [
+        "max",
+        "min"
+      ]
+    },
+    {
+      "path": "Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java",
+      "sha256": "4a63cd6fcde48bf73ac6f1d42a06f240922c5a0e9925b317ab3a7c9e801eb01d",
+      "bytes": 349,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.LeetCode/java/ConcatenationofArray.java",
+      "sha256": "9ef6e4ec2a71e3c18b63bb23771d56d2fe40554beab4b602d9a1d9365ac014ab",
+      "bytes": 237,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java",
+      "sha256": "0dc90f55b8676bea650b2ec9e4098af155f47e1da71dd506693799fb80182aa6",
+      "bytes": 488,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 7
+        },
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 8
+        }
+      ],
+      "lexicalDotCallNames": [
+        "max",
+        "min"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/.DS_Store",
+      "sha256": "28c9b91d7f787ac1923bd2597127ede33c4538fa37b4cac4a8df114f8b811484",
+      "bytes": 6148
+    },
+    {
+      "path": "Array.TheAlgorithms/java/CatalanNumber.java",
+      "sha256": "15f84a30056fbb8186e2b5b9dbfc2e355f5f6527e5dd04c0bc58b1c8d2cdbdfc",
+      "bytes": 1781,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "close",
+        "nextInt",
+        "println"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/CoinChange.java",
+      "sha256": "5e32bda096fc93b5689174667e871addf5d9ac27d785d5273771c1d477280e05",
+      "bytes": 1814,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.TheAlgorithms/java/Convolution.java",
+      "sha256": "174ab51e62f6c55b6a93cf4d5784741743843cc195871443fa8cdbfa971440b3",
+      "bytes": 1217,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 33
+        },
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 34
+        }
+      ],
+      "lexicalDotCallNames": [
+        "max",
+        "min"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/Correlation.java",
+      "sha256": "44bd67723ee421bc864ad37fd2732718b5af512bef4a439aa7ee4f75b85f6139",
+      "bytes": 1575,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "sqrt",
+          "line": 43
+        },
+        {
+          "ownerText": "Math",
+          "name": "sqrt",
+          "line": 44
+        },
+        {
+          "ownerText": "Math",
+          "name": "sqrt",
+          "line": 48
+        }
+      ],
+      "lexicalDotCallNames": [
+        "sqrt"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/CountFriendsPairing.java",
+      "sha256": "e31a4c88e05f24a20fb45d809a547930d3a1f1b48f9a6eafa1d5f23d295a1850",
+      "bytes": 1195,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.TheAlgorithms/java/CountNiceSubarrays.java",
+      "sha256": "512bd29a43d32770d2ac637b5c35069356fb6ef70b3b43ea1c8520cc12e1b408",
+      "bytes": 2882,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.TheAlgorithms/java/CrossCorrelation.java",
+      "sha256": "f5e80af5b9bd8a8a2d3e79da183c67a5c4f6d27a909b39ae85995bf779f649ad",
+      "bytes": 2871,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 72
+        },
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 73
+        }
+      ],
+      "lexicalDotCallNames": [
+        "max",
+        "min"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/FindMax.java",
+      "sha256": "0aab8eb4aae9b22511d4dc2c21908cd23f5a14bd3cb5d03330f0a62fbb38e803",
+      "bytes": 681,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.TheAlgorithms/java/FindMaxRecursion.java",
+      "sha256": "565283964de815b622aa386afa66e763b94d1d16cb9bbcbbcd8f3b50df5337df",
+      "bytes": 860,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 28
+        }
+      ],
+      "lexicalDotCallNames": [
+        "max"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/FindMin.java",
+      "sha256": "5bc179cdb25d6170c9ddd1a1e8c01b96170757050c5a1d06bfe48567f9a213a7",
+      "bytes": 671,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.TheAlgorithms/java/FindMinRecursion.java",
+      "sha256": "eec291954c440110568e915a484b530483103e8645b3e72af25950805dc7d5e0",
+      "bytes": 862,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 30
+        }
+      ],
+      "lexicalDotCallNames": [
+        "min"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/HowManyTimesRotated.java",
+      "sha256": "96ca76534a42b730470dfdd36193d1af98e88598d614ba2637f0e3e287d572eb",
+      "bytes": 2011,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "close",
+        "nextInt",
+        "println"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/InterpolationSearch.java",
+      "sha256": "e7eafe28b448e653fdf8099220b54176ad1a98ccbfc34d3e65460b315ecd7659",
+      "bytes": 2101,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.TheAlgorithms/java/KadaneAlgorithm.java",
+      "sha256": "bdf119350754778240aa58b47302fbe4266440acc9a2550fe91b5ca40e20bb80",
+      "bytes": 1803,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 46
+        }
+      ],
+      "lexicalDotCallNames": [
+        "max"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/KnapsackZeroOne.java",
+      "sha256": "29643a22339b9515b225c117f36f34e18a1628433a38407bbb9c5a801b4d3902",
+      "bytes": 2079,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 48
+        }
+      ],
+      "lexicalDotCallNames": [
+        "max"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/LongestArithmeticSubsequence.java",
+      "sha256": "2bc0b6d032f3241da53e40d42a6651509bec5dfcfc6bb0e9feb2304139db4ad8",
+      "bytes": 1274,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 37
+        }
+      ],
+      "lexicalDotCallNames": [
+        "get",
+        "getOrDefault",
+        "max",
+        "put"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/LongestIncreasingSubsequenceNLogN.java",
+      "sha256": "2d11852b54ec40a5597454dca1b27b7b571548c41c4614a62492b181ca56af21",
+      "bytes": 2435,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java",
+      "sha256": "f75bc478dfa72e274337526b7c131f7fcc2eb7f8c16d9f83947c5203f54677fc",
+      "bytes": 1661,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 43
+        }
+      ],
+      "lexicalDotCallNames": [
+        "max"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/MaxSumKSizeSubarray.java",
+      "sha256": "60ab953732f48f99fe48aaeb71df9acb9d239d0e42994b874e61b26a8cc08644",
+      "bytes": 1311,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 45
+        }
+      ],
+      "lexicalDotCallNames": [
+        "max"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/MaximumProductSubarray.java",
+      "sha256": "841fd175406f7e3202c7606bff0256491d19e3ddfc6b4672141fdf351c989df4",
+      "bytes": 2020,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 49
+        },
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 50
+        },
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 53
+        }
+      ],
+      "lexicalDotCallNames": [
+        "max",
+        "min"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java",
+      "sha256": "1f84a00a9442f6b9b26e49146a2d2d1e00eb103431a6f0bb65d3f05e25607407",
+      "bytes": 3125,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 46
+        },
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 86
+        }
+      ],
+      "lexicalDotCallNames": [
+        "max"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/MinSumKSizeSubarray.java",
+      "sha256": "21946478844188cdfc49c8152ffe9b081acdb5e895dc941e2bbe66db80ba1be5",
+      "bytes": 1426,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 47
+        }
+      ],
+      "lexicalDotCallNames": [
+        "min"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/MinimumWaitingTime.java",
+      "sha256": "d5e081284eb24c5dd962d55879e732ae44fa9885f682a9857cb347eff277c37d",
+      "bytes": 1030,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "sort"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/NewManShanksPrime.java",
+      "sha256": "c01d97586a0b0c2ec6e3c926674663c1c51e8763046eb7eff43eaccdbb6f8b76",
+      "bytes": 1443,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java",
+      "sha256": "7b3be3f8261e3599be720d18f8ebff53397881125b9a6962e3791c4fb5589dfa",
+      "bytes": 1748,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.TheAlgorithms/java/RandomizedQuickSort.java",
+      "sha256": "45851232c416590e780fa98713da6ef64a928de3730988754f66fd00ab47c30e",
+      "bytes": 2110,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "random",
+          "line": 38
+        }
+      ],
+      "lexicalDotCallNames": [
+        "random"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/RangeSumQuery.java",
+      "sha256": "d66673b6a0c94608859d0e3fa167c915d1fe2ef60e9b9cbe0bd3beba319da4e5",
+      "bytes": 2359,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.TheAlgorithms/java/RodCutting.java",
+      "sha256": "abadcf8b3d6d75f1ed03d18cfc5e2f16f6b02b9463e44d1533f6bf465b104849",
+      "bytes": 1845,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 38
+        }
+      ],
+      "lexicalDotCallNames": [
+        "max"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/StandardDeviation.java",
+      "sha256": "46db1d99aacc3ad2411c659bdbd95df79523485e876055b230025fe43b615746",
+      "bytes": 487,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "pow",
+          "line": 15
+        },
+        {
+          "ownerText": "Math",
+          "name": "sqrt",
+          "line": 18
+        }
+      ],
+      "lexicalDotCallNames": [
+        "pow",
+        "sqrt"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/StockProfitCalculator.java",
+      "sha256": "d9c27f245b1174b94ae228371871e483e07cc408d5d443bad484cd603f57a2e5",
+      "bytes": 1056,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 28
+        },
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 29
+        }
+      ],
+      "lexicalDotCallNames": [
+        "max",
+        "min"
+      ]
+    },
+    {
+      "path": "Array.TheAlgorithms/java/SubsetSum.java",
+      "sha256": "40074e844bb4065ca8e895c7dfa483ed9b977e667a7ff962b31602065b418bb5",
+      "bytes": 1032,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.TheAlgorithms/java/SubsetSumSpaceOptimized.java",
+      "sha256": "3ac9a8f3d12d2d1347d7fc59dfa4fcbac192d17aa47e1fa6360636e301894c7f",
+      "bytes": 1282,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.TheAlgorithms/java/SumOfSubset.java",
+      "sha256": "2d6c5b65a307e8abf8aa476287b731a9d1a1dd14a9cdfda4f9b8ccf4a7d3cb8e",
+      "bytes": 1534,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.TheAlgorithms/java/TwoPointers.java",
+      "sha256": "ba0cd5564d733568d537d8beccb94a2516db5b5c642c3381e7a0c6389f5069f6",
+      "bytes": 1239,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "Array.TheAlgorithms/java/WineProblem.java",
+      "sha256": "dc4ef3202bdf0a1cbd2331a5adcfef9cb2f37afe6d7f42ca5d4e6e41aa5cc501",
+      "bytes": 4270,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 47
+        },
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 72
+        },
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 102
+        }
+      ],
+      "lexicalDotCallNames": [
+        "max"
+      ]
+    },
+    {
+      "path": "String.GeeksForGeeks/java/.idea/.gitignore",
+      "sha256": "ca032d82aa302ebed293f50f36a6b022de8e8b2e16f6400076f2a70236f9bc1b",
+      "bytes": 98
+    },
+    {
+      "path": "String.GeeksForGeeks/java/.idea/misc.xml",
+      "sha256": "25d981fc612316caec09d603980257c5f2c1ad2ff92890603ab6b52907afdb1f",
+      "bytes": 271
+    },
+    {
+      "path": "String.GeeksForGeeks/java/.idea/modules.xml",
+      "sha256": "686332e5befd5cf29f2cbd9e04c698c7e6787c8f0b7b98dc914275c44e1da96d",
+      "bytes": 256
+    },
+    {
+      "path": "String.GeeksForGeeks/java/AlternativelyMergeTwoStrings.java",
+      "sha256": "8424b3fece475b30a7d61f67cb7aad17aec4e77a8ac9dd0969a1393b6836e9e0",
+      "bytes": 585,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.GeeksForGeeks/java/CheckForRotation.java",
+      "sha256": "05b73ef35a873d43222ba37aac035a94c1ee622786887f5c268e5c710f20f855",
+      "bytes": 2167,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java",
+      "sha256": "7508c45ae85f263fbb697051e7792f011b793d1006b49524099b2d028c588f0e",
+      "bytes": 493,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.GeeksForGeeks/java/FirstRepeatingCharacter.java",
+      "sha256": "0ec5c83d49ed0819088e38a09c0350a276c0c3e17bd7517ef4e8c60ece556248",
+      "bytes": 796,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Character",
+          "name": "toString",
+          "line": 19
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "toString"
+      ]
+    },
+    {
+      "path": "String.GeeksForGeeks/java/IsomorphicStrings.java",
+      "sha256": "4298727f72f1f14731b042e19f5596ad79ebf788965233d8bfa76e94c9372405",
+      "bytes": 2003,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.GeeksForGeeks/java/KthNonRepeatingCharacter.java",
+      "sha256": "0f6e8422fa411ef3d2aa22472ed370329edf7b497b5f14cadb21641e540f1e64",
+      "bytes": 1527,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.GeeksForGeeks/java/MinimumSwapsForBracketBalancing.java",
+      "sha256": "21ec391f843658ed69fb2528bcb18799fffb67883c695a4f10e12dd5de8dd816",
+      "bytes": 1355,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "setCharAt",
+        "toString"
+      ]
+    },
+    {
+      "path": "String.GeeksForGeeks/java/Multiply2Strings.java",
+      "sha256": "4fe2930bafe640c976ff41b8ce1e80c85040754ee96e9bd1b9f93c6774d0fea6",
+      "bytes": 2054,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Integer",
+          "name": "toString",
+          "line": 73
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "toString"
+      ]
+    },
+    {
+      "path": "String.GeeksForGeeks/java/RemoveAdjacent.java",
+      "sha256": "fa6295ecbc3bb9c2e21e0df6db6329222c4ca02ff30dc4eda3dc7567be967706",
+      "bytes": 1271,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "append",
+        "charAt",
+        "length",
+        "toString"
+      ]
+    },
+    {
+      "path": "String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java",
+      "sha256": "b07a6d2145462aea5be856f77b2fa144c9c4fb55a3fa755e849bc502634a2b62",
+      "bytes": 1073,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java",
+      "sha256": "a276376de2eee089fb73e94f2be233c5e54146498f1d771417dbdfb6ae13c42c",
+      "bytes": 1173,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "equals",
+        "length",
+        "substring"
+      ]
+    },
+    {
+      "path": "String.GeeksForGeeks/java/String2MobileNumericKeypadSequence.java",
+      "sha256": "4ec42d514de3042a4694e3a518ab0dc377ea9a4c47d0e06e3394a67b92078780",
+      "bytes": 643,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/.DS_Store",
+      "sha256": "52c8c674636818107e2b6cc550e2ee1319f5c2a7864e3b303af3cad058500c07",
+      "bytes": 6148
+    },
+    {
+      "path": "String.LeetCode/java/.idea/.gitignore",
+      "sha256": "ca032d82aa302ebed293f50f36a6b022de8e8b2e16f6400076f2a70236f9bc1b",
+      "bytes": 98
+    },
+    {
+      "path": "String.LeetCode/java/.idea/misc.xml",
+      "sha256": "25d981fc612316caec09d603980257c5f2c1ad2ff92890603ab6b52907afdb1f",
+      "bytes": 271
+    },
+    {
+      "path": "String.LeetCode/java/.idea/modules.xml",
+      "sha256": "3eb92cc9b522b9c6d9322f0c006e410415f4d3462135ab4648d0a84fc0a237d4",
+      "bytes": 256
+    },
+    {
+      "path": "String.LeetCode/java/prob_0003.java",
+      "sha256": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+      "bytes": 408,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 11
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "max"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0008.java",
+      "sha256": "4ace30de251be20e683d44e74e3db85e9f38677637170e2e193f051308140c7c",
+      "bytes": 848,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0014.java",
+      "sha256": "10c1e932fb34950827a819b46a68aeeb17c849fe535c35c3ae09ac7408b0a9a2",
+      "bytes": 409,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "substring"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0028.java",
+      "sha256": "d4b21fceae7f64fd3cf44ba11a16e30901d574ae73a1a3d0cb4ae57ab059cf70",
+      "bytes": 656,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "equals",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0032.java",
+      "sha256": "c06e9794a903ec68c35b5e303b2e13f04b245e9f3f0f1157e16e185e634a0cc9",
+      "bytes": 640,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 16
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "max"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0043.java",
+      "sha256": "a504b29211a7d58a67c9e1175a40bf6645e7b8ace6997863733515dafed7ead1",
+      "bytes": 808,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "append",
+        "charAt",
+        "equals",
+        "length",
+        "toString"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0091.java",
+      "sha256": "e9890333f05ddf0564deee850c6f854faac75205d4b8d6091212e07635483a1d",
+      "bytes": 451,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Integer",
+          "name": "valueOf",
+          "line": 10
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "substring",
+        "valueOf"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0125.java",
+      "sha256": "b508f46670ca53611428cf49e952bb31b7e536cb5d3b0dccf08385539daf0ba9",
+      "bytes": 536,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Character",
+          "name": "isLetterOrDigit",
+          "line": 5
+        },
+        {
+          "ownerText": "Character",
+          "name": "isLetterOrDigit",
+          "line": 7
+        },
+        {
+          "ownerText": "Character",
+          "name": "toLowerCase",
+          "line": 9
+        },
+        {
+          "ownerText": "Character",
+          "name": "toLowerCase",
+          "line": 9
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "isLetterOrDigit",
+        "length",
+        "toLowerCase"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0161.java",
+      "sha256": "ee62793b3c8bc4e93535c127cb93a540e27edff488ef3380ac8d2abd3a156eb4",
+      "bytes": 587,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "equals",
+        "length",
+        "substring"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0165.java",
+      "sha256": "b9b18e5b18306e2bf903c8bfab8896f90578edc4d44bbad875d3f2e34b156278",
+      "bytes": 605,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0171.java",
+      "sha256": "b94479d21147a255e4bf1a8847071cdf497c447098b21fd531052350b70ad594",
+      "bytes": 248,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0214.java",
+      "sha256": "cad49cd90b6c05888242504231c31796d726b8405d3aecd29b870264cca7bb23",
+      "bytes": 718,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "reverse",
+        "substring",
+        "toString"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0242.java",
+      "sha256": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+      "bytes": 463,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0243.java",
+      "sha256": "22267d582594f56f72402de87b956f2dcb19eb87f6b657ef2a2016ff33b32b8f",
+      "bytes": 508,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 12
+        },
+        {
+          "ownerText": "Math",
+          "name": "abs",
+          "line": 12
+        }
+      ],
+      "lexicalDotCallNames": [
+        "abs",
+        "equals",
+        "min"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0245.java",
+      "sha256": "3f1add850f9396ea2497588c1e67cd1dcbc7c30c668193865ca6a4d5a28786ce",
+      "bytes": 907,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 8
+        },
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 22
+        },
+        {
+          "ownerText": "Math",
+          "name": "abs",
+          "line": 22
+        }
+      ],
+      "lexicalDotCallNames": [
+        "abs",
+        "equals",
+        "min"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0246.java",
+      "sha256": "18704f3cb327a2e827356ac0e33c6313a7db1d3462aace9207c9d7fa2586c34c",
+      "bytes": 377,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0299.java",
+      "sha256": "2512092b1826dbd2f206a88b15e7c7dd16df4e1df8d1b04df8cb3abf9a4ec20f",
+      "bytes": 585,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 16
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "format",
+        "length",
+        "min"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0344.java",
+      "sha256": "2d0079198859e94370f499820f45f87284c395ba99e1d35638f314c8dac735b8",
+      "bytes": 212,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": []
+    },
+    {
+      "path": "String.LeetCode/java/prob_0383.java",
+      "sha256": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+      "bytes": 425,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0387.java",
+      "sha256": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+      "bytes": 367,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0389.java",
+      "sha256": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+      "bytes": 349,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0392.java",
+      "sha256": "0d268ea3b16b4847253e7036c2696c207bd789d4b10d36395d4ce1af64d58753",
+      "bytes": 314,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0405.java",
+      "sha256": "2557876c1efc015fa77b970de7907fdd4b2be45149af69fdd2311ce919b3cc0a",
+      "bytes": 438,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "append",
+        "reverse",
+        "toString"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0408.java",
+      "sha256": "230519f4064743011e425eff3fef11a22ec7f22c64e12ad19b22be3001cc5886",
+      "bytes": 681,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Character",
+          "name": "isDigit",
+          "line": 7
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "isDigit",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0409.java",
+      "sha256": "969c94bd3c532421039cbdfb67a0e30e734ee7e658b181a10bc4f36beb88d1a7",
+      "bytes": 353,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0424.java",
+      "sha256": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+      "bytes": 391,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 7
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "max"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0521.java",
+      "sha256": "8598fc07e0c89549a5e2d4854c56986406c61978d5bb6965fff8123999a01e4c",
+      "bytes": 144,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 3
+        }
+      ],
+      "lexicalDotCallNames": [
+        "equals",
+        "length",
+        "max"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0522.java",
+      "sha256": "3aa36a5f769d83b91fb293c42208ca0f6eb3b69b91599498dd3aadec5bd47265",
+      "bytes": 728,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 13
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "max"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0551.java",
+      "sha256": "e0c7843a57b6e9f5b500277c00997b459ce6a34d628fd02c2790ddbe8f6a803f",
+      "bytes": 143,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "contains",
+        "indexOf",
+        "lastIndexOf"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0647.java",
+      "sha256": "638e3fffbcfe1d3d1379f1a3772a7415b2479f3c7b79c29a4dae883310d617b1",
+      "bytes": 384,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0667.java",
+      "sha256": "f643af552d602161aafbc35b459b9eea508763fa6f2121864257f63d1c6dd2c4",
+      "bytes": 486,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 13
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "max",
+        "stream",
+        "sum"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0686.java",
+      "sha256": "6bad730b7cc4ab7b2f20de868437f37dd7132a765612a069897f0b9f69e6a303",
+      "bytes": 418,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "append",
+        "contains",
+        "length",
+        "repeat",
+        "toString"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0696.java",
+      "sha256": "22aaef35128b66c9822607bf81462d07bf8e45bd1edf7eb45c968c0f02df5421",
+      "bytes": 447,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 13
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "min"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0777.java",
+      "sha256": "865ee80d4e9ceee25187fb31936bbdd2cbec52097322b4a162e785bea8346bf8",
+      "bytes": 711,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0806.java",
+      "sha256": "9c52cc4bcc05293a1cf26e3cd40d4705224b83a75e15f3642dd5ce9629fac70d",
+      "bytes": 407,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0856.java",
+      "sha256": "7eda145f46bc920cbab968379fffe6b13e4e233e5939bfb69247b10ebbb289cd",
+      "bytes": 390,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0890.java",
+      "sha256": "b6ff7e7e336e796575d59773623b50c1903e1b119e3acd97d26e999fe44e069f",
+      "bytes": 431,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0903.java",
+      "sha256": "244fa185e9370a749e633ae96f2be079fc42024a32020d70a67bb06edc6e2ee7",
+      "bytes": 812,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0925.java",
+      "sha256": "f4573e6f879dbb653347aeb0efe0567fbe7b934618050b934be8061f7194329d",
+      "bytes": 710,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.LeetCode/java/prob_0926.java",
+      "sha256": "18676427ff66d71aa4025537430b0179efc31070138676c8fe56dc4c255dd8d5",
+      "bytes": 475,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 15
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "min"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/.DS_Store",
+      "sha256": "7b31b447bf625403f09e92e6d7387987a15eb5c3e6ff52b34af06358d3bde39b",
+      "bytes": 6148
+    },
+    {
+      "path": "String.TheAlgorithms/java/.DS_Store",
+      "sha256": "e1e6e85a1143c7dbd4b0a0190effa80041e3598d06210fff229fca185797fce2",
+      "bytes": 6148
+    },
+    {
+      "path": "String.TheAlgorithms/java/.idea/.gitignore",
+      "sha256": "ca032d82aa302ebed293f50f36a6b022de8e8b2e16f6400076f2a70236f9bc1b",
+      "bytes": 98
+    },
+    {
+      "path": "String.TheAlgorithms/java/.idea/misc.xml",
+      "sha256": "25d981fc612316caec09d603980257c5f2c1ad2ff92890603ab6b52907afdb1f",
+      "bytes": 271
+    },
+    {
+      "path": "String.TheAlgorithms/java/.idea/modules.xml",
+      "sha256": "b6d01dba3c26fd2f1be16da429908190ff8620886b5fb5c67242c719d76f1834",
+      "bytes": 248
+    },
+    {
+      "path": "String.TheAlgorithms/java/.idea/vcs.xml",
+      "sha256": "644b76da1fd40016a2eaacd45af023908744220e14507a19046baddc9f20a363",
+      "bytes": 189
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/.DS_Store",
+      "sha256": "9f6c1faff0e74fbc3bb653ad54e35ebd2e057400452cee172332661e038a9f69",
+      "bytes": 6148
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/.DS_Store",
+      "sha256": "348b6d1c8b378d0260c1228d2084f0a59713871b766eb2c840795b85e4b6790c",
+      "bytes": 6148
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/.idea/misc.xml",
+      "sha256": "25d981fc612316caec09d603980257c5f2c1ad2ff92890603ab6b52907afdb1f",
+      "bytes": 271
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/.idea/modules.xml",
+      "sha256": "88868381b252cb99bc3554c0df7cd03c135c89888cabbefa151e8016429f3ab9",
+      "bytes": 254
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/.idea/workspace.xml",
+      "sha256": "3c3adb4e352d7de2415c80fff3bc1d70ddd07f2546bd267cda17c4b957921b61",
+      "bytes": 2653
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/Alphabetical.java",
+      "sha256": "942eb991c4cb3d55cf2791f7b6e871af48e6989b1dd30032658d819e80cb588d",
+      "bytes": 1789,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Character",
+          "name": "isLetter",
+          "line": 44
+        },
+        {
+          "ownerText": "Character",
+          "name": "isLetter",
+          "line": 52
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "isBlank",
+        "isLetter",
+        "length",
+        "toLowerCase"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/AlternativeStringArrange.java",
+      "sha256": "721e9fbd8dcd7d7f661815874f3461d083253f047126637b407d0359ededec41",
+      "bytes": 1913,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 40
+        }
+      ],
+      "lexicalDotCallNames": [
+        "append",
+        "charAt",
+        "length",
+        "min",
+        "substring",
+        "toString"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/Anagrams.java",
+      "sha256": "107ae2489dc4632834199e316575ea2c5ea1dcfb66cc020e154d7b7be38e0111",
+      "bytes": 4991,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "allMatch",
+        "charAt",
+        "containsKey",
+        "equals",
+        "get",
+        "getOrDefault",
+        "length",
+        "put",
+        "replaceAll",
+        "sort",
+        "stream",
+        "toCharArray",
+        "toLowerCase",
+        "values"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java",
+      "sha256": "a68e7aa35d443e51fefec2d81e44bcf616c711b1b5536f947aa71a38a246b645",
+      "bytes": 757,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "isEmpty",
+        "length"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/CheckVowels.java",
+      "sha256": "31977152d96c17b84d8ad85f9b5b746f81e0d1d59afa2e2aeb7bcb9b4a29f672",
+      "bytes": 968,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "contains",
+        "isEmpty",
+        "of",
+        "toCharArray",
+        "toLowerCase"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/CountChar.java",
+      "sha256": "37599ac90500fedd410f09ec3c46a8c7955ac30e3b75bf2b2940c3e614e5ecc7",
+      "bytes": 563,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "length",
+        "replaceAll"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/CountWords.java",
+      "sha256": "c985d51e2528e4daeeeaa8966872827a207fa301bc87ddb695d212926d698726",
+      "bytes": 1728,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Character",
+          "name": "isLetterOrDigit",
+          "line": 34
+        },
+        {
+          "ownerText": "Character",
+          "name": "isWhitespace",
+          "line": 34
+        }
+      ],
+      "lexicalDotCallNames": [
+        "append",
+        "isEmpty",
+        "isLetterOrDigit",
+        "isWhitespace",
+        "split",
+        "toCharArray",
+        "toString",
+        "trim"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/HammingDistance.java",
+      "sha256": "40f2e359870c128f1fcf5f722bab2b56c0121a060e5e92533ad8733bbed4bbe0",
+      "bytes": 1555,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/HorspoolSearch.java",
+      "sha256": "c3148083a49f5cc39544daaceb4df95d3b7eb31cebd0645d1cf2e282fdd467fd",
+      "bytes": 7213,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Character",
+          "name": "toLowerCase",
+          "line": 144
+        },
+        {
+          "ownerText": "Character",
+          "name": "toLowerCase",
+          "line": 144
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "computeIfAbsent",
+        "get",
+        "length",
+        "toLowerCase"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/Isogram.java",
+      "sha256": "026168090aa0c039d535c8e5b6358b0af0dafceac80da5c68c63c42e0a27c5fb",
+      "bytes": 2973,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "add",
+        "charAt",
+        "isEmpty",
+        "length",
+        "size",
+        "toCharArray",
+        "toLowerCase"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/Isomorphic.java",
+      "sha256": "eafdc0ec462e372914ed17fde29951fd2ccd1e0928f6fdae28381a9a6a95ee63",
+      "bytes": 1727,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "add",
+        "charAt",
+        "contains",
+        "containsKey",
+        "get",
+        "length",
+        "put"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/KMP.java",
+      "sha256": "2b7b74597b3246e29ff751dfae3399b833fe7ae6b3367a1fd959e9c7c18a2816",
+      "bytes": 1839,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "add",
+        "charAt",
+        "isEmpty",
+        "length"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/KasaiAlgorithm.java",
+      "sha256": "87f8b51554c692887a2eae424ec57804219e4666dd3bd05e9eba90ee7f31a709",
+      "bytes": 2678,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java",
+      "sha256": "9722139e3dbb9cef19148585cc58f07b93cf1784b89ea1cb01c07dfad4ca6b4c",
+      "bytes": 1899,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/LetterCombinationsOfPhoneNumber.java",
+      "sha256": "4854bb9b84ad3082246144cb5f97a782551753b8b23b24780e753f0906719e72",
+      "bytes": 2464,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "addAll",
+        "append",
+        "deleteCharAt",
+        "length",
+        "of",
+        "singletonList",
+        "toCharArray",
+        "toString",
+        "valueOf"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/LongestCommonPrefix.java",
+      "sha256": "f45c89e2895cf00a64abcce23f16e4bc4166563975d5e04a53d430ce8b4c61c0",
+      "bytes": 1204,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "sort",
+        "substring"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/LongestCommonSubstring.java",
+      "sha256": "daaeed2e3f730d04382eca8c98b4b2b9e0ec5383685199c97bfb922e3777b9ab",
+      "bytes": 1696,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "isEmpty",
+        "length",
+        "substring"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/LongestNonRepetitiveSubstring.java",
+      "sha256": "a6aa9028984bdaa866b6d1d8540dc3642ef52622388f0dc0a763d14635ddde11",
+      "bytes": 1709,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "max",
+          "line": 43
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "containsKey",
+        "get",
+        "length",
+        "max",
+        "put"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/LongestRepeatedSubstring.java",
+      "sha256": "dfb6ef3292fc8e5dcd8056571ea92a5d90fc2c65e6fa6d6f2ed7169f0515816a",
+      "bytes": 2590,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "buildSuffixArray",
+        "charAt",
+        "length",
+        "substring"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/Lower.java",
+      "sha256": "d8ac8b4479cfaaa8444f2e4f41cab8ab61d38c6d201e11e32d27917aa9ea3fa8",
+      "bytes": 901,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Character",
+          "name": "isLetter",
+          "line": 26
+        },
+        {
+          "ownerText": "Character",
+          "name": "isUpperCase",
+          "line": 26
+        },
+        {
+          "ownerText": "Character",
+          "name": "toLowerCase",
+          "line": 27
+        }
+      ],
+      "lexicalDotCallNames": [
+        "equals",
+        "isLetter",
+        "isUpperCase",
+        "toCharArray",
+        "toLowerCase"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/Manacher.java",
+      "sha256": "9ffeb189bf10f1fea38243d6860c6435b2622121ab801e0d26717ea894c3826b",
+      "bytes": 2170,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 29
+        }
+      ],
+      "lexicalDotCallNames": [
+        "append",
+        "charAt",
+        "isEmpty",
+        "length",
+        "min",
+        "substring",
+        "toCharArray",
+        "toString"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/MoveHashToEnd.java",
+      "sha256": "51aed495aba709b499aa234b9d0ff41a160c207a24f7af128f38989b1042bd96",
+      "bytes": 1521,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "isEmpty",
+        "toCharArray"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/MyAtoi.java",
+      "sha256": "3c99df31103164ec8481d2db6c744985c8be39ce68c5e87960f05bbe5aad3085",
+      "bytes": 2238,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "isEmpty",
+        "length",
+        "trim"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java",
+      "sha256": "ed66f7c5b39d5b5b3725ff02e5d62f610ac0f96a81b0e9e3233478c5cc1a3b65",
+      "bytes": 1970,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "equals",
+        "length",
+        "reverse",
+        "substring",
+        "toString"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/Pangram.java",
+      "sha256": "fa3cc9165ad2dc546de365eded393af45222b6a9f31f9a676d1068836b3a0542",
+      "bytes": 2438,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Character",
+          "name": "isUpperCase",
+          "line": 49
+        }
+      ],
+      "lexicalDotCallNames": [
+        "add",
+        "charAt",
+        "indexOf",
+        "isUpperCase",
+        "length",
+        "size",
+        "toCharArray",
+        "toLowerCase",
+        "trim"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/PermuteString.java",
+      "sha256": "c279b98f18ba47b26f0905a508e605541018e00ec030dddd086960c3fa99d744",
+      "bytes": 3910,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "add",
+        "length",
+        "toCharArray"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/RabinKarp.java",
+      "sha256": "81b4681fec3506d071bc3f16833a53b49dbef3ebec2b8be5c314d43d20862f8d",
+      "bytes": 1951,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "add",
+        "charAt",
+        "isEmpty",
+        "length"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/RemoveDuplicateFromString.java",
+      "sha256": "cbdd26edcf7fda958062dc7573bf8b8cb1a20df3af3ef51711dd32aa2a774892",
+      "bytes": 946,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "append",
+        "indexOf",
+        "isEmpty",
+        "toCharArray",
+        "toString",
+        "valueOf"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/RemoveStars.java",
+      "sha256": "1df3130b21c63d7c241802768503c74c0636a4c5402281837293d6fef1badc68",
+      "bytes": 698,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "append",
+        "deleteCharAt",
+        "length",
+        "toCharArray",
+        "toString"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/ReturnSubsequence.java",
+      "sha256": "57b189c836a57cc21730f926cadec38edf3be765e9e68be77351212acf5ad9cf",
+      "bytes": 1326,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "arraycopy",
+        "charAt",
+        "isEmpty",
+        "substring"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/ReverseString.java",
+      "sha256": "1d24097db95b0e6817c1f9dd5f163115ce5acf1392dd80a052ca1432105c8ee4",
+      "bytes": 3066,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "append",
+        "charAt",
+        "isEmpty",
+        "length",
+        "pop",
+        "push",
+        "reverse",
+        "substring",
+        "toCharArray",
+        "toString"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/ReverseWordsInString.java",
+      "sha256": "7c5810ac4cb2a0ba07e0756dcad601959072db5bc448e3a34fb37c2409992670",
+      "bytes": 565,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "asList",
+        "join",
+        "reverse",
+        "split",
+        "trim"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/Rotation.java",
+      "sha256": "9761e16b854bd31d2e1609f3a5a16b4b14dc3fc7103ff58c045e427ba30a8c59",
+      "bytes": 1871,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "equals",
+        "substring",
+        "toCharArray"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/StringCompression.java",
+      "sha256": "16d4d13f6e7e692f1952552fb2df8b70d0280b8a38424484937419a5714be8f9",
+      "bytes": 2412,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/StringMatchFiniteAutomata.java",
+      "sha256": "95256d4523565ac93aa0b2b48c65fb7327de101605a48ee5034e1a0586919f9a",
+      "bytes": 4198,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "add",
+        "charAt",
+        "consume",
+        "getState",
+        "length"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/SuffixArray.java",
+      "sha256": "5d4c2706636b10d69ff78d3d10fd82b5720af6550abc65db3f5d4e7a5e709659",
+      "bytes": 1960,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Integer",
+          "name": "compare",
+          "line": 36
+        },
+        {
+          "ownerText": "Integer",
+          "name": "compare",
+          "line": 40
+        }
+      ],
+      "lexicalDotCallNames": [
+        "arraycopy",
+        "charAt",
+        "compare",
+        "length",
+        "mapToInt",
+        "sort",
+        "stream",
+        "toArray"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/TitleCase.java",
+      "sha256": "a3cb1310faf7f47ec7e3640cc8afa54bc408ded783ca5d3614464f4371ab4eb5",
+      "bytes": 1694,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Character",
+          "name": "isWhitespace",
+          "line": 33
+        },
+        {
+          "ownerText": "Character",
+          "name": "isLetter",
+          "line": 40
+        },
+        {
+          "ownerText": "Character",
+          "name": "toUpperCase",
+          "line": 41
+        },
+        {
+          "ownerText": "Character",
+          "name": "toLowerCase",
+          "line": 49
+        }
+      ],
+      "lexicalDotCallNames": [
+        "append",
+        "charAt",
+        "isEmpty",
+        "isLetter",
+        "isWhitespace",
+        "length",
+        "toLowerCase",
+        "toString",
+        "toUpperCase"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/TopKFrequentWords.java",
+      "sha256": "746d586e53e9ad7fd1254c15909fe668f741620163b09ff590c408157e0547de",
+      "bytes": 1869,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 53
+        }
+      ],
+      "lexicalDotCallNames": [
+        "getOrDefault",
+        "keySet",
+        "min",
+        "naturalOrder",
+        "of",
+        "put",
+        "reversed",
+        "size",
+        "sort",
+        "subList",
+        "thenComparing"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/Upper.java",
+      "sha256": "00da8384aa3102066ce7ec4977b20edf694ef19772131419f162d0f813885e1c",
+      "bytes": 1174,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Character",
+          "name": "isLowerCase",
+          "line": 35
+        },
+        {
+          "ownerText": "Character",
+          "name": "toUpperCase",
+          "line": 36
+        }
+      ],
+      "lexicalDotCallNames": [
+        "append",
+        "charAt",
+        "equals",
+        "isEmpty",
+        "isLowerCase",
+        "length",
+        "toString",
+        "toUpperCase"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/WordLadder.java",
+      "sha256": "cc9e459a9930e7b8fd48fa809ef5ace0860601c3c9fb55108b558b06fae1b9f8",
+      "bytes": 2325,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "contains",
+        "equals",
+        "isEmpty",
+        "offer",
+        "poll",
+        "remove",
+        "size",
+        "toCharArray"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/ZAlgorithm.java",
+      "sha256": "d9cce58b190a088fe56d5dc468985b8fc6906ead0393cf75c8d96861f2b88c38",
+      "bytes": 1081,
+      "lexicalStaticCallCandidates": [
+        {
+          "ownerText": "Math",
+          "name": "min",
+          "line": 20
+        }
+      ],
+      "lexicalDotCallNames": [
+        "charAt",
+        "length",
+        "min"
+      ]
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/zigZagPattern/README.md",
+      "sha256": "f74bedc64a27e6527cf280e4d81bb40a294826daaf94f4538fe2b0c17079eddb",
+      "bytes": 1057
+    },
+    {
+      "path": "String.TheAlgorithms/java/com/thealgorithms/strings/zigZagPattern/ZigZagPattern.java",
+      "sha256": "9b05acc0f8416745d9970437816dff3b632508f6c3bfaaf8204310ce3b46cfa9",
+      "bytes": 1105,
+      "lexicalStaticCallCandidates": [],
+      "lexicalDotCallNames": [
+        "append",
+        "charAt",
+        "length",
+        "toString"
+      ]
+    }
+  ],
+  "documentHashes": {
+    "FINAL_APPROVAL.md": "6d77ee3cc5228f220900456a8ae2c1b073f548da7d051db49432574b9bd841c7",
+    "AGENTS.md": "1a763c75290bd2e3343257986e8f7ab0201f1b3cbcc215562af6ca609e81dbbd",
+    "VALIDATION_INDEX.md": "5ed1a2f7af90bd33e89e33bea01e1ecf93d7df228e4e517bff8bb72ca982dc02",
+    "JAVA_SEMANTICS_PROFILE.md": "3f2dbcd4f847797d57abbd50c4234ff1923e2f4ab29ed495957491a55af0dda6",
+    "TOOLCHAIN.md": "2c13e5223efdba521e2d07417756d1ddfe25d215ed93d4b69a78443d8ffc4b30",
+    "references/README.md": "fd5d655545824d8f432a7fb414bddd908d69ae246f3854ba1cf8a414376a9160",
+    "ACCEPTANCE_CRITERIA.md": "922ab2988203b2b15ab191fe52a4ab4f809fe294beac0657089f3fbf3eedc14f",
+    "PROPOSED_ARCHITECTURE.md": "c7c7261224300ca6e0075a46a4204c345aa5d901db40a4d47e872d3a3d516378",
+    "acceptance/M2_WORKFLOW.md": "3efb7eda9e2e9fb51396b67c6596472ff3ecc4a7a2cf580cd34743df38eff59b",
+    "acceptance/M3_WORKFLOW.md": "7a70f4a11c00ba60375d788089e2b46a51a474bbd1f066450ee6f244947fea6f",
+    "acceptance/INTEGER_BOOLEAN_CHARACTER_MATH_CLOSURE_20261003.md": "7a1ca91c09972266624382dd9b795df48d7b727ea3cda1d1e84691f482b709ae"
+  },
+  "sameAsPriorClosure": {
+    "FINAL_APPROVAL.md": true,
+    "AGENTS.md": true,
+    "VALIDATION_INDEX.md": true,
+    "JAVA_SEMANTICS_PROFILE.md": true,
+    "TOOLCHAIN.md": true,
+    "references/README.md": true,
+    "ACCEPTANCE_CRITERIA.md": true,
+    "PROPOSED_ARCHITECTURE.md": true,
+    "acceptance/M2_WORKFLOW.md": true,
+    "acceptance/M3_WORKFLOW.md": false,
+    "acceptance/INTEGER_BOOLEAN_CHARACTER_MATH_CLOSURE_20261003.md": true
+  },
+  "reviewedSourceBeforeHashes": {
+    "finaltool/src/main/java/jcat/cli/PrimitiveCheck.java": "1bff25a020e5deb41e8a4fa53c43a04edcbeb939c237d9618c83ca0f29b10d5a",
+    "finaltool/src/main/java/jcat/codec/PrimitiveCodec.java": "30cd9277e0a25c12b1bf112cde8262130c484fe80fa4504d222b1ae98f0ff330",
+    "finaltool/src/main/java/jcat/codec/ValueGraphCodec.java": "2140e9302b673e0ae1cb09fda245b31477257927d1096b3d3a1a1c1400deaf45",
+    "finaltool/src/main/java/jcat/codec/ValueGraphJson.java": "2ca7a27cb1335950cf30574100f5b46ffb124991e5167a0093b6b3ef4420a967",
+    "finaltool/src/main/java/jcat/domain/ArrayTerm.java": "5734279c853efe50648c5a92fbc74d759c7ce31bb39883372e08daab352fa8ad",
+    "finaltool/src/main/java/jcat/domain/BoxedRecord.java": "f4c0b6e726d64bc1e74b53251039627f9333e5904c4a372c417a9805ad613cc6",
+    "finaltool/src/main/java/jcat/domain/ConcolicExplorer.java": "aa70d1fc0fe96064d93f8dafc4e32293337cca94dd7b46e9be10720d24b32aa9",
+    "finaltool/src/main/java/jcat/domain/ControlFlowGraph.java": "7223a64eb620231e68a57ee31923b64715050464e06ed8b83d699d459bff89fc",
+    "finaltool/src/main/java/jcat/domain/JavaPrimitive.java": "e5d8c66b90b882bfb77e178168f9857deec1a45e428ebddf5b818fe1164e6589",
+    "finaltool/src/main/java/jcat/domain/JavaValueType.java": "32ea43092c8539946c0d1928f51ec035f99e4ba11625587686a7d835295febf7",
+    "finaltool/src/main/java/jcat/domain/LibraryRegistry.java": "907457e2417a164ae4eddcd558b16645490e94e0026fc4dd89ff79df030516d1",
+    "finaltool/src/main/java/jcat/domain/McDcReport.java": "d0708d8fc552e5436bccf0dc4130ecd8978651a7583ff50bb4afa74987fea197",
+    "finaltool/src/main/java/jcat/domain/ObjectId.java": "3061c1f695cc8ce6a3d0030c96c649da70fa4860a1ec97b2938cf04514363713",
+    "finaltool/src/main/java/jcat/domain/PrimitiveExecution.java": "58c8d9adfe943545e2eaa13e5a17658836921290403819789e36fb7b93f9f3c1",
+    "finaltool/src/main/java/jcat/domain/PrimitiveIr.java": "3d87e240842aa497e8bf79062de4736789cb792cb2406b2fe8f4807d8da2d2c0",
+    "finaltool/src/main/java/jcat/domain/RefValue.java": "5ee477c7b4dde645ad0b2e29013fdea7344cf48fd796f6180bc4d76d719eefe7",
+    "finaltool/src/main/java/jcat/domain/ReferenceIdentityPool.java": "199b7574fce5415221480cc114e6b1bf2b8d93817601d331775ead6bbc512ea8",
+    "finaltool/src/main/java/jcat/domain/ReferenceInputs.java": "05930f555141bc7243ff4dc29f1218ed4c036d07992053f168b4b413efc019fa",
+    "finaltool/src/main/java/jcat/domain/Semantics.java": "4f03f40f111f2c4d7a933842aade5c8fa458178b6e55de53e9c3a15bc62da8f5",
+    "finaltool/src/main/java/jcat/domain/SolverContract.java": "97dd6a4394b90c562f4511663a15e07594418e8d18c5465208fe27f461b447d9",
+    "finaltool/src/main/java/jcat/domain/StringTerm.java": "ecf194efbc9e58d673360fc94c9e2798e87d4830ce2706e7334d4a1749b2cfe9",
+    "finaltool/src/main/java/jcat/domain/SymbolicReference.java": "d901ed095dd493b3cefdca880dd9a48420d89f4c66cff37251c1e8b9013901ac",
+    "finaltool/src/main/java/jcat/domain/Terms.java": "4442c19815b8c2b7bccd59e3e1b4d49295aa44e5d76a613bb515e077351a4a17",
+    "finaltool/src/main/java/jcat/domain/TypedHeap.java": "25c92dbd1617de2af82e7236e97c862846ae05625a4b7258d538d7243e915935",
+    "finaltool/src/main/java/jcat/domain/ValueGraph.java": "fd761d13c7e363ae22b16058546d75a99a98a1919c714bcdd52ec3a1ff8657f3",
+    "finaltool/src/main/java/jcat/driver/JavaBranchReplay.java": "7dde374d4dab07aa7cd2bbce1d55f3f6c2f1c443b363ea3208902b6977b92f44",
+    "finaltool/src/main/java/jcat/driver/JavaReplay.java": "c91724a5335a641f950739862963e781b4b054c546028bfdbb41f19d0f204d50",
+    "finaltool/src/main/java/jcat/driver/ReplayContract.java": "bc87dc3bc1e93f55e6a84778dfa507e4455af097919db397c7c05e2f50e9c2b7",
+    "finaltool/src/main/java/jcat/driver/ReplayObservation.java": "0979f5676038098265cbefee1165fe5b1881da2c012a5b88b501eefc6602261a",
+    "finaltool/src/main/java/jcat/frontend/BranchInstrumentation.java": "3858cbea3912b3e567dd17aa18947841f3a483d61905a82b0fe537290627321e",
+    "finaltool/src/main/java/jcat/frontend/JdtFrontend.java": "bb3d30b1f852d4719048c26b1a5679ba4fbe8d36aa7235b28b1439f6d956ead2",
+    "finaltool/src/main/java/jcat/frontend/PrimitiveLowerer.java": "ba663ad08bfa44d2ea63107f066c8c04be24cca06c4e1f83f987fa6b754edaf9",
+    "finaltool/src/main/java/jcat/frontend/ProjectEnvironment.java": "47fa68473192b630920cf88ebf8309f314d54f1dcbcd0b6a90590db2a015336a",
+    "finaltool/src/main/java/jcat/frontend/SourceRegistry.java": "939ff3cb146de5ab0c296e5722f4643cc9598e165c5f975f42cb27130835a443",
+    "finaltool/src/main/java/jcat/reporting/DiagnosticConfidence.java": "8d049a9abc23dbadf91496021e7160bf224dad842b5968a5cbe343d535901ea4",
+    "finaltool/src/main/java/jcat/reporting/FailureCode.java": "e6693415b1b5a8016037b18f3cd4460266bed7ad66406761df58521e2e6a2c04",
+    "finaltool/src/main/java/jcat/reporting/FailureEvent.java": "2afecde2ffb15b8841627520a25524de3a6682659f8ba434a16a211823aa1901",
+    "finaltool/src/main/java/jcat/reporting/FailureLedger.java": "bf766acd9549ca05dd94d8ecf44f9cb6df9e27028c57794604c9bc97a85a54ff",
+    "finaltool/src/main/java/jcat/reporting/ProducerBundle.java": "dad5590d55e6d103153c8c5ef532f7743e156534472b2bea9ca9e82e0c18afc9",
+    "finaltool/src/main/java/jcat/reporting/RunReport.java": "e97f40b08dc6bb71fb5365a4b8f1d83782cd85c9b3a5a1794b0f40f5f0a015d6",
+    "finaltool/src/main/java/jcat/reporting/StageTransitionPolicy.java": "94bb41ce92791d8e069d3afa422f436a541ebf2af48af366be53632dfa38d310",
+    "finaltool/src/main/java/jcat/solver/Z3Solver.java": "4069dbd8e9360ba34b4462e279725f97a789863cb7e15c2a73ef1ce8f35fd717",
+    "finaltool/src/test/java/jcat/cli/BranchTraceTest.java": "a38930acaa83d18ea91929ebe8b49436d85f0e5b14312334cba0a713687296ca",
+    "finaltool/src/test/java/jcat/cli/DiagnosticFoundationTest.java": "f54c0989b42fc3c4c6794ba6c60051a7d32ac6853bb38e79238d869ef321f178",
+    "finaltool/src/test/java/jcat/cli/PrimitiveBundleTest.java": "872cf986755f26d1cd270cf0c53a8855b4baddc6157f50b4bc50771261e62087",
+    "finaltool/src/test/java/jcat/cli/ReferenceArtifactIntegrationTest.java": "af07e29219c8a9a3cc2be0f9b92e2b08ad108e5e360336207806e6b451474100",
+    "finaltool/src/test/java/jcat/cli/StageReportingTest.java": "23df08244f4254a5f157229b80101fc2750e5f28c01c71b05485618a5378cd6c",
+    "finaltool/src/test/java/jcat/domain/ArithmeticTraceTest.java": "39f8f5ef03ef78b343da95ca322f21b3f1a2ce14a4c840a6f85d5178bd50a980",
+    "finaltool/src/test/java/jcat/domain/ArrayRootLengthTest.java": "d7273ab03025293868dbf365f06cc6594b1630bfd6bda0a2559bb59e4cf94d7a",
+    "finaltool/src/test/java/jcat/domain/BooleanTraceTest.java": "733dd97d74fbc27ac867c8c2d910263212db03e8cfb3b9079166929d6f38b64c",
+    "finaltool/src/test/java/jcat/domain/BranchReplayTest.java": "780bfddf77a2d2d731bb84677080b2556915d9a7f4592fcb809cb03915cc0701",
+    "finaltool/src/test/java/jcat/domain/CfgTest.java": "fc2310dd4fe3c98114fe1c62c703bdd497719334587f744406828032d0fbff0b",
+    "finaltool/src/test/java/jcat/domain/CheckpointVerificationTest.java": "3c663bf6bccec76c252ef11fda3f65e71dcd89634bbc6b1d54f395c4d9d1ebce",
+    "finaltool/src/test/java/jcat/domain/DefiniteAssignmentTraceTest.java": "996c8f2faf511c8dffcff11879525f52b9145ab81695ae925efe8e15182c0ae4",
+    "finaltool/src/test/java/jcat/domain/InstanceVoidReplayTest.java": "5bbbb113beef34723ee72023dc3b0b3892b6340302e4dd8202f3d9abb4fd4933",
+    "finaltool/src/test/java/jcat/domain/IntArraySliceTest.java": "e44487da15a158508ab29dd9097a5c9f048f43d14c41437928cc9e25604b96b2",
+    "finaltool/src/test/java/jcat/domain/IntegralArrayInitializerTest.java": "02518ac9e09cea54cc2b497e89e6fa0b602954f4a8538fa3931e85e62f1c726d",
+    "finaltool/src/test/java/jcat/domain/IntegralArraySliceTest.java": "d493135c066e8b65dc23a82ed963ce417e0a21f2cef13afa1988ec11d7cef123",
+    "finaltool/src/test/java/jcat/domain/LibraryRegistryTest.java": "0878b07b5358e4ca9ddddc6a30948003d50fbe50e29f75a2a1df95a302dd6374",
+    "finaltool/src/test/java/jcat/domain/LongSliceTest.java": "f156a29f7e6d875ee7498ef758347a3628d63715e298335c15f064d878c9d936",
+    "finaltool/src/test/java/jcat/domain/NumericCompositionTest.java": "74f0909bc3b48a22365e2e092db9a2a00323f6a184fb8cd38065483da5a02194",
+    "finaltool/src/test/java/jcat/domain/PrimitiveCodecTest.java": "315bdb97e0cef5f7a8ba97a102436c933196c683789b26b3b1d73beb2a698a6f",
+    "finaltool/src/test/java/jcat/domain/PrimitiveSliceTest.java": "c6925f4249d1bca3222477dcc6fc5bf7f89d7b691514158ba667e2ea64ec9750",
+    "finaltool/src/test/java/jcat/domain/ReferenceModelValidationTest.java": "c2299592844a74b6e6062919054f23548337bb00b4e18c77d88e81c39657197d",
+    "finaltool/src/test/java/jcat/domain/ReferenceSliceTest.java": "f9226f430c48733434e17b01089f3b80c382179faf69c76ec9099a391394fd2a",
+    "finaltool/src/test/java/jcat/domain/ReplayPostStateTest.java": "20b74522f6e3b64d78281f15d554d3812c7c6b356df2628a14bebabcffe0270d",
+    "finaltool/src/test/java/jcat/domain/ReplayTimingTest.java": "5e1ad83497d69d3464e3036884be323bf38c2c635933f32b5ba4f911b3c8cad1",
+    "finaltool/src/test/java/jcat/domain/StringObjectArgumentTest.java": "8ffcb77d56257bb642bc72d5848f3a73c53005f6e0b4cc83f28dc7e2e81f5eea",
+    "finaltool/src/test/java/jcat/domain/StringSequenceContractTest.java": "551e8ec4e979e8c38fafe96fff240e5d529b91b1314828eef5f31155018e319c",
+    "finaltool/src/test/java/jcat/domain/StringSequenceSliceTest.java": "418e9e1e9f2aea2dc85e5754a4e656d48cc90a591fedd904e857444ccebb61b0",
+    "finaltool/src/test/java/jcat/domain/UninitializedLocalTest.java": "1acfcf309cc5d3900d46b5e40f824354fcad52d5026b5e3bfa3d9fa7083f62bd",
+    "finaltool/src/test/java/jcat/domain/ValueGraphCodecTest.java": "bb2887a6e8ee97b8a2b5eff0953afbdc038f242bc00576ca1c35ace17657877f",
+    "finaltool/src/test/java/jcat/domain/WrapperMathTest.java": "277177e6a4f3884e749bb1e0bb32155c3e2113f4de50b4ebe5ee56b79f32b9e2",
+    "finaltool/src/test/java/jcat/domain/WrapperRegistryTest.java": "e51479ffabd24baffcb1feef1747e924648eb871a4d11e0933d18e64608d2f88",
+    "finaltool/src/test/java/jcat/domain/ZeroArityGraphTest.java": "ed0e589f66ad8c643a95b92efa55e8a85e43af9b94ab07ae81631f815fee4ba0",
+    "finaltool/src/test/java/jcat/driver/JavaReplayPackageCollisionTest.java": "ce36eefece2fbc4f953376d671d69ba3d8b2e4bc1dde59e7714f8c357f93129c",
+    "finaltool/src/test/java/jcat/driver/ReplayContractTest.java": "44e73de7878987b15692708894946940011dbad7c2c2be08644414ccd17fd633",
+    "finaltool/src/test/java/jcat/driver/ReplayPolicyValidationTest.java": "ab493da64ec912ea2bdf194cf9524ce208fc1c0c7d8e0d89106d8442037444ba",
+    "finaltool/src/test/java/jcat/frontend/JdtFrontendTest.java": "843dc7fb8581739f79cf4325c392cd61ef376054a2eb93eabe65c84678270c91",
+    "finaltool/src/test/java/jcat/solver/NativeLifecycleTest.java": "26f82db7a5c2d1094da0a4fafed1ad03f0fdc0fbd8eb995569058a6ccd3c40db",
+    "original-tool/experienceData/.DS_Store": "1f6966c862f152580d2c64aaf1e28e78330c957670f61a7dfd101ef64e241305",
+    "original-tool/experienceData/Array.GeeksForGeeks/java/BinarySearch.java": "988f051790de289af36fe04c656abc296dad1f33089beb5242792d381e4b7ba0",
+    "original-tool/experienceData/Array.GeeksForGeeks/java/BubbleSort.java": "428c9d32da67e4e8faedcf3fded2fdd7257ab9435cddad780c8adb57e37e0982",
+    "original-tool/experienceData/Array.GeeksForGeeks/java/InsertionSort.java": "7c8649ef54bec1becfd9a523eca56983f99064b910356d3edf63f27f7939e135",
+    "original-tool/experienceData/Array.GeeksForGeeks/java/LinearSearch.java": "c0869f6ce7b6ff5e0b90f71d9805e10db4cde287be57d2ef7fdd208a872670f2",
+    "original-tool/experienceData/Array.GeeksForGeeks/java/SelectionSort.java": "7b550a9b2b8cc461cb52ca73fb7c4899d123d511a9a41835ecd8afcdf33c6326",
+    "original-tool/experienceData/Array.LeetCode/.DS_Store": "7b31b447bf625403f09e92e6d7387987a15eb5c3e6ff52b34af06358d3bde39b",
+    "original-tool/experienceData/Array.LeetCode/java/AlternatingGroupsI.java": "b2fa7af23f15370719ce88d5ec2d32ef417854d26ae14e214784b0833a8ed6b8",
+    "original-tool/experienceData/Array.LeetCode/java/AntontheBoundary.java": "059ba990547de517fae01bd1bd8912d45f6d5cac70d226beb971e6cdbc61f36a",
+    "original-tool/experienceData/Array.LeetCode/java/ApplyOperationstoanArray.java": "db36c95f547ad15a9cc8e619ea6255f478839c2b3b897c2e19290500e3c7a924",
+    "original-tool/experienceData/Array.LeetCode/java/AverageSalaryExcludingtheMinimumandMaximumSalary.java": "70061bb1f5a6b16488332c32df0ee03f8533dfa269bd7968f06236a84b5c1d46",
+    "original-tool/experienceData/Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java": "4a63cd6fcde48bf73ac6f1d42a06f240922c5a0e9925b317ab3a7c9e801eb01d",
+    "original-tool/experienceData/Array.LeetCode/java/ConcatenationofArray.java": "9ef6e4ec2a71e3c18b63bb23771d56d2fe40554beab4b602d9a1d9365ac014ab",
+    "original-tool/experienceData/Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java": "0dc90f55b8676bea650b2ec9e4098af155f47e1da71dd506693799fb80182aa6",
+    "original-tool/experienceData/Array.TheAlgorithms/.DS_Store": "28c9b91d7f787ac1923bd2597127ede33c4538fa37b4cac4a8df114f8b811484",
+    "original-tool/experienceData/Array.TheAlgorithms/java/CatalanNumber.java": "15f84a30056fbb8186e2b5b9dbfc2e355f5f6527e5dd04c0bc58b1c8d2cdbdfc",
+    "original-tool/experienceData/Array.TheAlgorithms/java/CoinChange.java": "5e32bda096fc93b5689174667e871addf5d9ac27d785d5273771c1d477280e05",
+    "original-tool/experienceData/Array.TheAlgorithms/java/Convolution.java": "174ab51e62f6c55b6a93cf4d5784741743843cc195871443fa8cdbfa971440b3",
+    "original-tool/experienceData/Array.TheAlgorithms/java/Correlation.java": "44bd67723ee421bc864ad37fd2732718b5af512bef4a439aa7ee4f75b85f6139",
+    "original-tool/experienceData/Array.TheAlgorithms/java/CountFriendsPairing.java": "e31a4c88e05f24a20fb45d809a547930d3a1f1b48f9a6eafa1d5f23d295a1850",
+    "original-tool/experienceData/Array.TheAlgorithms/java/CountNiceSubarrays.java": "512bd29a43d32770d2ac637b5c35069356fb6ef70b3b43ea1c8520cc12e1b408",
+    "original-tool/experienceData/Array.TheAlgorithms/java/CrossCorrelation.java": "f5e80af5b9bd8a8a2d3e79da183c67a5c4f6d27a909b39ae85995bf779f649ad",
+    "original-tool/experienceData/Array.TheAlgorithms/java/FindMax.java": "0aab8eb4aae9b22511d4dc2c21908cd23f5a14bd3cb5d03330f0a62fbb38e803",
+    "original-tool/experienceData/Array.TheAlgorithms/java/FindMaxRecursion.java": "565283964de815b622aa386afa66e763b94d1d16cb9bbcbbcd8f3b50df5337df",
+    "original-tool/experienceData/Array.TheAlgorithms/java/FindMin.java": "5bc179cdb25d6170c9ddd1a1e8c01b96170757050c5a1d06bfe48567f9a213a7",
+    "original-tool/experienceData/Array.TheAlgorithms/java/FindMinRecursion.java": "eec291954c440110568e915a484b530483103e8645b3e72af25950805dc7d5e0",
+    "original-tool/experienceData/Array.TheAlgorithms/java/HowManyTimesRotated.java": "96ca76534a42b730470dfdd36193d1af98e88598d614ba2637f0e3e287d572eb",
+    "original-tool/experienceData/Array.TheAlgorithms/java/InterpolationSearch.java": "e7eafe28b448e653fdf8099220b54176ad1a98ccbfc34d3e65460b315ecd7659",
+    "original-tool/experienceData/Array.TheAlgorithms/java/KadaneAlgorithm.java": "bdf119350754778240aa58b47302fbe4266440acc9a2550fe91b5ca40e20bb80",
+    "original-tool/experienceData/Array.TheAlgorithms/java/KnapsackZeroOne.java": "29643a22339b9515b225c117f36f34e18a1628433a38407bbb9c5a801b4d3902",
+    "original-tool/experienceData/Array.TheAlgorithms/java/LongestArithmeticSubsequence.java": "2bc0b6d032f3241da53e40d42a6651509bec5dfcfc6bb0e9feb2304139db4ad8",
+    "original-tool/experienceData/Array.TheAlgorithms/java/LongestIncreasingSubsequenceNLogN.java": "2d11852b54ec40a5597454dca1b27b7b571548c41c4614a62492b181ca56af21",
+    "original-tool/experienceData/Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java": "f75bc478dfa72e274337526b7c131f7fcc2eb7f8c16d9f83947c5203f54677fc",
+    "original-tool/experienceData/Array.TheAlgorithms/java/MaxSumKSizeSubarray.java": "60ab953732f48f99fe48aaeb71df9acb9d239d0e42994b874e61b26a8cc08644",
+    "original-tool/experienceData/Array.TheAlgorithms/java/MaximumProductSubarray.java": "841fd175406f7e3202c7606bff0256491d19e3ddfc6b4672141fdf351c989df4",
+    "original-tool/experienceData/Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java": "1f84a00a9442f6b9b26e49146a2d2d1e00eb103431a6f0bb65d3f05e25607407",
+    "original-tool/experienceData/Array.TheAlgorithms/java/MinSumKSizeSubarray.java": "21946478844188cdfc49c8152ffe9b081acdb5e895dc941e2bbe66db80ba1be5",
+    "original-tool/experienceData/Array.TheAlgorithms/java/MinimumWaitingTime.java": "d5e081284eb24c5dd962d55879e732ae44fa9885f682a9857cb347eff277c37d",
+    "original-tool/experienceData/Array.TheAlgorithms/java/NewManShanksPrime.java": "c01d97586a0b0c2ec6e3c926674663c1c51e8763046eb7eff43eaccdbb6f8b76",
+    "original-tool/experienceData/Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java": "7b3be3f8261e3599be720d18f8ebff53397881125b9a6962e3791c4fb5589dfa",
+    "original-tool/experienceData/Array.TheAlgorithms/java/RandomizedQuickSort.java": "45851232c416590e780fa98713da6ef64a928de3730988754f66fd00ab47c30e",
+    "original-tool/experienceData/Array.TheAlgorithms/java/RangeSumQuery.java": "d66673b6a0c94608859d0e3fa167c915d1fe2ef60e9b9cbe0bd3beba319da4e5",
+    "original-tool/experienceData/Array.TheAlgorithms/java/RodCutting.java": "abadcf8b3d6d75f1ed03d18cfc5e2f16f6b02b9463e44d1533f6bf465b104849",
+    "original-tool/experienceData/Array.TheAlgorithms/java/StandardDeviation.java": "46db1d99aacc3ad2411c659bdbd95df79523485e876055b230025fe43b615746",
+    "original-tool/experienceData/Array.TheAlgorithms/java/StockProfitCalculator.java": "d9c27f245b1174b94ae228371871e483e07cc408d5d443bad484cd603f57a2e5",
+    "original-tool/experienceData/Array.TheAlgorithms/java/SubsetSum.java": "40074e844bb4065ca8e895c7dfa483ed9b977e667a7ff962b31602065b418bb5",
+    "original-tool/experienceData/Array.TheAlgorithms/java/SubsetSumSpaceOptimized.java": "3ac9a8f3d12d2d1347d7fc59dfa4fcbac192d17aa47e1fa6360636e301894c7f",
+    "original-tool/experienceData/Array.TheAlgorithms/java/SumOfSubset.java": "2d6c5b65a307e8abf8aa476287b731a9d1a1dd14a9cdfda4f9b8ccf4a7d3cb8e",
+    "original-tool/experienceData/Array.TheAlgorithms/java/TwoPointers.java": "ba0cd5564d733568d537d8beccb94a2516db5b5c642c3381e7a0c6389f5069f6",
+    "original-tool/experienceData/Array.TheAlgorithms/java/WineProblem.java": "dc4ef3202bdf0a1cbd2331a5adcfef9cb2f37afe6d7f42ca5d4e6e41aa5cc501",
+    "original-tool/experienceData/String.GeeksForGeeks/java/.idea/.gitignore": "ca032d82aa302ebed293f50f36a6b022de8e8b2e16f6400076f2a70236f9bc1b",
+    "original-tool/experienceData/String.GeeksForGeeks/java/.idea/misc.xml": "25d981fc612316caec09d603980257c5f2c1ad2ff92890603ab6b52907afdb1f",
+    "original-tool/experienceData/String.GeeksForGeeks/java/.idea/modules.xml": "686332e5befd5cf29f2cbd9e04c698c7e6787c8f0b7b98dc914275c44e1da96d",
+    "original-tool/experienceData/String.GeeksForGeeks/java/AlternativelyMergeTwoStrings.java": "8424b3fece475b30a7d61f67cb7aad17aec4e77a8ac9dd0969a1393b6836e9e0",
+    "original-tool/experienceData/String.GeeksForGeeks/java/CheckForRotation.java": "05b73ef35a873d43222ba37aac035a94c1ee622786887f5c268e5c710f20f855",
+    "original-tool/experienceData/String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java": "7508c45ae85f263fbb697051e7792f011b793d1006b49524099b2d028c588f0e",
+    "original-tool/experienceData/String.GeeksForGeeks/java/FirstRepeatingCharacter.java": "0ec5c83d49ed0819088e38a09c0350a276c0c3e17bd7517ef4e8c60ece556248",
+    "original-tool/experienceData/String.GeeksForGeeks/java/IsomorphicStrings.java": "4298727f72f1f14731b042e19f5596ad79ebf788965233d8bfa76e94c9372405",
+    "original-tool/experienceData/String.GeeksForGeeks/java/KthNonRepeatingCharacter.java": "0f6e8422fa411ef3d2aa22472ed370329edf7b497b5f14cadb21641e540f1e64",
+    "original-tool/experienceData/String.GeeksForGeeks/java/MinimumSwapsForBracketBalancing.java": "21ec391f843658ed69fb2528bcb18799fffb67883c695a4f10e12dd5de8dd816",
+    "original-tool/experienceData/String.GeeksForGeeks/java/Multiply2Strings.java": "4fe2930bafe640c976ff41b8ce1e80c85040754ee96e9bd1b9f93c6774d0fea6",
+    "original-tool/experienceData/String.GeeksForGeeks/java/RemoveAdjacent.java": "fa6295ecbc3bb9c2e21e0df6db6329222c4ca02ff30dc4eda3dc7567be967706",
+    "original-tool/experienceData/String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java": "b07a6d2145462aea5be856f77b2fa144c9c4fb55a3fa755e849bc502634a2b62",
+    "original-tool/experienceData/String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java": "a276376de2eee089fb73e94f2be233c5e54146498f1d771417dbdfb6ae13c42c",
+    "original-tool/experienceData/String.GeeksForGeeks/java/String2MobileNumericKeypadSequence.java": "4ec42d514de3042a4694e3a518ab0dc377ea9a4c47d0e06e3394a67b92078780",
+    "original-tool/experienceData/String.LeetCode/.DS_Store": "52c8c674636818107e2b6cc550e2ee1319f5c2a7864e3b303af3cad058500c07",
+    "original-tool/experienceData/String.LeetCode/java/.idea/.gitignore": "ca032d82aa302ebed293f50f36a6b022de8e8b2e16f6400076f2a70236f9bc1b",
+    "original-tool/experienceData/String.LeetCode/java/.idea/misc.xml": "25d981fc612316caec09d603980257c5f2c1ad2ff92890603ab6b52907afdb1f",
+    "original-tool/experienceData/String.LeetCode/java/.idea/modules.xml": "3eb92cc9b522b9c6d9322f0c006e410415f4d3462135ab4648d0a84fc0a237d4",
+    "original-tool/experienceData/String.LeetCode/java/prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+    "original-tool/experienceData/String.LeetCode/java/prob_0008.java": "4ace30de251be20e683d44e74e3db85e9f38677637170e2e193f051308140c7c",
+    "original-tool/experienceData/String.LeetCode/java/prob_0014.java": "10c1e932fb34950827a819b46a68aeeb17c849fe535c35c3ae09ac7408b0a9a2",
+    "original-tool/experienceData/String.LeetCode/java/prob_0028.java": "d4b21fceae7f64fd3cf44ba11a16e30901d574ae73a1a3d0cb4ae57ab059cf70",
+    "original-tool/experienceData/String.LeetCode/java/prob_0032.java": "c06e9794a903ec68c35b5e303b2e13f04b245e9f3f0f1157e16e185e634a0cc9",
+    "original-tool/experienceData/String.LeetCode/java/prob_0043.java": "a504b29211a7d58a67c9e1175a40bf6645e7b8ace6997863733515dafed7ead1",
+    "original-tool/experienceData/String.LeetCode/java/prob_0091.java": "e9890333f05ddf0564deee850c6f854faac75205d4b8d6091212e07635483a1d",
+    "original-tool/experienceData/String.LeetCode/java/prob_0125.java": "b508f46670ca53611428cf49e952bb31b7e536cb5d3b0dccf08385539daf0ba9",
+    "original-tool/experienceData/String.LeetCode/java/prob_0161.java": "ee62793b3c8bc4e93535c127cb93a540e27edff488ef3380ac8d2abd3a156eb4",
+    "original-tool/experienceData/String.LeetCode/java/prob_0165.java": "b9b18e5b18306e2bf903c8bfab8896f90578edc4d44bbad875d3f2e34b156278",
+    "original-tool/experienceData/String.LeetCode/java/prob_0171.java": "b94479d21147a255e4bf1a8847071cdf497c447098b21fd531052350b70ad594",
+    "original-tool/experienceData/String.LeetCode/java/prob_0214.java": "cad49cd90b6c05888242504231c31796d726b8405d3aecd29b870264cca7bb23",
+    "original-tool/experienceData/String.LeetCode/java/prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+    "original-tool/experienceData/String.LeetCode/java/prob_0243.java": "22267d582594f56f72402de87b956f2dcb19eb87f6b657ef2a2016ff33b32b8f",
+    "original-tool/experienceData/String.LeetCode/java/prob_0245.java": "3f1add850f9396ea2497588c1e67cd1dcbc7c30c668193865ca6a4d5a28786ce",
+    "original-tool/experienceData/String.LeetCode/java/prob_0246.java": "18704f3cb327a2e827356ac0e33c6313a7db1d3462aace9207c9d7fa2586c34c",
+    "original-tool/experienceData/String.LeetCode/java/prob_0299.java": "2512092b1826dbd2f206a88b15e7c7dd16df4e1df8d1b04df8cb3abf9a4ec20f",
+    "original-tool/experienceData/String.LeetCode/java/prob_0344.java": "2d0079198859e94370f499820f45f87284c395ba99e1d35638f314c8dac735b8",
+    "original-tool/experienceData/String.LeetCode/java/prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+    "original-tool/experienceData/String.LeetCode/java/prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+    "original-tool/experienceData/String.LeetCode/java/prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+    "original-tool/experienceData/String.LeetCode/java/prob_0392.java": "0d268ea3b16b4847253e7036c2696c207bd789d4b10d36395d4ce1af64d58753",
+    "original-tool/experienceData/String.LeetCode/java/prob_0405.java": "2557876c1efc015fa77b970de7907fdd4b2be45149af69fdd2311ce919b3cc0a",
+    "original-tool/experienceData/String.LeetCode/java/prob_0408.java": "230519f4064743011e425eff3fef11a22ec7f22c64e12ad19b22be3001cc5886",
+    "original-tool/experienceData/String.LeetCode/java/prob_0409.java": "969c94bd3c532421039cbdfb67a0e30e734ee7e658b181a10bc4f36beb88d1a7",
+    "original-tool/experienceData/String.LeetCode/java/prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+    "original-tool/experienceData/String.LeetCode/java/prob_0521.java": "8598fc07e0c89549a5e2d4854c56986406c61978d5bb6965fff8123999a01e4c",
+    "original-tool/experienceData/String.LeetCode/java/prob_0522.java": "3aa36a5f769d83b91fb293c42208ca0f6eb3b69b91599498dd3aadec5bd47265",
+    "original-tool/experienceData/String.LeetCode/java/prob_0551.java": "e0c7843a57b6e9f5b500277c00997b459ce6a34d628fd02c2790ddbe8f6a803f",
+    "original-tool/experienceData/String.LeetCode/java/prob_0647.java": "638e3fffbcfe1d3d1379f1a3772a7415b2479f3c7b79c29a4dae883310d617b1",
+    "original-tool/experienceData/String.LeetCode/java/prob_0667.java": "f643af552d602161aafbc35b459b9eea508763fa6f2121864257f63d1c6dd2c4",
+    "original-tool/experienceData/String.LeetCode/java/prob_0686.java": "6bad730b7cc4ab7b2f20de868437f37dd7132a765612a069897f0b9f69e6a303",
+    "original-tool/experienceData/String.LeetCode/java/prob_0696.java": "22aaef35128b66c9822607bf81462d07bf8e45bd1edf7eb45c968c0f02df5421",
+    "original-tool/experienceData/String.LeetCode/java/prob_0777.java": "865ee80d4e9ceee25187fb31936bbdd2cbec52097322b4a162e785bea8346bf8",
+    "original-tool/experienceData/String.LeetCode/java/prob_0806.java": "9c52cc4bcc05293a1cf26e3cd40d4705224b83a75e15f3642dd5ce9629fac70d",
+    "original-tool/experienceData/String.LeetCode/java/prob_0856.java": "7eda145f46bc920cbab968379fffe6b13e4e233e5939bfb69247b10ebbb289cd",
+    "original-tool/experienceData/String.LeetCode/java/prob_0890.java": "b6ff7e7e336e796575d59773623b50c1903e1b119e3acd97d26e999fe44e069f",
+    "original-tool/experienceData/String.LeetCode/java/prob_0903.java": "244fa185e9370a749e633ae96f2be079fc42024a32020d70a67bb06edc6e2ee7",
+    "original-tool/experienceData/String.LeetCode/java/prob_0925.java": "f4573e6f879dbb653347aeb0efe0567fbe7b934618050b934be8061f7194329d",
+    "original-tool/experienceData/String.LeetCode/java/prob_0926.java": "18676427ff66d71aa4025537430b0179efc31070138676c8fe56dc4c255dd8d5",
+    "original-tool/experienceData/String.TheAlgorithms/.DS_Store": "7b31b447bf625403f09e92e6d7387987a15eb5c3e6ff52b34af06358d3bde39b",
+    "original-tool/experienceData/String.TheAlgorithms/java/.DS_Store": "e1e6e85a1143c7dbd4b0a0190effa80041e3598d06210fff229fca185797fce2",
+    "original-tool/experienceData/String.TheAlgorithms/java/.idea/.gitignore": "ca032d82aa302ebed293f50f36a6b022de8e8b2e16f6400076f2a70236f9bc1b",
+    "original-tool/experienceData/String.TheAlgorithms/java/.idea/misc.xml": "25d981fc612316caec09d603980257c5f2c1ad2ff92890603ab6b52907afdb1f",
+    "original-tool/experienceData/String.TheAlgorithms/java/.idea/modules.xml": "b6d01dba3c26fd2f1be16da429908190ff8620886b5fb5c67242c719d76f1834",
+    "original-tool/experienceData/String.TheAlgorithms/java/.idea/vcs.xml": "644b76da1fd40016a2eaacd45af023908744220e14507a19046baddc9f20a363",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/.DS_Store": "9f6c1faff0e74fbc3bb653ad54e35ebd2e057400452cee172332661e038a9f69",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/.DS_Store": "348b6d1c8b378d0260c1228d2084f0a59713871b766eb2c840795b85e4b6790c",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/.idea/misc.xml": "25d981fc612316caec09d603980257c5f2c1ad2ff92890603ab6b52907afdb1f",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/.idea/modules.xml": "88868381b252cb99bc3554c0df7cd03c135c89888cabbefa151e8016429f3ab9",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/.idea/workspace.xml": "3c3adb4e352d7de2415c80fff3bc1d70ddd07f2546bd267cda17c4b957921b61",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/Alphabetical.java": "942eb991c4cb3d55cf2791f7b6e871af48e6989b1dd30032658d819e80cb588d",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/AlternativeStringArrange.java": "721e9fbd8dcd7d7f661815874f3461d083253f047126637b407d0359ededec41",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/Anagrams.java": "107ae2489dc4632834199e316575ea2c5ea1dcfb66cc020e154d7b7be38e0111",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java": "a68e7aa35d443e51fefec2d81e44bcf616c711b1b5536f947aa71a38a246b645",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/CheckVowels.java": "31977152d96c17b84d8ad85f9b5b746f81e0d1d59afa2e2aeb7bcb9b4a29f672",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/CountChar.java": "37599ac90500fedd410f09ec3c46a8c7955ac30e3b75bf2b2940c3e614e5ecc7",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/CountWords.java": "c985d51e2528e4daeeeaa8966872827a207fa301bc87ddb695d212926d698726",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/HammingDistance.java": "40f2e359870c128f1fcf5f722bab2b56c0121a060e5e92533ad8733bbed4bbe0",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/HorspoolSearch.java": "c3148083a49f5cc39544daaceb4df95d3b7eb31cebd0645d1cf2e282fdd467fd",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/Isogram.java": "026168090aa0c039d535c8e5b6358b0af0dafceac80da5c68c63c42e0a27c5fb",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/Isomorphic.java": "eafdc0ec462e372914ed17fde29951fd2ccd1e0928f6fdae28381a9a6a95ee63",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/KMP.java": "2b7b74597b3246e29ff751dfae3399b833fe7ae6b3367a1fd959e9c7c18a2816",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/KasaiAlgorithm.java": "87f8b51554c692887a2eae424ec57804219e4666dd3bd05e9eba90ee7f31a709",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java": "9722139e3dbb9cef19148585cc58f07b93cf1784b89ea1cb01c07dfad4ca6b4c",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/LetterCombinationsOfPhoneNumber.java": "4854bb9b84ad3082246144cb5f97a782551753b8b23b24780e753f0906719e72",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/LongestCommonPrefix.java": "f45c89e2895cf00a64abcce23f16e4bc4166563975d5e04a53d430ce8b4c61c0",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/LongestCommonSubstring.java": "daaeed2e3f730d04382eca8c98b4b2b9e0ec5383685199c97bfb922e3777b9ab",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/LongestNonRepetitiveSubstring.java": "a6aa9028984bdaa866b6d1d8540dc3642ef52622388f0dc0a763d14635ddde11",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/LongestRepeatedSubstring.java": "dfb6ef3292fc8e5dcd8056571ea92a5d90fc2c65e6fa6d6f2ed7169f0515816a",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/Lower.java": "d8ac8b4479cfaaa8444f2e4f41cab8ab61d38c6d201e11e32d27917aa9ea3fa8",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/Manacher.java": "9ffeb189bf10f1fea38243d6860c6435b2622121ab801e0d26717ea894c3826b",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/MoveHashToEnd.java": "51aed495aba709b499aa234b9d0ff41a160c207a24f7af128f38989b1042bd96",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/MyAtoi.java": "3c99df31103164ec8481d2db6c744985c8be39ce68c5e87960f05bbe5aad3085",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java": "ed66f7c5b39d5b5b3725ff02e5d62f610ac0f96a81b0e9e3233478c5cc1a3b65",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/Pangram.java": "fa3cc9165ad2dc546de365eded393af45222b6a9f31f9a676d1068836b3a0542",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/PermuteString.java": "c279b98f18ba47b26f0905a508e605541018e00ec030dddd086960c3fa99d744",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/RabinKarp.java": "81b4681fec3506d071bc3f16833a53b49dbef3ebec2b8be5c314d43d20862f8d",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/RemoveDuplicateFromString.java": "cbdd26edcf7fda958062dc7573bf8b8cb1a20df3af3ef51711dd32aa2a774892",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/RemoveStars.java": "1df3130b21c63d7c241802768503c74c0636a4c5402281837293d6fef1badc68",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/ReturnSubsequence.java": "57b189c836a57cc21730f926cadec38edf3be765e9e68be77351212acf5ad9cf",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/ReverseString.java": "1d24097db95b0e6817c1f9dd5f163115ce5acf1392dd80a052ca1432105c8ee4",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/ReverseWordsInString.java": "7c5810ac4cb2a0ba07e0756dcad601959072db5bc448e3a34fb37c2409992670",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/Rotation.java": "9761e16b854bd31d2e1609f3a5a16b4b14dc3fc7103ff58c045e427ba30a8c59",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/StringCompression.java": "16d4d13f6e7e692f1952552fb2df8b70d0280b8a38424484937419a5714be8f9",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/StringMatchFiniteAutomata.java": "95256d4523565ac93aa0b2b48c65fb7327de101605a48ee5034e1a0586919f9a",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/SuffixArray.java": "5d4c2706636b10d69ff78d3d10fd82b5720af6550abc65db3f5d4e7a5e709659",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/TitleCase.java": "a3cb1310faf7f47ec7e3640cc8afa54bc408ded783ca5d3614464f4371ab4eb5",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/TopKFrequentWords.java": "746d586e53e9ad7fd1254c15909fe668f741620163b09ff590c408157e0547de",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/Upper.java": "00da8384aa3102066ce7ec4977b20edf694ef19772131419f162d0f813885e1c",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/WordLadder.java": "cc9e459a9930e7b8fd48fa809ef5ace0860601c3c9fb55108b558b06fae1b9f8",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/ZAlgorithm.java": "d9cce58b190a088fe56d5dc468985b8fc6906ead0393cf75c8d96861f2b88c38",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/zigZagPattern/README.md": "f74bedc64a27e6527cf280e4d81bb40a294826daaf94f4538fe2b0c17079eddb",
+    "original-tool/experienceData/String.TheAlgorithms/java/com/thealgorithms/strings/zigZagPattern/ZigZagPattern.java": "9b05acc0f8416745d9970437816dff3b632508f6c3bfaaf8204310ce3b46cfa9",
+    "FINAL_APPROVAL.md": "6d77ee3cc5228f220900456a8ae2c1b073f548da7d051db49432574b9bd841c7",
+    "AGENTS.md": "1a763c75290bd2e3343257986e8f7ab0201f1b3cbcc215562af6ca609e81dbbd",
+    "VALIDATION_INDEX.md": "5ed1a2f7af90bd33e89e33bea01e1ecf93d7df228e4e517bff8bb72ca982dc02",
+    "JAVA_SEMANTICS_PROFILE.md": "3f2dbcd4f847797d57abbd50c4234ff1923e2f4ab29ed495957491a55af0dda6",
+    "TOOLCHAIN.md": "2c13e5223efdba521e2d07417756d1ddfe25d215ed93d4b69a78443d8ffc4b30",
+    "references/README.md": "fd5d655545824d8f432a7fb414bddd908d69ae246f3854ba1cf8a414376a9160",
+    "ACCEPTANCE_CRITERIA.md": "922ab2988203b2b15ab191fe52a4ab4f809fe294beac0657089f3fbf3eedc14f",
+    "PROPOSED_ARCHITECTURE.md": "c7c7261224300ca6e0075a46a4204c345aa5d901db40a4d47e872d3a3d516378",
+    "acceptance/M2_WORKFLOW.md": "3efb7eda9e2e9fb51396b67c6596472ff3ecc4a7a2cf580cd34743df38eff59b",
+    "acceptance/M3_WORKFLOW.md": "7a70f4a11c00ba60375d788089e2b46a51a474bbd1f066450ee6f244947fea6f",
+    "acceptance/INTEGER_BOOLEAN_CHARACTER_MATH_CLOSURE_20261003.md": "7a1ca91c09972266624382dd9b795df48d7b727ea3cda1d1e84691f482b709ae",
+    "finaltool/pom.xml": "370292c72d3f10f0a59492439cbdfc760944646eecda66451c80b2c6f5d72ccc"
+  }
+}

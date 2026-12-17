@@ -1,0 +1,7 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/CfgControls.java:284	src/main/java/CfgControls.java	1411	3
+src/main/java/CfgControls.java:285/boolean-value/0	src/main/java/CfgControls.java	1411	3
+src/main/java/CfgControls.java:292	src/main/java/CfgControls.java	1424	4
+src/main/java/CfgControls.java:293/boolean-value/0	src/main/java/CfgControls.java	1424	4
+src/main/java/CfgControls.java:297	src/main/java/CfgControls.java	1441	4
+src/main/java/CfgControls.java:298/boolean-value/0	src/main/java/CfgControls.java	1441	4

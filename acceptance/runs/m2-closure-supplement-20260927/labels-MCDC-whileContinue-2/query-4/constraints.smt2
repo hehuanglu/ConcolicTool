@@ -1,0 +1,5 @@
+(assert (bvslt #x00000000 #x00000002))
+(assert (bvslt #x00000000 #x00000002))
+(assert (bvslt #x00000000 #x00000002))
+(assert (bvslt #x00000000 #x00000002))
+(assert (not (bvsgt (bvadd #x00000000 #x00000001) #x00000000)))

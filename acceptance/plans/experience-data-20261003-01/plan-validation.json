@@ -1,0 +1,62 @@
+{
+  "scope": "plan-only; static byte/hash verification, no Java/data run",
+  "reviewedSourceOrDataChanges": [],
+  "reviewedFilesPreserved": 255,
+  "allPlanLinksExist": true,
+  "links": [
+    {
+      "document": "acceptance/EXPERIENCE_DATA_RUN_PLAN_20261003.md",
+      "target": "plans/experience-data-20261003-01/static-audit.json",
+      "exists": true
+    },
+    {
+      "document": "acceptance/EXPERIENCE_DATA_RUN_PLAN_20261003.md",
+      "target": "INTEGER_BOOLEAN_CHARACTER_MATH_CLOSURE_20261003.md",
+      "exists": true
+    }
+  ],
+  "currentSourceMatchesPriorEligibleBuild": true,
+  "priorBuildSourceFiles": 80,
+  "priorFullReceipt": {
+    "exitCode": 0,
+    "timedOut": false,
+    "interrupted": false
+  },
+  "additionalDocumentHashComparisons": {
+    "acceptance/M3_WORKFLOW.md": {
+      "sha256": "7a70f4a11c00ba60375d788089e2b46a51a474bbd1f066450ee6f244947fea6f",
+      "sameAsPriorSessionInput": false,
+      "priorSessionInputExists": false
+    },
+    "acceptance/M3_REFERENCE_PLAN_20260928.md": {
+      "sha256": "77f40bd4edf258028ee3d44e3f0d19382e5a8f609b1d29d293c4f553ee3678c1",
+      "sameAsPriorSessionInput": false,
+      "priorSessionInputExists": false
+    },
+    "acceptance/M3_STRING_SEQUENCE_PLAN_20260928.md": {
+      "sha256": "98a8c7c89bd12102e823adc6706608740d41839c81cf943a5edea1d86ca75697",
+      "sameAsPriorSessionInput": false,
+      "priorSessionInputExists": false
+    },
+    "acceptance/M3_ARRAY_PLAN_20260928.md": {
+      "sha256": "fc4b9e7333a9d9289f60980ff1ecbb27ed54379564f677a7f815bb98e508d853",
+      "sameAsPriorSessionInput": false,
+      "priorSessionInputExists": false
+    },
+    "acceptance/M3_WRAPPER_PLAN_20260928.md": {
+      "sha256": "29ce03d3929ff5b451f3e8148fc43083164575f78c2f906b6b12a1dbefe4c5ce",
+      "sameAsPriorSessionInput": false,
+      "priorSessionInputExists": false
+    },
+    "acceptance/REFERENCE_STRING_ARRAY_CLOSURE_20261003.md": {
+      "sha256": "24caf86d56854ef8ccf7cc55de6a0f140c432f169185fc59fc4b87ae27964d05",
+      "sameAsPriorSessionInput": false,
+      "priorSessionInputExists": false
+    },
+    "acceptance/M3_FULL_JUNIT_LIST_BLOCKER_20260930.md": {
+      "sha256": "192ea2713b602a03663593b9ac9ed4c25b2c1471970b4f9b3c2d4b6ece14a608",
+      "sameAsPriorSessionInput": false,
+      "priorSessionInputExists": false
+    }
+  }
+}

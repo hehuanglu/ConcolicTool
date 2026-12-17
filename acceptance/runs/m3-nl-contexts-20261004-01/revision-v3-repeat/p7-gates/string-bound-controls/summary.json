@@ -1,0 +1,91 @@
+{
+  "status": "STRING_BOUND_CONTROLS_PASS",
+  "checks": [
+    {
+      "label": "valid-mode-0",
+      "expectedValid": true,
+      "passed": true,
+      "root": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/string-bound-26b93bdb-7fb5-46cf-b160-a9b75c5f2fc6/run",
+      "oracleSha256": "b23a6a38afa5b4e09f23bc161cb0087cfe726ca52fac5c1d3474c841f9e6da43"
+    },
+    {
+      "label": "valid-mode-1",
+      "expectedValid": true,
+      "passed": true,
+      "root": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/string-bound-67fe220b-f7c4-4818-a54c-32979a2cda27/run",
+      "oracleSha256": "b23a6a38afa5b4e09f23bc161cb0087cfe726ca52fac5c1d3474c841f9e6da43"
+    },
+    {
+      "label": "bounded-driver-pass",
+      "expectedValid": false,
+      "passed": true,
+      "errors": [
+        "cfg:",
+        "stage:bounded path downstream pass"
+      ],
+      "sourceRoot": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/string-bound-26b93bdb-7fb5-46cf-b160-a9b75c5f2fc6/run"
+    },
+    {
+      "label": "unknown-bound-reason",
+      "expectedValid": false,
+      "passed": true,
+      "errors": [
+        "cfg:",
+        "stage:bounded path reason"
+      ],
+      "sourceRoot": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/string-bound-26b93bdb-7fb5-46cf-b160-a9b75c5f2fc6/run"
+    },
+    {
+      "label": "wrong-string-budget",
+      "expectedValid": false,
+      "passed": true,
+      "errors": [
+        "cfg:",
+        "stage:bounded path receipt mismatch"
+      ],
+      "sourceRoot": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/string-bound-26b93bdb-7fb5-46cf-b160-a9b75c5f2fc6/run"
+    },
+    {
+      "label": "wrong-container-receipt",
+      "expectedValid": false,
+      "passed": true,
+      "errors": [
+        "cfg:",
+        "stage:bounded path receipt mismatch"
+      ],
+      "sourceRoot": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/string-bound-26b93bdb-7fb5-46cf-b160-a9b75c5f2fc6/run"
+    },
+    {
+      "label": "missing-bound",
+      "expectedValid": false,
+      "passed": true,
+      "errors": [
+        "cfg:[Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p7-gates/string-bound-controls/missing-bound/bounded-0/bound.txt'",
+        "stage:missing bounded path artifact"
+      ],
+      "sourceRoot": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/string-bound-26b93bdb-7fb5-46cf-b160-a9b75c5f2fc6/run"
+    },
+    {
+      "label": "fabricated-outcome",
+      "expectedValid": false,
+      "passed": true,
+      "errors": [
+        "cfg:",
+        "stage:fabricated bounded outcome"
+      ],
+      "sourceRoot": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/string-bound-26b93bdb-7fb5-46cf-b160-a9b75c5f2fc6/run"
+    },
+    {
+      "label": "fabricated-replay",
+      "expectedValid": false,
+      "passed": true,
+      "errors": [
+        "cfg:",
+        "stage:bounded path credited replay"
+      ],
+      "sourceRoot": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat/raw-replays/string-bound-26b93bdb-7fb5-46cf-b160-a9b75c5f2fc6/run"
+    }
+  ],
+  "bounds": "STRING16_UNCHANGED",
+  "scope": "PRODUCER_PARTIAL_NOT_JAVA_OUTCOME_CREDIT;CORRUPTED_COPIES_NOT_PRODUCT_INCIDENTS"
+}

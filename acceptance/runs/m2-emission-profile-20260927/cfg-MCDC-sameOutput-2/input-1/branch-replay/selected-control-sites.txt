@@ -1,0 +1,2 @@
+src/main/java/CfgControls.java:179/switch-case/0
+src/main/java/CfgControls.java:179/switch-case/1

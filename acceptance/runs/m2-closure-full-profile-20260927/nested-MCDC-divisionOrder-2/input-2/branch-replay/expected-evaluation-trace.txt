@@ -1,0 +1,4 @@
+ARITHMETIC	src/main/java/NestedEvaluationOrder.java:85/operator/1/divisor-nonzero/0=true
+BOOLEAN_VALUE	src/main/java/NestedEvaluationOrder.java:90/boolean-value/0=true
+CONTROL	src/main/java/NestedEvaluationOrder.java:89=true
+ARITHMETIC	src/main/java/NestedEvaluationOrder.java:85/operator/2/divisor-nonzero/0=true

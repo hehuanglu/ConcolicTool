@@ -1,0 +1,11 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+Array.TheAlgorithms/java/WineProblem.java:407	Array.TheAlgorithms/java/WineProblem.java	3993	30
+Array.TheAlgorithms/java/WineProblem.java:408/short-circuit/1	Array.TheAlgorithms/java/WineProblem.java	3993	11
+Array.TheAlgorithms/java/WineProblem.java:412/mcdc-condition/0	Array.TheAlgorithms/java/WineProblem.java	4008	15
+Array.TheAlgorithms/java/WineProblem.java:409/boolean-value/0	Array.TheAlgorithms/java/WineProblem.java	3993	11
+Array.TheAlgorithms/java/WineProblem.java:412/boolean-value/0	Array.TheAlgorithms/java/WineProblem.java	4008	15
+Array.TheAlgorithms/java/WineProblem.java:427	Array.TheAlgorithms/java/WineProblem.java	4124	9
+Array.TheAlgorithms/java/WineProblem.java:433/boolean-value/0	Array.TheAlgorithms/java/WineProblem.java	4124	9
+Array.TheAlgorithms/java/WineProblem.java:435/operator/1/divisor-nonzero/0	Array.TheAlgorithms/java/WineProblem.java	4132	1
+Array.TheAlgorithms/java/WineProblem.java:441	Array.TheAlgorithms/java/WineProblem.java	4158	24
+Array.TheAlgorithms/java/WineProblem.java:442/boolean-value/0	Array.TheAlgorithms/java/WineProblem.java	4158	24

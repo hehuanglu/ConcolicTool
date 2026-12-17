@@ -1,0 +1,593 @@
+{
+  "reports": [
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-falseAssignment-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 23,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-falseAssignment-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 23,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-guardedAnd-1/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 17,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-guardedAnd-2/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 17,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-guardedOrElse-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 17,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-guardedOrElse-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 17,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-implicitFor-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 5,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-implicitFor-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 5,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-negation-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 26,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-negation-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 26,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-ternaryAssigned-1/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 17,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-ternaryAssigned-2/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 17,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-MCDC-falseAssignment-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-MCDC-falseAssignment-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 14,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-MCDC-guardedAnd-1/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-MCDC-guardedAnd-2/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-MCDC-guardedOrElse-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-MCDC-guardedOrElse-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-MCDC-implicitFor-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 5,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-MCDC-implicitFor-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 5,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-MCDC-negation-1/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-MCDC-negation-2/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-MCDC-ternaryAssigned-1/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 17,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-MCDC-ternaryAssigned-2/run-status.json",
+      "process": "PASS",
+      "inputs": 4,
+      "queries": 17,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-BRANCH-doContinue-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-BRANCH-doContinue-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-BRANCH-forContinue-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-BRANCH-forContinue-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-BRANCH-forDeclContinue-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-BRANCH-forDeclContinue-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-BRANCH-initializerOrder-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 18,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-BRANCH-initializerOrder-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 18,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-BRANCH-innerBreak-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-BRANCH-innerBreak-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-BRANCH-outerBreak-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-BRANCH-outerBreak-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-BRANCH-whileContinue-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 24,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-BRANCH-whileContinue-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 24,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-MCDC-doContinue-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-MCDC-doContinue-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-MCDC-forContinue-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-MCDC-forContinue-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-MCDC-forDeclContinue-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-MCDC-forDeclContinue-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-MCDC-initializerOrder-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 18,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-MCDC-initializerOrder-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 18,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-MCDC-innerBreak-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-MCDC-innerBreak-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-MCDC-outerBreak-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-MCDC-outerBreak-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-MCDC-whileContinue-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 24,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/labels-MCDC-whileContinue-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 24,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-BRANCH-blankFinal-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-BRANCH-blankFinal-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-BRANCH-branch-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-BRANCH-branch-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-BRANCH-forBlank-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-BRANCH-forBlank-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-BRANCH-fragments-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-BRANCH-fragments-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-BRANCH-loopBlank-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-BRANCH-loopBlank-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-BRANCH-narrow-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 12,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-BRANCH-narrow-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 12,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-BRANCH-scopes-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-BRANCH-scopes-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-MCDC-blankFinal-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-MCDC-blankFinal-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-MCDC-branch-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-MCDC-branch-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 4,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-MCDC-forBlank-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-MCDC-forBlank-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-MCDC-fragments-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-MCDC-fragments-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-MCDC-loopBlank-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-MCDC-loopBlank-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 6,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-MCDC-narrow-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 12,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-MCDC-narrow-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 12,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-MCDC-scopes-1/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/locals-MCDC-scopes-2/run-status.json",
+      "process": "PASS",
+      "inputs": 1,
+      "queries": 0,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/numeric-BRANCH-mixed-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/numeric-BRANCH-mixed-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/numeric-MCDC-mixed-1/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "path": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/numeric-MCDC-mixed-2/run-status.json",
+      "process": "PASS",
+      "inputs": 2,
+      "queries": 10,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    }
+  ],
+  "scope": "Stage/artifact consistency only; full M2 incomplete"
+}

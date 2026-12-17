@@ -1,4 +1,0 @@
-6b6577377a9da8a55a73424b6030a47e5ca840701aa0236acb234b37e3b07993
-java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
-root:src
-src/UnsupportedReference.java:8a7ece0e533e5605fb8dcb7dfb4bf344801de5f6f036a0d8fa2a9c0fa6b8319e

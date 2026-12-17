@@ -1,0 +1,2 @@
+src/main/java/ChainedLabels.java:211
+src/main/java/ChainedLabels.java:232/mcdc-condition/0

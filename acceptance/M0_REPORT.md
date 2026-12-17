@@ -37,7 +37,7 @@ Nguồn: message role `user`, **2026-09-03T11:02:30.792Z**, [log gốc dòng 164
 - [Kết quả từng case, timings và lỗi có file/line](reports/m0-002/summary.json).
 - [Inventory 1.052 files gồm logs](reports/m0-002/run-inventory.json), [dependency/JNI hashes](reports/m0-002/toolchain-hashes.json).
 - [Harness tests](runs/harness-tests-001/tests.txt), [test/tool hashes](runs/harness-tests-001/summary.json).
-- [Bundle validation v2](bundles/m0-002-v2/validation-summary.json), [lần đóng gói lỗi](bundles/m0-002/validation-summary.json). Từng bundle có exact validator command/stdout/stderr/exit code; raw empty traces được giữ.
+- [Bundle validation v2](bundles/m0-002-v2/validation-summary.json). Từng bundle có exact validator command/stdout/stderr/exit code; raw empty traces được giữ. Kết quả lần đóng gói đầu còn ở [validation summary](bundles/m0-002/validation-summary.json).
 - [Lượt layout lỗi được giữ](runs/m0-001/run.json); không xóa logs hoặc ghi đè bằng lượt đã sửa.
 
 ## Gate trước M1

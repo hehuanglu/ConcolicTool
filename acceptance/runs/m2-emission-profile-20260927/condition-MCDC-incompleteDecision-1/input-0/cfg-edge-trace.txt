@@ -1,0 +1,4 @@
+src/main/java/ConditionConsumers.java:227/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:230/cfg/MCDC/condition/edge/FALSE/1
+src/main/java/ConditionConsumers.java:228/decision-outcome-false/0/cfg/MCDC/outcome-false/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:243/cfg/MCDC/return/edge/RETURN/0

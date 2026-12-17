@@ -1,0 +1,31 @@
+src/main/java/BoundedQueue.java:49/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/BoundedQueue.java:50/cfg/BRANCH/if
+src/main/java/BoundedQueue.java:51
+src/main/java/BoundedQueue.java:52
+src/main/java/BoundedQueue.java:53
+src/main/java/BoundedQueue.java:50/decision-outcome-false/0/cfg/BRANCH/outcome-false
+src/main/java/BoundedQueue.java:70/expression-value/4/cfg/BRANCH/eval
+src/main/java/BoundedQueue.java:71/nested-value/0
+src/main/java/BoundedQueue.java:72
+src/main/java/BoundedQueue.java:70/expression-value/3/cfg/BRANCH/eval
+src/main/java/BoundedQueue.java:74/ternary-condition-value/2
+src/main/java/BoundedQueue.java:75
+src/main/java/BoundedQueue.java:76
+src/main/java/BoundedQueue.java:77
+src/main/java/BoundedQueue.java:74/cfg/BRANCH/ternary-condition
+src/main/java/BoundedQueue.java:74/ternary-condition-value/2
+src/main/java/BoundedQueue.java:70/expression-value/1/cfg/BRANCH/eval
+src/main/java/BoundedQueue.java:71/nested-value/1
+src/main/java/BoundedQueue.java:78
+src/main/java/BoundedQueue.java:70/expression-value/0/cfg/BRANCH/return
+src/main/java/BoundedQueue.java:71
+src/main/java/BoundedQueue.java:71/nested-value/0
+src/main/java/BoundedQueue.java:71/nested-value/1
+src/main/java/BoundedQueue.java:49/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/BoundedQueue.java:51/boolean-value/0=false:(BOOL < [(INT32 var:LBoundedQueue;.exception(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BoundedQueue.java:50=false:(BOOL < [(INT32 var:LBoundedQueue;.exception(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BoundedQueue.java:75/boolean-value/0=true:(BOOL == [(INT32 var:LBoundedQueue;.exception(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BoundedQueue.java:74/ternary-condition-value/2/boolean-value/0=true:(BOOL == [(INT32 var:LBoundedQueue;.exception(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BoundedQueue.java:74/ternary-condition-value/2/boolean-value/0=true:(BOOL == [(INT32 var:LBoundedQueue;.exception(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BoundedQueue.java:74=true:(BOOL == [(INT32 var:LBoundedQueue;.exception(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BoundedQueue.java:71/operator/1/divisor-nonzero/0=true:(BOOL != [(INT32 const:1), (INT32 const:0)])

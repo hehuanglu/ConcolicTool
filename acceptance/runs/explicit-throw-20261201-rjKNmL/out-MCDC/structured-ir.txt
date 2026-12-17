@@ -1,0 +1,18 @@
+STMT src/main/java/Guard.java:13 block
+STMT src/main/java/Guard.java:14 if
+EXPR src/main/java/Guard.java:15 BOOL <  0 storage=boolean
+EXPR src/main/java/Guard.java:16 INT32 variable LGuard;.parse(I)I#input#0#0 0 storage=int
+EXPR src/main/java/Guard.java:17 INT32 literal  0 storage=int
+STMT src/main/java/Guard.java:18 throw
+EXPR src/main/java/Guard.java:19 INT32 throw java.lang.IllegalArgumentException 0 storage=int
+EXPR src/main/java/Guard.java:22 REFERENCE string-literal negative 0 storage=java.lang.String
+STMT src/main/java/Guard.java:14/else.empty/0 block
+STMT src/main/java/Guard.java:23 if
+EXPR src/main/java/Guard.java:24 BOOL ==  0 storage=boolean
+EXPR src/main/java/Guard.java:25 INT32 variable LGuard;.parse(I)I#input#0#0 0 storage=int
+EXPR src/main/java/Guard.java:26 INT32 literal  0 storage=int
+STMT src/main/java/Guard.java:27 throw
+EXPR src/main/java/Guard.java:28 INT32 throw java.lang.NullPointerException 0 storage=int
+STMT src/main/java/Guard.java:23/else.empty/0 block
+STMT src/main/java/Guard.java:29 return
+EXPR src/main/java/Guard.java:30 INT32 variable LGuard;.parse(I)I#input#0#0 0 storage=int

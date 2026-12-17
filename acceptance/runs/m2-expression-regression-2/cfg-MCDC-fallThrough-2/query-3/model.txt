@@ -1,2 +1,0 @@
-(define-fun |LCfgControls;.fallThrough(I)I#x#0#0| () (_ BitVec 32)
-  #xfffffffe)

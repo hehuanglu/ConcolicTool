@@ -1,0 +1,2 @@
+0	BOOLEAN_VALUE	src/main/java/LongExpressions.java:84/boolean-value/0=true
+1	CONTROL	src/main/java/LongExpressions.java:83=true

@@ -1,0 +1,2 @@
+Array.GeeksForGeeks/java/InsertionSort.java:14/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+Array.GeeksForGeeks/java/InsertionSort.java:17/cfg/MCDC/eval/edge/THROW/1

@@ -1,0 +1,39 @@
+coverage=MCDC
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/NumericCompositions.java:18/cfg-entry/0/cfg/MCDC/entry
+exit=src/main/java/NumericCompositions.java:18/cfg-exit/0/cfg/MCDC/exit
+exceptionalExit=src/main/java/NumericCompositions.java:18/cfg-throw/0/cfg/MCDC/throw
+NODE	src/main/java/NumericCompositions.java:18/cfg-entry/0/cfg/MCDC/entry	ENTRY	src/main/java/NumericCompositions.java	91	199	src/main/java/NumericCompositions.java:18	cfg-entry
+EDGE	src/main/java/NumericCompositions.java:18/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0	src/main/java/NumericCompositions.java:18/cfg-entry/0/cfg/MCDC/entry	src/main/java/NumericCompositions.java:21/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NumericCompositions.java:18/cfg-exit/0/cfg/MCDC/exit	EXIT	src/main/java/NumericCompositions.java	91	199	src/main/java/NumericCompositions.java:18	cfg-exit
+NODE	src/main/java/NumericCompositions.java:18/cfg-throw/0/cfg/MCDC/throw	THROW	src/main/java/NumericCompositions.java	91	199	src/main/java/NumericCompositions.java:18	cfg-throw
+NODE	src/main/java/NumericCompositions.java:21/cfg/MCDC/eval	EVAL	src/main/java/NumericCompositions.java	106	9	src/main/java/NumericCompositions.java:21	source
+EDGE	src/main/java/NumericCompositions.java:21/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/NumericCompositions.java:21/cfg/MCDC/eval	src/main/java/NumericCompositions.java:28/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NumericCompositions.java:28/cfg/MCDC/eval	EVAL	src/main/java/NumericCompositions.java	131	23	src/main/java/NumericCompositions.java:28	source
+EDGE	src/main/java/NumericCompositions.java:28/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/NumericCompositions.java:28/cfg/MCDC/eval	src/main/java/NumericCompositions.java:38/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NumericCompositions.java:38/cfg/MCDC/eval	EVAL	src/main/java/NumericCompositions.java	169	13	src/main/java/NumericCompositions.java:38	source
+EDGE	src/main/java/NumericCompositions.java:38/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/NumericCompositions.java:38/cfg/MCDC/eval	src/main/java/NumericCompositions.java:48/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NumericCompositions.java:48/cfg/MCDC/eval	EVAL	src/main/java/NumericCompositions.java	197	29	src/main/java/NumericCompositions.java:48	source
+EDGE	src/main/java/NumericCompositions.java:48/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/NumericCompositions.java:48/cfg/MCDC/eval	src/main/java/NumericCompositions.java:62/expression-value/6/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NumericCompositions.java:62/expression-value/0/cfg/MCDC/eval	EVAL	src/main/java/NumericCompositions.java	236	30	src/main/java/NumericCompositions.java:62	expression-value
+EDGE	src/main/java/NumericCompositions.java:62/expression-value/0/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/NumericCompositions.java:62/expression-value/0/cfg/MCDC/eval	src/main/java/NumericCompositions.java:74/cfg/MCDC/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NumericCompositions.java:62/expression-value/1/cfg/MCDC/eval	EVAL	src/main/java/NumericCompositions.java	236	30	src/main/java/NumericCompositions.java:62	expression-value
+EDGE	src/main/java/NumericCompositions.java:62/expression-value/1/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/NumericCompositions.java:62/expression-value/1/cfg/MCDC/eval	src/main/java/NumericCompositions.java:62/expression-value/0/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+EDGE	src/main/java/NumericCompositions.java:62/expression-value/1/cfg/MCDC/eval/edge/THROW/1	src/main/java/NumericCompositions.java:62/expression-value/1/cfg/MCDC/eval	src/main/java/NumericCompositions.java:18/cfg-throw/0/cfg/MCDC/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NumericCompositions.java:62/expression-value/2/cfg/MCDC/eval	EVAL	src/main/java/NumericCompositions.java	236	30	src/main/java/NumericCompositions.java:62	expression-value
+EDGE	src/main/java/NumericCompositions.java:62/expression-value/2/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/NumericCompositions.java:62/expression-value/2/cfg/MCDC/eval	src/main/java/NumericCompositions.java:62/expression-value/1/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NumericCompositions.java:62/expression-value/3/cfg/MCDC/eval	EVAL	src/main/java/NumericCompositions.java	236	30	src/main/java/NumericCompositions.java:62	expression-value
+EDGE	src/main/java/NumericCompositions.java:62/expression-value/3/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/NumericCompositions.java:62/expression-value/3/cfg/MCDC/eval	src/main/java/NumericCompositions.java:62/expression-value/1/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NumericCompositions.java:62/expression-value/4/cfg/MCDC/eval	EVAL	src/main/java/NumericCompositions.java	236	30	src/main/java/NumericCompositions.java:62	expression-value
+EDGE	src/main/java/NumericCompositions.java:62/expression-value/4/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/NumericCompositions.java:62/expression-value/4/cfg/MCDC/eval	src/main/java/NumericCompositions.java:68/cfg/MCDC/ternary-condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NumericCompositions.java:62/expression-value/5/cfg/MCDC/eval	EVAL	src/main/java/NumericCompositions.java	236	30	src/main/java/NumericCompositions.java:62	expression-value
+EDGE	src/main/java/NumericCompositions.java:62/expression-value/5/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/NumericCompositions.java:62/expression-value/5/cfg/MCDC/eval	src/main/java/NumericCompositions.java:62/expression-value/4/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NumericCompositions.java:62/expression-value/6/cfg/MCDC/eval	EVAL	src/main/java/NumericCompositions.java	236	30	src/main/java/NumericCompositions.java:62	expression-value
+EDGE	src/main/java/NumericCompositions.java:62/expression-value/6/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/NumericCompositions.java:62/expression-value/6/cfg/MCDC/eval	src/main/java/NumericCompositions.java:62/expression-value/5/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/NumericCompositions.java:68/cfg/MCDC/ternary-condition	DECISION	src/main/java/NumericCompositions.java	242	22	src/main/java/NumericCompositions.java:68	source
+DECISION_SITE	src/main/java/NumericCompositions.java:68/cfg/MCDC/ternary-condition	src/main/java/NumericCompositions.java:68
+EDGE	src/main/java/NumericCompositions.java:68/cfg/MCDC/ternary-condition/edge/TRUE/0	src/main/java/NumericCompositions.java:68/cfg/MCDC/ternary-condition	src/main/java/NumericCompositions.java:62/expression-value/2/cfg/MCDC/eval	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/NumericCompositions.java:68/cfg/MCDC/ternary-condition/edge/FALSE/1	src/main/java/NumericCompositions.java:68/cfg/MCDC/ternary-condition	src/main/java/NumericCompositions.java:62/expression-value/3/cfg/MCDC/eval	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/NumericCompositions.java:74/cfg/MCDC/return	RETURN	src/main/java/NumericCompositions.java	275	9	src/main/java/NumericCompositions.java:74	source
+EDGE	src/main/java/NumericCompositions.java:74/cfg/MCDC/return/edge/RETURN/0	src/main/java/NumericCompositions.java:74/cfg/MCDC/return	src/main/java/NumericCompositions.java:18/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/NumericCompositions.java:68/expression-decision	src/main/java/NumericCompositions.java:62/expression-value/2/cfg/MCDC/eval	src/main/java/NumericCompositions.java:62/expression-value/3/cfg/MCDC/eval	src/main/java/NumericCompositions.java:68/cfg/MCDC/ternary-condition

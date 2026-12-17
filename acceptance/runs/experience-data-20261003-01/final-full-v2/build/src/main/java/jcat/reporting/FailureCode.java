@@ -1,0 +1,35 @@
+package jcat.reporting;
+
+/** Stable DGN-1 codes. New codes may be appended, never repurposed. */
+public enum FailureCode {
+    SYS_001("SYS-001",Stage.SYSTEM), SYS_002("SYS-002",Stage.SYSTEM),
+    SYS_003("SYS-003",Stage.SYSTEM), SYS_004("SYS-004",Stage.SYSTEM),
+    FRT_001("FRT-001",Stage.FRONTEND), FRT_002("FRT-002",Stage.FRONTEND),
+    LOW_001("LOW-001",Stage.LOWERING), LOW_003("LOW-003",Stage.LOWERING),
+    CFG_001("CFG-001",Stage.CFG), CFG_004("CFG-004",Stage.CFG),
+    EXP_001("EXP-001",Stage.EXPLORATION), EXP_002("EXP-002",Stage.EXPLORATION),
+    EXP_003("EXP-003",Stage.EXPLORATION), EXP_005("EXP-005",Stage.EXPLORATION),
+    SYM_001("SYM-001",Stage.SYMBOLIC_HEAP), SYM_002("SYM-002",Stage.SYMBOLIC_HEAP),
+    SYM_003("SYM-003",Stage.SYMBOLIC_HEAP), SYM_004("SYM-004",Stage.SYMBOLIC_HEAP),
+    SOL_001("SOL-001",Stage.SOLVER), SOL_002("SOL-002",Stage.SOLVER),
+    SOL_003("SOL-003",Stage.SOLVER), SOL_004("SOL-004",Stage.SOLVER),
+    SOL_005("SOL-005",Stage.SOLVER),
+    MEM_001("MEM-001",Stage.SYMBOLIC_HEAP), MEM_002("MEM-002",Stage.SYMBOLIC_HEAP),
+    MEM_003("MEM-003",Stage.SYMBOLIC_HEAP), MEM_004("MEM-004",Stage.SYMBOLIC_HEAP),
+    MAT_001("MAT-001",Stage.MATERIALIZATION), MAT_003("MAT-003",Stage.MATERIALIZATION),
+    DRV_001("DRV-001",Stage.DRIVER), DRV_002("DRV-002",Stage.DRIVER),
+    DRV_003("DRV-003",Stage.DRIVER),
+    TRC_001("TRC-001",Stage.TRACE), TRC_002("TRC-002",Stage.TRACE),
+    TRC_004("TRC-004",Stage.TRACE),
+    COV_001("COV-001",Stage.COVERAGE), COV_002("COV-002",Stage.COVERAGE),
+    EVD_001("EVD-001",Stage.EVIDENCE), EVD_002("EVD-002",Stage.EVIDENCE),
+    EVD_003("EVD-003",Stage.EVIDENCE), EVD_005("EVD-005",Stage.EVIDENCE),
+    DIA_001("DIA-001",Stage.EVIDENCE), DIA_002("DIA-002",Stage.EVIDENCE),
+    DIA_003("DIA-003",Stage.EVIDENCE);
+
+    public enum Stage { SYSTEM, INPUT, FRONTEND, LOWERING, CFG, EXPLORATION,
+        SOLVER, SYMBOLIC_HEAP, MATERIALIZATION, DRIVER, TRACE, COVERAGE, ORACLE, EVIDENCE }
+    public final String id;
+    public final Stage stage;
+    FailureCode(String id,Stage stage) {this.id=id;this.stage=stage;}
+}

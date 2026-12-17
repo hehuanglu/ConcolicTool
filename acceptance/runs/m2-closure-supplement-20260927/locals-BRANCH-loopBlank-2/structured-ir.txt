@@ -1,0 +1,31 @@
+STMT src/main/java/UninitializedLocals.java:215 block
+STMT src/main/java/UninitializedLocals.java:216 block
+STMT src/main/java/UninitializedLocals.java:218 eval
+EXPR src/main/java/UninitializedLocals.java:218 INT32 assign LUninitializedLocals;.loopBlank(I)I#r 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:220 INT32 literal  0 storage=int
+STMT src/main/java/UninitializedLocals.java:221 for
+EXPR src/main/java/UninitializedLocals.java:227 BOOL <  0 storage=boolean
+EXPR src/main/java/UninitializedLocals.java:228 INT32 variable LUninitializedLocals;.loopBlank(I)I#0#i 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:229 INT32 literal  2 storage=int
+STMT src/main/java/UninitializedLocals.java:221/for.init/0 block
+STMT src/main/java/UninitializedLocals.java:222 block
+STMT src/main/java/UninitializedLocals.java:224 eval
+EXPR src/main/java/UninitializedLocals.java:224 INT32 assign LUninitializedLocals;.loopBlank(I)I#0#i 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:226 INT32 literal  0 storage=int
+STMT src/main/java/UninitializedLocals.java:232 block
+STMT src/main/java/UninitializedLocals.java:233 block
+STMT src/main/java/UninitializedLocals.java:235 declare
+EXPR src/main/java/UninitializedLocals.java:235 INT32 declare LUninitializedLocals;.loopBlank(I)I#0#0#y 0 storage=int
+STMT src/main/java/UninitializedLocals.java:237 eval
+EXPR src/main/java/UninitializedLocals.java:238 INT32 assign LUninitializedLocals;.loopBlank(I)I#0#0#y 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:240 INT32 +  0 storage=int
+EXPR src/main/java/UninitializedLocals.java:241 INT32 variable LUninitializedLocals;.loopBlank(I)I#x#0#0 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:242 INT32 variable LUninitializedLocals;.loopBlank(I)I#0#i 0 storage=int
+STMT src/main/java/UninitializedLocals.java:243 eval
+EXPR src/main/java/UninitializedLocals.java:244 INT32 += LUninitializedLocals;.loopBlank(I)I#r 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:246 INT32 variable LUninitializedLocals;.loopBlank(I)I#0#0#y 0 storage=int
+STMT src/main/java/UninitializedLocals.java:221/for.update/0 block
+STMT src/main/java/UninitializedLocals.java:230 eval
+EXPR src/main/java/UninitializedLocals.java:230 INT32 post++ LUninitializedLocals;.loopBlank(I)I#0#i 0 storage=int
+STMT src/main/java/UninitializedLocals.java:247 return
+EXPR src/main/java/UninitializedLocals.java:248 INT32 variable LUninitializedLocals;.loopBlank(I)I#r 0 storage=int

@@ -1,0 +1,6 @@
+{
+  "acceptance/runs/explicit-throw-20261201-rjKNmL/fixture/src/main/java/Guard.java": "0024d3b580adf27f9b91a15df3edce83cfc4f740c28c48f41a3cf952533a7bd4",
+  "acceptance/runs/explicit-throw-20261201-rjKNmL/green/inputs.json": "3b3bdef1a45c9268c423c6b2f882f678ae9babf3310ec5493574a1b0dc010272",
+  "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+  "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+}

@@ -1,0 +1,3 @@
+text:java.lang.String/REFERENCE=0
+returnType=boolean
+outcome=java.lang.NullPointerException

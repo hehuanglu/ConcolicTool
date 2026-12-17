@@ -1,0 +1,4 @@
+56eba0b2836f3a7fe0387539c1dd4a73ddcce5d3ad96987237d96168c7ba6080
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.TheAlgorithms/java
+Array.TheAlgorithms/java/MaximumProductSubarray.java:841fd175406f7e3202c7606bff0256491d19e3ddfc6b4672141fdf351c989df4

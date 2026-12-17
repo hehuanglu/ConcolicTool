@@ -1,0 +1,5 @@
+Array.GeeksForGeeks/java/LinearSearch.java:24/boolean-value/0=true
+Array.GeeksForGeeks/java/LinearSearch.java:33/boolean-value/0=false
+Array.GeeksForGeeks/java/LinearSearch.java:24/boolean-value/0=true
+Array.GeeksForGeeks/java/LinearSearch.java:33/boolean-value/0=false
+Array.GeeksForGeeks/java/LinearSearch.java:24/boolean-value/0=false

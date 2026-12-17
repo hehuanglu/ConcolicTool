@@ -1,0 +1,11 @@
+{"elapsedNanos":42972750,"event":"INPUT_START","input":0,"producerQuery":-1}
+{"elapsedNanos":4183274916,"event":"VERIFIED","input":0,"newGoals":0,"producerQuery":-1,"witnessedEdges":0,"witnessedPairs":0}
+{"elapsedNanos":4209889541,"event":"QUERY","query":0,"status":"SAT"}
+{"elapsedNanos":4212289125,"event":"INPUT_START","input":1,"producerQuery":0}
+{"elapsedNanos":8137752041,"event":"VERIFIED","input":1,"newGoals":0,"producerQuery":0,"witnessedEdges":0,"witnessedPairs":0}
+{"elapsedNanos":8142331166,"event":"QUERY","query":1,"status":"SAT"}
+{"elapsedNanos":8145645750,"event":"QUERY","query":2,"status":"UNSAT"}
+{"elapsedNanos":8152834583,"event":"QUERY","query":3,"status":"SAT"}
+{"elapsedNanos":8157305875,"event":"INPUT_START","input":2,"producerQuery":3}
+{"elapsedNanos":12302419250,"event":"VERIFIED","input":2,"newGoals":0,"producerQuery":3,"witnessedEdges":0,"witnessedPairs":0}
+{"elapsedNanos":12306656958,"event":"QUERY","query":4,"status":"SAT"}

@@ -1,5 +1,0 @@
-Exception in thread "main" java.lang.IllegalStateException: SOLVER_ERROR: java.lang.IllegalArgumentException: UNSUPPORTED_OPERATOR: &&
-	at jcat.domain.ConcolicExplorer.explore(ConcolicExplorer.java:68)
-	at jcat.cli.PrimitiveCheck.execute(PrimitiveCheck.java:67)
-	at jcat.cli.PrimitiveCheck.run(PrimitiveCheck.java:27)
-	at jcat.cli.PrimitiveCheck.main(PrimitiveCheck.java:17)

@@ -1,6 +1,0 @@
-{
-  "check": "validate",
-  "verdict": "INVALID",
-  "error": "EMPTY_ARTIFACT:legacyCapture9",
-  "errorType": "Invalid"
-}

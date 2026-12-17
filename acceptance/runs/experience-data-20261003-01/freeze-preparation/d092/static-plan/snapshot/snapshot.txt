@@ -1,0 +1,4 @@
+2ef0757141101462c81b2f6e58cc68f9545b96d1c30d0d2b4ccc17e46d536f6a
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.TheAlgorithms/java
+Array.TheAlgorithms/java/WineProblem.java:dc4ef3202bdf0a1cbd2331a5adcfef9cb2f37afe6d7f42ca5d4e6e41aa5cc501

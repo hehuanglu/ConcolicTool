@@ -1,0 +1,14 @@
+STMT src/main/java/CfgControls.java:439 block
+STMT src/main/java/CfgControls.java:440 label
+STMT src/main/java/CfgControls.java:442 block
+STMT src/main/java/CfgControls.java:443 if
+EXPR src/main/java/CfgControls.java:444 BOOL >  0 storage=boolean
+EXPR src/main/java/CfgControls.java:445 INT32 variable LCfgControls;.labeledBlock(I)I#x#0#0 0 storage=int
+EXPR src/main/java/CfgControls.java:446 INT32 literal  0 storage=int
+STMT src/main/java/CfgControls.java:447 break
+STMT src/main/java/CfgControls.java:443/else.empty/0 block
+STMT src/main/java/CfgControls.java:449 eval
+EXPR src/main/java/CfgControls.java:450 INT32 += LCfgControls;.labeledBlock(I)I#x#0#0 0 storage=int
+EXPR src/main/java/CfgControls.java:452 INT32 literal  3 storage=int
+STMT src/main/java/CfgControls.java:453 return
+EXPR src/main/java/CfgControls.java:454 INT32 variable LCfgControls;.labeledBlock(I)I#x#0#0 0 storage=int

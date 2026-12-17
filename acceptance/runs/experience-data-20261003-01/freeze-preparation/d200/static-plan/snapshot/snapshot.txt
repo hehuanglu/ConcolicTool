@@ -1,0 +1,4 @@
+babed745e110b70a3a6d4b9b15f98840d4f734bf99d7a2b53a818c68afb20ee7
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:String.TheAlgorithms/java
+String.TheAlgorithms/java/com/thealgorithms/strings/LongestRepeatedSubstring.java:dfb6ef3292fc8e5dcd8056571ea92a5d90fc2c65e6fa6d6f2ed7169f0515816a

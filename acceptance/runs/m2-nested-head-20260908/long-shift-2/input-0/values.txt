@@ -1,4 +1,0 @@
-x:long/INT64=0
-distance:int/INT32=0
-returnType=long
-outcome=0

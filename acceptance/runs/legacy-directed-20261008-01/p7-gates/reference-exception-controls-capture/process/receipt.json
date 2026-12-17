@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/test_producer_reference_exception.py",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/legacy-directed-20261008-01/p7-gates/rsa/M3IntArray-make-BRANCH-1",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/legacy-directed-20261008-01/p7-gates/m2/matrix/branch-constants-1",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/legacy-directed-20261008-01/p7-gates/reference-exception-controls"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791443777.150041,
+  "durationSeconds": 1.068208932876587,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

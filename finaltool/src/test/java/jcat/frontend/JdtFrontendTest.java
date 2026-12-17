@@ -80,6 +80,8 @@ public class JdtFrontendTest {
         assertTrue(result.index.invocations.stream().anyMatch(c -> c.source.nodeId.equals(childRef.nodeId) && c.method.name.equals("substring")));
         SourceRef derived = childRef.derived("loop.element",0);
         assertEquals(childRef.nodeId,derived.originNodeId);
+        assertEquals("Nested lowering must retain the original source identity",childRef.nodeId,
+            derived.derived("capture",1).originNodeId);
         assertEquals(childRef.start,derived.start);
         assertNotEquals(childRef.nodeId,derived.nodeId);
     }

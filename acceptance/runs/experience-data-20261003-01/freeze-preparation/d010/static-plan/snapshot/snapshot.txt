@@ -1,0 +1,4 @@
+bc3f5ecc612690b5f5da8a346078de183105de94377fd8f7231bd08507b7e28f
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.LeetCode/java
+Array.LeetCode/java/AverageValueofEvenNumbersThatAreDivisiblebyThree.java:4a63cd6fcde48bf73ac6f1d42a06f240922c5a0e9925b317ab3a7c9e801eb01d

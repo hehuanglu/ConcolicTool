@@ -1,0 +1,4 @@
+a:int[]/REFERENCE=1
+i:int/INT32=0
+returnType=int
+outcome=java.lang.ArrayIndexOutOfBoundsException

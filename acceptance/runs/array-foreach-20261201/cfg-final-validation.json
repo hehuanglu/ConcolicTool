@@ -1,0 +1,50 @@
+{
+  "checks": [
+    {
+      "run": "mixed-branch",
+      "mode": "BRANCH",
+      "nodes": 27,
+      "edges": 34,
+      "inputs": 1,
+      "boundedPaths": 1,
+      "switchDispatchWitnesses": 0,
+      "goals": 10,
+      "witnessedGoals": 8,
+      "mcdcWitnesses": 0,
+      "status": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "mixed-mcdc",
+      "mode": "MCDC",
+      "nodes": 24,
+      "edges": 30,
+      "inputs": 1,
+      "boundedPaths": 1,
+      "switchDispatchWitnesses": 0,
+      "goals": 8,
+      "witnessedGoals": 6,
+      "mcdcWitnesses": 0,
+      "status": "CONSISTENT_NOT_CERTIFIED"
+    },
+    {
+      "run": "symbolic-control",
+      "mode": "BRANCH",
+      "nodes": 20,
+      "edges": 23,
+      "inputs": 19,
+      "boundedPaths": 0,
+      "switchDispatchWitnesses": 0,
+      "goals": 6,
+      "witnessedGoals": 6,
+      "mcdcWitnesses": 0,
+      "status": "CONSISTENT_NOT_CERTIFIED"
+    }
+  ],
+  "errors": [],
+  "scope": "Saved CFG, selected Java control events, and observed masking MC/DC witness pairs; not full CFG or infeasibility certification",
+  "sourceSpanContract": "RAW_UTF8_JDT_UTF16_V1",
+  "checkerHashes": {
+    "validate_cfg_run.py": "f815e5ec77e53c525af70e07fc83c2abba6b0e57d270651d1a4853b3e8b4c1c6",
+    "source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a"
+  }
+}

@@ -1,1 +1,0 @@
-public class Broken { syntax error }

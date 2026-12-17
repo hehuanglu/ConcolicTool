@@ -1,0 +1,75 @@
+{
+  "utc": "2026-09-26T22:37:50.792732+00:00",
+  "head": "a2f60aeb7a076585248bc4ed4331cd469724590f",
+  "sourceFilesCompared": 36,
+  "sourceDifferences": [],
+  "snapshotExtraFiles": [],
+  "pomMatches": true,
+  "matrix-validation-final": {
+    "checks": [
+      {
+        "label": "cfg",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "label": "stage",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "label": "evaluation",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "label": "producer",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "label": "repeat",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "label": "golden",
+        "exitCode": 0,
+        "timedOut": false
+      }
+    ],
+    "scope": "VALIDATION_OF_FRESH_PROFILE_NOT_USER_SIGNOFF",
+    "fullM2": "INCOMPLETE"
+  },
+  "supplement-validation-final": {
+    "checks": [
+      {
+        "label": "cfg",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "label": "stage",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "label": "evaluation",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "label": "producer",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "label": "repeat",
+        "exitCode": 0,
+        "timedOut": false
+      }
+    ],
+    "scope": "VALIDATION_OF_FRESH_PROFILE_NOT_USER_SIGNOFF",
+    "fullM2": "INCOMPLETE"
+  }
+}

@@ -1,0 +1,8 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+Array.GeeksForGeeks/java/InsertionSort.java:22	Array.GeeksForGeeks/java/InsertionSort.java	121	5
+Array.GeeksForGeeks/java/InsertionSort.java:28/boolean-value/0	Array.GeeksForGeeks/java/InsertionSort.java	121	5
+Array.GeeksForGeeks/java/InsertionSort.java:48	Array.GeeksForGeeks/java/InsertionSort.java	372	22
+Array.GeeksForGeeks/java/InsertionSort.java:49/short-circuit/1	Array.GeeksForGeeks/java/InsertionSort.java	372	6
+Array.GeeksForGeeks/java/InsertionSort.java:53/mcdc-condition/0	Array.GeeksForGeeks/java/InsertionSort.java	382	12
+Array.GeeksForGeeks/java/InsertionSort.java:50/boolean-value/0	Array.GeeksForGeeks/java/InsertionSort.java	372	6
+Array.GeeksForGeeks/java/InsertionSort.java:53/boolean-value/0	Array.GeeksForGeeks/java/InsertionSort.java	382	12

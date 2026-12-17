@@ -1,0 +1,2 @@
+(define-fun |LDefiniteAssignment;.implicitFor(I)I#x#0#0| () (_ BitVec 32)
+  #x00000000)

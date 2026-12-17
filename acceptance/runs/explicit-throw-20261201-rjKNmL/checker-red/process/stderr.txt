@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/explicit-throw-20261201-rjKNmL/check-cli.py", line 11, in <module>
+    result[mode] = {"cfg": cfg(output), "stages": stages(output / "run-status.json")}
+                                                  ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/validate_stage_reports.py", line 42, in validate
+    replay_check(folder,required_schema=required_schema)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/validate_replay_contract.py", line 69, in check
+    assert contract==expected(post,contract['uncheckedAliasRoots'],contract['exception'],contract['returnType'] if contract['schemaVersion']==3 else None),'CONTRACT_GRAPH_JOIN'
+                     ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/validate_replay_contract.py", line 60, in expected
+    assert exception in {'','java.lang.ArithmeticException','java.lang.NullPointerException','java.lang.ArrayIndexOutOfBoundsException','java.lang.NegativeArraySizeException','java.lang.StringIndexOutOfBoundsException','java.lang.IndexOutOfBoundsException'},'INVOCATION_EXCEPTION'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: INVOCATION_EXCEPTION

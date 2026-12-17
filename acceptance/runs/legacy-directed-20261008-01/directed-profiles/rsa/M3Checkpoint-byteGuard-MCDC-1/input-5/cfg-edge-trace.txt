@@ -1,0 +1,6 @@
+src/main/java/M3Checkpoint.java:339/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+src/main/java/M3Checkpoint.java:344/cfg/MCDC/condition/edge/TRUE/0
+src/main/java/M3Checkpoint.java:347/cfg/MCDC/condition/edge/TRUE/0
+src/main/java/M3Checkpoint.java:350/cfg/MCDC/condition/edge/TRUE/0
+src/main/java/M3Checkpoint.java:355/cfg/MCDC/condition/edge/TRUE/0
+src/main/java/M3Checkpoint.java:340/expression-logical-true/0/cfg/MCDC/return/edge/RETURN/0

@@ -1,0 +1,20 @@
+/** M2 queue scheduling regression; original Java remains the replay oracle. */
+public class BoundedQueue {
+    public static int value(int x) {
+        if (x < 0) {
+            int i = 0;
+            while (i < 4) i++;
+            return -1;
+        }
+        if (x > 0) return 1;
+        return 0;
+    }
+    public static int exception(int x) {
+        if (__jcat_trace_e76b7b87145f5e79.Recorder.hit("src/main/java/BoundedQueue.java:50",(x < 0))) {
+            int i = 0;
+            while (__jcat_trace_e76b7b87145f5e79.Recorder.hit("src/main/java/BoundedQueue.java:60",(i < 4))) i++;
+            return -1;
+        }
+        return 10 / (__jcat_trace_e76b7b87145f5e79.Recorder.hit("src/main/java/BoundedQueue.java:74",(x == 0)) ? 1 : 0);
+    }
+}

@@ -1,0 +1,6 @@
+{
+  "finaltool/src/test/java/jcat/domain/ReferenceSliceTest.java": "f9226f430c48733434e17b01089f3b80c382179faf69c76ec9099a391394fd2a",
+  "acceptance/runs/array-foreach-20261201/red/inputs/finaltool/src/main/java/jcat/frontend/PrimitiveLowerer.java": "15902fc8f14e2798ccaca5610b5324869fc9b878ed6087cc135d45b6c915202f",
+  "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+  "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+}

@@ -1,0 +1,2 @@
+src/main/java/DefiniteAssignment.java:19/boolean-value/0
+src/main/java/DefiniteAssignment.java:22/boolean-value/0

@@ -1,0 +1,13 @@
+(declare-fun |LConditionConsumers;.selector(I)I#x#0#0| () (_ BitVec 32))
+(assert (not (bvsgt |LConditionConsumers;.selector(I)I#x#0#0| #x00000000)))
+(assert (not (bvsgt |LConditionConsumers;.selector(I)I#x#0#0| #x00000000)))
+(assert (not (bvsgt |LConditionConsumers;.selector(I)I#x#0#0| #x00000000)))
+(assert (not (bvsgt |LConditionConsumers;.selector(I)I#x#0#0| #x00000000)))
+(assert (not (= (bvadd (bvsub |LConditionConsumers;.selector(I)I#x#0#0| #x00000001)
+               #x00000001)
+        #x00000003)))
+(assert (let ((a!1 (not (= (bvadd (bvsub |LConditionConsumers;.selector(I)I#x#0#0|
+                                 #x00000001)
+                          #x00000001)
+                   #x00000003))))
+  (not (and true a!1))))

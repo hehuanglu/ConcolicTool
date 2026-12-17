@@ -1,0 +1,17 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-preparation/d104/compile-classes",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-preparation/d104/project/String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791106337.488091,
+  "durationSeconds": 0.7489809989929199,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

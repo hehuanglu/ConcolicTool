@@ -1,0 +1,19 @@
+{
+  "command": [
+    "env",
+    "PYTHONPATH=acceptance/harness",
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "test_nl_saved_java_link",
+    "test_nl_prefix_link",
+    "test_nl_model_link_scalars"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791191391.2495701,
+  "durationSeconds": 0.38545989990234375,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

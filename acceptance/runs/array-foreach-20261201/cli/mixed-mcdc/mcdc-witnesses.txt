@@ -1,0 +1,6 @@
+policy=MASKING_SHORT_CIRCUIT
+scope=observed-witness-pairs;not-infeasibility-proof
+NOT_WITNESSED	src/main/java/ArrayForEachFixture.java:1089/loop-decision	src/main/java/ArrayForEachFixture.java:1089/cfg/MCDC/for
+NOT_WITNESSED	src/main/java/ArrayForEachFixture.java:1096/loop-decision	src/main/java/ArrayForEachFixture.java:1096/cfg/MCDC/for
+NOT_WITNESSED	src/main/java/ArrayForEachFixture.java:1102/decision	src/main/java/ArrayForEachFixture.java:1105/cfg/MCDC/condition
+NOT_WITNESSED	src/main/java/ArrayForEachFixture.java:1102/decision	src/main/java/ArrayForEachFixture.java:1106/cfg/MCDC/condition

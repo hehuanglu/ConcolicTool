@@ -1,0 +1,2 @@
+SearchCli#index(Ljava/lang/String;)Z
+snapshot=a3e9e606a0f54b414f1a32b17e57192afeef283d29a9cc88c7bfbee43e31b758

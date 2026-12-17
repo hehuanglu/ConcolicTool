@@ -1,0 +1,2 @@
+src/main/java/LogicalAssignment.java:20/short-circuit/1=true
+src/main/java/LogicalAssignment.java:24/mcdc-condition/0=true

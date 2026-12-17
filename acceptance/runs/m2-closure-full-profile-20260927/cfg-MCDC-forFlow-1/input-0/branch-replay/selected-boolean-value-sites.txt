@@ -1,0 +1,2 @@
+src/main/java/CfgControls.java:352/boolean-value/0
+src/main/java/CfgControls.java:359/boolean-value/0

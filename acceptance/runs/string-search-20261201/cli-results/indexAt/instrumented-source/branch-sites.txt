@@ -1,0 +1,2 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/SearchCli.java:99/boolean-value/0	src/main/java/SearchCli.java	507	30

@@ -1,6 +1,0 @@
-scope=CFG-edge-witnesses;not-full-coverage-certificate
-mcdcPairs=NOT_IMPLEMENTED
-src/main/java/BranchControls.java:73/cfg/BRANCH/ternary-condition/edge/TRUE/0	WITNESSED
-src/main/java/BranchControls.java:73/cfg/BRANCH/ternary-condition/edge/FALSE/1	NOT_WITNESSED
-src/main/java/BranchControls.java:77/cfg/BRANCH/if/edge/TRUE/0	WITNESSED
-src/main/java/BranchControls.java:77/cfg/BRANCH/if/edge/FALSE/1	NOT_WITNESSED

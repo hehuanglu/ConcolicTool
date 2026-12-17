@@ -1,0 +1,63 @@
+{
+  "checks": [
+    {
+      "label": "snapshot-corpus",
+      "exitCode": 0
+    },
+    {
+      "label": "snapshot-spike",
+      "exitCode": 0
+    },
+    {
+      "label": "snapshot-manifest",
+      "exitCode": 0
+    },
+    {
+      "label": "snapshot-legacy",
+      "exitCode": 0
+    },
+    {
+      "label": "java",
+      "exitCode": 0
+    },
+    {
+      "label": "maven",
+      "exitCode": 0
+    },
+    {
+      "label": "git-diff",
+      "exitCode": 0
+    },
+    {
+      "label": "tests",
+      "exitCode": 0
+    },
+    {
+      "label": "domain-compile",
+      "exitCode": 0
+    },
+    {
+      "label": "domain-scan",
+      "exitCode": 0
+    },
+    {
+      "label": "preserve-corpus",
+      "exitCode": 0
+    },
+    {
+      "label": "preserve-spike",
+      "exitCode": 0
+    },
+    {
+      "label": "preserve-manifest",
+      "exitCode": 0
+    },
+    {
+      "label": "preserve-legacy",
+      "exitCode": 0
+    }
+  ],
+  "harnessSha256": "9e977d202862aed8b778f2f67f95020d5e9712340770ac43df96d2bfa69e74e8",
+  "executionScope": "BUILD_ONLY",
+  "fullM2": "INCOMPLETE"
+}

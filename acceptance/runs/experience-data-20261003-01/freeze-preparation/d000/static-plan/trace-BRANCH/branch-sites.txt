@@ -1,0 +1,8 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+Array.GeeksForGeeks/java/BinarySearch.java:29	Array.GeeksForGeeks/java/BinarySearch.java	138	11
+Array.GeeksForGeeks/java/BinarySearch.java:30/boolean-value/0	Array.GeeksForGeeks/java/BinarySearch.java	138	11
+Array.GeeksForGeeks/java/BinarySearch.java:40/operator/1/divisor-nonzero/0	Array.GeeksForGeeks/java/BinarySearch.java	197	1
+Array.GeeksForGeeks/java/BinarySearch.java:46	Array.GeeksForGeeks/java/BinarySearch.java	264	13
+Array.GeeksForGeeks/java/BinarySearch.java:47/boolean-value/0	Array.GeeksForGeeks/java/BinarySearch.java	264	13
+Array.GeeksForGeeks/java/BinarySearch.java:54	Array.GeeksForGeeks/java/BinarySearch.java	374	12
+Array.GeeksForGeeks/java/BinarySearch.java:55/boolean-value/0	Array.GeeksForGeeks/java/BinarySearch.java	374	12

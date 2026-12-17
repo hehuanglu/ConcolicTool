@@ -1,0 +1,28 @@
+STMT src/main/java/BoundedQueue.java:49 block
+STMT src/main/java/BoundedQueue.java:50 if
+EXPR src/main/java/BoundedQueue.java:51 BOOL <  0 storage=boolean
+EXPR src/main/java/BoundedQueue.java:52 INT32 variable LBoundedQueue;.exception(I)I#x#0#0 0 storage=int
+EXPR src/main/java/BoundedQueue.java:53 INT32 literal  0 storage=int
+STMT src/main/java/BoundedQueue.java:54 block
+STMT src/main/java/BoundedQueue.java:55 block
+STMT src/main/java/BoundedQueue.java:57 eval
+EXPR src/main/java/BoundedQueue.java:57 INT32 assign LBoundedQueue;.exception(I)I#0#i 0 storage=int
+EXPR src/main/java/BoundedQueue.java:59 INT32 literal  0 storage=int
+STMT src/main/java/BoundedQueue.java:60 while
+EXPR src/main/java/BoundedQueue.java:61 BOOL <  0 storage=boolean
+EXPR src/main/java/BoundedQueue.java:62 INT32 variable LBoundedQueue;.exception(I)I#0#i 0 storage=int
+EXPR src/main/java/BoundedQueue.java:63 INT32 literal  4 storage=int
+STMT src/main/java/BoundedQueue.java:64 eval
+EXPR src/main/java/BoundedQueue.java:65 INT32 post++ LBoundedQueue;.exception(I)I#0#i 0 storage=int
+STMT src/main/java/BoundedQueue.java:67 return
+EXPR src/main/java/BoundedQueue.java:68 INT32 literal  -1 storage=int
+STMT src/main/java/BoundedQueue.java:50/else.empty/0 block
+STMT src/main/java/BoundedQueue.java:70 return
+EXPR src/main/java/BoundedQueue.java:71 INT32 /  0 storage=int
+EXPR src/main/java/BoundedQueue.java:72 INT32 literal  10 storage=int
+EXPR src/main/java/BoundedQueue.java:74 INT32 ?:  0 storage=int
+EXPR src/main/java/BoundedQueue.java:75 BOOL ==  0 storage=boolean
+EXPR src/main/java/BoundedQueue.java:76 INT32 variable LBoundedQueue;.exception(I)I#x#0#0 0 storage=int
+EXPR src/main/java/BoundedQueue.java:77 INT32 literal  0 storage=int
+EXPR src/main/java/BoundedQueue.java:78 INT32 literal  1 storage=int
+EXPR src/main/java/BoundedQueue.java:79 INT32 literal  0 storage=int

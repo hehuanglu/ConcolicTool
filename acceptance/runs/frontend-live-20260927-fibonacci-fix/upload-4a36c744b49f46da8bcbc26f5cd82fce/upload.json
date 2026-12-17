@@ -1,0 +1,19 @@
+{
+  "id": "4a36c744b49f46da8bcbc26f5cd82fce",
+  "filename": "Overloads.java",
+  "sha256": "319937b2dd1a6d308ada87589fc09e699d71dfa146f0298eb41b2c9e305dd097",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-live-20260927-fibonacci-fix/upload-4a36c744b49f46da8bcbc26f5cd82fce/upload/Overloads.java",
+  "methods": [
+    {
+      "signature": "Overloads#f(I)I",
+      "label": "Overloads.f(int) → int",
+      "limitation": ""
+    },
+    {
+      "signature": "Overloads#f(J)J",
+      "label": "Overloads.f(long) → long",
+      "limitation": ""
+    }
+  ],
+  "diagnostics": []
+}

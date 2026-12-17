@@ -1,0 +1,6 @@
+BOOLEAN_VALUE	src/main/java/UninitializedLocals.java:227/boolean-value/0=true
+CONTROL	src/main/java/UninitializedLocals.java:221=true
+BOOLEAN_VALUE	src/main/java/UninitializedLocals.java:227/boolean-value/0=true
+CONTROL	src/main/java/UninitializedLocals.java:221=true
+BOOLEAN_VALUE	src/main/java/UninitializedLocals.java:227/boolean-value/0=false
+CONTROL	src/main/java/UninitializedLocals.java:221=false

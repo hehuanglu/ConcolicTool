@@ -1,7 +1,0 @@
-{
-  "check": "snapshot",
-  "verdict": "CAPTURED",
-  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-focused-recheck-seal.json",
-  "sha256": "b8225f48a4bc3560492f003065e5bdcd9c2f04bb92f5ab7141b84491abe20fd2",
-  "files": 10
-}

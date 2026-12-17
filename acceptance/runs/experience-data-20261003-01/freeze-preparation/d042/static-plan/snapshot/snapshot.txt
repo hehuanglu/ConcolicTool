@@ -1,0 +1,4 @@
+f072ca3a24d8bbfb4213bb65a0efa5680ce29c6b0514ec04e7ae9b6fd595a754
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.TheAlgorithms/java
+Array.TheAlgorithms/java/KadaneAlgorithm.java:bdf119350754778240aa58b47302fbe4266440acc9a2550fe91b5ca40e20bb80

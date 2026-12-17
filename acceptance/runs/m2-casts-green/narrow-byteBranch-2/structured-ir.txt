@@ -1,9 +1,0 @@
-STMT src/main/java/NarrowingExpressions.java:13 block
-STMT src/main/java/NarrowingExpressions.java:14 return
-EXPR src/main/java/NarrowingExpressions.java:15 INT32 ?:  0
-EXPR src/main/java/NarrowingExpressions.java:16 BOOL <  0
-EXPR src/main/java/NarrowingExpressions.java:17 INT32 cast:byte  0
-EXPR src/main/java/NarrowingExpressions.java:19 INT32 variable LNarrowingExpressions;.byteBranch(I)I#x#0#0 0
-EXPR src/main/java/NarrowingExpressions.java:20 INT32 literal  0
-EXPR src/main/java/NarrowingExpressions.java:21 INT32 literal  1
-EXPR src/main/java/NarrowingExpressions.java:22 INT32 literal  0

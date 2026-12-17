@@ -1,0 +1,29 @@
+STMT src/main/java/UninitializedLocals.java:171 block
+STMT src/main/java/UninitializedLocals.java:172 block
+STMT src/main/java/UninitializedLocals.java:174 eval
+EXPR src/main/java/UninitializedLocals.java:174 INT32 assign LUninitializedLocals;.scopes(I)I#r 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:176 INT32 literal  0 storage=int
+STMT src/main/java/UninitializedLocals.java:177 block
+STMT src/main/java/UninitializedLocals.java:178 block
+STMT src/main/java/UninitializedLocals.java:180 declare
+EXPR src/main/java/UninitializedLocals.java:180 INT32 declare LUninitializedLocals;.scopes(I)I#0#y 0 storage=int
+STMT src/main/java/UninitializedLocals.java:182 eval
+EXPR src/main/java/UninitializedLocals.java:183 INT32 assign LUninitializedLocals;.scopes(I)I#0#y 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:185 INT32 literal  1 storage=int
+STMT src/main/java/UninitializedLocals.java:186 eval
+EXPR src/main/java/UninitializedLocals.java:187 INT32 += LUninitializedLocals;.scopes(I)I#r 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:189 INT32 variable LUninitializedLocals;.scopes(I)I#0#y 0 storage=int
+STMT src/main/java/UninitializedLocals.java:190 block
+STMT src/main/java/UninitializedLocals.java:191 block
+STMT src/main/java/UninitializedLocals.java:193 declare
+EXPR src/main/java/UninitializedLocals.java:193 INT32 declare LUninitializedLocals;.scopes(I)I#1#y 0 storage=int
+STMT src/main/java/UninitializedLocals.java:195 eval
+EXPR src/main/java/UninitializedLocals.java:196 INT32 assign LUninitializedLocals;.scopes(I)I#1#y 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:198 INT32 literal  2 storage=int
+STMT src/main/java/UninitializedLocals.java:199 eval
+EXPR src/main/java/UninitializedLocals.java:200 INT32 += LUninitializedLocals;.scopes(I)I#r 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:202 INT32 variable LUninitializedLocals;.scopes(I)I#1#y 0 storage=int
+STMT src/main/java/UninitializedLocals.java:203 return
+EXPR src/main/java/UninitializedLocals.java:204 INT32 +  0 storage=int
+EXPR src/main/java/UninitializedLocals.java:205 INT32 variable LUninitializedLocals;.scopes(I)I#r 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:206 INT32 variable LUninitializedLocals;.scopes(I)I#x#0#0 0 storage=int

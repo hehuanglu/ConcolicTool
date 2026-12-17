@@ -1,0 +1,11 @@
+src/main/java/BranchControls.java:91/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/BranchControls.java:94/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/BranchControls.java:102/cfg/BRANCH/condition/edge/FALSE/1
+src/main/java/BranchControls.java:105/cfg/BRANCH/condition/edge/TRUE/0
+src/main/java/BranchControls.java:101/expression-logical-true/6/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/BranchControls.java:101/cfg/BRANCH/condition/edge/TRUE/0
+src/main/java/BranchControls.java:97/expression-logical-true/4/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/BranchControls.java:98/cfg/BRANCH/ternary-condition/edge/TRUE/0
+src/main/java/BranchControls.java:97/expression-value/2/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/BranchControls.java:114/cfg/BRANCH/ternary-condition/edge/FALSE/1
+src/main/java/BranchControls.java:97/expression-value/1/cfg/BRANCH/return/edge/RETURN/0

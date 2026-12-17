@@ -1,8 +1,0 @@
-javac
---release
-11
--proc:none
--d
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-regression/cfg-BRANCH-mcdcPair-2/input-1/classes
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-regression/cfg-BRANCH-mcdcPair-2/snapshot/src/main/java/CfgControls.java
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-regression/cfg-BRANCH-mcdcPair-2/input-1/JcatReplay.java

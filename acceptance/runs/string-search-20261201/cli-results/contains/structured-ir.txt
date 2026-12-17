@@ -1,0 +1,5 @@
+STMT src/main/java/SearchCli.java:13 block
+STMT src/main/java/SearchCli.java:14 return
+EXPR src/main/java/SearchCli.java:15 BOOL lib:STRING_CONTAINS java.lang.String 0 storage=boolean
+EXPR src/main/java/SearchCli.java:16 REFERENCE variable LSearchCli;.contains(Ljava/lang/String;)Z#text#0#0 0 storage=java.lang.String
+EXPR src/main/java/SearchCli.java:18 REFERENCE string-literal a 0 storage=java.lang.String

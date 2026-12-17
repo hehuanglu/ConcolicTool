@@ -1,0 +1,2 @@
+src/main/java/DefiniteAssignment.java:19/mcdc-condition/0
+src/main/java/DefiniteAssignment.java:22/mcdc-condition/0

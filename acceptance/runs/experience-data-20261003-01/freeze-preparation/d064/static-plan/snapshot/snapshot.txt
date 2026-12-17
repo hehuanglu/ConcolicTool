@@ -1,0 +1,4 @@
+dd5c1ef0256363bca225ddc4838d98d0aad01f86a1c92bc09e5f866b262cdcc6
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.TheAlgorithms/java
+Array.TheAlgorithms/java/NewManShanksPrime.java:c01d97586a0b0c2ec6e3c926674663c1c51e8763046eb7eff43eaccdbb6f8b76

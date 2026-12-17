@@ -1,0 +1,307 @@
+{
+  "status": "SCOPED_PROFILE_GATES_PASS",
+  "checks": [
+    {
+      "label": "isolated-d110",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/isolated-d110-capture/process/receipt.json"
+    },
+    {
+      "label": "domain-compile",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/domain-compile-capture/process/receipt.json"
+    },
+    {
+      "label": "domain-scan",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/domain-scan-capture/process/receipt.json"
+    },
+    {
+      "label": "m2",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/m2-capture/process/receipt.json"
+    },
+    {
+      "label": "rsa",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/rsa-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/wrapper-capture/process/receipt.json"
+    },
+    {
+      "label": "additive",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/additive-capture/process/receipt.json"
+    },
+    {
+      "label": "matrix-validation",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/matrix-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "supplement-validation",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/supplement-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "rsa-validation",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/rsa-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper-validation",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/wrapper-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "additive-raw-validation",
+      "exitCode": 1,
+      "expectedExit": 1,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/additive-raw-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "oracle-compile",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/oracle-compile-capture/process/receipt.json"
+    },
+    {
+      "label": "additive-dispositions",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/additive-dispositions-capture/process/receipt.json"
+    },
+    {
+      "label": "primitive-producer-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/primitive-producer-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "reference-exception-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/reference-exception-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "rsa-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/rsa-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/wrapper-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "cfg-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/cfg-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "mcdc-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/mcdc-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "extractor-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/extractor-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "bounded-extractor",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/bounded-extractor-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper-typed-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/wrapper-typed-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "bounded-source",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/bounded-source-capture/process/receipt.json"
+    },
+    {
+      "label": "reference-array-codecs",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/reference-array-codecs-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper-codecs",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/wrapper-codecs-capture/process/receipt.json"
+    },
+    {
+      "label": "reference-source-witness",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/reference-source-witness-capture/process/receipt.json"
+    },
+    {
+      "label": "m2-source-witness",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/m2-source-witness-capture/process/receipt.json"
+    },
+    {
+      "label": "packet-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/packet-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "witness-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/witness-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "diagnostic-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/diagnostic-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "replay-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/replay-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "counted-witness",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/counted-witness-capture/process/receipt.json"
+    },
+    {
+      "label": "counted-producer-validation",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/counted-producer-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "isolated-d110-repeat",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/isolated-d110-repeat-capture/process/receipt.json"
+    },
+    {
+      "label": "string-bound-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/string-bound-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "scalar-parser-controls",
+      "exitCode": 0,
+      "expectedExit": 0,
+      "capture": "CAPTURED",
+      "passed": true,
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/scalar-parser-controls-capture/process/receipt.json"
+    }
+  ],
+  "build": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable",
+  "sourceInventorySha256": "8292049fcfd4be1b6098a685686cf4e257cfbaf7cadb37b52bdbd3568075ef43",
+  "fullJUnitReceiptSha256": "246b9e90a8c4e2bd4581850a874cc450503a0904cb4ff0969864162e426995a1",
+  "scopeLedgerSha256": "6eebb986c9b704b47e0e76523512c7765b9f0af22c8051fb704edecaf55b115b",
+  "campaign": "NOT_STARTED_DGN_CONTEXT_BOUND_AND_D110_BLOCKERS",
+  "milestoneAcceptance": "NOT_CLAIMED"
+}

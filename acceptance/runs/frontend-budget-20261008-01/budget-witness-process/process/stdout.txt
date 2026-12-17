@@ -1,0 +1,2 @@
+REPLAYS=1 PARTIAL=true
+OPERATIONAL_WITNESS_PASS:120s declared budget;test-clock500ms;real compile+replay complete across exploration expiry;no query after expiry;partial finalized;canonical metadata

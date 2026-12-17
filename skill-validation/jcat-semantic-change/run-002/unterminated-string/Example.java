@@ -1,1 +1,0 @@
-class X { String s="not closed

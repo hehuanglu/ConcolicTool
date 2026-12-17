@@ -1,0 +1,14 @@
+{
+  "id": "2df4e5a25158422496e7bbfb04814eae",
+  "filename": "prob_0424.java",
+  "sha256": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-djw8e6jd/upload-2df4e5a25158422496e7bbfb04814eae/upload/prob_0424.java",
+  "methods": [
+    {
+      "signature": "prob_0424#characterReplacement(Ljava/lang/String;I)I",
+      "label": "prob_0424.characterReplacement(java.lang.String, int) → int",
+      "limitation": ""
+    }
+  ],
+  "diagnostics": []
+}

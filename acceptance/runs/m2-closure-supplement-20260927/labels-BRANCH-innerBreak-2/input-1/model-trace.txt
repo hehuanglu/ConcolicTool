@@ -1,0 +1,17 @@
+src/main/java/ChainedLabels.java:12/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/ChainedLabels.java:15/cfg/BRANCH/eval
+src/main/java/ChainedLabels.java:15
+src/main/java/ChainedLabels.java:17
+src/main/java/ChainedLabels.java:18/cfg/BRANCH/label
+src/main/java/ChainedLabels.java:20/cfg/BRANCH/label
+src/main/java/ChainedLabels.java:23/cfg/BRANCH/if
+src/main/java/ChainedLabels.java:24
+src/main/java/ChainedLabels.java:25
+src/main/java/ChainedLabels.java:26
+src/main/java/ChainedLabels.java:23/decision-outcome-true/0/cfg/BRANCH/outcome-true
+src/main/java/ChainedLabels.java:27/cfg/BRANCH/break
+src/main/java/ChainedLabels.java:33/cfg/BRANCH/return
+src/main/java/ChainedLabels.java:34
+src/main/java/ChainedLabels.java:12/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/ChainedLabels.java:24/boolean-value/0=true:(BOOL > [(INT32 var:LChainedLabels;.innerBreak(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ChainedLabels.java:23=true:(BOOL > [(INT32 var:LChainedLabels;.innerBreak(I)I#x#0#0), (INT32 const:0)])

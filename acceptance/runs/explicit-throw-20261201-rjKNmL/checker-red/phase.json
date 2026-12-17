@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "kind": "DECLARED_INPUT_CAPTURE_NOT_CERTIFIED",
+  "repository": "/Users/hahoangloc/Working/ConcolicTool",
+  "command": [
+    "python3",
+    "-B",
+    "acceptance/runs/explicit-throw-20261201-rjKNmL/check-cli.py",
+    "acceptance/runs/explicit-throw-20261201-rjKNmL"
+  ],
+  "before": {
+    "acceptance/runs/explicit-throw-20261201-rjKNmL/check-cli.py": "94459deeb2a109308984ee1b6ac96c862b9d2ad99af5e9c46d4d0d06fc660107",
+    "acceptance/harness/validate_replay_contract.py": "a45d04a106cf2206d090100d850a25264dbec87ea694cf7b345d44af1e909581",
+    "acceptance/harness/validate_stage_reports.py": "817c382f68e8e7e794b673f68317a2f7fead8712d11a57ff5943b39a5a41abbc",
+    "acceptance/harness/validate_cfg_run.py": "f815e5ec77e53c525af70e07fc83c2abba6b0e57d270651d1a4853b3e8b4c1c6",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+  },
+  "after": {
+    "acceptance/runs/explicit-throw-20261201-rjKNmL/check-cli.py": "94459deeb2a109308984ee1b6ac96c862b9d2ad99af5e9c46d4d0d06fc660107",
+    "acceptance/harness/validate_replay_contract.py": "a45d04a106cf2206d090100d850a25264dbec87ea694cf7b345d44af1e909581",
+    "acceptance/harness/validate_stage_reports.py": "817c382f68e8e7e794b673f68317a2f7fead8712d11a57ff5943b39a5a41abbc",
+    "acceptance/harness/validate_cfg_run.py": "f815e5ec77e53c525af70e07fc83c2abba6b0e57d270651d1a4853b3e8b4c1c6",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+  },
+  "changedDuringRun": [],
+  "process": {
+    "command": [
+      "python3",
+      "-B",
+      "acceptance/runs/explicit-throw-20261201-rjKNmL/check-cli.py",
+      "acceptance/runs/explicit-throw-20261201-rjKNmL"
+    ],
+    "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+    "startedEpoch": 1796123582.1927092,
+    "durationSeconds": 0.07868075370788574,
+    "exitCode": 1,
+    "timedOut": false,
+    "interrupted": false
+  },
+  "captureError": null,
+  "status": "CAPTURED"
+}

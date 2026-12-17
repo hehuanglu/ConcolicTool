@@ -1,0 +1,4 @@
+(define-fun |LBinarySearch;.binarySearch([II)I/reference-pool/1/length| () (_ BitVec 32)
+  #x00000008)
+(define-fun |LBinarySearch;.binarySearch([II)I#arr#0#0| () (_ BitVec 32)
+  #x00000001)

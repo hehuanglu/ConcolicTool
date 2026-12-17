@@ -1,0 +1,17 @@
+src/main/java/ChainedLabels.java:43/cfg-entry/0/cfg/MCDC/entry
+src/main/java/ChainedLabels.java:46/cfg/MCDC/eval
+src/main/java/ChainedLabels.java:46
+src/main/java/ChainedLabels.java:48
+src/main/java/ChainedLabels.java:49/cfg/MCDC/label
+src/main/java/ChainedLabels.java:51/cfg/MCDC/label
+src/main/java/ChainedLabels.java:55/cfg/MCDC/condition
+src/main/java/ChainedLabels.java:55
+src/main/java/ChainedLabels.java:56
+src/main/java/ChainedLabels.java:57
+src/main/java/ChainedLabels.java:54/decision-outcome-true/0/cfg/MCDC/outcome-true
+src/main/java/ChainedLabels.java:58/cfg/MCDC/break
+src/main/java/ChainedLabels.java:64/cfg/MCDC/return
+src/main/java/ChainedLabels.java:65
+src/main/java/ChainedLabels.java:43/cfg-exit/0/cfg/MCDC/exit
+src/main/java/ChainedLabels.java:55/boolean-value/0=true:(BOOL > [(INT32 var:LChainedLabels;.outerBreak(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ChainedLabels.java:55/mcdc-condition/0=true:(BOOL > [(INT32 var:LChainedLabels;.outerBreak(I)I#x#0#0), (INT32 const:0)])

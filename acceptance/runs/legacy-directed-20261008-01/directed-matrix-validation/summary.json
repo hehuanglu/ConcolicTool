@@ -1,0 +1,42 @@
+{
+  "checks": [
+    {
+      "label": "cfg",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "label": "stage",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "label": "evaluation",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "label": "producer",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "label": "repeat",
+      "exitCode": 1,
+      "timedOut": false
+    },
+    {
+      "label": "golden",
+      "exitCode": 0
+    }
+  ],
+  "validatorHashes": {
+    "validate_cfg_run.py": "38157841449aee67f426ffecf28842245a77eba3f67f1da4106670abf8c92bbe",
+    "validate_stage_reports.py": "1defccc06910b268c6ad01fc93302032f4ef6f7b6ead592e20af998cd5366e89",
+    "validate_arithmetic_trace.py": "8a485c4d3b59c61244893170f1bd1e83b344492659ea24f945c9da292f050ff2",
+    "validate_producer_bundle.py": "a16b73288e0affcdadc994bcb63100184a7c98ebc1efa712ab39839a5c1ceb96",
+    "m2_repeat_profile.py": "292bb106cf11598406719e845309f0be7e8342f76b9f41883ab08a065fb8f740",
+    "validate_replay_contract.py": "a45d04a106cf2206d090100d850a25264dbec87ea694cf7b345d44af1e909581",
+    "validate_checkpoint_profile.py": "a9dffb4bf9f4845464120d1db5328c20390e5c6a90b4f1f7859f528bdfa7943a"
+  }
+}

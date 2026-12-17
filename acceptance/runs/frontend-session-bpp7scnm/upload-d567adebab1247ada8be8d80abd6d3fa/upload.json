@@ -1,0 +1,14 @@
+{
+  "id": "d567adebab1247ada8be8d80abd6d3fa",
+  "filename": "convertToBase7.java",
+  "sha256": "6a572f7a2365202df001e8d2153f4d25c592b96b64cd77b326f2e01786aa78db",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-bpp7scnm/upload-d567adebab1247ada8be8d80abd6d3fa/upload/convertToBase7.java",
+  "methods": [
+    {
+      "signature": "convertToBase7.convertToBase7#convertToBase7(I)Ljava/lang/String;",
+      "label": "convertToBase7.convertToBase7.convertToBase7(int) → java.lang.String",
+      "limitation": "UNSUPPORTED_LIBRARY_SIGNATURE: java.lang.Math#abs(I)I"
+    }
+  ],
+  "diagnostics": []
+}

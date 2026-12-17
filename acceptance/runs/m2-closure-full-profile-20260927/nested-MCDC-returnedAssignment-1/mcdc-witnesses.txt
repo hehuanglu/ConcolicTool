@@ -1,0 +1,3 @@
+policy=MASKING_SHORT_CIRCUIT
+scope=observed-witness-pairs;not-infeasibility-proof
+WITNESS	src/main/java/NestedEvaluationOrder.java:17/expression-decision	src/main/java/NestedEvaluationOrder.java:17/cfg/MCDC/ternary-condition	input-0	input-1	condition=false->true	decision=false->true	evaluation=0->0

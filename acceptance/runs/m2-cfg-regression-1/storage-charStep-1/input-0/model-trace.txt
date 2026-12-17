@@ -1,6 +1,0 @@
-src/main/java/NarrowStorage.java:74/cfg-entry/0/cfg/BRANCH/entry
-src/main/java/NarrowStorage.java:75/cfg/BRANCH/eval
-src/main/java/NarrowStorage.java:76
-src/main/java/NarrowStorage.java:78/cfg/BRANCH/return
-src/main/java/NarrowStorage.java:79
-src/main/java/NarrowStorage.java:74/cfg-exit/0/cfg/BRANCH/exit

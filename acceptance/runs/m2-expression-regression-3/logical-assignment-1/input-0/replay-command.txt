@@ -1,4 +1,0 @@
-java
--cp
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression-3/logical-assignment-1/input-0/classes
-JcatReplay

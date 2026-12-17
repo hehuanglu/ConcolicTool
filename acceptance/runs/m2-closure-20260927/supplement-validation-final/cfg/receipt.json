@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/validate_cfg_run.py",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/supplement-validation-final/cfg.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1790459974.960445,
+  "durationSeconds": 0.9503741264343262,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

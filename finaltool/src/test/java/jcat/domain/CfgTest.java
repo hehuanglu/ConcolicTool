@@ -25,7 +25,154 @@ public class CfgTest {
         String id=parsed.index.methods.values().stream().filter(m->m.name.equals("f")).findFirst().get().bindingId;
         methodId=id;return new PrimitiveLowerer(parsed.registry).lower(parsed.index.methodSources.get(id));
     }
+    @Test public void returnAssignmentWithNestedControlReturnsValue() throws Exception {
+        Method m=lower("return x=(x>0?7:9);");
+        replay(m,1,7);replay(m,0,9);
+    }
+    @Test public void compoundAssignmentCapturesLeftBeforeControlledRhs() throws Exception {
+        Method m=lower("int y=3;y+=(x>0?(y=5):2);return y;");
+        replay(m,1,8);replay(m,0,5);
+    }
+    @Test public void nestedTernaryPreservesIntermediatePromotion() throws Exception {
+        Method m=lower("return (int)((x>0?-2:0L)>>>1);");
+        replay(m,1,-1);replay(m,0,0);
+    }
+    @Test public void compoundNarrowingAndReturnedAssignmentKeepJavaOrder() throws Exception {
+        Method m=lower("byte y=127;y+=(x>0?(y=2):0);return y;");
+        replay(m,1,-127);replay(m,0,127);
+        m=lower("int y=3;return y+=(x>0?(y=5):2);");
+        replay(m,1,8);replay(m,0,5);
+    }
+    @Test public void extendedDivisionThrowsBeforeLaterControl() throws Exception {
+        Method m=lower("return 10/x/(x>0?1:2);");
+        for(Coverage mode:Coverage.values()) {
+            PrimitiveExecution.Outcome result=run(m,mode,0);
+            assertEquals("java.lang.ArithmeticException",result.exception);
+            ConcolicExplorer.TestInput input=new ConcolicExplorer.TestInput(
+                Map.of(m.parameters.get(0).id,new ModelValue(Sort.INT32,0)),result);
+            Path output=temp.newFolder().toPath();
+            new JavaReplay().verify(m,input,root.resolve("snapshot/src"),output.resolve("original"));
+            BranchInstrumentation.Plan plan=new BranchInstrumentation().prepare(parsed.registry,parsed.index.methodSources.get(methodId),
+                root.resolve("snapshot"),root.resolve("snapshot/src"),output.resolve("instrumented"),mode);
+            new JavaBranchReplay().verify(m,input,plan,output.resolve("trace"),System.nanoTime()+30_000_000_000L);
+        }
+    }
     @Test public void explicitGraphContractExists() throws Exception {Class.forName("jcat.domain.ControlFlowGraph");}
+    @Test public void chainedBlockLabelsRetainBothBreakTargets() throws Exception {
+        Method method=lower("int r=1;outer:inner:{if(x>0)break inner;r+=2;}return r;");
+        replay(method,1,1);replay(method,0,3);
+        method=lower("int r=1;outer:inner:{if(x>0)break outer;r+=2;}return r;");
+        replay(method,1,1);replay(method,0,3);
+    }
+    @Test public void chainedForContinueReachesUpdate() throws Exception {
+        Method method=lower("int i=0,r=0;outer:inner:for(;i<2;i++){if(i==0)continue inner;r+=10;}return r+i+x;");
+        replay(method,0,12);
+        for(Coverage mode:Coverage.values()) {
+            ControlFlowGraph graph=ControlFlowGraph.build(method,mode);
+            Node jump=graph.nodes.values().stream().filter(n->n.edges.stream().anyMatch(e->e.kind==EdgeKind.CONTINUE)).findFirst().get();
+            Node update=graph.nodes.get(jump.edges.get(0).target);
+            assertEquals(Kind.EVAL,update.kind);
+            assertEquals("i++",Files.readString(src.resolve("Sample.java")).substring(update.source.start,update.source.start+update.source.length));
+        }
+    }
+    @Test public void chainedWhileAndDoContinueRetainEvaluationOrder() throws Exception {
+        Method method=lower("int i=0,r=0;outer:inner:while((i<2?++i:0)>0){r+=i;continue inner;}return r+i+x;");
+        replay(method,0,5);
+        method=lower("int i=0,r=0;outer:inner:do{i++;r+=i;continue inner;}while(i<2);return r+i+x;");
+        replay(method,0,5);
+    }
+    @Test public void chainedLabelConstructsKeepOriginalSourceMapping() throws Exception {
+        Method method=lower("outer:inner:for(int i=0;i<2;i++){if(x>0)break inner;}return x;");
+        String source=Files.readString(src.resolve("Sample.java"));
+        for(Coverage mode:Coverage.values()) {
+            ControlFlowGraph graph=ControlFlowGraph.build(method,mode);
+            List<Node> labels=new ArrayList<>();
+            for(Node node:graph.nodes.values()) {
+                String text=source.substring(node.source.start,node.source.start+node.source.length);
+                if(text.startsWith("outer:") || text.startsWith("inner:"))labels.add(node);
+            }
+            assertEquals("Both label declarations need their own construct identity",2,labels.size());
+            for(Node label:labels) {
+                assertEquals(Kind.JUMP,label.kind);assertEquals("source",label.source.role);
+                assertEquals(label.source.nodeId,label.source.originNodeId);
+                assertEquals(1,label.edges.size());assertEquals(EdgeKind.NORMAL,label.edges.get(0).kind);
+            }
+            Set<String> joined=new HashSet<>();
+            for(String line:parsed.registry.provenance(graph.sources()))joined.add(line.split("\t",2)[0]);
+            // Provenance also includes original ancestors for derived refs;
+            // require every emitted identity, rather than equal row counts.
+            for(Semantics.SourceRef ref:graph.sources())assertTrue(joined.contains(ref.nodeId));
+        }
+    }
+    @Test public void chainedOuterLabelIsNotSilentlyTreatedAsLoopAlias() throws Exception {
+        root=temp.newFolder().toPath();src=root.resolve("src");Files.createDirectory(src);
+        Files.writeString(src.resolve("Sample.java"),"public class Sample {public static int f(int x){outer:inner:for(int i=0;i<2;i++){continue outer;}return x;}}");
+        parsed=new JdtFrontend().parse(new ProjectEnvironment(root,List.of(src),List.of()),root.resolve("snapshot"));
+        assertFalse("Outer label names a labeled statement, not an iteration statement",parsed.index.usable());
+    }
+    @Test public void chainedForDeclarationAndUpdateListKeepSourceOrder() throws Exception {
+        Method method=lower("int r=0;outer:inner:for(int i=0,j=i+1;i<2;i++,j+=2){if(i==0)continue inner;r+=j;}return r+x;");
+        replay(method,0,3);
+        method=lower("int r=0;for(int i=(x>0?1:0),j=i+1;i<2;i++,j+=2){r+=j;}return r;");
+        replay(method,0,4);replay(method,1,2);
+    }
+    @Test public void nestedControlsAreExplicitInEveryConsumer() throws Exception {
+        for(String body:List.of(
+                "if((x>0?1:0)==1)return 7;return 9;",
+                "int i=0;while((i<2?++i:0)>0){}return i;",
+                "int i=0;do{i++;}while((i<2?1:0)>0);return i;",
+                "int i=0;for(;(i<2?1:0)>0;i++){}return i;",
+                "switch((x>0?++x:--x)+1){case 3:return x;default:return 9;}",
+                "return ((x>0?1:0)>0 && (x<2?true:false))?7:9;")) {
+            Method method=lower(body);
+            for(Coverage mode:Coverage.values()) {
+                ControlFlowGraph graph=ControlFlowGraph.build(method,mode);
+                for(Node node:graph.nodes.values())assertNoHiddenControl(node.expression,node.id);
+            }
+        }
+    }
+    private void assertNoHiddenControl(PrimitiveIr.Expr expression,String owner) {
+        if(expression==null)return;
+        assertFalse("Hidden control in "+owner+": "+expression.op,Set.of("?:","&&","||").contains(expression.op));
+        for(PrimitiveIr.Expr child:expression.args)assertNoHiddenControl(child,owner);
+    }
+    @Test public void nestedLoopConditionsReevaluateOnContinue() throws Exception {
+        Method method=lower("int i=0;int r=0;while((i<2?++i:0)>0){r+=i;continue;}return r+i;");
+        replay(method,0,5);
+        method=lower("int i=0;do{i++;continue;}while((i<2?1:0)>0);return i;");
+        replay(method,0,2);
+        method=lower("int i=0;int r=0;for(;(i<2?1:0)>0;i++){r+=i;continue;}return r+i;");
+        replay(method,0,3);
+    }
+    @Test public void nestedSelectorAndBooleanLeafPreserveEffects() throws Exception {
+        Method method=lower("switch((x>0?++x:--x)+1){case 3:return x;default:return x+10;}");
+        replay(method,1,2);replay(method,0,9);
+        method=lower("int r=0;if((x>0?++r:--r)>0 && (x<2?++r:--r)>0)return r;return r+10;");
+        replay(method,1,2);replay(method,0,9);replay(method,2,10);
+    }
+    @Test public void nestedConditionHasGoldenDecisionMapping() throws Exception {
+        Method method=lower("if((x>0?1:0)==1)return 7;return 9;");
+        String source=Files.readString(src.resolve("Sample.java"));
+        for(Coverage mode:Coverage.values()) {
+            ControlFlowGraph graph=ControlFlowGraph.build(method,mode);
+            List<String> mapped=new ArrayList<>();
+            assertTrue(parsed.registry.provenance(graph.sources()).size()>=graph.sources().size());
+            Semantics.SourceRef valid=graph.sources().get(0);
+            Semantics.SourceRef forged=new Semantics.SourceRef(valid.snapshotId,valid.fileId,valid.nodeId,
+                valid.start+1,valid.length,valid.originNodeId,valid.role);
+            try {parsed.registry.provenance(List.of(forged));fail("Forged span accepted");}
+            catch(IllegalArgumentException expected) {assertTrue(expected.getMessage().startsWith("INVALID_SOURCE_PROVENANCE"));}
+            for(Node node:graph.nodes.values())if(node.kind==Kind.DECISION) {
+                assertEquals(parsed.index.methodSources.get(methodId).snapshotId,node.source.snapshotId);
+                mapped.add(source.substring(node.source.start,node.source.start+node.source.length));
+                assertEquals(List.of(EdgeKind.TRUE,EdgeKind.FALSE),List.of(node.edges.get(0).kind,node.edges.get(1).kind));
+            }
+            Collections.sort(mapped);
+            assertEquals(mode==Coverage.BRANCH?List.of("if((x>0?1:0)==1)return 7;","x>0?1:0"):
+                List.of("(x>0?1:0)==1","x>0?1:0"),mapped);
+            assertEquals(graph.canonical(),ControlFlowGraph.build(method,mode).canonical());
+        }
+    }
     @Test public void defaultInMiddleDoesNotStealMatchingCase() throws Exception {
         Method m=lower("int r=0;switch(x){case 1:r=1;break;default:r=4;case 2:r+=2;}return r;");
         assertEquals(2,PrimitiveExecution.run(m,Map.of(m.parameters.get(0).id,new ModelValue(Sort.INT32,2))).value.bits);
@@ -50,10 +197,116 @@ public class CfgTest {
     private List<Edge> dispatchEdges(ControlFlowGraph graph) {
         return graph.nodes.values().stream().filter(n->n.kind==Kind.SWITCH).findFirst().get().edges;
     }
+    @Test public void boundedCandidateDoesNotDiscardQueuedValue() throws Exception {
+        Method method=lower("if(x<0){int i=0;while(i<4)i++;return -1;}if(x>0)return 1;return 0;");
+        assertQueuedOutcomeAfterBound(method,false);
+    }
+    @Test public void boundedCandidateDoesNotDiscardQueuedException() throws Exception {
+        Method method=lower("if(x<0){int i=0;while(i<4)i++;return -1;}return 10/(x==0?1:0);");
+        assertQueuedOutcomeAfterBound(method,true);
+    }
+    @Test public void boundedSeedDoesNotGenerateUnverifiedAlternatives() throws Exception {
+        Method method=lower("int i=0;while(i<4)i++;return x;");
+        SolverContract neverSolve=new SolverContract() {
+            public Result solve(List<Term> constraints,long timeout) {throw new AssertionError("Constraints generated from a partial path");}
+            public void close() { }
+        };
+        ConcolicExplorer.Exploration result=new ConcolicExplorer().explore(method,neverSolve,100,
+            System.nanoTime()+10_000_000_000L,input->{throw new AssertionError("Partial seed replayed");});
+        assertTrue(result.partial);assertTrue(result.tests.isEmpty());assertTrue(result.queries.isEmpty());
+        assertEquals(1,result.boundedPaths.size());assertEquals(-1,result.boundedPaths.get(0).producerQuery);
+    }
+    @Test public void boundedCandidateConsumesTheExistingPathBudget() throws Exception {
+        Method method=lower("if(x<0){int i=0;while(i<4)i++;return -1;}if(x>0)return 1;return 0;");
+        try(Z3Solver solver=new Z3Solver(Paths.get(System.getProperty("jcat.native")))) {
+            Path output=temp.newFolder().toPath();int[] replayed={0};
+            ConcolicExplorer.Exploration result=new ConcolicExplorer().explore(method,solver,2,
+                System.nanoTime()+60_000_000_000L,input->new JavaReplay().verify(method,input,
+                    root.resolve("snapshot/src"),output.resolve("input-"+replayed[0]++)));
+            assertTrue(result.partial);assertEquals(1,result.boundedPaths.size());
+            assertEquals("Seed plus bounded candidate exhaust two-path budget",1,result.tests.size());
+            assertEquals(1,replayed[0]);
+        }
+    }
+    @Test public void boundedObservationSurvivesALaterSolverError() throws Exception {
+        Method method=lower("if(x<0){int i=0;while(i<4)i++;return -1;}if(x>0)return 1;return 0;");
+        ControlFlowGraph graph=ControlFlowGraph.build(method,Coverage.BRANCH);
+        boolean[] positiveReplayed={false};List<ConcolicExplorer.TestInput> observed=new ArrayList<>();
+        try(Z3Solver nativeSolver=new Z3Solver(Paths.get(System.getProperty("jcat.native")))) {
+            SolverContract failing=new SolverContract() {
+                public Result solve(List<Term> constraints,long timeout) {
+                    return positiveReplayed[0]?new Result(Status.ERROR,Map.of(),"INJECTED_AFTER_BOUND"):nativeSolver.solve(constraints,timeout);
+                }
+                public void close() { }
+            };
+            try {
+                new ConcolicExplorer().explore(method,graph,failing,100,System.nanoTime()+30_000_000_000L,input->{
+                    assertFalse(input.outcome.partial);positiveReplayed[0]|=input.inputs.get(method.parameters.get(0).id).bits>0;
+                },observed::add);
+                fail("Solver error was not reached");
+            } catch(IllegalStateException expected) {assertTrue(expected.getMessage().contains("INJECTED_AFTER_BOUND"));}
+        }
+        assertEquals("Bounded callback must occur before a later solver error",1,observed.size());
+        assertTrue(observed.get(0).outcome.partial);assertNull(observed.get(0).outcome.value);
+        assertTrue(observed.get(0).producerQuery>=0);
+    }
+    @Test public void boundedSinkFailureCannotContinueOrReplayPartialSeed() throws Exception {
+        Method method=lower("int i=0;while(i<4)i++;return x;");
+        SolverContract neverSolve=new SolverContract() {
+            public Result solve(List<Term> constraints,long timeout) {throw new AssertionError("Partial path queried");}
+            public void close() { }
+        };
+        java.io.IOException injected=new java.io.IOException("INJECTED_EVIDENCE_SINK_FAILURE");int[] observed={0};
+        try {
+            new ConcolicExplorer().explore(method,ControlFlowGraph.build(method,Coverage.BRANCH),neverSolve,100,
+                System.nanoTime()+10_000_000_000L,input->{throw new AssertionError("Partial path replayed");},input->{observed[0]++;throw injected;});
+            fail("Sink failure was swallowed");
+        } catch(java.io.IOException actual) {assertSame(injected,actual);}
+        assertEquals(1,observed[0]);
+    }
+    private void assertQueuedOutcomeAfterBound(Method method,boolean exceptional) throws Exception {
+        for(Coverage mode:Coverage.values()) {
+            ControlFlowGraph graph=ControlFlowGraph.build(method,mode);
+            // Control: the negative input really exceeds the unchanged loop bound.
+            assertTrue(run(method,mode,-1).partial);
+            Path output=temp.newFolder().toPath();int[] index={0};
+            BranchInstrumentation.Plan plan=new BranchInstrumentation().prepare(parsed.registry,parsed.index.methodSources.get(methodId),
+                root.resolve("snapshot"),root.resolve("snapshot/src"),output.resolve("instrumented"),mode);
+            try(Z3Solver solver=new Z3Solver(Paths.get(System.getProperty("jcat.native")))) {
+                ConcolicExplorer.Exploration result=new ConcolicExplorer().explore(method,graph,solver,100,
+                    System.nanoTime()+60_000_000_000L,input->{
+                        assertFalse("Partial paths must not be replayed/credited",input.outcome.partial);
+                        Path path=output.resolve("input-"+index[0]++);
+                        new JavaReplay().verify(method,input,root.resolve("snapshot/src"),path);
+                        new JavaBranchReplay().verify(method,input,plan,path.resolve("trace"),System.nanoTime()+30_000_000_000L);
+                    });
+                assertTrue("Skipping a bounded path must retain PARTIAL",result.partial);
+                assertFalse(result.boundedPaths.isEmpty());
+                for(ConcolicExplorer.TestInput bounded:result.boundedPaths) {
+                    assertTrue(bounded.outcome.partial);assertNull(bounded.outcome.value);
+                    assertTrue(bounded.inputs.get(method.parameters.get(0).id).bits<0);
+                    assertTrue(bounded.producerQuery>=0);
+                    assertTrue(result.queries.get(bounded.producerQuery).contains(" => SAT "));
+                    Node frontier=graph.nodes.get(bounded.outcome.boundNode);
+                    assertEquals(Kind.LOOP,frontier.kind);
+                    // The fourth true decision is observed, but its body edge is not executed.
+                    assertEquals(3,bounded.outcome.cfgEdges.stream().filter(e->e.equals(frontier.edges.get(0).id)).count());
+                }
+                assertTrue("A viable queued candidate was discarded",result.tests.stream().anyMatch(t->
+                    t.inputs.get(method.parameters.get(0).id).bits>0 && (exceptional?
+                        t.outcome.exception.equals("java.lang.ArithmeticException"):
+                        t.outcome.exception.isEmpty() && t.outcome.value.bits==1)));
+                assertEquals(result.tests.size(),index[0]);
+            }
+        }
+    }
     @Test public void branchAndMcdcHaveDifferentDecisionGraphs() throws Exception {
         Method m=lower("if(x>0 && x<10)return 1;return 0;");
         ControlFlowGraph branch=ControlFlowGraph.build(m,Coverage.BRANCH),mcdc=ControlFlowGraph.build(m,Coverage.MCDC);
-        assertEquals(1,branch.nodes.values().stream().filter(n->n.kind==Kind.DECISION).count());
+        // BRANCH retains one overall if decision; its expression now has an
+        // explicit short-circuit subgraph rather than an opaque value tree.
+        assertEquals(1,branch.decisionGroups.values().stream().filter(g->g.id.endsWith("/decision")).findFirst().get().conditions.size());
+        assertEquals(3,branch.nodes.values().stream().filter(n->n.kind==Kind.DECISION).count());
         assertEquals(2,mcdc.nodes.values().stream().filter(n->n.kind==Kind.DECISION).count());
         assertEquals(branch.canonical(),ControlFlowGraph.build(m,Coverage.BRANCH).canonical());
         assertNotEquals(branch.canonical(),mcdc.canonical());
@@ -252,6 +505,33 @@ public class CfgTest {
         assertEquals(2,report.witnesses.size());assertTrue(report.missing.isEmpty());
         assertEquals("MASKING_SHORT_CIRCUIT",McDcReport.POLICY);
         assertTrue(report.canonical().stream().allMatch(line->!line.contains("INFEASIBLE")));
+    }
+    @Test public void mcdcTargetExceptionDoesNotInventCompletedDecision() throws Exception {
+        Method method=lower("if(x>0 && 10/(x-1)>0)return 7;return 9;");
+        ControlFlowGraph graph=ControlFlowGraph.build(method,Coverage.MCDC);
+        Map<String,ModelValue> values=Map.of(method.parameters.get(0).id,new ModelValue(Sort.INT32,1));
+        PrimitiveExecution.Outcome outcome=PrimitiveExecution.run(method,graph,values);
+        assertEquals("java.lang.ArithmeticException",outcome.exception);
+        ConcolicExplorer.TestInput input=new ConcolicExplorer.TestInput(values,outcome);
+        new JavaReplay().verify(method,input,root.resolve("snapshot/src"),root.resolve("exception-oracle"));
+        McDcReport report=McDcReport.analyze(graph,List.of(input));
+        assertTrue(report.witnesses.isEmpty());assertEquals(2,report.missing.size());
+    }
+    @Test public void mcdcLoopObservationsDoNotMergeEvaluations() throws Exception {
+        Method method=lower("int i=0;while(i<2){if(i++==0 && x>0){}}return i;");
+        ControlFlowGraph graph=ControlFlowGraph.build(method,Coverage.MCDC);
+        List<ConcolicExplorer.TestInput> tests=new ArrayList<>();
+        for(int x:new int[]{-1,1}) {
+            Map<String,ModelValue> values=Map.of(method.parameters.get(0).id,new ModelValue(Sort.INT32,x));
+            PrimitiveExecution.Outcome outcome=PrimitiveExecution.run(method,graph,values);
+            ConcolicExplorer.TestInput input=new ConcolicExplorer.TestInput(values,outcome);
+            new JavaReplay().verify(method,input,root.resolve("snapshot/src"),root.resolve("oracle-"+x));
+            tests.add(input);
+        }
+        McDcReport report=McDcReport.analyze(graph,tests);
+        int sourceStart=Files.readString(src.resolve("Sample.java")).indexOf("x>0");
+        assertTrue(report.witnesses.values().stream().anyMatch(w->
+            graph.nodes.get(w.conditionId).source.start==sourceStart));
     }
     @Test public void mcdcMissingWitnessIsNotCalledInfeasible() throws Exception {
         Method m=lower("if(x>0 && x<10)return 1;return 0;");ControlFlowGraph graph=ControlFlowGraph.build(m,Coverage.MCDC);

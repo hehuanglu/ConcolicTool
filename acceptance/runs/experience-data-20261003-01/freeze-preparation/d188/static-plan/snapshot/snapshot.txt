@@ -1,0 +1,4 @@
+22591757ccc922d171a94767e0fcd2b3938ecc3bf70cf5a8caa602613aee0b19
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:String.TheAlgorithms/java
+String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java:9722139e3dbb9cef19148585cc58f07b93cf1784b89ea1cb01c07dfad4ca6b4c

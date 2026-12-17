@@ -1,0 +1,67 @@
+{
+  "revision": "m3-nl-contexts-v3",
+  "authoritativeReport": "acceptance/M3_NL_CONTEXTS_CHANGE_20261005.md",
+  "session": "acceptance/runs/m3-nl-contexts-20261004-01",
+  "build": "acceptance/runs/m3-nl-contexts-20261004-01/final-full-v3-repeat",
+  "identity": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/integrated-build-identity.json",
+  "profileStageInventory": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/profile-stage-inventory.json",
+  "allRepeatPairs": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/all-repeat-pairs-readonly.json",
+  "contextAssessment": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/context-stage-assessment.json",
+  "p4Audit": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-audit-final.json",
+  "preflight": "acceptance/runs/m3-nl-contexts-20261004-01/p7-preflight.json",
+  "preservation": "acceptance/runs/m3-nl-contexts-20261004-01/preservation.json",
+  "commands": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/phase-costs.json",
+  "authority": "EXISTING_M3_DELEGATION;NO_NEW_APPROVAL",
+  "List": "PAUSED_UNCHANGED",
+  "freeze": false,
+  "campaign": false,
+  "blockers": [
+    {
+      "id": "BOUND_CONTEXT_COMPLETION",
+      "status": "OPEN",
+      "count": 6,
+      "policy": "KEEP_SCOPE_AND_BOUNDS"
+    },
+    {
+      "id": "DGN_1",
+      "status": "PARTIAL",
+      "missingPositive": 29,
+      "sequenceReferenceLinkage": "UNSUPPORTED",
+      "sourceJavaJoin": "MISSING"
+    },
+    {
+      "id": "FULL_PROFILE_GATE",
+      "status": "BLOCKED",
+      "failedChecks": [
+        "m2",
+        "wrapper",
+        "matrix-validation",
+        "supplement-validation",
+        "wrapper-validation"
+      ]
+    },
+    {
+      "id": "P6",
+      "status": "DESIGN_ONLY;CORRECTNESS_COST_PROOF_MISSING;SPLIT_REJECTED;SCHEDULING_NOT_CLOSURE"
+    },
+    {
+      "id": "LIST",
+      "status": "DEVELOPMENT_PAUSED_EXISTING_TESTS_UNCHANGED"
+    },
+    {
+      "id": "PROFILE_REPEAT_DIFFERENCE",
+      "status": "OPEN_RETAINED",
+      "count": 1,
+      "assessment": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/repeat-difference-assessment.json",
+      "policy": "NO_NORMALIZATION;PROCESS_PASS_DEADLINE_PARTIAL_NOT_CLEAN_REPEAT"
+    },
+    {
+      "id": "CONTEXT_REPEAT_DIFFERENCE",
+      "status": "OPEN_RETAINED",
+      "count": 1,
+      "assessment": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/context-repeat-difference-assessment.json",
+      "policy": "NO_NORMALIZATION;DEADLINE_PARTIAL_NOT_COMPLETE_METHOD_EXPLORATION"
+    }
+  ],
+  "priorEvidence": "ALL_V2_AND_HISTORICAL_OUTPUTS_PRESERVED"
+}

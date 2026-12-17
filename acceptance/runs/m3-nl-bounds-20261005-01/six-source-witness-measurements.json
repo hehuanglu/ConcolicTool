@@ -1,0 +1,376 @@
+{
+  "rows": [
+    {
+      "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+      "attempts": 5,
+      "partials": 0,
+      "maxVisited": 716,
+      "minExecutionNanos": 582291,
+      "maxExecutionNanos": 20179708,
+      "totalExecutionNanos": 27559999,
+      "exactExceptions": [
+        "java.lang.ArrayIndexOutOfBoundsException",
+        "java.lang.NullPointerException"
+      ]
+    },
+    {
+      "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+      "attempts": 5,
+      "partials": 0,
+      "maxVisited": 778,
+      "minExecutionNanos": 253166,
+      "maxExecutionNanos": 3266583,
+      "totalExecutionNanos": 6122915,
+      "exactExceptions": [
+        "java.lang.ArrayIndexOutOfBoundsException",
+        "java.lang.NullPointerException"
+      ]
+    },
+    {
+      "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+      "attempts": 5,
+      "partials": 0,
+      "maxVisited": 584,
+      "minExecutionNanos": 1138959,
+      "maxExecutionNanos": 42943791,
+      "totalExecutionNanos": 77402375,
+      "exactExceptions": [
+        "java.lang.ArrayIndexOutOfBoundsException",
+        "java.lang.NullPointerException"
+      ]
+    },
+    {
+      "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+      "attempts": 4,
+      "partials": 0,
+      "maxVisited": 554,
+      "minExecutionNanos": 212917,
+      "maxExecutionNanos": 2609958,
+      "totalExecutionNanos": 4160376,
+      "exactExceptions": [
+        "java.lang.ArrayIndexOutOfBoundsException",
+        "java.lang.NullPointerException"
+      ]
+    },
+    {
+      "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+      "attempts": 5,
+      "partials": 0,
+      "maxVisited": 539,
+      "minExecutionNanos": 248333,
+      "maxExecutionNanos": 2280792,
+      "totalExecutionNanos": 3352793,
+      "exactExceptions": [
+        "java.lang.ArrayIndexOutOfBoundsException",
+        "java.lang.NullPointerException",
+        "java.lang.StringIndexOutOfBoundsException"
+      ]
+    },
+    {
+      "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+      "attempts": 5,
+      "partials": 0,
+      "maxVisited": 619,
+      "minExecutionNanos": 166000,
+      "maxExecutionNanos": 1169500,
+      "totalExecutionNanos": 2896043,
+      "exactExceptions": [
+        "java.lang.ArrayIndexOutOfBoundsException",
+        "java.lang.NullPointerException"
+      ]
+    }
+  ],
+  "raw": [
+    {
+      "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-d78cd967-b30d-4e3e-bfa2-16a31a2d90f5.txt",
+      "sha256": "a50802ae3cf36d4caa80bf9c79098eb6152eddfcb3debf16088b904a81a9c689",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "1269167",
+      "visited": "394"
+    },
+    {
+      "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-869f2b9e-1307-4091-906c-2fb6f6b92c0a.txt",
+      "sha256": "8b39b6e17a6ae61d84c976ea20f4f1c0cb3258befb12368ffbd888184bb8d031",
+      "partial": "false",
+      "bound": "",
+      "exception": "java.lang.NullPointerException",
+      "executionNanos": "253166",
+      "visited": "6"
+    },
+    {
+      "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-dea7703a-7485-4fec-a498-baacf59f2804.txt",
+      "sha256": "32c9046ff6337e90a2ef14abd6c5d4751ce722b5bcb34e3130bdf9a7b8fb4c2c",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "261917",
+      "visited": "34"
+    },
+    {
+      "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-6cc6a84b-9680-4010-8a0d-8fda297cbf61.txt",
+      "sha256": "4150ca05fc205809e9a102b05364be389312b1a6d956e1f46297945096f32550",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "908542",
+      "visited": "491"
+    },
+    {
+      "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-f052fbbc-193e-4f4f-a11c-8736ab32d67a.txt",
+      "sha256": "ae714273fe1b5f7fc5717c2716acc938cfb0c9559e300073879c74e24310bbcc",
+      "partial": "false",
+      "bound": "",
+      "exception": "java.lang.ArrayIndexOutOfBoundsException",
+      "executionNanos": "1138959",
+      "visited": "31"
+    },
+    {
+      "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-98b2bcf1-2500-4bda-b609-40ee4768aeed.txt",
+      "sha256": "61939ec073e1c9523298b15dfe42e2299b47c8dce53b3c365e616bb57ab3a864",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "42943791",
+      "visited": "584"
+    },
+    {
+      "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-2e1a8683-c7eb-4afe-abed-10610d3b9634.txt",
+      "sha256": "8cbf88e2aa5353d6e280ca0613b7c6e5bdb1445c2e3efc018b06a6182b75daa1",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "3876375",
+      "visited": "35"
+    },
+    {
+      "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-1aa17324-fa52-4082-b8d5-a00c34ec1b44.txt",
+      "sha256": "22a6ed773135d2e7fb221c6b86f1f687ea219126902bde8827feddb5f5a933e7",
+      "partial": "false",
+      "bound": "",
+      "exception": "java.lang.StringIndexOutOfBoundsException",
+      "executionNanos": "2280792",
+      "visited": "539"
+    },
+    {
+      "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-1cd849e0-bbd0-4815-954b-29a023e3f15f.txt",
+      "sha256": "b6a69250b70fda060ab03f6794de0018f4b712413d7a3bdfa9e260ead2376d80",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "1169500",
+      "visited": "619"
+    },
+    {
+      "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-5682f265-e692-4919-a554-878b797c40a5.txt",
+      "sha256": "0d20e4a03a5c002f6c705ac828297055019a1756ee82e6107df144863707c093",
+      "partial": "false",
+      "bound": "",
+      "exception": "java.lang.ArrayIndexOutOfBoundsException",
+      "executionNanos": "582291",
+      "visited": "32"
+    },
+    {
+      "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-4a110962-56e1-427a-aa19-daa6c52947ad.txt",
+      "sha256": "cdcdf09902cb71b8806da2cf8a12e2ba0c90669989fe46290298c81a91a10749",
+      "partial": "false",
+      "bound": "",
+      "exception": "java.lang.ArrayIndexOutOfBoundsException",
+      "executionNanos": "178792",
+      "visited": "34"
+    },
+    {
+      "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-724bea1d-ade3-4f99-afdf-971b8218dc4e.txt",
+      "sha256": "9fc68a71ca9735fed120858b7f76c5af56ddfd9e3c7de79be7b1cd538530ff6a",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "2244083",
+      "visited": "521"
+    },
+    {
+      "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-947afc86-46be-4e96-a546-ae7996c42769.txt",
+      "sha256": "941ed6c965761c6b39e98dec450d71622cdbfa6820c74a1b5edf547794fd4b3f",
+      "partial": "false",
+      "bound": "",
+      "exception": "java.lang.NullPointerException",
+      "executionNanos": "811709",
+      "visited": "13"
+    },
+    {
+      "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-3f5b7089-2813-419b-bd6d-94522bedcc49.txt",
+      "sha256": "d2c05099f3ff2ad230b44bb6031c9ef43cb877150b82c4bb18037b6e9efcbff1",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "27812000",
+      "visited": "59"
+    },
+    {
+      "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-3a01d569-7522-4eb8-be39-76ef3f16c086.txt",
+      "sha256": "8e0517f05e9dcdf91326b1b245f60b5df7ece953dd2109c9b672e9af292e2365",
+      "partial": "false",
+      "bound": "",
+      "exception": "java.lang.ArrayIndexOutOfBoundsException",
+      "executionNanos": "400416",
+      "visited": "29"
+    },
+    {
+      "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-f46bc718-dd1c-438f-811a-f736e8189765.txt",
+      "sha256": "084a965ffa46493aa756b3166335b40757fe6cde74f547f3bb93e35e5c2f1898",
+      "partial": "false",
+      "bound": "",
+      "exception": "java.lang.ArrayIndexOutOfBoundsException",
+      "executionNanos": "212917",
+      "visited": "25"
+    },
+    {
+      "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-fbb3a1cb-de80-4a9d-b563-656333323991.txt",
+      "sha256": "0dda2ea14aa2187fed96a410bce597ba5214b57643192c34d3f8329d571118e1",
+      "partial": "false",
+      "bound": "",
+      "exception": "java.lang.NullPointerException",
+      "executionNanos": "262084",
+      "visited": "14"
+    },
+    {
+      "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-b1752af4-fe98-49fe-aece-f9c6cb07064f.txt",
+      "sha256": "59272671f500c07d2c6b7f9ecc7ed59c75d489a25e222fca7f81863621407ae9",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "933583",
+      "visited": "61"
+    },
+    {
+      "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-3cffa8cd-5547-401a-891c-c650f13556de.txt",
+      "sha256": "7c7633ebe969443e3770509b49f341a8a4f03a61c80e512046f60fb3e2cfc099",
+      "partial": "false",
+      "bound": "",
+      "exception": "java.lang.StringIndexOutOfBoundsException",
+      "executionNanos": "299667",
+      "visited": "27"
+    },
+    {
+      "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-12ee46c1-e108-4527-b563-ffbf1b3d8d16.txt",
+      "sha256": "5a76880b6405d6e6f90a4d8ae2e06737d177a6a3fc48227735f05647b13b5825",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "2609958",
+      "visited": "554"
+    },
+    {
+      "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-8caefafa-f876-4129-96a8-1569a2158d18.txt",
+      "sha256": "19da79ef83ba7e02d7466a3e0f67c3c0c27ce32f500b8784f6383b453d369226",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "633417",
+      "visited": "52"
+    },
+    {
+      "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-2919486e-1008-4fec-9811-f1d07cb34adf.txt",
+      "sha256": "af7a2a02c910ceb46c997ae60ef5268148164b7912fa33c58a9902dd599cbcba",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "20179708",
+      "visited": "25"
+    },
+    {
+      "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-a35dbba2-ef7a-47a0-9428-f4901be93e63.txt",
+      "sha256": "da1ad7511e89a622104dfd91b6eb9ced346d538f4b3f654d6f4582fa1377fbd3",
+      "partial": "false",
+      "bound": "",
+      "exception": "java.lang.NullPointerException",
+      "executionNanos": "704084",
+      "visited": "10"
+    },
+    {
+      "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-09dd6d81-3dcf-46f4-a898-5b56a9e6dd3f.txt",
+      "sha256": "3dbdf779abf16e76ce07fe4f74425dc1f3b4621ac21d2ead4718ca7f7830d3f6",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "473209",
+      "visited": "85"
+    },
+    {
+      "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-9a8b6db6-2df2-4c0c-abfd-f509710caffb.txt",
+      "sha256": "d75d6994049a5a329d536774d161366495f4da547c7f4391554d03c1c53c5ce8",
+      "partial": "false",
+      "bound": "",
+      "exception": "java.lang.NullPointerException",
+      "executionNanos": "166000",
+      "visited": "16"
+    },
+    {
+      "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-1db3fc77-fa66-4650-85bb-0f3fd2112f37.txt",
+      "sha256": "866702df26c1fb1aeeefe7360a2600f5ba0385b1eb77dfe9ac7b75814779e622",
+      "partial": "false",
+      "bound": "",
+      "exception": "java.lang.ArrayIndexOutOfBoundsException",
+      "executionNanos": "248333",
+      "visited": "28"
+    },
+    {
+      "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-2afd7203-5e81-483d-a87a-8af215cb2494.txt",
+      "sha256": "61cbe7f70389174bfc0de4142894ba3b6f5507f4863cb9523e6cdf9b53ef51fd",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "3266583",
+      "visited": "778"
+    },
+    {
+      "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-d33a8bf7-37d9-4637-b1c3-b49870454eb2.txt",
+      "sha256": "372b3fa1d0d1e3a9148095709eb0519ca301f7dbee51f91ccab8f903f40ca44d",
+      "partial": "false",
+      "bound": "",
+      "exception": "java.lang.NullPointerException",
+      "executionNanos": "1631250",
+      "visited": "22"
+    },
+    {
+      "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+      "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full/raw-replays/six-bounds-05273b9b-e124-411a-be54-18f35f8c9591/attempt-4d8c1656-161f-4039-88e7-1ced895d69be.txt",
+      "sha256": "64bc112a1c35df1122c4b1beda9bf60dfa94e218780dc198147cc922828b322d",
+      "partial": "false",
+      "bound": "",
+      "exception": "",
+      "executionNanos": "3742208",
+      "visited": "716"
+    }
+  ],
+  "policy": "CONCRETE_MODEL_EXECUTION_COST;EXCLUDES_JDT_SOLVE_COMPILE_REPLAY_IO;NOT_COLD_WARM_OR_OPTIMALITY_PROOF"
+}

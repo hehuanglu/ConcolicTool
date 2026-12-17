@@ -1,9 +1,0 @@
-{
-  "negativeControlRejected": true,
-  "sealVerifications": [
-    0,
-    0
-  ],
-  "evidenceToolSha256": "988d5233714d4936ff92e3b217c722b25b19317f9c89383d157ba8266a0f0478",
-  "summaryToolSha256": "8d62714810059489ae40339869823fb42c44eb8c9a96032346940ccce2faf9e5"
-}

@@ -1,0 +1,6 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=NOT_APPLICABLE
+Array.GeeksForGeeks/java/LinearSearch.java:18/cfg/BRANCH/for/edge/TRUE/0	WITNESSED
+Array.GeeksForGeeks/java/LinearSearch.java:18/cfg/BRANCH/for/edge/FALSE/1	WITNESSED
+Array.GeeksForGeeks/java/LinearSearch.java:32/cfg/BRANCH/if/edge/TRUE/0	WITNESSED
+Array.GeeksForGeeks/java/LinearSearch.java:32/cfg/BRANCH/if/edge/FALSE/1	WITNESSED

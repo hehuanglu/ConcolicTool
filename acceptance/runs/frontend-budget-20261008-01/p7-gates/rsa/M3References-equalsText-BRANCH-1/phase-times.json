@@ -1,0 +1,1 @@
+{"nanoseconds":{"cfg":3807375,"encoding":20356167,"frontend":1366536333,"initialArtifactIO":22790333,"instrumentation":19884875,"lowering":10544667,"materializationAndDriverIO":33910957,"modelDecode":3828709,"solve":13566375},"schemaVersion":1,"measurement":"ELAPSED_PHASE_TOTALS_MAY_NEST;COMPILE_REPLAY_RECEIPTS_SEPARATE"}

@@ -1,0 +1,6 @@
+(define-fun |LSearchCli;.startsAt(Ljava/lang/String;I)Z#offset#0#1| () (_ BitVec 32)
+  #x00000000)
+(define-fun |LSearchCli;.startsAt(Ljava/lang/String;I)Z/reference-pool/1/content| () (Seq (_ BitVec 16))
+  (as seq.empty (Seq (_ BitVec 16))))
+(define-fun |LSearchCli;.startsAt(Ljava/lang/String;I)Z#text#0#0| () (_ BitVec 32)
+  #x00000001)

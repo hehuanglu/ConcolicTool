@@ -1,0 +1,2 @@
+LogicalAssignment#check(II)Z
+snapshot=e39c53a4ea6a47e432dcb83c3ed816597ce1c2277713e1927a98705b3b25750c

@@ -1,0 +1,20 @@
+src/main/java/DefiniteAssignment.java:133/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/DefiniteAssignment.java:136/cfg/BRANCH/declare
+src/main/java/DefiniteAssignment.java:140/cfg/BRANCH/condition
+src/main/java/DefiniteAssignment.java:140
+src/main/java/DefiniteAssignment.java:141
+src/main/java/DefiniteAssignment.java:142
+src/main/java/DefiniteAssignment.java:139/expression-logical-true/3/cfg/BRANCH/eval
+src/main/java/DefiniteAssignment.java:139/consumer-value/1
+src/main/java/DefiniteAssignment.java:139/logical-result-true/0
+src/main/java/DefiniteAssignment.java:138/cfg/BRANCH/if
+src/main/java/DefiniteAssignment.java:139/consumer-value/1
+src/main/java/DefiniteAssignment.java:138/decision-outcome-true/0/cfg/BRANCH/outcome-true
+src/main/java/DefiniteAssignment.java:149/cfg/BRANCH/return
+src/main/java/DefiniteAssignment.java:150
+src/main/java/DefiniteAssignment.java:133/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/DefiniteAssignment.java:140/boolean-value/0=true:(BOOL > [(INT32 var:LDefiniteAssignment;.falseAssignment(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:139/short-circuit/1=true:(BOOL > [(INT32 var:LDefiniteAssignment;.falseAssignment(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:139/consumer-value/1/boolean-value/0=true:(BOOL const:1)
+src/main/java/DefiniteAssignment.java:139/consumer-value/1/boolean-value/0=true:(BOOL const:1)
+src/main/java/DefiniteAssignment.java:138=true:(BOOL const:1)

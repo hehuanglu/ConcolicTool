@@ -1,0 +1,22 @@
+src/main/java/ConditionConsumers.java:227/cfg-entry/0/cfg/MCDC/entry
+src/main/java/ConditionConsumers.java:230/cfg/MCDC/condition
+src/main/java/ConditionConsumers.java:230
+src/main/java/ConditionConsumers.java:231
+src/main/java/ConditionConsumers.java:232
+src/main/java/ConditionConsumers.java:233/cfg/MCDC/condition
+src/main/java/ConditionConsumers.java:233
+src/main/java/ConditionConsumers.java:234
+src/main/java/ConditionConsumers.java:235
+src/main/java/ConditionConsumers.java:237
+src/main/java/ConditionConsumers.java:238
+src/main/java/ConditionConsumers.java:239
+src/main/java/ConditionConsumers.java:240
+src/main/java/ConditionConsumers.java:228/decision-outcome-false/0/cfg/MCDC/outcome-false
+src/main/java/ConditionConsumers.java:243/cfg/MCDC/return
+src/main/java/ConditionConsumers.java:244
+src/main/java/ConditionConsumers.java:227/cfg-exit/0/cfg/MCDC/exit
+src/main/java/ConditionConsumers.java:230/boolean-value/0=true:(BOOL > [(INT32 var:LConditionConsumers;.incompleteDecision(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:230/mcdc-condition/0=true:(BOOL > [(INT32 var:LConditionConsumers;.incompleteDecision(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:234/operator/1/divisor-nonzero/0=true:(BOOL != [(INT32 - [(INT32 var:LConditionConsumers;.incompleteDecision(I)I#x#0#0), (INT32 const:1)]), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:233/boolean-value/0=false:(BOOL > [(INT32 / [(INT32 const:10), (INT32 - [(INT32 var:LConditionConsumers;.incompleteDecision(I)I#x#0#0), (INT32 const:1)])]), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:233/mcdc-condition/0=false:(BOOL > [(INT32 / [(INT32 const:10), (INT32 - [(INT32 var:LConditionConsumers;.incompleteDecision(I)I#x#0#0), (INT32 const:1)])]), (INT32 const:0)])

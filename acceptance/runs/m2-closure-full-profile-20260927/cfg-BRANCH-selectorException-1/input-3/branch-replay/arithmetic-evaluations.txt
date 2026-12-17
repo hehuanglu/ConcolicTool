@@ -1,0 +1,1 @@
+0	src/main/java/CfgControls.java:260/operator/1/divisor-nonzero/0=true

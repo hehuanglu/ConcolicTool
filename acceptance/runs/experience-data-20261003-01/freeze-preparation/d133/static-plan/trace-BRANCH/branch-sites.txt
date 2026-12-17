@@ -1,0 +1,2 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+String.LeetCode/java/prob_0521.java:17	String.LeetCode/java/prob_0521.java	84	11

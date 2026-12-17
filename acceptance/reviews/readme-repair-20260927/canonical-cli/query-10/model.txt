@@ -1,0 +1,4 @@
+(define-fun |Ldemo/Calculator;.classify(IZ)I#value#0#0| () (_ BitVec 32)
+  #x0000000a)
+(define-fun |Ldemo/Calculator;.classify(IZ)I#enabled#0#1| () Bool
+  true)

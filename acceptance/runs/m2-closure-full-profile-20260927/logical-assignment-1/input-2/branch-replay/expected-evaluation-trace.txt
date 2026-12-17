@@ -1,0 +1,6 @@
+BOOLEAN_VALUE	src/main/java/LogicalAssignment.java:21/boolean-value/0=true
+CONTROL	src/main/java/LogicalAssignment.java:20/short-circuit/1=true
+ARITHMETIC	src/main/java/LogicalAssignment.java:26/operator/1/divisor-nonzero/0=true
+BOOLEAN_VALUE	src/main/java/LogicalAssignment.java:24/boolean-value/0=true
+CONTROL	src/main/java/LogicalAssignment.java:24/mcdc-condition/0=true
+BOOLEAN_VALUE	src/main/java/LogicalAssignment.java:31/boolean-value/0=true

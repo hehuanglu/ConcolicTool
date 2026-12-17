@@ -1,4 +1,0 @@
-48cfc858583364babac5e98aa9c77944b893a0400001345575b33a5d4b42df84
-java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
-root:src/main/java
-src/main/java/TernaryReturn.java:e81f11cdd51ca8e4709ea5f301c69581c0887e937350c41acbafff0bc7044f25

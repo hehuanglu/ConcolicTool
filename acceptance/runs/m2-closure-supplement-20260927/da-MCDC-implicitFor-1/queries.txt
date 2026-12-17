@@ -1,0 +1,5 @@
+[(BOOL ! [(BOOL const:1)])] => UNSAT 
+[(BOOL const:1), (BOOL ! [(BOOL ! [(BOOL > [(INT32 var:LDefiniteAssignment;.implicitFor(I)I#x#0#0), (INT32 const:0)])])])] => SAT 
+[(BOOL const:1), (BOOL ! [(BOOL > [(INT32 var:LDefiniteAssignment;.implicitFor(I)I#x#0#0), (INT32 const:0)])]), (BOOL ! [(BOOL ! [(BOOL > [(INT32 var:LDefiniteAssignment;.implicitFor(I)I#x#0#0), (INT32 const:0)])])])] => UNSAT 
+[(BOOL const:1), (BOOL ! [(BOOL > [(INT32 var:LDefiniteAssignment;.implicitFor(I)I#x#0#0), (INT32 const:0)])])] => SAT 
+[(BOOL const:1), (BOOL > [(INT32 var:LDefiniteAssignment;.implicitFor(I)I#x#0#0), (INT32 const:0)]), (BOOL ! [(BOOL > [(INT32 var:LDefiniteAssignment;.implicitFor(I)I#x#0#0), (INT32 const:0)])])] => UNSAT 

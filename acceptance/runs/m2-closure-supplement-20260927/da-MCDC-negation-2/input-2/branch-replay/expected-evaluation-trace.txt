@@ -1,0 +1,4 @@
+BOOLEAN_VALUE	src/main/java/DefiniteAssignment.java:110/boolean-value/0=false
+CONTROL	src/main/java/DefiniteAssignment.java:110/mcdc-condition/0=false
+BOOLEAN_VALUE	src/main/java/DefiniteAssignment.java:113/boolean-value/0=true
+CONTROL	src/main/java/DefiniteAssignment.java:113/mcdc-condition/0=true

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-Dmaven.repo.local=/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/dependency-cache",
+    "-f",
+    "finaltool/pom.xml",
+    "compile",
+    "dependency:build-classpath",
+    "-Dmdep.includeScope=runtime",
+    "-Dmdep.outputFile=/Users/hahoangloc/Working/ConcolicTool/finaltool/target/runtime-classpath.txt"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "exitCode": 0,
+  "durationSeconds": 14.306199073791504,
+  "scope": "COMPILE_AND_RUNTIME_CLASSPATH_ONLY_NOT_TESTS"
+}

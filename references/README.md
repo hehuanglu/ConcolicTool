@@ -28,3 +28,13 @@ Lần v1 thất bại DNS sandbox; v2 thất bại CA Python. Giữ hai manifest
 ## Không cần cache thêm trước khi lập plan
 
 Chưa cần full JVMS, toàn bộ JDK source, toàn bộ Maven repository hoặc tài liệu dịch vụ M6–M7. Nếu plan đòi bytecode/native/reflection hay dependency mới, phải bổ sung nguồn đúng phiên bản và xem lại scope trước. Tập fixture/oracle được người kiểm định duyệt là deliverable M0, không được giả làm đã có bằng cache chuẩn.
+
+## Wrapper/Math checkpoint snapshot
+
+[2026-10-03-wrapper-v1/manifest.json](cache/2026-10-03-wrapper-v1/manifest.json)
+bổ sung API Java SE 11 Boolean, Character, Math và bốn source files từ pinned
+JDK 11.0.27 `src.zip`. Manifest ghi URL/archive entry, provenance, byte count,
+fetch time và SHA-256. Integer API/JLS được tái dùng sau hash verification từ v3.
+Snapshot v3 không bị thay thế; không nâng JDK/JDT/Z3/dependencies và không chạy
+code trong cache. Cache/source/runtime identity review nằm trong
+[wbm-v1 matrix](../acceptance/profiles/wrapper-math-context-v1.json) và closure report.

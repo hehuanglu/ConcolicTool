@@ -1,0 +1,4 @@
+a:byte[]/REFERENCE=0
+i:int/INT32=0
+returnType=boolean
+outcome=0

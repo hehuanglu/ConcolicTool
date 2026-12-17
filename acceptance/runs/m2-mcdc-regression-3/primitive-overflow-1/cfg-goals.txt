@@ -1,2 +1,0 @@
-scope=CFG-edge-witnesses;not-full-coverage-certificate
-mcdcPairs=NOT_IMPLEMENTED

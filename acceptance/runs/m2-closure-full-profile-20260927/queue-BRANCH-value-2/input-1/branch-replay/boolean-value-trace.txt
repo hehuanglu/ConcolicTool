@@ -1,0 +1,2 @@
+src/main/java/BoundedQueue.java:14/boolean-value/0=false
+src/main/java/BoundedQueue.java:34/boolean-value/0=true

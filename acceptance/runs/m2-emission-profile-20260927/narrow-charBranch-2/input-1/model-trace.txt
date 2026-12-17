@@ -1,0 +1,16 @@
+src/main/java/NarrowingExpressions.java:49/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/NarrowingExpressions.java:50/expression-value/2/cfg/BRANCH/eval
+src/main/java/NarrowingExpressions.java:51/ternary-condition-value/0
+src/main/java/NarrowingExpressions.java:52
+src/main/java/NarrowingExpressions.java:53
+src/main/java/NarrowingExpressions.java:55
+src/main/java/NarrowingExpressions.java:56
+src/main/java/NarrowingExpressions.java:51/cfg/BRANCH/ternary-condition
+src/main/java/NarrowingExpressions.java:51/ternary-condition-value/0
+src/main/java/NarrowingExpressions.java:50/expression-value/0/cfg/BRANCH/return
+src/main/java/NarrowingExpressions.java:57
+src/main/java/NarrowingExpressions.java:49/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/NarrowingExpressions.java:52/boolean-value/0=true:(BOOL > [(INT32 cast:char [(INT32 var:LNarrowingExpressions;.charBranch(I)I#x#0#0)]), (INT32 const:32767)])
+src/main/java/NarrowingExpressions.java:51/ternary-condition-value/0/boolean-value/0=true:(BOOL > [(INT32 cast:char [(INT32 var:LNarrowingExpressions;.charBranch(I)I#x#0#0)]), (INT32 const:32767)])
+src/main/java/NarrowingExpressions.java:51/ternary-condition-value/0/boolean-value/0=true:(BOOL > [(INT32 cast:char [(INT32 var:LNarrowingExpressions;.charBranch(I)I#x#0#0)]), (INT32 const:32767)])
+src/main/java/NarrowingExpressions.java:51=true:(BOOL > [(INT32 cast:char [(INT32 var:LNarrowingExpressions;.charBranch(I)I#x#0#0)]), (INT32 const:32767)])

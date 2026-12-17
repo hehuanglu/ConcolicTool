@@ -1,0 +1,7 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+Array.TheAlgorithms/java/MinSumKSizeSubarray.java:24/mcdc-condition/0	Array.TheAlgorithms/java/MinSumKSizeSubarray.java	904	14
+Array.TheAlgorithms/java/MinSumKSizeSubarray.java:24/boolean-value/0	Array.TheAlgorithms/java/MinSumKSizeSubarray.java	904	14
+Array.TheAlgorithms/java/MinSumKSizeSubarray.java:42	Array.TheAlgorithms/java/MinSumKSizeSubarray.java	1111	5
+Array.TheAlgorithms/java/MinSumKSizeSubarray.java:48/boolean-value/0	Array.TheAlgorithms/java/MinSumKSizeSubarray.java	1111	5
+Array.TheAlgorithms/java/MinSumKSizeSubarray.java:64	Array.TheAlgorithms/java/MinSumKSizeSubarray.java	1266	14
+Array.TheAlgorithms/java/MinSumKSizeSubarray.java:70/boolean-value/0	Array.TheAlgorithms/java/MinSumKSizeSubarray.java	1266	14

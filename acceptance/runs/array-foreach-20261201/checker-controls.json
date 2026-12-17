@@ -1,0 +1,61 @@
+{
+  "checks": [
+    {
+      "control": "unchanged",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "control": "false-case-credit",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "control": "wrong-edge-path",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "control": "wrong-selector-event",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "control": "wrong-throw-target",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "control": "wrong-back-target",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "control": "wrong-origin",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "control": "forged-source-span",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "control": "missing-probe",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "control": "matching-forged-traces",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "control": "false-coverage-pass",
+      "exitCode": 1,
+      "passed": true
+    }
+  ],
+  "scope": "Synthetic corruptions, not observed product defects",
+  "harnessSha256": "c6fd8e89c8b190d330864d3f216a85cd432aa7240b7961048961c72c2ce202b2"
+}

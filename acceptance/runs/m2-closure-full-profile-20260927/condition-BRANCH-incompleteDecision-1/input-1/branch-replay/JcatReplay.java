@@ -1,0 +1,1 @@
+public class JcatReplay {public static void main(String[] args) {boolean caught=false; try {ConditionConsumers.incompleteDecision(1);} catch (ArithmeticException expected) {caught=true;} if(!caught) throw new AssertionError("EXPECTED_ARITHMETIC_EXCEPTION");System.out.println("JAVA_REPLAY_PASS");}}

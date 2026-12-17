@@ -1,9 +1,0 @@
-javac
---release
-11
--proc:none
--d
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-regression-1/ternary-return-1/input-0/branch-replay/classes
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-regression-1/ternary-return-1/instrumented-source/TernaryReturn.java
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-regression-1/ternary-return-1/instrumented-source/__jcat_trace_48cfc858583364ba/Recorder.java
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-regression-1/ternary-return-1/input-0/branch-replay/JcatReplay.java

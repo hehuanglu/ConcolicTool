@@ -1,0 +1,19 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-Dmaven.repo.local=/tmp/jcat-group9.ojyYaO/maven-cache",
+    "-f",
+    "/tmp/jcat-group9.ojyYaO/focused/pom.xml",
+    "test",
+    "-Dtest=StringGroupNineTest",
+    "-Djcat.corpus=/Users/hahoangloc/Working/ConcolicTool/corpus",
+    "-Djcat.native=/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1796116717.013907,
+  "durationSeconds": 8.16568899154663,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

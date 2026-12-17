@@ -1,0 +1,22 @@
+STMT src/main/java/ConditionConsumers.java:95 block
+STMT src/main/java/ConditionConsumers.java:96 block
+STMT src/main/java/ConditionConsumers.java:98 eval
+EXPR src/main/java/ConditionConsumers.java:98 INT32 assign LConditionConsumers;.doCondition(I)I#i 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:100 INT32 literal  0 storage=int
+STMT src/main/java/ConditionConsumers.java:101 do
+EXPR src/main/java/ConditionConsumers.java:107 BOOL >  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:109 INT32 ?:  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:110 BOOL <  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:111 INT32 variable LConditionConsumers;.doCondition(I)I#i 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:112 INT32 literal  2 storage=int
+EXPR src/main/java/ConditionConsumers.java:113 INT32 literal  1 storage=int
+EXPR src/main/java/ConditionConsumers.java:114 INT32 literal  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:115 INT32 literal  0 storage=int
+STMT src/main/java/ConditionConsumers.java:102 block
+STMT src/main/java/ConditionConsumers.java:103 eval
+EXPR src/main/java/ConditionConsumers.java:104 INT32 post++ LConditionConsumers;.doCondition(I)I#i 0 storage=int
+STMT src/main/java/ConditionConsumers.java:106 continue
+STMT src/main/java/ConditionConsumers.java:116 return
+EXPR src/main/java/ConditionConsumers.java:117 INT32 +  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:118 INT32 variable LConditionConsumers;.doCondition(I)I#i 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:119 INT32 variable LConditionConsumers;.doCondition(I)I#x#0#0 0 storage=int

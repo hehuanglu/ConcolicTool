@@ -1,0 +1,82 @@
+[
+  {
+    "path": "acceptance/runs/legacy-directed-20261008-01/http-final/server/upload-67a9c9c3f3ee4a0392351812f82d90d2/run-a3a8e295d7ea45fb9d2acebc18e9e264/report/result",
+    "result": {
+      "run": "result",
+      "artifacts": 160,
+      "semanticFiles": 105,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    }
+  },
+  {
+    "path": "acceptance/runs/legacy-directed-20261008-01/http-final/server/upload-67a9c9c3f3ee4a0392351812f82d90d2/run-5f92591ce4964728b956381890d9e71b/report/result",
+    "result": {
+      "run": "result",
+      "artifacts": 150,
+      "semanticFiles": 95,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    }
+  },
+  {
+    "path": "acceptance/runs/legacy-directed-20261008-01/http-final/server/upload-67a9c9c3f3ee4a0392351812f82d90d2/run-cd24b89d13ad435b822b51e0ff2671bd/report/result",
+    "result": {
+      "run": "result",
+      "artifacts": 160,
+      "semanticFiles": 105,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    }
+  },
+  {
+    "path": "acceptance/runs/legacy-directed-20261008-01/browser-feedback/server/upload-cfa51018aec845efb51689615cb4ca86/run-f33d9dd7ba0f4b3a9b56f67cfbfa57e9/report/result",
+    "result": {
+      "run": "result",
+      "artifacts": 217,
+      "semanticFiles": 138,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    }
+  },
+  {
+    "path": "acceptance/runs/legacy-directed-20261008-01/browser-feedback/server/upload-cfa51018aec845efb51689615cb4ca86/run-b10d57b68b244aa8a7c25ec86d61dee1/report/result",
+    "result": {
+      "run": "result",
+      "artifacts": 310,
+      "semanticFiles": 207,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    }
+  }
+]

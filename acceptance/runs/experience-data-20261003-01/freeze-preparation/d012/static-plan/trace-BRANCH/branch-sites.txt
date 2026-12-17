@@ -1,0 +1,10 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java:27	Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java	177	15
+Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java:33/boolean-value/0	Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java	177	15
+Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java:66	Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java	338	15
+Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java:72/boolean-value/0	Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java	338	15
+Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java:87	Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java	397	32
+Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java:88/short-circuit/1	Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java	397	14
+Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java:92/mcdc-condition/0	Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java	415	14
+Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java:89/boolean-value/0	Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java	397	14
+Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java:92/boolean-value/0	Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java	415	14

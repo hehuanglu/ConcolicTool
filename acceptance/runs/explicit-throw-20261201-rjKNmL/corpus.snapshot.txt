@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/explicit-throw-20261201-rjKNmL/corpus.before.json",
+  "sha256": "567b8f5187123c0b386f134ab8fa9eb8e062fa7ee7f1d4b25eaa95a96d956dab",
+  "files": 148
+}

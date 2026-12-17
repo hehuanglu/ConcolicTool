@@ -1,0 +1,17 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:22/mcdc-condition/0	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	234	5
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:22/boolean-value/0	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	234	5
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:29/mcdc-condition/0	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	407	7
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:29/boolean-value/0	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	407	7
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:35	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	556	5
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:41/boolean-value/0	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	556	5
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:47	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	602	5
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:55/boolean-value/0	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	602	5
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:61	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	652	5
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:69/boolean-value/0	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	652	5
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:117/mcdc-condition/0	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	890	11
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:122/mcdc-condition/0	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	906	11
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:127/mcdc-condition/0	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	950	11
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:132/mcdc-condition/0	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	966	11
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:137/mcdc-condition/0	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	1010	11
+String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java:142/mcdc-condition/0	String.GeeksForGeeks/java/SplitStringIntoFourDistinctStrings.java	1026	11

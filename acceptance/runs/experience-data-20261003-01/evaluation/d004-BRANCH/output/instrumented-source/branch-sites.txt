@@ -1,0 +1,5 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+Array.GeeksForGeeks/java/LinearSearch.java:18	Array.GeeksForGeeks/java/LinearSearch.java	183	14
+Array.GeeksForGeeks/java/LinearSearch.java:24/boolean-value/0	Array.GeeksForGeeks/java/LinearSearch.java	183	14
+Array.GeeksForGeeks/java/LinearSearch.java:32	Array.GeeksForGeeks/java/LinearSearch.java	223	11
+Array.GeeksForGeeks/java/LinearSearch.java:33/boolean-value/0	Array.GeeksForGeeks/java/LinearSearch.java	223	11

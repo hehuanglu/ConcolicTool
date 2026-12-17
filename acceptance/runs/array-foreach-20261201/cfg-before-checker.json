@@ -1,0 +1,23 @@
+{
+  "checks": [],
+  "errors": [
+    {
+      "run": "mixed-branch",
+      "error": "AssertionError('UNMEASURED_CFG_DECISION')"
+    },
+    {
+      "run": "mixed-mcdc",
+      "error": "AssertionError('UNMEASURED_CFG_DECISION')"
+    },
+    {
+      "run": "symbolic-control",
+      "error": "AssertionError('UNMEASURED_CFG_DECISION')"
+    }
+  ],
+  "scope": "Saved CFG, selected Java control events, and observed masking MC/DC witness pairs; not full CFG or infeasibility certification",
+  "sourceSpanContract": "RAW_UTF8_JDT_UTF16_V1",
+  "checkerHashes": {
+    "validate_cfg_run.py": "38157841449aee67f426ffecf28842245a77eba3f67f1da4106670abf8c92bbe",
+    "source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a"
+  }
+}

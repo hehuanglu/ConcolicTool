@@ -1,0 +1,1 @@
+public class Overloads { /* public static int fake(int x){} */ public static int f(int x){return x;} public static long f(long x){return x;} }

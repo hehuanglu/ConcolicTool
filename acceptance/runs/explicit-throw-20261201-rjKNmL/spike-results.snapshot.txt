@@ -1,0 +1,7 @@
+{
+  "check": "snapshot",
+  "verdict": "CAPTURED",
+  "output": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/explicit-throw-20261201-rjKNmL/spike-results.before.json",
+  "sha256": "0cc128d6650bcebc1bb91b39f6625f0d685bd091e86e933caa41ced68ddbbc8e",
+  "files": 73
+}

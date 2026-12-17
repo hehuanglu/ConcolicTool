@@ -1,0 +1,4 @@
+18d78dc1c4b250ed4213e5108e0c2018db4ded4acf6a26fa21f492a70bedb357
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.LeetCode/java
+Array.LeetCode/java/CountElementsWithStrictlySmallerandGreaterElements.java:0dc90f55b8676bea650b2ec9e4098af155f47e1da71dd506693799fb80182aa6

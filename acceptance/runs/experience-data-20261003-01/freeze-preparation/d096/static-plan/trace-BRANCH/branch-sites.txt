@@ -1,0 +1,13 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java:21	String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java	149	5
+String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java:27/boolean-value/0	String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java	149	5
+String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java:38	String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java	227	5
+String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java:44/boolean-value/0	String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java	227	5
+String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java:50	String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java	261	36
+String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java:51/short-circuit/1	String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java	261	6
+String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java:55/mcdc-condition/0	String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java	271	26
+String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java:52/boolean-value/0	String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java	261	6
+String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java:55/boolean-value/0	String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java	271	26
+String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java:66/boolean-value/0	String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java	321	12
+String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java:70	String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java	410	6
+String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java:72/boolean-value/0	String.GeeksForGeeks/java/FirstNonRepeatingCharacterOfGivenString.java	411	5

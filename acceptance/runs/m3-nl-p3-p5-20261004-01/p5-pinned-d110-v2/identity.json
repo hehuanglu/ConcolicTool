@@ -1,0 +1,10 @@
+{
+  "build": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p3-p5-20261004-01/p5-neighbors-v3",
+  "source": {
+    "String.LeetCode/java/prob_0028.java": "d4b21fceae7f64fd3cf44ba11a16e30901d574ae73a1a3d0cb4ae57ab059cf70"
+  },
+  "graphPath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p3-p5-20261004-01/p4-p5-baseline-control-d110/BRANCH/output/prefix-input-graph.json",
+  "graphSha256": "42e572c549d4ae6bf86773e5d9537857d49f0cea9a4bb17d154b5d0eedcffbb0",
+  "helperSha256": "291763aae30563ffacba4c9b76d20123f8f068d5450e38d35719146e613c5fa6",
+  "classification": "DIAGNOSTIC_ONLY_NO_COVERAGE_CREDIT"
+}

@@ -1,0 +1,1 @@
+{"schemaVersion":1,"roots":{"$outcome":{"type":"boolean","kind":"PRIMITIVE","bits":"0"},"LM3Checkpoint;.byteGuard([BI)Z#a#0#0":{"type":"byte[]","kind":"REFERENCE","id":"pool:1"},"LM3Checkpoint;.byteGuard([BI)Z#i#0#1":{"type":"int","kind":"PRIMITIVE","bits":"0"}},"nodes":{"pool:1":{"type":"byte[]","elements":[]}}}

@@ -1,3 +1,0 @@
-scope=if,ternary,short-circuit;constant-controls-excluded;not-full-coverage
-src/main/java/NarrowStorage.java:136/short-circuit/1	src/main/java/NarrowStorage.java	734	6
-src/main/java/NarrowStorage.java:144	src/main/java/NarrowStorage.java	765	4

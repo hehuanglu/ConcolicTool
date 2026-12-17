@@ -1,0 +1,11 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/array-foreach-20261201/cli/symbolic-control/input-8/branch-replay/classes
+-cp
+/private/tmp/jcat-array-foreach.hxiVhP/final-build/target/classes
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/array-foreach-20261201/cli/symbolic-control/instrumented-source/ArrayForEachFixture.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/array-foreach-20261201/cli/symbolic-control/instrumented-source/__jcat_trace_2914abafda4ce97f/Recorder.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/array-foreach-20261201/cli/symbolic-control/input-8/branch-replay/JcatReplay.java

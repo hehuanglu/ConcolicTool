@@ -1,0 +1,5 @@
+Array.GeeksForGeeks/java/BinarySearch.java:16/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+Array.GeeksForGeeks/java/BinarySearch.java:19/cfg/BRANCH/eval/edge/NORMAL/0
+Array.GeeksForGeeks/java/BinarySearch.java:22/cfg/BRANCH/eval/edge/NORMAL/0
+Array.GeeksForGeeks/java/BinarySearch.java:29/cfg/BRANCH/while/edge/FALSE/1
+Array.GeeksForGeeks/java/BinarySearch.java:72/cfg/BRANCH/return/edge/RETURN/0

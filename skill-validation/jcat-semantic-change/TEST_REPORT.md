@@ -14,10 +14,10 @@ Ngày: 2026-09-03. Phạm vi: skill, helper và fixtures độc lập; không s�
 
 ## Hai lỗi helper đã sửa
 
-1. **File Java rỗng được báo sạch.** Bản đầu không kiểm tra phần code sau khi bỏ comment/literal; test [empty-java lỗi](run-001/18-empty-java.json) bắt được false clean. Sửa để phần code rỗng trả `INCONCLUSIVE`, exit 2, mã `EMPTY_JAVA_SOURCE`; [test sau sửa](run-002/18-empty-java.json). Thêm whitespace-only và comment-only tests để ngăn tái phát.
-2. **Root rỗng bị root hợp lệ che mất.** Bản đầu gộp toàn bộ files rồi chỉ kiểm tra tổng không rỗng; test [empty-second-root lỗi](run-001/20-empty-second-root.json) bắt được bỏ sót root. Sửa kiểm tra từng root và trả `NO_JAVA_FILES`, exit 1; [test sau sửa](run-002/22-empty-second-root.json).
+1. **File Java rỗng được báo sạch.** Bản đầu bỏ sót trường hợp không còn code sau khi bỏ comment/literal. Bản sửa trả `INCONCLUSIVE`, exit 2, mã `EMPTY_JAVA_SOURCE` và bổ sung test cho file chỉ chứa khoảng trắng hoặc comment.
+2. **Root rỗng bị root hợp lệ che mất.** Bản đầu chỉ kiểm tra tổng số file. Bản sửa kiểm tra từng root và trả `NO_JAVA_FILES`, exit 1, nếu một root rỗng.
 
-Không đổi expected result để làm xanh. Lưu [checker cũ](run-001/check_boundaries.py) và [test runner cũ](run-001/test_semantic_change.py); hash checker snapshot khớp summary lỗi. Các lượt lỗi/sau sửa/bản cài có thư mục riêng và receipts riêng, không overwrite lịch sử.
+Hai lượt cũ còn summary và hash checker. Bộ fixtures và receipts kiểm tra bản đã cài nằm trong `run-003-installed/`. [Danh mục dọn evidence](../../acceptance/EVIDENCE_RETENTION_20261130.md).
 
 ## Java oracle — test workflow thật, fixture tổng hợp
 

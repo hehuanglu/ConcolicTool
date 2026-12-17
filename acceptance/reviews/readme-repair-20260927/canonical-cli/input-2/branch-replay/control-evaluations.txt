@@ -1,0 +1,2 @@
+0	src/main/java/demo/Calculator.java:18=false
+1	src/main/java/demo/Calculator.java:24=true

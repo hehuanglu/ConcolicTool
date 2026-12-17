@@ -1,0 +1,20 @@
+STMT src/main/java/M3Checkpoint.java:339 block
+STMT src/main/java/M3Checkpoint.java:340 return
+EXPR src/main/java/M3Checkpoint.java:341 BOOL &&  0 storage=boolean
+EXPR src/main/java/M3Checkpoint.java:342 BOOL &&  0 storage=boolean
+EXPR src/main/java/M3Checkpoint.java:343 BOOL &&  0 storage=boolean
+EXPR src/main/java/M3Checkpoint.java:344 BOOL !=  0 storage=boolean
+EXPR src/main/java/M3Checkpoint.java:345 REFERENCE variable LM3Checkpoint;.byteGuard([BI)Z#a#0#0 0 storage=byte[]
+EXPR src/main/java/M3Checkpoint.java:346 REFERENCE null  0 storage=java.lang.Object
+EXPR src/main/java/M3Checkpoint.java:347 BOOL >=  0 storage=boolean
+EXPR src/main/java/M3Checkpoint.java:348 INT32 variable LM3Checkpoint;.byteGuard([BI)Z#i#0#1 0 storage=int
+EXPR src/main/java/M3Checkpoint.java:349 INT32 literal  0 storage=int
+EXPR src/main/java/M3Checkpoint.java:350 BOOL <  0 storage=boolean
+EXPR src/main/java/M3Checkpoint.java:351 INT32 variable LM3Checkpoint;.byteGuard([BI)Z#i#0#1 0 storage=int
+EXPR src/main/java/M3Checkpoint.java:352 INT32 array-length  0 storage=int
+EXPR src/main/java/M3Checkpoint.java:353 REFERENCE variable LM3Checkpoint;.byteGuard([BI)Z#a#0#0 0 storage=byte[]
+EXPR src/main/java/M3Checkpoint.java:355 BOOL !=  0 storage=boolean
+EXPR src/main/java/M3Checkpoint.java:356 INT32 array-read  0 storage=byte
+EXPR src/main/java/M3Checkpoint.java:357 REFERENCE variable LM3Checkpoint;.byteGuard([BI)Z#a#0#0 0 storage=byte[]
+EXPR src/main/java/M3Checkpoint.java:358 INT32 variable LM3Checkpoint;.byteGuard([BI)Z#i#0#1 0 storage=int
+EXPR src/main/java/M3Checkpoint.java:359 INT32 literal  0 storage=int

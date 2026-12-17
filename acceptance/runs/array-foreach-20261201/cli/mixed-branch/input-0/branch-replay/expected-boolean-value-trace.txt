@@ -1,0 +1,6 @@
+src/main/java/ArrayForEachFixture.java:1105/boolean-value/0=false
+src/main/java/ArrayForEachFixture.java:1106/boolean-value/0=false
+src/main/java/ArrayForEachFixture.java:1105/boolean-value/0=false
+src/main/java/ArrayForEachFixture.java:1106/boolean-value/0=false
+src/main/java/ArrayForEachFixture.java:1105/boolean-value/0=false
+src/main/java/ArrayForEachFixture.java:1106/boolean-value/0=true

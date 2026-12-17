@@ -1,0 +1,5 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/Guard.java:14	src/main/java/Guard.java	80	9
+src/main/java/Guard.java:15/boolean-value/0	src/main/java/Guard.java	80	9
+src/main/java/Guard.java:23	src/main/java/Guard.java	151	10
+src/main/java/Guard.java:24/boolean-value/0	src/main/java/Guard.java	151	10

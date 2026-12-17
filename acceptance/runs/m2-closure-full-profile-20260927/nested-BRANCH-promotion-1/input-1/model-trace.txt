@@ -1,0 +1,28 @@
+src/main/java/NestedEvaluationOrder.java:60/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/NestedEvaluationOrder.java:61/expression-value/5/cfg/BRANCH/eval
+src/main/java/NestedEvaluationOrder.java:67/ternary-condition-value/3
+src/main/java/NestedEvaluationOrder.java:68
+src/main/java/NestedEvaluationOrder.java:69
+src/main/java/NestedEvaluationOrder.java:70
+src/main/java/NestedEvaluationOrder.java:67/cfg/BRANCH/ternary-condition
+src/main/java/NestedEvaluationOrder.java:67/ternary-condition-value/3
+src/main/java/NestedEvaluationOrder.java:61/expression-value/3/cfg/BRANCH/eval
+src/main/java/NestedEvaluationOrder.java:65/nested-value/1
+src/main/java/NestedEvaluationOrder.java:67/conditional-promotion/0
+src/main/java/NestedEvaluationOrder.java:71
+src/main/java/NestedEvaluationOrder.java:61/expression-value/2/cfg/BRANCH/eval
+src/main/java/NestedEvaluationOrder.java:65/nested-value/2
+src/main/java/NestedEvaluationOrder.java:74
+src/main/java/NestedEvaluationOrder.java:61/expression-value/1/cfg/BRANCH/eval
+src/main/java/NestedEvaluationOrder.java:62/nested-value/0
+src/main/java/NestedEvaluationOrder.java:65
+src/main/java/NestedEvaluationOrder.java:65/nested-value/1
+src/main/java/NestedEvaluationOrder.java:65/nested-value/2
+src/main/java/NestedEvaluationOrder.java:61/expression-value/0/cfg/BRANCH/return
+src/main/java/NestedEvaluationOrder.java:62
+src/main/java/NestedEvaluationOrder.java:62/nested-value/0
+src/main/java/NestedEvaluationOrder.java:60/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/NestedEvaluationOrder.java:68/boolean-value/0=true:(BOOL > [(INT32 var:LNestedEvaluationOrder;.promotion(I)I#x#0#0), (INT32 const:0)])
+src/main/java/NestedEvaluationOrder.java:67/ternary-condition-value/3/boolean-value/0=true:(BOOL > [(INT32 var:LNestedEvaluationOrder;.promotion(I)I#x#0#0), (INT32 const:0)])
+src/main/java/NestedEvaluationOrder.java:67/ternary-condition-value/3/boolean-value/0=true:(BOOL > [(INT32 var:LNestedEvaluationOrder;.promotion(I)I#x#0#0), (INT32 const:0)])
+src/main/java/NestedEvaluationOrder.java:67=true:(BOOL > [(INT32 var:LNestedEvaluationOrder;.promotion(I)I#x#0#0), (INT32 const:0)])

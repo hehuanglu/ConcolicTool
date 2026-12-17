@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/skills/jcat-semantic-change/scripts/check_boundaries.py",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/legacy-directed-20261008-01/final-full-v2/build/src/main/java/jcat/domain"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791431519.096287,
+  "durationSeconds": 0.12951397895812988,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

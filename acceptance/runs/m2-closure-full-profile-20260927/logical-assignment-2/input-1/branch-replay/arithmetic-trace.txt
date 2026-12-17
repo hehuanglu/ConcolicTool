@@ -1,0 +1,1 @@
+src/main/java/LogicalAssignment.java:26/operator/1/divisor-nonzero/0=true

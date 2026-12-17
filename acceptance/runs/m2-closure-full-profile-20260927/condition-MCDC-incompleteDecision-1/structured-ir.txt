@@ -1,0 +1,18 @@
+STMT src/main/java/ConditionConsumers.java:227 block
+STMT src/main/java/ConditionConsumers.java:228 if
+EXPR src/main/java/ConditionConsumers.java:229 BOOL &&  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:230 BOOL >  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:231 INT32 variable LConditionConsumers;.incompleteDecision(I)I#x#0#0 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:232 INT32 literal  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:233 BOOL >  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:234 INT32 /  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:235 INT32 literal  10 storage=int
+EXPR src/main/java/ConditionConsumers.java:237 INT32 -  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:238 INT32 variable LConditionConsumers;.incompleteDecision(I)I#x#0#0 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:239 INT32 literal  1 storage=int
+EXPR src/main/java/ConditionConsumers.java:240 INT32 literal  0 storage=int
+STMT src/main/java/ConditionConsumers.java:241 return
+EXPR src/main/java/ConditionConsumers.java:242 INT32 literal  7 storage=int
+STMT src/main/java/ConditionConsumers.java:228/else.empty/0 block
+STMT src/main/java/ConditionConsumers.java:243 return
+EXPR src/main/java/ConditionConsumers.java:244 INT32 literal  9 storage=int

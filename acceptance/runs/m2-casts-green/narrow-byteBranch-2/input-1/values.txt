@@ -1,2 +1,0 @@
-x:INT32=128
-outcome=1

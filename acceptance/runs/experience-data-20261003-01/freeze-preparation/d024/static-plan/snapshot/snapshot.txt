@@ -1,0 +1,4 @@
+6da886078d877d758fd74b8334440ece439100766a38bae77c50dd386bc9d609
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.TheAlgorithms/java
+Array.TheAlgorithms/java/CountFriendsPairing.java:e31a4c88e05f24a20fb45d809a547930d3a1f1b48f9a6eafa1d5f23d295a1850

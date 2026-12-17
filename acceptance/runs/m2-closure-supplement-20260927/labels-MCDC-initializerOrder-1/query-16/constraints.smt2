@@ -1,0 +1,8 @@
+(declare-fun |LChainedLabels;.initializerOrder(I)I#x#0#0| () (_ BitVec 32))
+(assert (bvsgt |LChainedLabels;.initializerOrder(I)I#x#0#0| #x00000000))
+(assert (bvsgt |LChainedLabels;.initializerOrder(I)I#x#0#0| #x00000000))
+(assert (bvsgt |LChainedLabels;.initializerOrder(I)I#x#0#0| #x00000000))
+(assert (bvsgt |LChainedLabels;.initializerOrder(I)I#x#0#0| #x00000000))
+(assert (bvslt #x00000001 #x00000002))
+(assert (bvslt #x00000001 #x00000002))
+(assert (not (not (bvslt (bvadd #x00000001 #x00000001) #x00000002))))

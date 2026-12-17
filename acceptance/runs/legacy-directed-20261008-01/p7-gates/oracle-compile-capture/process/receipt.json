@@ -1,0 +1,18 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/legacy-directed-20261008-01/p7-gates/independent-oracle/classes",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/fixtures/ExperienceSmall.java",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/ExperienceJava11Oracle.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791443773.4826171,
+  "durationSeconds": 0.677304744720459,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

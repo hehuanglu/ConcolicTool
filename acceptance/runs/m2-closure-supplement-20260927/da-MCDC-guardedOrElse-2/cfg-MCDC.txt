@@ -1,0 +1,28 @@
+coverage=MCDC
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/DefiniteAssignment.java:42/cfg-entry/0/cfg/MCDC/entry
+exit=src/main/java/DefiniteAssignment.java:42/cfg-exit/0/cfg/MCDC/exit
+exceptionalExit=src/main/java/DefiniteAssignment.java:42/cfg-throw/0/cfg/MCDC/throw
+NODE	src/main/java/DefiniteAssignment.java:42/cfg-entry/0/cfg/MCDC/entry	ENTRY	src/main/java/DefiniteAssignment.java	164	46	src/main/java/DefiniteAssignment.java:42	cfg-entry
+EDGE	src/main/java/DefiniteAssignment.java:42/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0	src/main/java/DefiniteAssignment.java:42/cfg-entry/0/cfg/MCDC/entry	src/main/java/DefiniteAssignment.java:45/cfg/MCDC/declare	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/DefiniteAssignment.java:42/cfg-exit/0/cfg/MCDC/exit	EXIT	src/main/java/DefiniteAssignment.java	164	46	src/main/java/DefiniteAssignment.java:42	cfg-exit
+NODE	src/main/java/DefiniteAssignment.java:42/cfg-throw/0/cfg/MCDC/throw	THROW	src/main/java/DefiniteAssignment.java	164	46	src/main/java/DefiniteAssignment.java:42	cfg-throw
+NODE	src/main/java/DefiniteAssignment.java:45/cfg/MCDC/declare	DECLARE	src/main/java/DefiniteAssignment.java	169	1	src/main/java/DefiniteAssignment.java:45	source
+EDGE	src/main/java/DefiniteAssignment.java:45/cfg/MCDC/declare/edge/NORMAL/0	src/main/java/DefiniteAssignment.java:45/cfg/MCDC/declare	src/main/java/DefiniteAssignment.java:49/cfg/MCDC/condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/DefiniteAssignment.java:47/decision-outcome-false/0/cfg/MCDC/outcome-false	JUMP	src/main/java/DefiniteAssignment.java	171	29	src/main/java/DefiniteAssignment.java:47	decision-outcome-false
+EDGE	src/main/java/DefiniteAssignment.java:47/decision-outcome-false/0/cfg/MCDC/outcome-false/edge/NORMAL/0	src/main/java/DefiniteAssignment.java:47/decision-outcome-false/0/cfg/MCDC/outcome-false	src/main/java/DefiniteAssignment.java:62/cfg/MCDC/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/DefiniteAssignment.java:47/decision-outcome-true/0/cfg/MCDC/outcome-true	JUMP	src/main/java/DefiniteAssignment.java	171	29	src/main/java/DefiniteAssignment.java:47	decision-outcome-true
+EDGE	src/main/java/DefiniteAssignment.java:47/decision-outcome-true/0/cfg/MCDC/outcome-true/edge/NORMAL/0	src/main/java/DefiniteAssignment.java:47/decision-outcome-true/0/cfg/MCDC/outcome-true	src/main/java/DefiniteAssignment.java:60/cfg/MCDC/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/DefiniteAssignment.java:49/cfg/MCDC/condition	DECISION	src/main/java/DefiniteAssignment.java	174	3	src/main/java/DefiniteAssignment.java:49	source
+DECISION_SITE	src/main/java/DefiniteAssignment.java:49/cfg/MCDC/condition	src/main/java/DefiniteAssignment.java:49/mcdc-condition/0
+EDGE	src/main/java/DefiniteAssignment.java:49/cfg/MCDC/condition/edge/TRUE/0	src/main/java/DefiniteAssignment.java:49/cfg/MCDC/condition	src/main/java/DefiniteAssignment.java:47/decision-outcome-true/0/cfg/MCDC/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/DefiniteAssignment.java:49/cfg/MCDC/condition/edge/FALSE/1	src/main/java/DefiniteAssignment.java:49/cfg/MCDC/condition	src/main/java/DefiniteAssignment.java:52/cfg/MCDC/condition	FALSE	null	goal=true	decisionOutcome=null
+NODE	src/main/java/DefiniteAssignment.java:52/cfg/MCDC/condition	DECISION	src/main/java/DefiniteAssignment.java	181	9	src/main/java/DefiniteAssignment.java:52	source
+DECISION_SITE	src/main/java/DefiniteAssignment.java:52/cfg/MCDC/condition	src/main/java/DefiniteAssignment.java:52/mcdc-condition/0
+EDGE	src/main/java/DefiniteAssignment.java:52/cfg/MCDC/condition/edge/TRUE/0	src/main/java/DefiniteAssignment.java:52/cfg/MCDC/condition	src/main/java/DefiniteAssignment.java:47/decision-outcome-true/0/cfg/MCDC/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/DefiniteAssignment.java:52/cfg/MCDC/condition/edge/FALSE/1	src/main/java/DefiniteAssignment.java:52/cfg/MCDC/condition	src/main/java/DefiniteAssignment.java:47/decision-outcome-false/0/cfg/MCDC/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/DefiniteAssignment.java:60/cfg/MCDC/return	RETURN	src/main/java/DefiniteAssignment.java	191	9	src/main/java/DefiniteAssignment.java:60	source
+EDGE	src/main/java/DefiniteAssignment.java:60/cfg/MCDC/return/edge/RETURN/0	src/main/java/DefiniteAssignment.java:60/cfg/MCDC/return	src/main/java/DefiniteAssignment.java:42/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/DefiniteAssignment.java:62/cfg/MCDC/return	RETURN	src/main/java/DefiniteAssignment.java	200	9	src/main/java/DefiniteAssignment.java:62	source
+EDGE	src/main/java/DefiniteAssignment.java:62/cfg/MCDC/return/edge/RETURN/0	src/main/java/DefiniteAssignment.java:62/cfg/MCDC/return	src/main/java/DefiniteAssignment.java:42/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/DefiniteAssignment.java:47/decision	src/main/java/DefiniteAssignment.java:47/decision-outcome-true/0/cfg/MCDC/outcome-true	src/main/java/DefiniteAssignment.java:47/decision-outcome-false/0/cfg/MCDC/outcome-false	src/main/java/DefiniteAssignment.java:49/cfg/MCDC/condition,src/main/java/DefiniteAssignment.java:52/cfg/MCDC/condition

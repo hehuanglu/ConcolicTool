@@ -1,0 +1,4 @@
+e2012873edc8c6d66be3f3b75147fe63cd58b932fd99b7dfe809e98a282076c5
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.LeetCode/java
+Array.LeetCode/java/AlternatingGroupsI.java:b2fa7af23f15370719ce88d5ec2d32ef417854d26ae14e214784b0833a8ed6b8

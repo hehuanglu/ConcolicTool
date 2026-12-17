@@ -1,0 +1,44 @@
+src/main/java/BoundedQueue.java:49/cfg-entry/0/cfg/MCDC/entry
+src/main/java/BoundedQueue.java:51/cfg/MCDC/condition
+src/main/java/BoundedQueue.java:51
+src/main/java/BoundedQueue.java:52
+src/main/java/BoundedQueue.java:53
+src/main/java/BoundedQueue.java:50/decision-outcome-true/0/cfg/MCDC/outcome-true
+src/main/java/BoundedQueue.java:57/cfg/MCDC/eval
+src/main/java/BoundedQueue.java:57
+src/main/java/BoundedQueue.java:59
+src/main/java/BoundedQueue.java:60/cfg/MCDC/while
+src/main/java/BoundedQueue.java:61
+src/main/java/BoundedQueue.java:62
+src/main/java/BoundedQueue.java:63
+src/main/java/BoundedQueue.java:64/cfg/MCDC/eval
+src/main/java/BoundedQueue.java:65
+src/main/java/BoundedQueue.java:60/while.back/0/cfg/MCDC/back
+src/main/java/BoundedQueue.java:60/cfg/MCDC/while
+src/main/java/BoundedQueue.java:61
+src/main/java/BoundedQueue.java:62
+src/main/java/BoundedQueue.java:63
+src/main/java/BoundedQueue.java:64/cfg/MCDC/eval
+src/main/java/BoundedQueue.java:65
+src/main/java/BoundedQueue.java:60/while.back/0/cfg/MCDC/back
+src/main/java/BoundedQueue.java:60/cfg/MCDC/while
+src/main/java/BoundedQueue.java:61
+src/main/java/BoundedQueue.java:62
+src/main/java/BoundedQueue.java:63
+src/main/java/BoundedQueue.java:64/cfg/MCDC/eval
+src/main/java/BoundedQueue.java:65
+src/main/java/BoundedQueue.java:60/while.back/0/cfg/MCDC/back
+src/main/java/BoundedQueue.java:60/cfg/MCDC/while
+src/main/java/BoundedQueue.java:61
+src/main/java/BoundedQueue.java:62
+src/main/java/BoundedQueue.java:63
+src/main/java/BoundedQueue.java:51/boolean-value/0=true:(BOOL < [(INT32 var:LBoundedQueue;.exception(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BoundedQueue.java:51/mcdc-condition/0=true:(BOOL < [(INT32 var:LBoundedQueue;.exception(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BoundedQueue.java:61/boolean-value/0=true:(BOOL < [(INT32 const:0), (INT32 const:4)])
+src/main/java/BoundedQueue.java:60=true:(BOOL < [(INT32 const:0), (INT32 const:4)])
+src/main/java/BoundedQueue.java:61/boolean-value/0=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:4)])
+src/main/java/BoundedQueue.java:60=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:4)])
+src/main/java/BoundedQueue.java:61/boolean-value/0=true:(BOOL < [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:4)])
+src/main/java/BoundedQueue.java:60=true:(BOOL < [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:4)])
+src/main/java/BoundedQueue.java:61/boolean-value/0=true:(BOOL < [(INT32 + [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:4)])
+src/main/java/BoundedQueue.java:60=true:(BOOL < [(INT32 + [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:4)])

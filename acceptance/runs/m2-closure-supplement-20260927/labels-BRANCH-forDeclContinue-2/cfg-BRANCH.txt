@@ -1,0 +1,45 @@
+coverage=BRANCH
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/ChainedLabels.java:201/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/ChainedLabels.java:201/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=src/main/java/ChainedLabels.java:201/cfg-throw/0/cfg/BRANCH/throw
+NODE	src/main/java/ChainedLabels.java:201/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/ChainedLabels.java	896	129	src/main/java/ChainedLabels.java:201	cfg-entry
+EDGE	src/main/java/ChainedLabels.java:201/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/ChainedLabels.java:201/cfg-entry/0/cfg/BRANCH/entry	src/main/java/ChainedLabels.java:204/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:201/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/ChainedLabels.java	896	129	src/main/java/ChainedLabels.java:201	cfg-exit
+NODE	src/main/java/ChainedLabels.java:201/cfg-throw/0/cfg/BRANCH/throw	THROW	src/main/java/ChainedLabels.java	896	129	src/main/java/ChainedLabels.java:201	cfg-throw
+NODE	src/main/java/ChainedLabels.java:204/cfg/BRANCH/eval	EVAL	src/main/java/ChainedLabels.java	910	3	src/main/java/ChainedLabels.java:204	source
+EDGE	src/main/java/ChainedLabels.java:204/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/ChainedLabels.java:204/cfg/BRANCH/eval	src/main/java/ChainedLabels.java:207/cfg/BRANCH/label	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:207/cfg/BRANCH/label	JUMP	src/main/java/ChainedLabels.java	923	76	src/main/java/ChainedLabels.java:207	source
+EDGE	src/main/java/ChainedLabels.java:207/cfg/BRANCH/label/edge/NORMAL/0	src/main/java/ChainedLabels.java:207/cfg/BRANCH/label	src/main/java/ChainedLabels.java:209/cfg/BRANCH/label	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:209/cfg/BRANCH/label	JUMP	src/main/java/ChainedLabels.java	930	69	src/main/java/ChainedLabels.java:209	source
+EDGE	src/main/java/ChainedLabels.java:209/cfg/BRANCH/label/edge/NORMAL/0	src/main/java/ChainedLabels.java:209/cfg/BRANCH/label	src/main/java/ChainedLabels.java:214/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:211/cfg/BRANCH/for	LOOP	src/main/java/ChainedLabels.java	937	62	src/main/java/ChainedLabels.java:211	source
+DECISION_SITE	src/main/java/ChainedLabels.java:211/cfg/BRANCH/for	src/main/java/ChainedLabels.java:211
+EDGE	src/main/java/ChainedLabels.java:211/cfg/BRANCH/for/edge/TRUE/0	src/main/java/ChainedLabels.java:211/cfg/BRANCH/for	src/main/java/ChainedLabels.java:231/cfg/BRANCH/if	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/ChainedLabels.java:211/cfg/BRANCH/for/edge/FALSE/1	src/main/java/ChainedLabels.java:211/cfg/BRANCH/for	src/main/java/ChainedLabels.java:241/cfg/BRANCH/return	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/ChainedLabels.java:211/for.back/0/cfg/BRANCH/back	JUMP	src/main/java/ChainedLabels.java	937	62	src/main/java/ChainedLabels.java:211	for.back
+EDGE	src/main/java/ChainedLabels.java:211/for.back/0/cfg/BRANCH/back/edge/BACK/0	src/main/java/ChainedLabels.java:211/for.back/0/cfg/BRANCH/back	src/main/java/ChainedLabels.java:211/cfg/BRANCH/for	BACK	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:214/cfg/BRANCH/eval	EVAL	src/main/java/ChainedLabels.java	945	3	src/main/java/ChainedLabels.java:214	source
+EDGE	src/main/java/ChainedLabels.java:214/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/ChainedLabels.java:214/cfg/BRANCH/eval	src/main/java/ChainedLabels.java:217/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:217/cfg/BRANCH/eval	EVAL	src/main/java/ChainedLabels.java	949	5	src/main/java/ChainedLabels.java:217	source
+EDGE	src/main/java/ChainedLabels.java:217/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/ChainedLabels.java:217/cfg/BRANCH/eval	src/main/java/ChainedLabels.java:211/cfg/BRANCH/for	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:225/cfg/BRANCH/eval	EVAL	src/main/java/ChainedLabels.java	959	3	src/main/java/ChainedLabels.java:225	source
+EDGE	src/main/java/ChainedLabels.java:225/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/ChainedLabels.java:225/cfg/BRANCH/eval	src/main/java/ChainedLabels.java:227/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:227/cfg/BRANCH/eval	EVAL	src/main/java/ChainedLabels.java	963	4	src/main/java/ChainedLabels.java:227	source
+EDGE	src/main/java/ChainedLabels.java:227/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/ChainedLabels.java:227/cfg/BRANCH/eval	src/main/java/ChainedLabels.java:211/for.back/0/cfg/BRANCH/back	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:231/cfg/BRANCH/if	DECISION	src/main/java/ChainedLabels.java	970	23	src/main/java/ChainedLabels.java:231	source
+DECISION_SITE	src/main/java/ChainedLabels.java:231/cfg/BRANCH/if	src/main/java/ChainedLabels.java:231
+EDGE	src/main/java/ChainedLabels.java:231/cfg/BRANCH/if/edge/TRUE/0	src/main/java/ChainedLabels.java:231/cfg/BRANCH/if	src/main/java/ChainedLabels.java:231/decision-outcome-true/0/cfg/BRANCH/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/ChainedLabels.java:231/cfg/BRANCH/if/edge/FALSE/1	src/main/java/ChainedLabels.java:231/cfg/BRANCH/if	src/main/java/ChainedLabels.java:231/decision-outcome-false/0/cfg/BRANCH/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/ChainedLabels.java:231/decision-outcome-false/0/cfg/BRANCH/outcome-false	JUMP	src/main/java/ChainedLabels.java	970	23	src/main/java/ChainedLabels.java:231	decision-outcome-false
+EDGE	src/main/java/ChainedLabels.java:231/decision-outcome-false/0/cfg/BRANCH/outcome-false/edge/NORMAL/0	src/main/java/ChainedLabels.java:231/decision-outcome-false/0/cfg/BRANCH/outcome-false	src/main/java/ChainedLabels.java:237/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:231/decision-outcome-true/0/cfg/BRANCH/outcome-true	JUMP	src/main/java/ChainedLabels.java	970	23	src/main/java/ChainedLabels.java:231	decision-outcome-true
+EDGE	src/main/java/ChainedLabels.java:231/decision-outcome-true/0/cfg/BRANCH/outcome-true/edge/NORMAL/0	src/main/java/ChainedLabels.java:231/decision-outcome-true/0/cfg/BRANCH/outcome-true	src/main/java/ChainedLabels.java:235/cfg/BRANCH/continue	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:235/cfg/BRANCH/continue	JUMP	src/main/java/ChainedLabels.java	978	15	src/main/java/ChainedLabels.java:235	source
+EDGE	src/main/java/ChainedLabels.java:235/cfg/BRANCH/continue/edge/CONTINUE/0	src/main/java/ChainedLabels.java:235/cfg/BRANCH/continue	src/main/java/ChainedLabels.java:225/cfg/BRANCH/eval	CONTINUE	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:237/cfg/BRANCH/eval	EVAL	src/main/java/ChainedLabels.java	993	5	src/main/java/ChainedLabels.java:237	source
+EDGE	src/main/java/ChainedLabels.java:237/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/ChainedLabels.java:237/cfg/BRANCH/eval	src/main/java/ChainedLabels.java:225/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ChainedLabels.java:241/cfg/BRANCH/return	RETURN	src/main/java/ChainedLabels.java	1008	11	src/main/java/ChainedLabels.java:241	source
+EDGE	src/main/java/ChainedLabels.java:241/cfg/BRANCH/return/edge/RETURN/0	src/main/java/ChainedLabels.java:241/cfg/BRANCH/return	src/main/java/ChainedLabels.java:201/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/ChainedLabels.java:211/loop-decision	src/main/java/ChainedLabels.java:231/cfg/BRANCH/if	src/main/java/ChainedLabels.java:241/cfg/BRANCH/return	src/main/java/ChainedLabels.java:211/cfg/BRANCH/for
+DECISION_GROUP	src/main/java/ChainedLabels.java:231/decision	src/main/java/ChainedLabels.java:231/decision-outcome-true/0/cfg/BRANCH/outcome-true	src/main/java/ChainedLabels.java:231/decision-outcome-false/0/cfg/BRANCH/outcome-false	src/main/java/ChainedLabels.java:231/cfg/BRANCH/if

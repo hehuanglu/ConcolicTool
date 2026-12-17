@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "name": "registry-discovery",
+      "passed": true
+    },
+    {
+      "name": "dropdown-rendered-in-page",
+      "passed": true
+    },
+    {
+      "name": "fixture-upload",
+      "passed": true
+    },
+    {
+      "name": "invalid-''",
+      "passed": true
+    },
+    {
+      "name": "invalid-' '",
+      "passed": true
+    },
+    {
+      "name": "invalid-'unknown'",
+      "passed": true
+    },
+    {
+      "name": "invalid-None",
+      "passed": true
+    },
+    {
+      "name": "invalid-1",
+      "passed": true
+    },
+    {
+      "name": "submit-None",
+      "passed": true
+    },
+    {
+      "name": "dispatch-None",
+      "passed": true
+    },
+    {
+      "name": "producer-None",
+      "passed": true
+    },
+    {
+      "name": "actual-replay-None",
+      "passed": true
+    },
+    {
+      "name": "submit-prefix-negation",
+      "passed": true
+    },
+    {
+      "name": "dispatch-prefix-negation",
+      "passed": true
+    },
+    {
+      "name": "producer-prefix-negation",
+      "passed": true
+    },
+    {
+      "name": "actual-replay-prefix-negation",
+      "passed": true
+    },
+    {
+      "name": "submit-legacy-coverage-directed",
+      "passed": true
+    },
+    {
+      "name": "dispatch-legacy-coverage-directed",
+      "passed": true
+    },
+    {
+      "name": "producer-legacy-coverage-directed",
+      "passed": true
+    },
+    {
+      "name": "actual-replay-legacy-coverage-directed",
+      "passed": true
+    }
+  ],
+  "scope": "LOCALHOST_FIXTURES_ONLY"
+}

@@ -1,0 +1,4 @@
+0	src/main/java/DefiniteAssignment.java:139/short-circuit/1=false
+1	src/main/java/DefiniteAssignment.java:144/mcdc-condition/0=false
+2	src/main/java/DefiniteAssignment.java:138=false
+3	src/main/java/DefiniteAssignment.java:152=false

@@ -1,0 +1,7 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+Array.TheAlgorithms/java/CountFriendsPairing.java:42	Array.TheAlgorithms/java/CountFriendsPairing.java	713	5
+Array.TheAlgorithms/java/CountFriendsPairing.java:48/boolean-value/0	Array.TheAlgorithms/java/CountFriendsPairing.java	713	5
+Array.TheAlgorithms/java/CountFriendsPairing.java:72	Array.TheAlgorithms/java/CountFriendsPairing.java	892	5
+Array.TheAlgorithms/java/CountFriendsPairing.java:78/boolean-value/0	Array.TheAlgorithms/java/CountFriendsPairing.java	892	5
+Array.TheAlgorithms/java/CountFriendsPairing.java:85/mcdc-condition/0	Array.TheAlgorithms/java/CountFriendsPairing.java	922	17
+Array.TheAlgorithms/java/CountFriendsPairing.java:85/boolean-value/0	Array.TheAlgorithms/java/CountFriendsPairing.java	922	17

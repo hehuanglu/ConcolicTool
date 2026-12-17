@@ -1,0 +1,6 @@
+0	src/main/java/M3Checkpoint.java:343/short-circuit/1=true
+1	src/main/java/M3Checkpoint.java:347/mcdc-condition/0=true
+2	src/main/java/M3Checkpoint.java:342/short-circuit/1=true
+3	src/main/java/M3Checkpoint.java:350/mcdc-condition/0=true
+4	src/main/java/M3Checkpoint.java:341/short-circuit/1=true
+5	src/main/java/M3Checkpoint.java:355/mcdc-condition/0=true

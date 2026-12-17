@@ -1,9 +1,0 @@
-src/main/java/CfgControls.java:178/cfg-entry/0/cfg/MCDC/entry
-src/main/java/CfgControls.java:179/cfg/MCDC/switch
-src/main/java/CfgControls.java:180
-src/main/java/CfgControls.java:185/cfg/MCDC/case
-src/main/java/CfgControls.java:186/cfg/MCDC/return
-src/main/java/CfgControls.java:187
-src/main/java/CfgControls.java:178/cfg-exit/0/cfg/MCDC/exit
-src/main/java/CfgControls.java:179/switch-case/0=false:(BOOL == [(INT32 var:LCfgControls;.sameOutput(I)I#x#0#0), (INT32 const:1)])
-src/main/java/CfgControls.java:179/switch-case/1=true:(BOOL && [(BOOL const:1), (BOOL ! [(BOOL == [(INT32 var:LCfgControls;.sameOutput(I)I#x#0#0), (INT32 const:1)])])])

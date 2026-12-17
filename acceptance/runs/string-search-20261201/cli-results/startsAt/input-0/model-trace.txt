@@ -1,0 +1,8 @@
+src/main/java/SearchCli.java:46/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/SearchCli.java:47/cfg/BRANCH/return
+src/main/java/SearchCli.java:48
+src/main/java/SearchCli.java:49
+src/main/java/SearchCli.java:51
+src/main/java/SearchCli.java:52
+src/main/java/SearchCli.java:46/cfg-throw/0/cfg/BRANCH/throw
+src/main/java/SearchCli.java:48/receiver-nonnull/0=false:(BOOL != [(INT32 var:LSearchCli;.startsAt(Ljava/lang/String;I)Z#text#0#0), (INT32 const:0)])

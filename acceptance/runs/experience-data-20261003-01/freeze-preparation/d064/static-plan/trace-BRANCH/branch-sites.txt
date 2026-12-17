@@ -1,0 +1,4 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+Array.TheAlgorithms/java/NewManShanksPrime.java:46	Array.TheAlgorithms/java/NewManShanksPrime.java	1326	6
+Array.TheAlgorithms/java/NewManShanksPrime.java:52/boolean-value/0	Array.TheAlgorithms/java/NewManShanksPrime.java	1326	6
+Array.TheAlgorithms/java/NewManShanksPrime.java:77/boolean-value/0	Array.TheAlgorithms/java/NewManShanksPrime.java	1411	22

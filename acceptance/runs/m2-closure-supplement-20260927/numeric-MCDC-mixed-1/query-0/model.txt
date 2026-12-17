@@ -1,0 +1,2 @@
+(define-fun |LNumericCompositions;.mixed(IJI)J#distance#0#2| () (_ BitVec 32)
+  #xffffffff)

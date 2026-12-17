@@ -1,0 +1,4 @@
+6d9e55440523c7d8db00c2f5b08d4999ab3e632ab850c02cd9ed5c03736fcf97
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.TheAlgorithms/java
+Array.TheAlgorithms/java/CountNiceSubarrays.java:512bd29a43d32770d2ac637b5c35069356fb6ef70b3b43ea1c8520cc12e1b408

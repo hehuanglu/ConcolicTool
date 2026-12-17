@@ -1,0 +1,39 @@
+coverage=MCDC
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/ConditionConsumers.java:95/cfg-entry/0/cfg/MCDC/entry
+exit=src/main/java/ConditionConsumers.java:95/cfg-exit/0/cfg/MCDC/exit
+exceptionalExit=src/main/java/ConditionConsumers.java:95/cfg-throw/0/cfg/MCDC/throw
+NODE	src/main/java/ConditionConsumers.java:101/cfg/MCDC/do	DO_LOOP	src/main/java/ConditionConsumers.java	466	38	src/main/java/ConditionConsumers.java:101	source
+DECISION_SITE	src/main/java/ConditionConsumers.java:101/cfg/MCDC/do	src/main/java/ConditionConsumers.java:101
+EDGE	src/main/java/ConditionConsumers.java:101/cfg/MCDC/do/edge/TRUE/0	src/main/java/ConditionConsumers.java:101/cfg/MCDC/do	src/main/java/ConditionConsumers.java:101/do.back/0/cfg/MCDC/back	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/ConditionConsumers.java:101/cfg/MCDC/do/edge/FALSE/1	src/main/java/ConditionConsumers.java:101/cfg/MCDC/do	src/main/java/ConditionConsumers.java:116/cfg/MCDC/return	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/ConditionConsumers.java:101/do.back/0/cfg/MCDC/back	JUMP	src/main/java/ConditionConsumers.java	466	38	src/main/java/ConditionConsumers.java:101	do.back
+EDGE	src/main/java/ConditionConsumers.java:101/do.back/0/cfg/MCDC/back/edge/BACK/0	src/main/java/ConditionConsumers.java:101/do.back/0/cfg/MCDC/back	src/main/java/ConditionConsumers.java:103/cfg/MCDC/eval	BACK	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:103/cfg/MCDC/eval	EVAL	src/main/java/ConditionConsumers.java	470	4	src/main/java/ConditionConsumers.java:103	source
+EDGE	src/main/java/ConditionConsumers.java:103/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:103/cfg/MCDC/eval	src/main/java/ConditionConsumers.java:106/cfg/MCDC/continue	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:106/cfg/MCDC/continue	JUMP	src/main/java/ConditionConsumers.java	474	9	src/main/java/ConditionConsumers.java:106	source
+EDGE	src/main/java/ConditionConsumers.java:106/cfg/MCDC/continue/edge/CONTINUE/0	src/main/java/ConditionConsumers.java:106/cfg/MCDC/continue	src/main/java/ConditionConsumers.java:107/expression-value/4/cfg/MCDC/eval	CONTINUE	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:107/expression-value/0/cfg/MCDC/eval	EVAL	src/main/java/ConditionConsumers.java	491	11	src/main/java/ConditionConsumers.java:107	expression-value
+EDGE	src/main/java/ConditionConsumers.java:107/expression-value/0/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:107/expression-value/0/cfg/MCDC/eval	src/main/java/ConditionConsumers.java:101/cfg/MCDC/do	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:107/expression-value/1/cfg/MCDC/eval	EVAL	src/main/java/ConditionConsumers.java	491	11	src/main/java/ConditionConsumers.java:107	expression-value
+EDGE	src/main/java/ConditionConsumers.java:107/expression-value/1/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:107/expression-value/1/cfg/MCDC/eval	src/main/java/ConditionConsumers.java:107/expression-value/0/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:107/expression-value/2/cfg/MCDC/eval	EVAL	src/main/java/ConditionConsumers.java	491	11	src/main/java/ConditionConsumers.java:107	expression-value
+EDGE	src/main/java/ConditionConsumers.java:107/expression-value/2/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:107/expression-value/2/cfg/MCDC/eval	src/main/java/ConditionConsumers.java:107/expression-value/1/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:107/expression-value/3/cfg/MCDC/eval	EVAL	src/main/java/ConditionConsumers.java	491	11	src/main/java/ConditionConsumers.java:107	expression-value
+EDGE	src/main/java/ConditionConsumers.java:107/expression-value/3/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:107/expression-value/3/cfg/MCDC/eval	src/main/java/ConditionConsumers.java:107/expression-value/1/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:107/expression-value/4/cfg/MCDC/eval	EVAL	src/main/java/ConditionConsumers.java	491	11	src/main/java/ConditionConsumers.java:107	expression-value
+EDGE	src/main/java/ConditionConsumers.java:107/expression-value/4/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:107/expression-value/4/cfg/MCDC/eval	src/main/java/ConditionConsumers.java:109/cfg/MCDC/ternary-condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:109/cfg/MCDC/ternary-condition	DECISION	src/main/java/ConditionConsumers.java	492	7	src/main/java/ConditionConsumers.java:109	source
+DECISION_SITE	src/main/java/ConditionConsumers.java:109/cfg/MCDC/ternary-condition	src/main/java/ConditionConsumers.java:109
+EDGE	src/main/java/ConditionConsumers.java:109/cfg/MCDC/ternary-condition/edge/TRUE/0	src/main/java/ConditionConsumers.java:109/cfg/MCDC/ternary-condition	src/main/java/ConditionConsumers.java:107/expression-value/2/cfg/MCDC/eval	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/ConditionConsumers.java:109/cfg/MCDC/ternary-condition/edge/FALSE/1	src/main/java/ConditionConsumers.java:109/cfg/MCDC/ternary-condition	src/main/java/ConditionConsumers.java:107/expression-value/3/cfg/MCDC/eval	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/ConditionConsumers.java:116/cfg/MCDC/return	RETURN	src/main/java/ConditionConsumers.java	513	11	src/main/java/ConditionConsumers.java:116	source
+EDGE	src/main/java/ConditionConsumers.java:116/cfg/MCDC/return/edge/RETURN/0	src/main/java/ConditionConsumers.java:116/cfg/MCDC/return	src/main/java/ConditionConsumers.java:95/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:95/cfg-entry/0/cfg/MCDC/entry	ENTRY	src/main/java/ConditionConsumers.java	439	91	src/main/java/ConditionConsumers.java:95	cfg-entry
+EDGE	src/main/java/ConditionConsumers.java:95/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0	src/main/java/ConditionConsumers.java:95/cfg-entry/0/cfg/MCDC/entry	src/main/java/ConditionConsumers.java:98/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:95/cfg-exit/0/cfg/MCDC/exit	EXIT	src/main/java/ConditionConsumers.java	439	91	src/main/java/ConditionConsumers.java:95	cfg-exit
+NODE	src/main/java/ConditionConsumers.java:95/cfg-throw/0/cfg/MCDC/throw	THROW	src/main/java/ConditionConsumers.java	439	91	src/main/java/ConditionConsumers.java:95	cfg-throw
+NODE	src/main/java/ConditionConsumers.java:98/cfg/MCDC/eval	EVAL	src/main/java/ConditionConsumers.java	453	3	src/main/java/ConditionConsumers.java:98	source
+EDGE	src/main/java/ConditionConsumers.java:98/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:98/cfg/MCDC/eval	src/main/java/ConditionConsumers.java:103/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/ConditionConsumers.java:101/loop-decision	src/main/java/ConditionConsumers.java:103/cfg/MCDC/eval	src/main/java/ConditionConsumers.java:116/cfg/MCDC/return	src/main/java/ConditionConsumers.java:101/cfg/MCDC/do
+DECISION_GROUP	src/main/java/ConditionConsumers.java:109/expression-decision	src/main/java/ConditionConsumers.java:107/expression-value/2/cfg/MCDC/eval	src/main/java/ConditionConsumers.java:107/expression-value/3/cfg/MCDC/eval	src/main/java/ConditionConsumers.java:109/cfg/MCDC/ternary-condition

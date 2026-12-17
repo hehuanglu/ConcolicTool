@@ -1,0 +1,1 @@
+{"schemaVersion":1,"roots":{"LM3References;.equalsText(Ljava/lang/String;Ljava/lang/String;)Z#a#0#0":{"type":"java.lang.String","kind":"REFERENCE","id":"pool:2"},"LM3References;.equalsText(Ljava/lang/String;Ljava/lang/String;)Z#b#0#1":{"type":"java.lang.String","kind":"REFERENCE","id":"pool:2"}},"nodes":{"pool:2":{"type":"java.lang.String","units":[0]}}}

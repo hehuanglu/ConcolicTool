@@ -1,3 +1,0 @@
-scope=if,ternary,short-circuit;constant-controls-excluded;not-full-coverage
-EXCLUDED_CONSTANT	src/main/java/BranchControls.java:73
-EXCLUDED_CONSTANT	src/main/java/BranchControls.java:77

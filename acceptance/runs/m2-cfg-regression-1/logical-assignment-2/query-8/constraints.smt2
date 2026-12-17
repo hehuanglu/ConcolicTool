@@ -1,7 +1,0 @@
-(declare-fun |LLogicalAssignment;.check(II)Z#x#0#0| () (_ BitVec 32))
-(declare-fun |LLogicalAssignment;.check(II)Z#y#0#1| () (_ BitVec 32))
-(assert (not (= |LLogicalAssignment;.check(II)Z#x#0#0| #x00000000)))
-(assert (not (= |LLogicalAssignment;.check(II)Z#x#0#0| #x00000000)))
-(assert (not (= |LLogicalAssignment;.check(II)Z#x#0#0| #x00000000)))
-(assert (not (not (bvsgt (bvsdiv #x0000000a |LLogicalAssignment;.check(II)Z#x#0#0|)
-                 |LLogicalAssignment;.check(II)Z#y#0#1|))))

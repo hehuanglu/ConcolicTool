@@ -1,0 +1,9 @@
+src/main/java/UninitializedLocals.java:171/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:174/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:180/cfg/MCDC/declare/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:182/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:186/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:193/cfg/MCDC/declare/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:195/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:199/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:203/cfg/MCDC/return/edge/RETURN/0

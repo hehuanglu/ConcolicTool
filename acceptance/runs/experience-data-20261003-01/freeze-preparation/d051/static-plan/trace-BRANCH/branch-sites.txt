@@ -1,0 +1,8 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java:38	Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java	1074	18
+Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java:44/boolean-value/0	Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java	1074	18
+Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java:58	Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java	1273	31
+Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java:59/short-circuit/1	Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java	1273	14
+Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java:63/mcdc-condition/0	Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java	1291	13
+Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java:60/boolean-value/0	Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java	1273	14
+Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java:63/boolean-value/0	Array.TheAlgorithms/java/LongestSubarrayWithSumLessOrEqualToK.java	1291	13

@@ -1,0 +1,14 @@
+0	BOOLEAN_VALUE	src/main/java/CfgControls.java:352/boolean-value/0=true
+1	CONTROL	src/main/java/CfgControls.java:351=true
+2	BOOLEAN_VALUE	src/main/java/CfgControls.java:359/boolean-value/0=false
+3	CONTROL	src/main/java/CfgControls.java:358=false
+4	BOOLEAN_VALUE	src/main/java/CfgControls.java:352/boolean-value/0=true
+5	CONTROL	src/main/java/CfgControls.java:351=true
+6	BOOLEAN_VALUE	src/main/java/CfgControls.java:359/boolean-value/0=true
+7	CONTROL	src/main/java/CfgControls.java:358=true
+8	BOOLEAN_VALUE	src/main/java/CfgControls.java:352/boolean-value/0=true
+9	CONTROL	src/main/java/CfgControls.java:351=true
+10	BOOLEAN_VALUE	src/main/java/CfgControls.java:359/boolean-value/0=false
+11	CONTROL	src/main/java/CfgControls.java:358=false
+12	BOOLEAN_VALUE	src/main/java/CfgControls.java:352/boolean-value/0=false
+13	CONTROL	src/main/java/CfgControls.java:351=false

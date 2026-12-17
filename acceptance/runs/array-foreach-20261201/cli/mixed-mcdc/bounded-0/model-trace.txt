@@ -1,0 +1,158 @@
+src/main/java/ArrayForEachFixture.java:1069/cfg-entry/0/cfg/MCDC/entry
+src/main/java/ArrayForEachFixture.java:1075/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1075
+src/main/java/ArrayForEachFixture.java:1077
+src/main/java/ArrayForEachFixture.java:1078
+src/main/java/ArrayForEachFixture.java:1079
+src/main/java/ArrayForEachFixture.java:1080
+src/main/java/ArrayForEachFixture.java:1081
+src/main/java/ArrayForEachFixture.java:1082
+src/main/java/ArrayForEachFixture.java:1083
+src/main/java/ArrayForEachFixture.java:1086/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1086
+src/main/java/ArrayForEachFixture.java:1088
+src/main/java/ArrayForEachFixture.java:1089/foreach.capture/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1089/foreach.capture/0
+src/main/java/ArrayForEachFixture.java:1095
+src/main/java/ArrayForEachFixture.java:1089/foreach.index/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1089/foreach.index/0
+src/main/java/ArrayForEachFixture.java:1089/foreach.index/0/zero/0
+src/main/java/ArrayForEachFixture.java:1089/cfg/MCDC/for
+src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0
+src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0/index/0
+src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0/length/0
+src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0/array/0
+src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1090/foreach.element/0
+src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/read/0
+src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/array/0
+src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/index/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.capture/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1096/foreach.capture/0
+src/main/java/ArrayForEachFixture.java:1100
+src/main/java/ArrayForEachFixture.java:1096/foreach.index/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1096/foreach.index/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.index/0/zero/0
+src/main/java/ArrayForEachFixture.java:1096/cfg/MCDC/for
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/index/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/length/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/array/0
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/read/0
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/array/0
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/index/0
+src/main/java/ArrayForEachFixture.java:1105/cfg/MCDC/condition
+src/main/java/ArrayForEachFixture.java:1105
+src/main/java/ArrayForEachFixture.java:1102/decision-outcome-false/0/cfg/MCDC/outcome-false
+src/main/java/ArrayForEachFixture.java:1111/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1112
+src/main/java/ArrayForEachFixture.java:1114
+src/main/java/ArrayForEachFixture.java:1096/foreach.advance/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1096/foreach.advance/0
+src/main/java/ArrayForEachFixture.java:1096/for.back/0/cfg/MCDC/back
+src/main/java/ArrayForEachFixture.java:1096/cfg/MCDC/for
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/index/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/length/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/array/0
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/read/0
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/array/0
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/index/0
+src/main/java/ArrayForEachFixture.java:1105/cfg/MCDC/condition
+src/main/java/ArrayForEachFixture.java:1105
+src/main/java/ArrayForEachFixture.java:1102/decision-outcome-false/0/cfg/MCDC/outcome-false
+src/main/java/ArrayForEachFixture.java:1111/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1112
+src/main/java/ArrayForEachFixture.java:1114
+src/main/java/ArrayForEachFixture.java:1096/foreach.advance/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1096/foreach.advance/0
+src/main/java/ArrayForEachFixture.java:1096/for.back/0/cfg/MCDC/back
+src/main/java/ArrayForEachFixture.java:1096/cfg/MCDC/for
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/index/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/length/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/array/0
+src/main/java/ArrayForEachFixture.java:1089/foreach.advance/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1089/foreach.advance/0
+src/main/java/ArrayForEachFixture.java:1089/for.back/0/cfg/MCDC/back
+src/main/java/ArrayForEachFixture.java:1089/cfg/MCDC/for
+src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0
+src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0/index/0
+src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0/length/0
+src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0/array/0
+src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1090/foreach.element/0
+src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/read/0
+src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/array/0
+src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/index/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.capture/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1096/foreach.capture/0
+src/main/java/ArrayForEachFixture.java:1100
+src/main/java/ArrayForEachFixture.java:1096/foreach.index/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1096/foreach.index/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.index/0/zero/0
+src/main/java/ArrayForEachFixture.java:1096/cfg/MCDC/for
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/index/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/length/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/array/0
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/read/0
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/array/0
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/index/0
+src/main/java/ArrayForEachFixture.java:1105/cfg/MCDC/condition
+src/main/java/ArrayForEachFixture.java:1105
+src/main/java/ArrayForEachFixture.java:1102/decision-outcome-false/0/cfg/MCDC/outcome-false
+src/main/java/ArrayForEachFixture.java:1111/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1112
+src/main/java/ArrayForEachFixture.java:1114
+src/main/java/ArrayForEachFixture.java:1096/foreach.advance/0/cfg/MCDC/eval
+src/main/java/ArrayForEachFixture.java:1096/foreach.advance/0
+src/main/java/ArrayForEachFixture.java:1096/for.back/0/cfg/MCDC/back
+src/main/java/ArrayForEachFixture.java:1096/cfg/MCDC/for
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/index/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/length/0
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/array/0
+src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0/length/0/receiver-nonnull/0=true:(BOOL != [(INT32 const:-100000), (INT32 const:0)])
+src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0/boolean-value/0=true:(BOOL < [(INT32 const:0), (INT32 const:2)])
+src/main/java/ArrayForEachFixture.java:1089=true:(BOOL < [(INT32 const:0), (INT32 const:2)])
+src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/read/0/receiver-nonnull/0=true:(BOOL != [(INT32 const:-100000), (INT32 const:0)])
+src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/read/0/index-in-bounds/0=true:(BOOL & [(BOOL >= [(INT32 const:0), (INT32 const:0)]), (BOOL < [(INT32 const:0), (INT32 const:2)])])
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/length/0/receiver-nonnull/0=true:(BOOL != [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:0)])
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/boolean-value/0=true:(BOOL < [(INT32 const:0), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100002)]), (INT32 const:2), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100001)]), (INT32 const:2), (INT32 const:0)])])])
+src/main/java/ArrayForEachFixture.java:1096=true:(BOOL < [(INT32 const:0), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100002)]), (INT32 const:2), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100001)]), (INT32 const:2), (INT32 const:0)])])])
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/read/0/receiver-nonnull/0=true:(BOOL != [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:0)])
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/read/0/index-in-bounds/0=true:(BOOL & [(BOOL >= [(INT32 const:0), (INT32 const:0)]), (BOOL < [(INT32 const:0), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100002)]), (INT32 const:2), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100001)]), (INT32 const:2), (INT32 const:0)])])])])
+src/main/java/ArrayForEachFixture.java:1105/boolean-value/0=true:(BOOL var:LArrayForEachFixture;.cliMixed(Z)I#exhaust#0#0)
+src/main/java/ArrayForEachFixture.java:1105/mcdc-condition/0=true:(BOOL var:LArrayForEachFixture;.cliMixed(Z)I#exhaust#0#0)
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/length/0/receiver-nonnull/0=true:(BOOL != [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:0)])
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/boolean-value/0=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100002)]), (INT32 const:2), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100001)]), (INT32 const:2), (INT32 const:0)])])])
+src/main/java/ArrayForEachFixture.java:1096=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100002)]), (INT32 const:2), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100001)]), (INT32 const:2), (INT32 const:0)])])])
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/read/0/receiver-nonnull/0=true:(BOOL != [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:0)])
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/read/0/index-in-bounds/0=true:(BOOL & [(BOOL >= [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:0)]), (BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100002)]), (INT32 const:2), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100001)]), (INT32 const:2), (INT32 const:0)])])])])
+src/main/java/ArrayForEachFixture.java:1105/boolean-value/0=true:(BOOL var:LArrayForEachFixture;.cliMixed(Z)I#exhaust#0#0)
+src/main/java/ArrayForEachFixture.java:1105/mcdc-condition/0=true:(BOOL var:LArrayForEachFixture;.cliMixed(Z)I#exhaust#0#0)
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/length/0/receiver-nonnull/0=true:(BOOL != [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:0)])
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/boolean-value/0=false:(BOOL < [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100002)]), (INT32 const:2), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100001)]), (INT32 const:2), (INT32 const:0)])])])
+src/main/java/ArrayForEachFixture.java:1096=false:(BOOL < [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100002)]), (INT32 const:2), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 const:0)]), (INT32 const:-100001)]), (INT32 const:2), (INT32 const:0)])])])
+src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0/length/0/receiver-nonnull/0=true:(BOOL != [(INT32 const:-100000), (INT32 const:0)])
+src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0/boolean-value/0=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/ArrayForEachFixture.java:1089=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/read/0/receiver-nonnull/0=true:(BOOL != [(INT32 const:-100000), (INT32 const:0)])
+src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/read/0/index-in-bounds/0=true:(BOOL & [(BOOL >= [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:0)]), (BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:2)])])
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/length/0/receiver-nonnull/0=true:(BOOL != [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 + [(INT32 const:0), (INT32 const:1)])]), (INT32 const:0)])
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/boolean-value/0=true:(BOOL < [(INT32 const:0), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 + [(INT32 const:0), (INT32 const:1)])]), (INT32 const:-100002)]), (INT32 const:2), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 + [(INT32 const:0), (INT32 const:1)])]), (INT32 const:-100001)]), (INT32 const:2), (INT32 const:0)])])])
+src/main/java/ArrayForEachFixture.java:1096=true:(BOOL < [(INT32 const:0), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 + [(INT32 const:0), (INT32 const:1)])]), (INT32 const:-100002)]), (INT32 const:2), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 + [(INT32 const:0), (INT32 const:1)])]), (INT32 const:-100001)]), (INT32 const:2), (INT32 const:0)])])])
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/read/0/receiver-nonnull/0=true:(BOOL != [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 + [(INT32 const:0), (INT32 const:1)])]), (INT32 const:0)])
+src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/read/0/index-in-bounds/0=true:(BOOL & [(BOOL >= [(INT32 const:0), (INT32 const:0)]), (BOOL < [(INT32 const:0), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 + [(INT32 const:0), (INT32 const:1)])]), (INT32 const:-100002)]), (INT32 const:2), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 + [(INT32 const:0), (INT32 const:1)])]), (INT32 const:-100001)]), (INT32 const:2), (INT32 const:0)])])])])
+src/main/java/ArrayForEachFixture.java:1105/boolean-value/0=true:(BOOL var:LArrayForEachFixture;.cliMixed(Z)I#exhaust#0#0)
+src/main/java/ArrayForEachFixture.java:1105/mcdc-condition/0=true:(BOOL var:LArrayForEachFixture;.cliMixed(Z)I#exhaust#0#0)
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/length/0/receiver-nonnull/0=true:(BOOL != [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 + [(INT32 const:0), (INT32 const:1)])]), (INT32 const:0)])
+src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/boolean-value/0=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 + [(INT32 const:0), (INT32 const:1)])]), (INT32 const:-100002)]), (INT32 const:2), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 + [(INT32 const:0), (INT32 const:1)])]), (INT32 const:-100001)]), (INT32 const:2), (INT32 const:0)])])])
+src/main/java/ArrayForEachFixture.java:1096=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 + [(INT32 const:0), (INT32 const:1)])]), (INT32 const:-100002)]), (INT32 const:2), (INT32 ite [(BOOL == [(INT32 array-select [(INT32_ARRAY array-store [(INT32_ARRAY array-store [(INT32_ARRAY array-zero), (INT32 const:0), (INT32 const:-100001)]), (INT32 const:1), (INT32 const:-100002)]), (INT32 + [(INT32 const:0), (INT32 const:1)])]), (INT32 const:-100001)]), (INT32 const:2), (INT32 const:0)])])])

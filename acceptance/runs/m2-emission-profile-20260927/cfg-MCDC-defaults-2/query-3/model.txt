@@ -1,0 +1,2 @@
+(define-fun |LCfgControls;.defaults(I)I#x#0#0| () (_ BitVec 32)
+  #xfffffffe)

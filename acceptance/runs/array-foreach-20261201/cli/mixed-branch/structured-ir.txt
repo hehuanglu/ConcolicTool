@@ -1,0 +1,71 @@
+STMT src/main/java/ArrayForEachFixture.java:1069 block
+STMT src/main/java/ArrayForEachFixture.java:1070 block
+STMT src/main/java/ArrayForEachFixture.java:1075 eval
+EXPR src/main/java/ArrayForEachFixture.java:1075 REFERENCE assign LArrayForEachFixture;.cliMixed(Z)I#rows 0 storage=int[][]
+EXPR src/main/java/ArrayForEachFixture.java:1077 REFERENCE array-init  0 storage=int[][]
+EXPR src/main/java/ArrayForEachFixture.java:1078 REFERENCE array-init  0 storage=int[]
+EXPR src/main/java/ArrayForEachFixture.java:1079 INT32 literal  1 storage=int
+EXPR src/main/java/ArrayForEachFixture.java:1080 INT32 literal  2 storage=int
+EXPR src/main/java/ArrayForEachFixture.java:1081 REFERENCE array-init  0 storage=int[]
+EXPR src/main/java/ArrayForEachFixture.java:1082 INT32 literal  3 storage=int
+EXPR src/main/java/ArrayForEachFixture.java:1083 INT32 literal  4 storage=int
+STMT src/main/java/ArrayForEachFixture.java:1084 block
+STMT src/main/java/ArrayForEachFixture.java:1086 eval
+EXPR src/main/java/ArrayForEachFixture.java:1086 INT32 assign LArrayForEachFixture;.cliMixed(Z)I#sum 0 storage=int
+EXPR src/main/java/ArrayForEachFixture.java:1088 INT32 literal  0 storage=int
+STMT src/main/java/ArrayForEachFixture.java:1089 for
+EXPR src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0 BOOL <  0 storage=boolean
+EXPR src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0/index/0 INT32 variable src/main/java/ArrayForEachFixture.java:1089/foreach.index/0 0 storage=int
+EXPR src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0/length/0 INT32 array-length  0 storage=int
+EXPR src/main/java/ArrayForEachFixture.java:1089/foreach.condition/0/array/0 REFERENCE variable src/main/java/ArrayForEachFixture.java:1089/foreach.capture/0 0 storage=int[][]
+STMT src/main/java/ArrayForEachFixture.java:1089/for.init/0 block
+STMT src/main/java/ArrayForEachFixture.java:1089/foreach.capture/0 eval
+EXPR src/main/java/ArrayForEachFixture.java:1089/foreach.capture/0 REFERENCE assign src/main/java/ArrayForEachFixture.java:1089/foreach.capture/0 0 storage=int[][]
+EXPR src/main/java/ArrayForEachFixture.java:1095 REFERENCE variable LArrayForEachFixture;.cliMixed(Z)I#rows 0 storage=int[][]
+STMT src/main/java/ArrayForEachFixture.java:1089/foreach.index/0 eval
+EXPR src/main/java/ArrayForEachFixture.java:1089/foreach.index/0 INT32 assign src/main/java/ArrayForEachFixture.java:1089/foreach.index/0 0 storage=int
+EXPR src/main/java/ArrayForEachFixture.java:1089/foreach.index/0/zero/0 INT32 literal  0 storage=int
+STMT src/main/java/ArrayForEachFixture.java:1089/foreach.body/0 block
+STMT src/main/java/ArrayForEachFixture.java:1090/foreach.element/0 eval
+EXPR src/main/java/ArrayForEachFixture.java:1090/foreach.element/0 REFERENCE assign LArrayForEachFixture;.cliMixed(Z)I#0#row 0 storage=int[]
+EXPR src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/read/0 REFERENCE array-read  0 storage=int[]
+EXPR src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/array/0 REFERENCE variable src/main/java/ArrayForEachFixture.java:1089/foreach.capture/0 0 storage=int[][]
+EXPR src/main/java/ArrayForEachFixture.java:1090/foreach.element/0/index/0 INT32 variable src/main/java/ArrayForEachFixture.java:1089/foreach.index/0 0 storage=int
+STMT src/main/java/ArrayForEachFixture.java:1096 for
+EXPR src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0 BOOL <  0 storage=boolean
+EXPR src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/index/0 INT32 variable src/main/java/ArrayForEachFixture.java:1096/foreach.index/0 0 storage=int
+EXPR src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/length/0 INT32 array-length  0 storage=int
+EXPR src/main/java/ArrayForEachFixture.java:1096/foreach.condition/0/array/0 REFERENCE variable src/main/java/ArrayForEachFixture.java:1096/foreach.capture/0 0 storage=int[]
+STMT src/main/java/ArrayForEachFixture.java:1096/for.init/0 block
+STMT src/main/java/ArrayForEachFixture.java:1096/foreach.capture/0 eval
+EXPR src/main/java/ArrayForEachFixture.java:1096/foreach.capture/0 REFERENCE assign src/main/java/ArrayForEachFixture.java:1096/foreach.capture/0 0 storage=int[]
+EXPR src/main/java/ArrayForEachFixture.java:1100 REFERENCE variable LArrayForEachFixture;.cliMixed(Z)I#0#row 0 storage=int[]
+STMT src/main/java/ArrayForEachFixture.java:1096/foreach.index/0 eval
+EXPR src/main/java/ArrayForEachFixture.java:1096/foreach.index/0 INT32 assign src/main/java/ArrayForEachFixture.java:1096/foreach.index/0 0 storage=int
+EXPR src/main/java/ArrayForEachFixture.java:1096/foreach.index/0/zero/0 INT32 literal  0 storage=int
+STMT src/main/java/ArrayForEachFixture.java:1096/foreach.body/0 block
+STMT src/main/java/ArrayForEachFixture.java:1097/foreach.element/0 eval
+EXPR src/main/java/ArrayForEachFixture.java:1097/foreach.element/0 INT32 assign LArrayForEachFixture;.cliMixed(Z)I#0#0#value 0 storage=int
+EXPR src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/read/0 INT32 array-read  0 storage=int
+EXPR src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/array/0 REFERENCE variable src/main/java/ArrayForEachFixture.java:1096/foreach.capture/0 0 storage=int[]
+EXPR src/main/java/ArrayForEachFixture.java:1097/foreach.element/0/index/0 INT32 variable src/main/java/ArrayForEachFixture.java:1096/foreach.index/0 0 storage=int
+STMT src/main/java/ArrayForEachFixture.java:1101 block
+STMT src/main/java/ArrayForEachFixture.java:1102 if
+EXPR src/main/java/ArrayForEachFixture.java:1103 BOOL &&  0 storage=boolean
+EXPR src/main/java/ArrayForEachFixture.java:1104 BOOL unary!  0 storage=boolean
+EXPR src/main/java/ArrayForEachFixture.java:1105 BOOL variable LArrayForEachFixture;.cliMixed(Z)I#exhaust#0#0 0 storage=boolean
+EXPR src/main/java/ArrayForEachFixture.java:1106 BOOL ==  0 storage=boolean
+EXPR src/main/java/ArrayForEachFixture.java:1107 INT32 variable LArrayForEachFixture;.cliMixed(Z)I#0#0#value 0 storage=int
+EXPR src/main/java/ArrayForEachFixture.java:1108 INT32 literal  3 storage=int
+STMT src/main/java/ArrayForEachFixture.java:1109 return
+EXPR src/main/java/ArrayForEachFixture.java:1110 INT32 variable LArrayForEachFixture;.cliMixed(Z)I#sum 0 storage=int
+STMT src/main/java/ArrayForEachFixture.java:1102/else.empty/0 block
+STMT src/main/java/ArrayForEachFixture.java:1111 eval
+EXPR src/main/java/ArrayForEachFixture.java:1112 INT32 += LArrayForEachFixture;.cliMixed(Z)I#sum 0 storage=int
+EXPR src/main/java/ArrayForEachFixture.java:1114 INT32 variable LArrayForEachFixture;.cliMixed(Z)I#0#0#value 0 storage=int
+STMT src/main/java/ArrayForEachFixture.java:1096/foreach.advance/0 eval
+EXPR src/main/java/ArrayForEachFixture.java:1096/foreach.advance/0 INT32 post++ src/main/java/ArrayForEachFixture.java:1096/foreach.index/0 0 storage=int
+STMT src/main/java/ArrayForEachFixture.java:1089/foreach.advance/0 eval
+EXPR src/main/java/ArrayForEachFixture.java:1089/foreach.advance/0 INT32 post++ src/main/java/ArrayForEachFixture.java:1089/foreach.index/0 0 storage=int
+STMT src/main/java/ArrayForEachFixture.java:1115 return
+EXPR src/main/java/ArrayForEachFixture.java:1116 INT32 variable LArrayForEachFixture;.cliMixed(Z)I#sum 0 storage=int

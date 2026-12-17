@@ -1,0 +1,9 @@
+src/main/java/UninitializedLocals.java:171/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:174/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:180/cfg/BRANCH/declare/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:182/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:186/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:193/cfg/BRANCH/declare/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:195/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:199/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:203/cfg/BRANCH/return/edge/RETURN/0

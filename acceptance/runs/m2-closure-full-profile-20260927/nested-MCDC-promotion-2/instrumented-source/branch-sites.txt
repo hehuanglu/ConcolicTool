@@ -1,0 +1,3 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+src/main/java/NestedEvaluationOrder.java:67	src/main/java/NestedEvaluationOrder.java	404	5
+src/main/java/NestedEvaluationOrder.java:68/boolean-value/0	src/main/java/NestedEvaluationOrder.java	404	5

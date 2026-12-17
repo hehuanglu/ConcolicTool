@@ -1,0 +1,8 @@
+src/main/java/ChainedLabels.java:12/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+src/main/java/ChainedLabels.java:15/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/ChainedLabels.java:18/cfg/MCDC/label/edge/NORMAL/0
+src/main/java/ChainedLabels.java:20/cfg/MCDC/label/edge/NORMAL/0
+src/main/java/ChainedLabels.java:24/cfg/MCDC/condition/edge/TRUE/0
+src/main/java/ChainedLabels.java:23/decision-outcome-true/0/cfg/MCDC/outcome-true/edge/NORMAL/0
+src/main/java/ChainedLabels.java:27/cfg/MCDC/break/edge/BREAK/0
+src/main/java/ChainedLabels.java:33/cfg/MCDC/return/edge/RETURN/0

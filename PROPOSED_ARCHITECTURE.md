@@ -4,6 +4,12 @@ Revision: **2026-09-03 / final-review-v1 — Mức A đã duyệt; M1 frontend/s
 
 ## Quyết định kiến trúc
 
+Cập nhật implementation, không thay kiến trúc đích: [M2_CONDITIONS_CHANGE.md](acceptance/M2_CONDITIONS_CHANGE.md)
+ghi recursive lowering tại if/loop conditions, selector và logical leaves,
+source provenance về Java gốc, control trace v2 và MC/DC evaluation độc lập.
+Các giới hạn root-only/nested-control bên dưới là lịch sử các lượt trước;
+gate M2 vẫn chưa đóng và control-free expressions vẫn dùng typed value trees.
+
 Cập nhật triển khai M2 và điểm tiếp tục hiện tại nằm tại [M2_CONTEXT_HANDOFF.md](M2_CONTEXT_HANDOFF.md). `finaltool/` đã có CFG node/edge thực thi cho primitive controls, switch, loop cơ bản, labeled control và THROW trong phạm vi được báo cáo; nested control expression vẫn chưa được hạ đệ quy đầy đủ. Những thành phần ngoài handoff và các change report M2 vẫn là kiến trúc đích.
 
 Explicit narrowing expressions giữ toán tử `cast:byte/short/char/int`. Cập nhật storage M2: `JavaPrimitive` lưu kiểu khai báo độc lập với int32 carrier; lệnh ghi biến giữ `storageType`, parameter/return giữ Java type. Byte/short mở rộng có dấu, char không dấu; compound assignment và tăng/giảm thu hẹp trước khi ghi lại. Explorer thêm miền hợp lệ của tham số vào truy vấn solver; driver kiểm tra miền và phát literal đúng kiểu. Long chưa triển khai. Xem [M2_STORAGE_CHANGE.md](acceptance/M2_STORAGE_CHANGE.md).
@@ -41,6 +47,14 @@ Nếu một consumer bắt buộc cần AST mới (formatter/instrumentation), c
 `JdtFrontend` parse toàn project bằng JDT batch API, capture immutable `SemanticIndex` keyed bằng binding key. Node không resolve được tạo diagnostic có severity; không âm thầm chuyển sang string matching. Recovery rules chỉ chạy có nhãn và provenance. Giải quyết RC-2/3.
 
 ## CFG và lowering
+
+Cập nhật M2 27/09: explorer có sink riêng cho bounded execution attempts;
+notification xảy ra khi attempt chạm loop bound, trước replay/solver/candidate
+tiếp theo. CLI emit values, CFG prefix và frontier ngay trong sink, không đợi
+exploration result. Bounded attempt không có outcome hoàn tất hoặc witness
+credit; lỗi sau đó giữ job FAIL/NOT_COMPLETED. Đây là evidence lifecycle trong
+primitive slice, không chứng nhận native cancellation/resource closure hoặc
+full producer bundle. Xem [M2_EMISSION_CHANGE.md](acceptance/M2_EMISSION_CHANGE.md).
 
 Cập nhật M2 CFG (lượt tiếp tục theo user ngày 03/09): `ControlFlowGraph` là đồ thị
 immutable thực thi được cho các lệnh primitive hiện có, if, integral switch và
@@ -103,7 +117,9 @@ Mỗi edge có loại `TRUE`, `FALSE`, `NORMAL`, `BACK`, `BREAK`, `CONTINUE`, `R
 ExecutionState {
   locals: PersistentMap<BindingId, SymValue>
   heap: PersistentMap<ObjectId, ObjectRecord>
-  arrays: PersistentMap<ArrayId, ArrayRecord(length, elements, version)>
+  arrays: PersistentMap<ArrayId, ArrayRecord(type, componentType, length,
+                                              concreteElements, symbolicContent,
+                                              allocationSource, version)>
   statics: PersistentMap<FieldBindingId, SymValue>
   pathCondition: PersistentVector<Constraint>
   callMocks: PersistentVector<MockCall>
@@ -111,7 +127,11 @@ ExecutionState {
 }
 ```
 
-State **immutable/persistent**. Mỗi CFG step nhận `S_n` và trả `StepResult(S_n+1, constraints, events)`. Fork nhánh chia sẻ cấu trúc cũ; assignment tạo version mới. Reference là `Null | ObjectId | ArrayId | CollectionId`, không sentinel số. Field location là `(ObjectId, FieldId)`, static location là `FieldId`, local là scoped `BindingId`. Array update tạo version mới; length độc lập với capacity. List state keyed theo `CollectionId`, không owner type string, để hai List cùng kiểu không dùng chung state. Những invariant này phải được tests xác nhận trước khi công nhận RC-4/5 đã xử lý.
+State **immutable/persistent**. Mỗi CFG step nhận `S_n` và trả `StepResult(S_n+1, constraints, events)`. Fork nhánh chia sẻ cấu trúc cũ; assignment tạo version mới. Reference là `Null | ObjectId(kind)`; `ArrayId` và `CollectionId` là typed ObjectId, không sentinel số. Field location là `(ObjectId, FieldId)`, static location là `FieldId`, local là scoped `BindingId`. Array update tạo version mới; length độc lập với capacity. List state keyed theo `CollectionId`, không owner type string, để hai List cùng kiểu không dùng chung state. Những invariant này phải được tests xác nhận trước khi công nhận RC-4/5 đã xử lý.
+
+Trong M3, áp dụng một hợp đồng reference chung: `RefValue` là Null hoặc typed `ObjectId`; `ArrayId`/`CollectionId` là các kind của identity này, không phải key tên text. Input pool, allocations, literals/derived values cần ID ổn định và provenance riêng; content terms không cấp identity. Graph/model/replay giữ alias qua cùng ID. Chi tiết và giới hạn hiện hành ở [M3_REFERENCE_PLAN_20260928.md](acceptance/M3_REFERENCE_PLAN_20260928.md). Đây là thiết kế đích, chưa chứng nhận implementation.
+
+`ArrayId` là identity riêng của array object trong namespace reference chung, không là tên biến hay nội dung. `ArrayRecord` có một length cho **chính object đó**; phần tử là primitive typed hoặc `RefValue(ArrayId|Null)` nếu component là array. `a=b` rebind local, `a[i]=v` ghi version mới của record có cùng ArrayId; hai reference tới cùng ID nhìn thấy cùng update. Với outer array của `int[][]`, hai phần tử có thể cùng trỏ inner ArrayId hoặc null, và mỗi inner record có length khác. Cách lưu này là đích thiết kế trong [Array plan](acceptance/M3_ARRAY_PLAN_20260928.md); mảng nhiều chiều vẫn chờ scope/budget/oracle review theo D10.
 
 ## Ranh giới module
 
@@ -144,6 +164,18 @@ Domain modules không import JDT hoặc Z3. Frontend đổi JDT AST/bindings th�
 - Mỗi feature mới thêm golden frontend test, CFG snapshot, symbolic equivalence test và driver compile test; không sửa switch ở nhiều lớp.
 
 Giải quyết RC-2/3 và yêu cầu hỗ trợ Java/annotation mới.
+
+### String symbolic — hướng thiết kế M3
+
+Chi tiết và điều kiện chọn backend ở [String sequence plan](acceptance/M3_STRING_SEQUENCE_PLAN_20260928.md) và [báo cáo phân tích](STRING_SYMBOLIC_ARCHITECTURE_PROPOSAL_20260928.md). Frontend dùng resolved binding để hạ `TypedInvoke(owner,name,descriptor,kind)`; `StringOp` giữ receiver/arguments có thứ tự và source ID. CFG xử lý evaluation, null, bounds và target exception; domain giữ `StringTerm` immutable, solver-neutral. Local `BindingId → RefValue(ObjectId|Null)`, heap `ObjectId → StringRecord(concrete UTF-16 units, StringTerm, provenance)`; gán local rebind reference, phép tạo String trả content mới và identity theo policy Java 11 được review. `equals` so content, `==` so identity. Z3 adapter **đề xuất** dùng generic `Seq<BV16>` với bridge signed BV32 index ↔ Z3 Int; chỉ chọn sau probe Java 11/Z3 pin. Model decode trả typed UTF-16 units qua ba encoder; UNKNOWN/ERROR không biến thành null. Những method ngoài bốn signatures M3 cần scope/oracle review riêng; handler legacy không là oracle.
+
+### Array symbolic — hướng thiết kế M3 và candidate nhiều chiều
+
+[Array plan](acceptance/M3_ARRAY_PLAN_20260928.md) và [báo cáo phân tích](ARRAY_SYMBOLIC_ARCHITECTURE_REPORT_20260928.md) xác định ranh giới: JDT binding/type và source ID → typed allocate/read/element-location/write/length IR → CFG Java evaluation order, null/bounds/negative-size edges → `ArrayRecord` cùng solver-neutral `Select/Store` → Z3 adapter → typed graph/ba encoder/replay. `Select` trả primitive hoặc reference tới inner ArrayId; Z3 array total không thay guard Java bounds. Source/runtime materializer nhiều chiều cần cấp phát mọi array object rồi nối cạnh reference để giữ jagged length và alias. M3 chỉ triển khai/đánh giá mảng integral một chiều theo D10; phần nhiều chiều và total object budget là candidate cần review trước khi ghi supported. Không dùng mutable AST memory, key tên text hay một Z3 array lồng nhau thay Java heap identity.
+
+### Wrapper symbolic — Integer trong M3, các kiểu khác theo scope
+
+[Wrapper plan](acceptance/M3_WRAPPER_PLAN_20260928.md) dùng cùng `RefValue(ObjectId|Null)` và `BoxedRecord(wrapperClass, typed primitive payload, provenance)`. `Integer` payload là signed BV32, Boolean là Bool candidate, Double cần FP64/raw bits và vẫn ngoài D01/v1. Boxing/unboxing là typed IR/CFG steps có Java conversion order và null NPE path; `==` so reference ID, value operations/`equals` dùng payload theo exact Java 11 API và runtime type. JDT `SimpleType` là syntax/type node, không phải Z3 sort; legacy helper chỉ tạo String sequence. M3 closure chỉ claim `List<Integer>` value/null/unboxing trong profile đã duyệt, không tự claim cache/boxed identity hay toàn bộ wrapper method set.
 
 ## Mock và package relocation
 

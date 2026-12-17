@@ -1,0 +1,7 @@
+src/main/java/NestedEvaluationOrder.java:60/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+src/main/java/NestedEvaluationOrder.java:61/expression-value/5/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/NestedEvaluationOrder.java:67/cfg/MCDC/ternary-condition/edge/TRUE/0
+src/main/java/NestedEvaluationOrder.java:61/expression-value/3/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/NestedEvaluationOrder.java:61/expression-value/2/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/NestedEvaluationOrder.java:61/expression-value/1/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/NestedEvaluationOrder.java:61/expression-value/0/cfg/MCDC/return/edge/RETURN/0

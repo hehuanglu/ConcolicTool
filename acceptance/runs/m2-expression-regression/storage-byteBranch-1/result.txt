@@ -1,5 +1,0 @@
-replays=2
-partial=false
-originalBranchTrace=PARTIAL_CONTROL_DECISIONS
-mcdc=NOT_APPLICABLE
-fullM2=NOT_COMPLETE

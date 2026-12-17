@@ -1,0 +1,2 @@
+src/main/java/ConditionConsumers.java:201/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:203/expression-value/6/cfg/MCDC/eval/edge/THROW/1

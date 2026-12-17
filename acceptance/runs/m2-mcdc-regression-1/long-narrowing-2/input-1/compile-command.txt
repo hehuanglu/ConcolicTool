@@ -1,8 +1,0 @@
-javac
---release
-11
--proc:none
--d
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-1/long-narrowing-2/input-1/classes
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-1/long-narrowing-2/snapshot/src/main/java/LongExpressions.java
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-1/long-narrowing-2/input-1/JcatReplay.java

@@ -1,0 +1,7 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java:19	Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java	830	15
+Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java:20/boolean-value/0	Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java	830	15
+Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java:54	Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java	1084	7
+Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java:60/boolean-value/0	Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java	1084	7
+Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java:82	Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java	1411	7
+Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java:83/boolean-value/0	Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java	1411	7

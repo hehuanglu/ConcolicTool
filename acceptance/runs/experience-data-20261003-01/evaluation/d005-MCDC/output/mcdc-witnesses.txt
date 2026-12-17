@@ -1,0 +1,5 @@
+policy=MASKING_SHORT_CIRCUIT
+scope=observed-witness-pairs;not-infeasibility-proof
+NOT_WITNESSED	Array.GeeksForGeeks/java/SelectionSort.java:23/loop-decision	Array.GeeksForGeeks/java/SelectionSort.java:23/cfg/MCDC/for
+NOT_WITNESSED	Array.GeeksForGeeks/java/SelectionSort.java:42/loop-decision	Array.GeeksForGeeks/java/SelectionSort.java:42/cfg/MCDC/for
+NOT_WITNESSED	Array.GeeksForGeeks/java/SelectionSort.java:56/decision	Array.GeeksForGeeks/java/SelectionSort.java:57/cfg/MCDC/condition

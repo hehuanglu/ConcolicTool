@@ -1,7 +1,0 @@
-{
-  "nodes": [
-    "entry",
-    "return",
-    "exit"
-  ]
-}

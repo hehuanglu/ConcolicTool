@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "kind": "DECLARED_INPUT_CAPTURE_NOT_CERTIFIED",
+  "repository": "/Users/hahoangloc/Working/ConcolicTool",
+  "command": [
+    "mvn",
+    "-o",
+    "-Dmaven.repo.local=/tmp/jcat-string-search.88io7O/maven-cache",
+    "-f",
+    "/tmp/jcat-string-search.88io7O/red-semantic-build/pom.xml",
+    "test",
+    "-Dtest=StringSearchTest",
+    "-Djcat.corpus=/Users/hahoangloc/Working/ConcolicTool/corpus",
+    "-Djcat.native=/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"
+  ],
+  "before": {
+    "finaltool/pom.xml": "370292c72d3f10f0a59492439cbdfc760944646eecda66451c80b2c6f5d72ccc",
+    "finaltool/src/test/java/jcat/domain/StringSearchTest.java": "834d814b2849f5c44db08c50d106874eb749566f2d35e342538e8762984659dd",
+    "finaltool/src/main/java/jcat/domain/LibraryRegistry.java": "da8233a8221d31f0e5b7c7ea166f303bf464b0d259e2dce28e7265f442828f1f",
+    "finaltool/src/main/java/jcat/domain/StringTerm.java": "ecf194efbc9e58d673360fc94c9e2798e87d4830ce2706e7334d4a1749b2cfe9",
+    "finaltool/src/main/java/jcat/domain/PrimitiveExecution.java": "41e78a52ad82426d3926d1aecbe13a02ab1d71fd98c81a5e81415d8b2fc2cb73",
+    "finaltool/src/main/java/jcat/frontend/PrimitiveLowerer.java": "3560b56abcd9e55662da591fcee16cecedef376783f18f6e5efa03a80b6c4b7c",
+    "finaltool/src/main/java/jcat/solver/Z3Solver.java": "c636d4f72af9da2364a4bc2e09a12541dc687128ab43d2d1b7e73c09cfe523c1",
+    "acceptance/runs/string-search-20261201/CONTRACT.md": "208b3667a11c738e3f69a73061569c1669ff016f5d8d78ed803e1981a0461e5f",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+  },
+  "after": {
+    "finaltool/pom.xml": "370292c72d3f10f0a59492439cbdfc760944646eecda66451c80b2c6f5d72ccc",
+    "finaltool/src/test/java/jcat/domain/StringSearchTest.java": "834d814b2849f5c44db08c50d106874eb749566f2d35e342538e8762984659dd",
+    "finaltool/src/main/java/jcat/domain/LibraryRegistry.java": "da8233a8221d31f0e5b7c7ea166f303bf464b0d259e2dce28e7265f442828f1f",
+    "finaltool/src/main/java/jcat/domain/StringTerm.java": "ecf194efbc9e58d673360fc94c9e2798e87d4830ce2706e7334d4a1749b2cfe9",
+    "finaltool/src/main/java/jcat/domain/PrimitiveExecution.java": "41e78a52ad82426d3926d1aecbe13a02ab1d71fd98c81a5e81415d8b2fc2cb73",
+    "finaltool/src/main/java/jcat/frontend/PrimitiveLowerer.java": "3560b56abcd9e55662da591fcee16cecedef376783f18f6e5efa03a80b6c4b7c",
+    "finaltool/src/main/java/jcat/solver/Z3Solver.java": "c636d4f72af9da2364a4bc2e09a12541dc687128ab43d2d1b7e73c09cfe523c1",
+    "acceptance/runs/string-search-20261201/CONTRACT.md": "208b3667a11c738e3f69a73061569c1669ff016f5d8d78ed803e1981a0461e5f",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+  },
+  "changedDuringRun": [],
+  "process": {
+    "command": [
+      "mvn",
+      "-o",
+      "-Dmaven.repo.local=/tmp/jcat-string-search.88io7O/maven-cache",
+      "-f",
+      "/tmp/jcat-string-search.88io7O/red-semantic-build/pom.xml",
+      "test",
+      "-Dtest=StringSearchTest",
+      "-Djcat.corpus=/Users/hahoangloc/Working/ConcolicTool/corpus",
+      "-Djcat.native=/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"
+    ],
+    "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+    "startedEpoch": 1796115510.480591,
+    "durationSeconds": 6.441731929779053,
+    "exitCode": 1,
+    "timedOut": false,
+    "interrupted": false
+  },
+  "captureError": null,
+  "status": "CAPTURED"
+}

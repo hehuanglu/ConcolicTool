@@ -1,0 +1,18 @@
+src/main/java/BoundedQueue.java:12/cfg-entry/0/cfg/MCDC/entry
+src/main/java/BoundedQueue.java:14/cfg/MCDC/condition
+src/main/java/BoundedQueue.java:14
+src/main/java/BoundedQueue.java:15
+src/main/java/BoundedQueue.java:16
+src/main/java/BoundedQueue.java:13/decision-outcome-false/0/cfg/MCDC/outcome-false
+src/main/java/BoundedQueue.java:34/cfg/MCDC/condition
+src/main/java/BoundedQueue.java:34
+src/main/java/BoundedQueue.java:35
+src/main/java/BoundedQueue.java:36
+src/main/java/BoundedQueue.java:33/decision-outcome-false/0/cfg/MCDC/outcome-false
+src/main/java/BoundedQueue.java:39/cfg/MCDC/return
+src/main/java/BoundedQueue.java:40
+src/main/java/BoundedQueue.java:12/cfg-exit/0/cfg/MCDC/exit
+src/main/java/BoundedQueue.java:14/boolean-value/0=false:(BOOL < [(INT32 var:LBoundedQueue;.value(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BoundedQueue.java:14/mcdc-condition/0=false:(BOOL < [(INT32 var:LBoundedQueue;.value(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BoundedQueue.java:34/boolean-value/0=false:(BOOL > [(INT32 var:LBoundedQueue;.value(I)I#x#0#0), (INT32 const:0)])
+src/main/java/BoundedQueue.java:34/mcdc-condition/0=false:(BOOL > [(INT32 var:LBoundedQueue;.value(I)I#x#0#0), (INT32 const:0)])

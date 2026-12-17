@@ -1,0 +1,572 @@
+{
+  "schemaVersion": 1,
+  "revision": "wrapper-math-v1",
+  "reviewStatus": "ASSISTANT_REVIEWED_UNDER_M3_DELEGATION",
+  "contextMatrix": "acceptance/profiles/wrapper-math-context-v1.json",
+  "cases": [
+    {
+      "id": "M3WrapperMath-integerRead-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#integerRead(Ljava/lang/Integer;)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-booleanRead-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#booleanRead(Ljava/lang/Boolean;)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-characterRead-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#characterRead(Ljava/lang/Character;)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-integerReturn-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#integerReturn(Ljava/lang/Integer;)Ljava/lang/Integer;",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-booleanReturn-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#booleanReturn(Ljava/lang/Boolean;)Ljava/lang/Boolean;",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-characterReturn-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#characterReturn(Ljava/lang/Character;)Ljava/lang/Character;",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-integerIdentity-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#integerIdentity(Ljava/lang/Integer;Ljava/lang/Integer;)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-booleanIdentity-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#booleanIdentity(Ljava/lang/Boolean;Ljava/lang/Boolean;)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-characterIdentity-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#characterIdentity(Ljava/lang/Character;Ljava/lang/Character;)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-integerEquals-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#integerEquals(Ljava/lang/Integer;Ljava/lang/Integer;)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-booleanEquals-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#booleanEquals(Ljava/lang/Boolean;Ljava/lang/Boolean;)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-characterEquals-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#characterEquals(Ljava/lang/Character;Ljava/lang/Character;)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-wrongType-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#wrongType(Ljava/lang/Integer;Ljava/lang/Boolean;)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-wrongChar-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#wrongChar(Ljava/lang/Character;Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-wrongBool-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#wrongBool(Ljava/lang/Boolean;[I)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-rebind-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#rebind(Ljava/lang/Integer;Ljava/lang/Integer;)Ljava/lang/Integer;",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-integerContext-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#integerContext(I)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-booleanContext-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#booleanContext(Z)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-characterContext-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#characterContext(C)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-integerTernary-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#integerTernary(ZLjava/lang/Integer;)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-integerTernary-MCDC",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#integerTernary(ZLjava/lang/Integer;)I",
+      "mode": "MCDC",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-booleanTernary-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#booleanTernary(ZLjava/lang/Boolean;)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-booleanTernary-MCDC",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#booleanTernary(ZLjava/lang/Boolean;)Z",
+      "mode": "MCDC",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-characterTernary-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#characterTernary(ZLjava/lang/Character;)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-characterTernary-MCDC",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#characterTernary(ZLjava/lang/Character;)I",
+      "mode": "MCDC",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-referenceTernary-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#referenceTernary(ZLjava/lang/Integer;Ljava/lang/Integer;)Ljava/lang/Integer;",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-referenceTernary-MCDC",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#referenceTernary(ZLjava/lang/Integer;Ljava/lang/Integer;)Ljava/lang/Integer;",
+      "mode": "MCDC",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-factoryI-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#factoryI(I)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-factoryB-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#factoryB(Z)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-factoryC-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#factoryC(C)C",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-byteValue-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#byteValue(Ljava/lang/Integer;)B",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-shortValue-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#shortValue(Ljava/lang/Integer;)S",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-longValue-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#longValue(Ljava/lang/Integer;)J",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-compareI-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#compareI(II)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-compareB-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#compareB(ZZ)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-compareC-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#compareC(CC)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-argumentOrder-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#argumentOrder(Ljava/lang/Integer;[I)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-instanceOrder-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#instanceOrder(Ljava/lang/Integer;[I)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-mixedOrder-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#mixedOrder(Ljava/lang/Integer;[I)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-ternaryOrder-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#ternaryOrder(Ljava/lang/Integer;[IZ)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-ternaryOrder-MCDC",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#ternaryOrder(Ljava/lang/Integer;[IZ)I",
+      "mode": "MCDC",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-qualified-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#qualified(II)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-imported-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#imported(II)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-absI-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#absI(I)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-absL-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#absL(J)J",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-minI-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#minI(II)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-minL-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#minL(JJ)J",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-maxI-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#maxI(II)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-maxL-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#maxL(JJ)J",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-addI-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#addI(II)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-addL-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#addL(JJ)J",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-subI-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#subI(II)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-subL-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#subL(JJ)J",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-mulI-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#mulI(II)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-mulL-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#mulL(JJ)J",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-ordinary-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#ordinary(II)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-ordinaryL-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#ordinaryL(JJ)J",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-unboxCast-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#unboxCast(Ljava/lang/Integer;)I",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-branch-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#branch(Ljava/lang/Integer;Ljava/lang/Boolean;Ljava/lang/Character;)Z",
+      "mode": "BRANCH",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-branch-MCDC",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "method": "M3WrapperMath#branch(Ljava/lang/Integer;Ljava/lang/Boolean;Ljava/lang/Character;)Z",
+      "mode": "MCDC",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-arrayContext-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "method": "M3WrapperMath#arrayContext(Ljava/lang/Integer;Ljava/lang/Character;[I)I",
+      "mode": "BRANCH",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-narrowConstant-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "method": "M3WrapperMath#narrowConstant()I",
+      "mode": "BRANCH",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-widened-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "method": "M3WrapperMath#widened(Ljava/lang/Integer;Ljava/lang/Character;)I",
+      "mode": "BRANCH",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-boolControls-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "method": "M3WrapperMath#boolControls(Ljava/lang/Boolean;)I",
+      "mode": "BRANCH",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-boolControls-MCDC",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "method": "M3WrapperMath#boolControls(Ljava/lang/Boolean;)I",
+      "mode": "MCDC",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-boolCondition-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "method": "M3WrapperMath#boolCondition(Ljava/lang/Boolean;Ljava/lang/Integer;)I",
+      "mode": "BRANCH",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-boolCondition-MCDC",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "method": "M3WrapperMath#boolCondition(Ljava/lang/Boolean;Ljava/lang/Integer;)I",
+      "mode": "MCDC",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-bothArgumentOrder-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "method": "M3WrapperMath#bothArgumentOrder([I)I",
+      "mode": "BRANCH",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    },
+    {
+      "id": "M3WrapperMath-wrapperArgumentOrder-BRANCH",
+      "fixture": "acceptance/fixtures/M3WrapperMath.java",
+      "method": "M3WrapperMath#wrapperArgumentOrder(Ljava/lang/Integer;[I)I",
+      "mode": "BRANCH",
+      "fixtureSha256": "e92bf1a6e995210d114c301bce593fb30df082fcb38b439311c92b4cde173a1b",
+      "goals": "Every emitted source-mapped BRANCH edge / masking MCDC condition, missing goal gets specific reviewed disposition"
+    }
+  ],
+  "bounds": {
+    "string": 16,
+    "container": 8,
+    "loop": 3,
+    "depth": 3,
+    "paths": 100,
+    "queryMs": 5000,
+    "jobMs": 60000,
+    "seed": 0
+  },
+  "repeats": 2,
+  "oracle": "Unchanged Java11 source invoked once from pre-input graph, independent typed post-state and alias equivalence, instrumented control trace"
+}

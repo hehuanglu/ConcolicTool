@@ -1,0 +1,32 @@
+--- previous/JAVA_SEMANTICS_PROFILE.md
++++ current/JAVA_SEMANTICS_PROFILE.md
+@@ -68,6 +68,29 @@
+ mảng `long[][]` trong phép tính và cập nhật `boolean[][]` từ `[[false]]`
+ thành `[[true]]`. Các stage process, solver, materialization và driver ghi
+ PASS. Nhãn oracle tổng hợp của CLI là `PARTIAL`.
++
++### Enhanced for trên mảng — 01/12/2026
++
++Enhanced `for` dùng chung CFG với basic `for`. Khi vào vòng, tool đánh giá
++biểu thức mảng một lần và giữ tham chiếu. Mỗi lượt đọc phần tử hiện tại
++vào biến vòng lặp theo binding và kiểu khai báo. Các hàng dùng chung tham
++chiếu giữ nguyên alias. Mảng rỗng bỏ qua thân vòng, còn truy cập độ dài của
++mảng `null` cho kết quả đích `NullPointerException`. `continue` đi qua bước
++tăng chỉ số. `break` và `return` có thể kết thúc trước giới hạn. Kiểu mảng
++được hỗ trợ gồm `byte`, `short`, `char`, `int`, `long`, `boolean` ở một
++chiều và `int`, `long`, `boolean` ở nhiều chiều. Enhanced `for` trên
++`Iterable` báo unsupported.
++
++Giới hạn mặc định là ba lượt vào thân cho mỗi node vòng lặp trên cả đường
++chạy. Vòng trong cộng dồn lượt qua các hàng mà vòng ngoài đưa vào. Khi
++điều kiện còn đúng và chuẩn bị vào thân lần thứ tư, đường chạy được ghi
++`PARTIAL/LOOP_BOUND`. Những đường chạy đã hoàn tất và qua replay vẫn có
++kết quả. Replay source gốc kiểm tra giá trị, exception và trạng thái theo
++ca kiểm thử. Trace Java instrumented kiểm tra các điều kiện viết trong
++source. Điều kiện chỉ số ngầm có trong CFG và được đánh dấu riêng trong
++bản đồ trace.
++[JLS 11 §14.14.2](https://docs.oracle.com/javase/specs/jls/se11/html/jls-14.html#jls-14.14.2) ·
++[Bằng chứng kiểm thử](acceptance/runs/array-foreach-20261201/CHANGE.md).
+ 
+ ## Bounds là quyết định dự án, không phải Java semantics
+ 

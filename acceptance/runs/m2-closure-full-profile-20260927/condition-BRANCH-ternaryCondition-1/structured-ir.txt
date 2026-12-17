@@ -1,0 +1,13 @@
+STMT src/main/java/ConditionConsumers.java:253 block
+STMT src/main/java/ConditionConsumers.java:254 return
+EXPR src/main/java/ConditionConsumers.java:256 INT32 ?:  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:257 BOOL >  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:259 INT32 ?:  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:260 BOOL >  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:261 INT32 variable LConditionConsumers;.ternaryCondition(I)I#x#0#0 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:262 INT32 literal  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:263 INT32 literal  1 storage=int
+EXPR src/main/java/ConditionConsumers.java:264 INT32 literal  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:265 INT32 literal  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:266 INT32 literal  7 storage=int
+EXPR src/main/java/ConditionConsumers.java:267 INT32 literal  9 storage=int

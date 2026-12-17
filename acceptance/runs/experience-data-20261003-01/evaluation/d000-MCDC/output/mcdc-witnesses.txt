@@ -1,0 +1,5 @@
+policy=MASKING_SHORT_CIRCUIT
+scope=observed-witness-pairs;not-infeasibility-proof
+WITNESS	Array.GeeksForGeeks/java/BinarySearch.java:29/loop-decision	Array.GeeksForGeeks/java/BinarySearch.java:29/cfg/MCDC/while	input-1	input-2	condition=false->true	decision=false->true	evaluation=0->0
+WITNESS	Array.GeeksForGeeks/java/BinarySearch.java:46/decision	Array.GeeksForGeeks/java/BinarySearch.java:47/cfg/MCDC/condition	input-2	input-3	condition=true->false	decision=true->false	evaluation=0->0
+WITNESS	Array.GeeksForGeeks/java/BinarySearch.java:54/decision	Array.GeeksForGeeks/java/BinarySearch.java:55/cfg/MCDC/condition	input-3	input-5	condition=false->true	decision=false->true	evaluation=0->0

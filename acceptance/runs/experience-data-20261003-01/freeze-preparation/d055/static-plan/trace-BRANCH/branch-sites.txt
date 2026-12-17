@@ -1,0 +1,10 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+Array.TheAlgorithms/java/MaximumProductSubarray.java:20	Array.TheAlgorithms/java/MaximumProductSubarray.java	1226	32
+Array.TheAlgorithms/java/MaximumProductSubarray.java:21/short-circuit/1	Array.TheAlgorithms/java/MaximumProductSubarray.java	1226	12
+Array.TheAlgorithms/java/MaximumProductSubarray.java:25/mcdc-condition/0	Array.TheAlgorithms/java/MaximumProductSubarray.java	1242	16
+Array.TheAlgorithms/java/MaximumProductSubarray.java:22/boolean-value/0	Array.TheAlgorithms/java/MaximumProductSubarray.java	1226	12
+Array.TheAlgorithms/java/MaximumProductSubarray.java:25/boolean-value/0	Array.TheAlgorithms/java/MaximumProductSubarray.java	1242	16
+Array.TheAlgorithms/java/MaximumProductSubarray.java:54	Array.TheAlgorithms/java/MaximumProductSubarray.java	1425	15
+Array.TheAlgorithms/java/MaximumProductSubarray.java:60/boolean-value/0	Array.TheAlgorithms/java/MaximumProductSubarray.java	1425	15
+Array.TheAlgorithms/java/MaximumProductSubarray.java:68	Array.TheAlgorithms/java/MaximumProductSubarray.java	1541	11
+Array.TheAlgorithms/java/MaximumProductSubarray.java:69/boolean-value/0	Array.TheAlgorithms/java/MaximumProductSubarray.java	1541	11

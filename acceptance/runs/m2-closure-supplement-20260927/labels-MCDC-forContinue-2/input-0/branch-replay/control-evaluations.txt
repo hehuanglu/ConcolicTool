@@ -1,0 +1,5 @@
+0	src/main/java/ChainedLabels.java:87=true
+1	src/main/java/ChainedLabels.java:95/mcdc-condition/0=true
+2	src/main/java/ChainedLabels.java:87=true
+3	src/main/java/ChainedLabels.java:95/mcdc-condition/0=false
+4	src/main/java/ChainedLabels.java:87=false

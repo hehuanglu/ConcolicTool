@@ -1,0 +1,4 @@
+fc1f76346758003fdfd8309eb024730570233f0b1ab274c6ac1363a42b81760a
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:String.TheAlgorithms/java
+String.TheAlgorithms/java/com/thealgorithms/strings/Palindrome.java:ed66f7c5b39d5b5b3725ff02e5d62f610ac0f96a81b0e9e3233478c5cc1a3b65

@@ -1,0 +1,75 @@
+STMT String.LeetCode/java/prob_0028.java:15 block
+STMT String.LeetCode/java/prob_0028.java:16 if
+EXPR String.LeetCode/java/prob_0028.java:17 BOOL lib:STRING_EQUALS java.lang.String 0 storage=boolean
+EXPR String.LeetCode/java/prob_0028.java:18 REFERENCE string-literal  0 storage=java.lang.String
+EXPR String.LeetCode/java/prob_0028.java:20/conversion/0 REFERENCE convert  0 storage=java.lang.Object
+EXPR String.LeetCode/java/prob_0028.java:20 REFERENCE variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#needle#0#1 0 storage=java.lang.String
+STMT String.LeetCode/java/prob_0028.java:21 block
+STMT String.LeetCode/java/prob_0028.java:22 return
+EXPR String.LeetCode/java/prob_0028.java:23 INT32 literal  0 storage=int
+STMT String.LeetCode/java/prob_0028.java:16/else.empty/0 block
+STMT String.LeetCode/java/prob_0028.java:24 block
+STMT String.LeetCode/java/prob_0028.java:26 eval
+EXPR String.LeetCode/java/prob_0028.java:26 INT32 assign Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#len1 0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:28 INT32 lib:STRING_LENGTH java.lang.String 0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:29 REFERENCE variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#haystack#0#0 0 storage=java.lang.String
+STMT String.LeetCode/java/prob_0028.java:31 block
+STMT String.LeetCode/java/prob_0028.java:33 eval
+EXPR String.LeetCode/java/prob_0028.java:33 INT32 assign Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#len2 0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:35 INT32 lib:STRING_LENGTH java.lang.String 0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:36 REFERENCE variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#needle#0#1 0 storage=java.lang.String
+STMT String.LeetCode/java/prob_0028.java:38 block
+STMT String.LeetCode/java/prob_0028.java:40 eval
+EXPR String.LeetCode/java/prob_0028.java:40 INT32 assign Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#p 0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:42 INT32 literal  0 storage=int
+STMT String.LeetCode/java/prob_0028.java:43 block
+STMT String.LeetCode/java/prob_0028.java:45 eval
+EXPR String.LeetCode/java/prob_0028.java:45 INT32 assign Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#q 0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:47 INT32 literal  0 storage=int
+STMT String.LeetCode/java/prob_0028.java:48 while
+EXPR String.LeetCode/java/prob_0028.java:49 BOOL <  0 storage=boolean
+EXPR String.LeetCode/java/prob_0028.java:50 INT32 variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#p 0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:51 INT32 variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#len1 0 storage=int
+STMT String.LeetCode/java/prob_0028.java:52 block
+STMT String.LeetCode/java/prob_0028.java:53 if
+EXPR String.LeetCode/java/prob_0028.java:54 BOOL ==  0 storage=boolean
+EXPR String.LeetCode/java/prob_0028.java:55 INT32 lib:STRING_CHAR_AT java.lang.String 0 storage=char
+EXPR String.LeetCode/java/prob_0028.java:56 REFERENCE variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#haystack#0#0 0 storage=java.lang.String
+EXPR String.LeetCode/java/prob_0028.java:58 INT32 variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#p 0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:59 INT32 lib:STRING_CHAR_AT java.lang.String 0 storage=char
+EXPR String.LeetCode/java/prob_0028.java:60 REFERENCE variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#needle#0#1 0 storage=java.lang.String
+EXPR String.LeetCode/java/prob_0028.java:62 INT32 variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#q 0 storage=int
+STMT String.LeetCode/java/prob_0028.java:63 block
+STMT String.LeetCode/java/prob_0028.java:64 if
+EXPR String.LeetCode/java/prob_0028.java:65 BOOL ==  0 storage=boolean
+EXPR String.LeetCode/java/prob_0028.java:66 INT32 variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#len2 0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:67 INT32 literal  1 storage=int
+STMT String.LeetCode/java/prob_0028.java:68 block
+STMT String.LeetCode/java/prob_0028.java:69 return
+EXPR String.LeetCode/java/prob_0028.java:70 INT32 variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#p 0 storage=int
+STMT String.LeetCode/java/prob_0028.java:64/else.empty/0 block
+STMT String.LeetCode/java/prob_0028.java:71 eval
+EXPR String.LeetCode/java/prob_0028.java:72 INT32 pre++ Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#p 0 storage=int
+STMT String.LeetCode/java/prob_0028.java:74 eval
+EXPR String.LeetCode/java/prob_0028.java:75 INT32 pre++ Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#q 0 storage=int
+STMT String.LeetCode/java/prob_0028.java:77 block
+STMT String.LeetCode/java/prob_0028.java:78 eval
+EXPR String.LeetCode/java/prob_0028.java:79 INT32 -= Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#p 0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:81 INT32 -  0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:82 INT32 variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#q 0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:83 INT32 literal  1 storage=int
+STMT String.LeetCode/java/prob_0028.java:84 eval
+EXPR String.LeetCode/java/prob_0028.java:85 INT32 assign Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#q 0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:87 INT32 literal  0 storage=int
+STMT String.LeetCode/java/prob_0028.java:88 if
+EXPR String.LeetCode/java/prob_0028.java:89 BOOL ==  0 storage=boolean
+EXPR String.LeetCode/java/prob_0028.java:90 INT32 variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#q 0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:91 INT32 variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#len2 0 storage=int
+STMT String.LeetCode/java/prob_0028.java:92 block
+STMT String.LeetCode/java/prob_0028.java:93 return
+EXPR String.LeetCode/java/prob_0028.java:94 INT32 -  0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:95 INT32 variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#p 0 storage=int
+EXPR String.LeetCode/java/prob_0028.java:96 INT32 variable Lprob_0028;.strStr(Ljava/lang/String;Ljava/lang/String;)I#q 0 storage=int
+STMT String.LeetCode/java/prob_0028.java:88/else.empty/0 block
+STMT String.LeetCode/java/prob_0028.java:97 return
+EXPR String.LeetCode/java/prob_0028.java:98 INT32 literal  -1 storage=int

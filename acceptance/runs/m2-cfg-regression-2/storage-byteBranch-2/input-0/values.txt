@@ -1,3 +1,0 @@
-x:byte/INT32=0
-returnType=int
-outcome=0

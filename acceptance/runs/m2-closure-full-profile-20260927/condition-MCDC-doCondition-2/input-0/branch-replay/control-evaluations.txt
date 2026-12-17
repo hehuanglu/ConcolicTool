@@ -1,0 +1,4 @@
+0	src/main/java/ConditionConsumers.java:109=true
+1	src/main/java/ConditionConsumers.java:101=true
+2	src/main/java/ConditionConsumers.java:109=false
+3	src/main/java/ConditionConsumers.java:101=false

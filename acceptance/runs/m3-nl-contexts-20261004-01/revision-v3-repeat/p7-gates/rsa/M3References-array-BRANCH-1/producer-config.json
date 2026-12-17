@@ -1,0 +1,1 @@
+{"callDepthBound":3,"containerBound":8,"coverage":"BRANCH","javaRelease":11,"jobMillis":60000,"loopBound":3,"maxPaths":100,"method":"M3References#array([II)I","queryMillis":5000,"replayObservationSchema":3,"schemaVersion":1,"seed":0,"stringUtf16Bound":16}

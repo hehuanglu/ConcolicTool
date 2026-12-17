@@ -1,0 +1,5 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+Array.LeetCode/java/AntontheBoundary.java:23	Array.LeetCode/java/AntontheBoundary.java	153	15
+Array.LeetCode/java/AntontheBoundary.java:29/boolean-value/0	Array.LeetCode/java/AntontheBoundary.java	153	15
+Array.LeetCode/java/AntontheBoundary.java:44/mcdc-condition/0	Array.LeetCode/java/AntontheBoundary.java	230	17
+Array.LeetCode/java/AntontheBoundary.java:44/boolean-value/0	Array.LeetCode/java/AntontheBoundary.java	230	17

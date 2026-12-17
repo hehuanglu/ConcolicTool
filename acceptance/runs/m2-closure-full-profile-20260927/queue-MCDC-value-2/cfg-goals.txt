@@ -1,0 +1,8 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=OBSERVED_WITNESS_REPORT
+src/main/java/BoundedQueue.java:14/cfg/MCDC/condition/edge/TRUE/0	NOT_WITNESSED
+src/main/java/BoundedQueue.java:14/cfg/MCDC/condition/edge/FALSE/1	WITNESSED
+src/main/java/BoundedQueue.java:23/cfg/MCDC/while/edge/TRUE/0	NOT_WITNESSED
+src/main/java/BoundedQueue.java:23/cfg/MCDC/while/edge/FALSE/1	NOT_WITNESSED
+src/main/java/BoundedQueue.java:34/cfg/MCDC/condition/edge/TRUE/0	WITNESSED
+src/main/java/BoundedQueue.java:34/cfg/MCDC/condition/edge/FALSE/1	WITNESSED

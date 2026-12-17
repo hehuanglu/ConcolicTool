@@ -1,0 +1,8 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/ConcolicTool/acceptance/reviews/readme-repair-20260927/canonical-cli/input-1/classes
+/Users/hahoangloc/Working/ConcolicTool/acceptance/reviews/readme-repair-20260927/canonical-cli/snapshot/src/main/java/demo/Calculator.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/reviews/readme-repair-20260927/canonical-cli/input-1/JcatReplay.java

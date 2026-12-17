@@ -1,2 +1,0 @@
-CfgControls#sameOutput(I)I
-snapshot=f5cc59a2ad7c9b140091c213e10add647d0061624b502eb9d0976ef35e095f47

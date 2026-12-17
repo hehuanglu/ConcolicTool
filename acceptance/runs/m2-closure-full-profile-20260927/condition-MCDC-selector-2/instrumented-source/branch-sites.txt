@@ -1,0 +1,6 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+src/main/java/ConditionConsumers.java:172	src/main/java/ConditionConsumers.java	739	15
+src/main/java/ConditionConsumers.java:175	src/main/java/ConditionConsumers.java	740	3
+src/main/java/ConditionConsumers.java:176/boolean-value/0	src/main/java/ConditionConsumers.java	740	3
+SWITCH_ALTERNATIVE	src/main/java/ConditionConsumers.java:172/switch-case/0
+SWITCH_ALTERNATIVE	src/main/java/ConditionConsumers.java:172/switch-case/1

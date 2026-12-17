@@ -1,4 +1,0 @@
-3a361107473b72191a13335f0774104434f6fe4e315e71387bb5dbbb852a4dfb
-java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
-root:src/main/java
-src/main/java/BranchControls.java:32cda74ef161cee585f2697e1c72b70740bbacf6dd149793cf8ee7e1d9d143c6

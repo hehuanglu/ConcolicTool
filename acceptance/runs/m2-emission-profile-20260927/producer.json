@@ -1,0 +1,8 @@
+{
+  "buildRun": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-emission-final-20260927",
+  "sourceInventorySha256": "ad187fece928fde4d0de9d0475d72e56872dce76028f8d4f655153cb7d12a848",
+  "testReceiptSha256": "801a1b6a96daebb492686f75ca29b7b4f1127af1c0e7c44430c5bbc8e8c0ae95",
+  "matrixRun": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-queue-final-20260927",
+  "workers": 2,
+  "scope": "Isolated validation orchestration, not M6 worker isolation or performance certification"
+}

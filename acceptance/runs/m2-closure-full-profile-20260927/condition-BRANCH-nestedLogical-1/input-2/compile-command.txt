@@ -1,0 +1,8 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-full-profile-20260927/condition-BRANCH-nestedLogical-1/input-2/classes
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-full-profile-20260927/condition-BRANCH-nestedLogical-1/snapshot/src/main/java/ConditionConsumers.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-full-profile-20260927/condition-BRANCH-nestedLogical-1/input-2/JcatReplay.java

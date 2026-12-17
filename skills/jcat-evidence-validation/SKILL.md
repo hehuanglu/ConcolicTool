@@ -19,6 +19,33 @@ This skill does not grant permission to run the engine, modify its code, change 
 
 ## Preserve, inspect, conclude
 
+For a workflow retrospective, inventory saved receipts/reports first and select
+raw logs by failures, duration and the claims being reviewed. State what was
+read versus merely inventoried. No engine rerun is needed just to measure saved
+evidence. Do not interpret intentional red tests/corruption controls as product
+failures or sum copied/overlapping receipts as elapsed working time.
+
+Share the semantic change's before-snapshots and per-run capture metadata when
+they cover the same protected roots and interval; verify after execution. Keep
+one authoritative change report and link it from other documents. Reuse saved
+checker results only when checker, artifacts and applicable contract identities
+are unchanged. Otherwise rerun the affected checker and its relevant controls;
+do not rerun Java just because a read-only checker changed.
+
+Read required documents once for their current revision, then check hashes/diffs
+on continuation. If a claim, authority or oracle conflicts, inspect the original
+source; a summary or handoff cannot override it. When the repository provides
+`acceptance/harness/change_session.py`, use the commands in
+`acceptance/M2_WORKFLOW.md` for document deltas and pre-run draft captures. Include
+new checker/test/profile files before the first red; capture changed phases
+separately. Its inventory covers declared inputs and its capture tools, not all
+transitive dependencies. An unchanged hash allows reuse only of text already read
+in this conversation; capture status/child exit code is not semantic certification
+or a replacement for protected snapshots. Missing historical drafts stay missing.
+For JCAT M2 timing inventories,
+use `acceptance/harness/audit_m2_workflow.py` when present; it reports workflow
+observations only and is not a replacement for the validators below.
+
 1. Resolve the repository and exact case/run scope. For authorized reruns, capture baseline and manifest fingerprints **before** execution, keep the snapshots outside protected directories, then verify them afterwards. Do not run source/build scripts from untrusted evidence.
 2. Require a fresh output directory per run. Never copy a surviving shared driver or trace after an early failure and call it fresh evidence. Collect producer/run IDs and hashes at emission time, not retrospectively to disguise provenance gaps.
 3. Separate process, solver, materialization, driver and oracle verdicts. Inspect both stdout/stderr. A caught internal error, fabricated null, timeout/unknown or unsupported feature blocks a clean semantic claim. Target exceptions may be legitimate only with explicit oracle/replay evidence.

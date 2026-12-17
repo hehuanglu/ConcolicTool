@@ -1,0 +1,5 @@
+BOOLEAN_VALUE	src/main/java/DefiniteAssignment.java:49/boolean-value/0=false
+CONTROL	src/main/java/DefiniteAssignment.java:48/short-circuit/1=false
+BOOLEAN_VALUE	src/main/java/DefiniteAssignment.java:52/boolean-value/0=false
+CONTROL	src/main/java/DefiniteAssignment.java:52/mcdc-condition/0=false
+CONTROL	src/main/java/DefiniteAssignment.java:47=false

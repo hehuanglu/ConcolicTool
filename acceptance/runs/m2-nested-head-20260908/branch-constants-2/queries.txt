@@ -1,7 +1,0 @@
-[(BOOL ! [(BOOL const:1)])] => UNSAT 
-[(BOOL const:1), (BOOL ! [(BOOL const:1)])] => UNSAT 
-[(BOOL const:1), (BOOL const:1), (BOOL ! [(BOOL const:1)])] => UNSAT 
-[(BOOL const:1), (BOOL const:1), (BOOL const:1), (BOOL ! [(BOOL const:1)])] => UNSAT 
-[(BOOL const:1), (BOOL const:1), (BOOL const:1), (BOOL const:1), (BOOL ! [(BOOL const:1)])] => UNSAT 
-[(BOOL const:1), (BOOL const:1), (BOOL const:1), (BOOL const:1), (BOOL const:1), (BOOL ! [(BOOL const:1)])] => UNSAT 
-[(BOOL const:1), (BOOL const:1), (BOOL const:1), (BOOL const:1), (BOOL const:1), (BOOL const:1), (BOOL ! [(BOOL const:1)])] => UNSAT 

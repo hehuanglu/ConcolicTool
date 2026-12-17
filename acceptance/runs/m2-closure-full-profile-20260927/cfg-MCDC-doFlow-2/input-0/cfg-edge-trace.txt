@@ -1,0 +1,11 @@
+src/main/java/CfgControls.java:314/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+src/main/java/CfgControls.java:317/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/CfgControls.java:322/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/CfgControls.java:320/cfg/MCDC/do/edge/TRUE/0
+src/main/java/CfgControls.java:320/do.back/0/cfg/MCDC/back/edge/BACK/0
+src/main/java/CfgControls.java:322/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/CfgControls.java:320/cfg/MCDC/do/edge/TRUE/0
+src/main/java/CfgControls.java:320/do.back/0/cfg/MCDC/back/edge/BACK/0
+src/main/java/CfgControls.java:322/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/CfgControls.java:320/cfg/MCDC/do/edge/FALSE/1
+src/main/java/CfgControls.java:328/cfg/MCDC/return/edge/RETURN/0

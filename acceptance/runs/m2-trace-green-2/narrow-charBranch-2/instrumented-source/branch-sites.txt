@@ -1,2 +1,0 @@
-scope=if,ternary,short-circuit;constant-controls-excluded;not-full-coverage
-src/main/java/NarrowingExpressions.java:51	src/main/java/NarrowingExpressions.java	315	15

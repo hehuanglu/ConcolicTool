@@ -1,0 +1,4 @@
+db790b678d7080b78992412e4fb9d9d8cf36c4ada91e1bed8649b703e17e612a
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:String.TheAlgorithms/java
+String.TheAlgorithms/java/com/thealgorithms/strings/Rotation.java:9761e16b854bd31d2e1609f3a5a16b4b14dc3fc7103ff58c045e427ba30a8c59

@@ -5,6 +5,7 @@
 - Đọc `VALIDATION_INDEX.md`, `JAVA_SEMANTICS_PROFILE.md`, `TOOLCHAIN.md`, `references/README.md` trước khi lập/đổi plan.
 - Quyết định dự án giới hạn phạm vi; JLS/API Java 11 xác định semantics trong phạm vi đó. Legacy/Z3/JDT không phải oracle Java.
 - Khi thay đổi semantics dùng skill `jcat-semantic-change`; khi kiểm định bằng chứng dùng `jcat-evidence-validation`. Đọc SKILL.md và tài liệu bắt buộc của skill trước khi làm.
+- Khi tiếp tục M2 dùng `acceptance/M2_WORKFLOW.md` để chọn gap và mức kiểm tra; đọc tài liệu bắt buộc một lần theo revision, sau đó kiểm tra hash/diff và đọc phần thay đổi. Full gate không được thay bằng selected feedback.
 - Giữ nguyên `corpus/`, `spike-results/`, `CORPUS_MANIFEST.md` và evidence đã lưu. Snapshot trước/sau; mỗi run dùng output mới.
 - Không chạy runner legacy chỉ để đọc evidence: chúng ghi đè output và dùng driver/trace chung. Thiếu artifact phải ghi missing.
 - Tách process/solver/materialization/driver/oracle verdicts. Internal error không được thay bằng null; hash pass không phải semantic pass.

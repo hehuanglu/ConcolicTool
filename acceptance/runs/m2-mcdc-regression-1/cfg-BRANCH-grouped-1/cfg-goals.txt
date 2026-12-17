@@ -1,5 +1,0 @@
-scope=CFG-edge-witnesses;not-full-coverage-certificate
-mcdcPairs=NOT_IMPLEMENTED
-src/main/java/CfgControls.java:89/cfg/BRANCH/switch/edge/CASE/0	WITNESSED
-src/main/java/CfgControls.java:89/cfg/BRANCH/switch/edge/CASE/1	WITNESSED
-src/main/java/CfgControls.java:89/cfg/BRANCH/switch/edge/DEFAULT/2	WITNESSED

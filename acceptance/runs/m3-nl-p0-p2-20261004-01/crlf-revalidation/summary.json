@@ -1,0 +1,240 @@
+{
+  "status": "READ_ONLY_REVALIDATION_NOT_ENGINE_RERUN",
+  "attempts": [
+    {
+      "historicalAttemptId": "d000-BRANCH",
+      "historicalVerdict": "ERROR",
+      "sourceBundle": "acceptance/runs/experience-data-20261003-01/evaluation/d000-BRANCH/output",
+      "checkerHashes": {
+        "acceptance/harness/validate_cfg_run.py": "1a22da7c2b7efbee7c61d5e9f253535b6e5edc3d8223ce3dcc2d696f1d0e3d43",
+        "acceptance/harness/source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a"
+      },
+      "bundleIdentity": {
+        "cfg-source-map.txt": "478b328bce45b125450a2baae4517e2e8e26a8bce626d4b20f1e6761f82d60f8",
+        "cfg-BRANCH.txt": "459a22a1e387ebe8de240b20c5f98b4ef3225d52cf97b68cabfe236e7b9d7d7c",
+        "run-status.json": "bb635b2e72d7b57ca6eb7db1347e1b60985a27383c84b8f121ef4cf6d15333cc",
+        "producer-bundle.json": "1fcceeab1d34a137c8b9ed767d88ed31810c67c84fc3fbe11ee7edc373b7bea6"
+      },
+      "newVerdict": {
+        "run": "output",
+        "mode": "BRANCH",
+        "nodes": 18,
+        "edges": 23,
+        "inputs": 22,
+        "boundedPaths": 1,
+        "switchDispatchWitnesses": 0,
+        "goals": 6,
+        "witnessedGoals": 6,
+        "mcdcWitnesses": 0,
+        "status": "CONSISTENT_NOT_CERTIFIED"
+      },
+      "validationExitCode": 0
+    },
+    {
+      "historicalAttemptId": "d000-MCDC",
+      "historicalVerdict": "ERROR",
+      "sourceBundle": "acceptance/runs/experience-data-20261003-01/evaluation/d000-MCDC/output",
+      "checkerHashes": {
+        "acceptance/harness/validate_cfg_run.py": "1a22da7c2b7efbee7c61d5e9f253535b6e5edc3d8223ce3dcc2d696f1d0e3d43",
+        "acceptance/harness/source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a"
+      },
+      "bundleIdentity": {
+        "cfg-source-map.txt": "9529c2387cac574b0116929024b20edea345423472cd6ecd9e53c2d273aff0c8",
+        "cfg-MCDC.txt": "51b6d7e0eabe1f0e629fd3dde4af2e5f6e2ded074251fcbad550361feac03905",
+        "run-status.json": "dd8713f169831b67fcc2da907d7caaae5d2d0e8c8cd328922ed9c61d6de1a8b2",
+        "producer-bundle.json": "abc9c1dad499c5fcbf37998d140aca280b70f17a666bb21685f901c92d1c4301"
+      },
+      "newVerdict": {
+        "run": "output",
+        "mode": "MCDC",
+        "nodes": 18,
+        "edges": 23,
+        "inputs": 21,
+        "boundedPaths": 1,
+        "switchDispatchWitnesses": 0,
+        "goals": 6,
+        "witnessedGoals": 6,
+        "mcdcWitnesses": 3,
+        "status": "CONSISTENT_NOT_CERTIFIED"
+      },
+      "validationExitCode": 0
+    },
+    {
+      "historicalAttemptId": "d003-BRANCH",
+      "historicalVerdict": "ERROR",
+      "sourceBundle": "acceptance/runs/experience-data-20261003-01/evaluation/d003-BRANCH/output",
+      "checkerHashes": {
+        "acceptance/harness/validate_cfg_run.py": "1a22da7c2b7efbee7c61d5e9f253535b6e5edc3d8223ce3dcc2d696f1d0e3d43",
+        "acceptance/harness/source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a"
+      },
+      "bundleIdentity": {
+        "cfg-source-map.txt": "6015aeff5e0c405741e9102a0e26bb3cd3a34a9f5102a56f8b3368559884c759",
+        "cfg-BRANCH.txt": "52627452c184c7a8e1dd16c7f83f0134fcb3c147535cbfe4a3fba09181fe01d4",
+        "run-status.json": "4b9256af5d3eacbf200c5a466f2a257c27be07e916e64daf20d5ac5021605f25",
+        "producer-bundle.json": "c1774ac2abdff6dba8c53d8d435ed6aa3ef08acbdb7985fb90be58e4e704cf8f"
+      },
+      "newVerdict": {
+        "run": "output",
+        "mode": "BRANCH",
+        "nodes": 20,
+        "edges": 27,
+        "inputs": 2,
+        "boundedPaths": 1,
+        "switchDispatchWitnesses": 0,
+        "goals": 8,
+        "witnessedGoals": 1,
+        "mcdcWitnesses": 0,
+        "status": "CONSISTENT_NOT_CERTIFIED"
+      },
+      "validationExitCode": 0
+    },
+    {
+      "historicalAttemptId": "d003-MCDC",
+      "historicalVerdict": "ERROR",
+      "sourceBundle": "acceptance/runs/experience-data-20261003-01/evaluation/d003-MCDC/output",
+      "checkerHashes": {
+        "acceptance/harness/validate_cfg_run.py": "1a22da7c2b7efbee7c61d5e9f253535b6e5edc3d8223ce3dcc2d696f1d0e3d43",
+        "acceptance/harness/source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a"
+      },
+      "bundleIdentity": {
+        "cfg-source-map.txt": "26c294f47a983d86ef37a4eff6f51971d4cd72a63ab1ba54cba12c09c7bd5b04",
+        "cfg-MCDC.txt": "ee6eaf843a4dd8a03f9967b8cf4652ba1489234273ad2bcf2ce30a8fe90dd2a6",
+        "run-status.json": "65b68d4d7981d88bffe7983fcc17719824831e2910236597129fd1fe28e029f0",
+        "producer-bundle.json": "db81b88b578860adcebb57bee108e4fd45a73e39f425fc77e816f2f690201dea"
+      },
+      "newVerdict": {
+        "run": "output",
+        "mode": "MCDC",
+        "nodes": 20,
+        "edges": 27,
+        "inputs": 2,
+        "boundedPaths": 1,
+        "switchDispatchWitnesses": 0,
+        "goals": 8,
+        "witnessedGoals": 1,
+        "mcdcWitnesses": 0,
+        "status": "CONSISTENT_NOT_CERTIFIED"
+      },
+      "validationExitCode": 0
+    },
+    {
+      "historicalAttemptId": "d004-BRANCH",
+      "historicalVerdict": "ERROR",
+      "sourceBundle": "acceptance/runs/experience-data-20261003-01/evaluation/d004-BRANCH/output",
+      "checkerHashes": {
+        "acceptance/harness/validate_cfg_run.py": "1a22da7c2b7efbee7c61d5e9f253535b6e5edc3d8223ce3dcc2d696f1d0e3d43",
+        "acceptance/harness/source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a"
+      },
+      "bundleIdentity": {
+        "cfg-source-map.txt": "b11c6de44cfd8706e1bae400b0fbeb0ce957b4cfb26f1e0ba8e2ac83614c58db",
+        "cfg-BRANCH.txt": "767a9a8b2f848f6cca2afa900f72ab7d78afd5d3572dc8f2660efb9bf206f5c6",
+        "run-status.json": "be56113ae5a03a970a7bb0f15c36f949e1c82f4470c7b74dd4aeee137a2b9e49",
+        "producer-bundle.json": "9d59faf2c6c0f0ccfb9a289e58b0cc6ac3cbb1870aaa78fa2b5e1b7662a9a6d4"
+      },
+      "newVerdict": {
+        "run": "output",
+        "mode": "BRANCH",
+        "nodes": 12,
+        "edges": 14,
+        "inputs": 9,
+        "boundedPaths": 1,
+        "switchDispatchWitnesses": 0,
+        "goals": 4,
+        "witnessedGoals": 4,
+        "mcdcWitnesses": 0,
+        "status": "CONSISTENT_NOT_CERTIFIED"
+      },
+      "validationExitCode": 0
+    },
+    {
+      "historicalAttemptId": "d004-MCDC",
+      "historicalVerdict": "ERROR",
+      "sourceBundle": "acceptance/runs/experience-data-20261003-01/evaluation/d004-MCDC/output",
+      "checkerHashes": {
+        "acceptance/harness/validate_cfg_run.py": "1a22da7c2b7efbee7c61d5e9f253535b6e5edc3d8223ce3dcc2d696f1d0e3d43",
+        "acceptance/harness/source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a"
+      },
+      "bundleIdentity": {
+        "cfg-source-map.txt": "8f78b86824167bea9327b1357be6952b4c7e96a2e804c9ef74e7a276165bc2ee",
+        "cfg-MCDC.txt": "e501d38eea9f67d49fe60d1d32f8d7b54703a639e0a90a3c88ae587439d47202",
+        "run-status.json": "cacb980c5839bd516671e4d560480053b4fb8d70519d279ff5c52ced103c4d89",
+        "producer-bundle.json": "03c927ea71e0b41e868d68ebdb2d195b1848fb0390a2f201e8dbaf24dacd4fac"
+      },
+      "newVerdict": {
+        "run": "output",
+        "mode": "MCDC",
+        "nodes": 12,
+        "edges": 14,
+        "inputs": 9,
+        "boundedPaths": 1,
+        "switchDispatchWitnesses": 0,
+        "goals": 4,
+        "witnessedGoals": 4,
+        "mcdcWitnesses": 2,
+        "status": "CONSISTENT_NOT_CERTIFIED"
+      },
+      "validationExitCode": 0
+    },
+    {
+      "historicalAttemptId": "d005-BRANCH",
+      "historicalVerdict": "ERROR",
+      "sourceBundle": "acceptance/runs/experience-data-20261003-01/evaluation/d005-BRANCH/output",
+      "checkerHashes": {
+        "acceptance/harness/validate_cfg_run.py": "1a22da7c2b7efbee7c61d5e9f253535b6e5edc3d8223ce3dcc2d696f1d0e3d43",
+        "acceptance/harness/source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a"
+      },
+      "bundleIdentity": {
+        "cfg-source-map.txt": "ade7603cbbac195988f988ce99ed8158b76c3034e289d3d893c6a11a7883c11f",
+        "cfg-BRANCH.txt": "5635f445427a1f55714efff005197133581a0e8a3bc4266a06f7bca0315a11b0",
+        "run-status.json": "e7fdc5cb5b86a02834c77bdacec5d061c49e52e88b9a30040c75a7a323f0d139",
+        "producer-bundle.json": "dd799a266e818089b33010afb9ec4b1b0a4d8bfb0bc41ba0a83d1bc751c960f0"
+      },
+      "newVerdict": {
+        "run": "output",
+        "mode": "BRANCH",
+        "nodes": 21,
+        "edges": 27,
+        "inputs": 2,
+        "boundedPaths": 1,
+        "switchDispatchWitnesses": 0,
+        "goals": 6,
+        "witnessedGoals": 1,
+        "mcdcWitnesses": 0,
+        "status": "CONSISTENT_NOT_CERTIFIED"
+      },
+      "validationExitCode": 0
+    },
+    {
+      "historicalAttemptId": "d005-MCDC",
+      "historicalVerdict": "ERROR",
+      "sourceBundle": "acceptance/runs/experience-data-20261003-01/evaluation/d005-MCDC/output",
+      "checkerHashes": {
+        "acceptance/harness/validate_cfg_run.py": "1a22da7c2b7efbee7c61d5e9f253535b6e5edc3d8223ce3dcc2d696f1d0e3d43",
+        "acceptance/harness/source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a"
+      },
+      "bundleIdentity": {
+        "cfg-source-map.txt": "a1e07a782e461d50f1ebfafa4278697335b25d4e0f502f14eb50807ea2900903",
+        "cfg-MCDC.txt": "b5d9ea3ee1948d9f69e05acca5d0183a35e008128d8516ea02008ee585784ed3",
+        "run-status.json": "f4318ce8b750750bcaa237be601fb8554542e8bce4f151a8ac4323f2ceec9ab9",
+        "producer-bundle.json": "07d42c5aff2f211299f827281d1dbfc3212387bdbd8f22a499a7ee8a283d8d92"
+      },
+      "newVerdict": {
+        "run": "output",
+        "mode": "MCDC",
+        "nodes": 21,
+        "edges": 27,
+        "inputs": 2,
+        "boundedPaths": 1,
+        "switchDispatchWitnesses": 0,
+        "goals": 6,
+        "witnessedGoals": 1,
+        "mcdcWitnesses": 0,
+        "status": "CONSISTENT_NOT_CERTIFIED"
+      },
+      "validationExitCode": 0
+    }
+  ],
+  "consistent": 8,
+  "historicalErrorsUnchanged": true,
+  "coverageCredit": "Existing observed witnesses only; no new witness, no infeasibility proof or semantic certification"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "078b74df67c5471d805337912791d76f",
+  "filename": "RodCutting.java",
+  "sha256": "abadcf8b3d6d75f1ed03d18cfc5e2f16f6b02b9463e44d1533f6bf465b104849",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-7jksoixk/upload-078b74df67c5471d805337912791d76f/upload/RodCutting.java",
+  "methods": [
+    {
+      "signature": "RodCutting#cutRod([II)I",
+      "label": "RodCutting.cutRod(int[], int) → int",
+      "limitation": "UNSUPPORTED_M2: ThrowStatement @ 900"
+    }
+  ],
+  "diagnostics": []
+}

@@ -1,0 +1,1 @@
+{"schemaVersion":1,"roots":{"$outcome":{"type":"int[]","kind":"REFERENCE","id":"pool:1"},"LInsertionSort;.sort([I)[I#arr#0#0":{"type":"int[]","kind":"REFERENCE","id":"pool:1"}},"nodes":{"pool:1":{"type":"int[]","elements":[]}}}

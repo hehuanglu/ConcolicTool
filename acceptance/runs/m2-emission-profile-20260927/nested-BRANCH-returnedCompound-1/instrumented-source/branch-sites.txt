@@ -1,0 +1,2 @@
+scope=if,ternary,short-circuit,switch-selector;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/NestedEvaluationOrder.java:142	src/main/java/NestedEvaluationOrder.java	738	5

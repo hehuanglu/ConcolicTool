@@ -1,1 +1,0 @@
-class Example { static int value() { return 1; } }

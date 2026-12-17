@@ -1,0 +1,9 @@
+(declare-fun |LArrayForEachFixture;.control([I)I#values#0#0| () (_ BitVec 32))
+(declare-fun |LArrayForEachFixture;.control([I)I/reference-pool/1/length|
+             ()
+             (_ BitVec 32))
+(assert (or (= |LArrayForEachFixture;.control([I)I#values#0#0| #x00000000)
+    (= |LArrayForEachFixture;.control([I)I#values#0#0| #x00000001)))
+(assert (bvsge |LArrayForEachFixture;.control([I)I/reference-pool/1/length| #x00000000))
+(assert (bvsle |LArrayForEachFixture;.control([I)I/reference-pool/1/length| #x00000008))
+(assert (not (not (not (= |LArrayForEachFixture;.control([I)I#values#0#0| #x00000000)))))

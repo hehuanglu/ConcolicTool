@@ -1,4 +1,5 @@
 """Fresh build/test and CLI corpus replays, with protected evidence checks."""
+import argparse
 import json
 from pathlib import Path
 import shutil
@@ -6,7 +7,14 @@ import sys
 import run_m0 as h
 
 root=h.ROOT
-out=(root/sys.argv[1]).resolve()
+parser=argparse.ArgumentParser()
+parser.add_argument('output')
+parser.add_argument('--maven-repository',type=Path)
+parser.add_argument('--build-only',action='store_true',
+                    help='Run the full tests/boundary checks without starting the CLI matrix')
+args=parser.parse_args()
+out=(root/args.output).resolve()
+maven_repository=[] if args.maven_repository is None else ['-Dmaven.repo.local='+str(args.maven_repository.resolve())]
 if out.parent!=root/'acceptance/runs':raise ValueError('Use a new direct child of acceptance/runs')
 out.mkdir(); build=out/'build';build.mkdir()
 approval=json.loads((root/'acceptance/oracles/approval-v1.json').read_text())
@@ -25,19 +33,22 @@ protected=[('corpus','corpus'),('spike-results','spike'),
 baseline=out/'baseline'
 baseline.mkdir()
 for target,snapshot in protected:
-    run('snapshot-'+snapshot,[sys.executable,'-B',h.EVIDENCE,'snapshot',root/target,
-                              '--output',baseline/(snapshot+'.json')])
+    if not run('snapshot-'+snapshot,[sys.executable,'-B',h.EVIDENCE,'snapshot',root/target,
+                              '--output',baseline/(snapshot+'.json')]):
+        raise RuntimeError('Cannot preserve baseline; no build/engine run started')
 
 try:
     run('java',['java','-version']);run('maven',['mvn','-version']);run('git-diff',['git','diff','--binary'])
     cpfile=out/'classpath.txt'
-    passed=run('tests',['mvn','-o','-f',build/'pom.xml','test','dependency:build-classpath','-Dmdep.outputFile='+str(cpfile),
+    passed=run('tests',['mvn','-o',*maven_repository,'-f',build/'pom.xml','test','dependency:build-classpath','-Dmdep.outputFile='+str(cpfile),
                        '-Djcat.corpus='+str(root/'corpus'),'-Djcat.native='+str(native)],600)
+    if passed:
+        h.write(out/'dependency-hashes.json',{str(p):h.sha(p) for p in [Path(x) for x in cpfile.read_text().strip().split(':')]+[native/'libz3.dylib',native/'libz3java.dylib']})
     if (build/'target/surefire-reports').exists():shutil.copytree(build/'target/surefire-reports',out/'surefire-reports')
     classes=out/'domain-classes';classes.mkdir()
-    run('domain-compile',['javac','--release','11','-proc:none','-cp',classes,'-d',classes,*sorted((build/'src/main/java/jcat/domain').glob('*.java'))])
+    run('domain-compile',['javac','--release','11','-proc:none','-cp',classes,'-d',classes,*sorted((build/'src/main/java/jcat/domain').rglob('*.java'))])
     run('domain-scan',[sys.executable,'-B',root/'skills/jcat-semantic-change/scripts/check_boundaries.py',build/'src/main/java/jcat/domain'])
-    if passed:
+    if passed and not args.build_only:
         cp=str(build/'target/classes')+':'+cpfile.read_text().strip()
         cases=json.loads((root/'acceptance/oracles/candidates.json').read_text())['cases']
         signatures={'primitive-basic':'PrimitiveBasic#classify(IZ)I','primitive-overflow':'PrimitiveOverflow#overflow(I)I',
@@ -59,7 +70,6 @@ try:
                 name='narrow-'+method+'-'+str(repeat)
                 run('cli-'+name,['java','-cp',cp,'jcat.cli.PrimitiveCheck',prepared,source,
                     'NarrowingExpressions#'+method+'(I)I',out/name,native],90)
-        h.write(out/'dependency-hashes.json',{str(p):h.sha(p) for p in [Path(x) for x in cpfile.read_text().strip().split(':')]+[native/'libz3.dylib',native/'libz3java.dylib']})
         prepared=out/'fixture-storage'; source=prepared/'src/main/java';source.mkdir(parents=True)
         shutil.copyfile(root/'acceptance/fixtures/NarrowStorage.java',source/'NarrowStorage.java')
         h.write(prepared/'source-inventory.json',{'NarrowStorage.java':h.sha(source/'NarrowStorage.java')})
@@ -94,10 +104,25 @@ try:
                     name='cfg-'+mode+'-'+method+'-'+str(repeat)
                     run('cli-'+name,['java','-cp',cp,'jcat.cli.PrimitiveCheck',prepared,source,
                         'CfgControls#'+method+'(I)I',out/name,native,mode],90)
+        for fixture,prefix,methods in [
+            ('NestedEvaluationOrder','nested',['returnedAssignment','compoundAssignment','promotion','divisionOrder','narrowing','returnedCompound']),
+            ('BoundedQueue','queue',['value','exception']),
+            ('ConditionConsumers','condition',['ifLeaf','whileCondition','doCondition','forCondition','selector','conditionException',
+                                               'incompleteDecision','ternaryCondition','logicalNegation','nestedLogical'])]:
+            prepared=out/('fixture-'+prefix);source=prepared/'src/main/java';source.mkdir(parents=True)
+            shutil.copyfile(root/'acceptance/fixtures'/str(fixture+'.java'),source/str(fixture+'.java'))
+            h.write(prepared/'source-inventory.json',{fixture+'.java':h.sha(source/str(fixture+'.java'))})
+            for mode in ['BRANCH','MCDC']:
+                for method in methods:
+                    for repeat in [1,2]:
+                        name=prefix+'-'+mode+'-'+method+'-'+str(repeat)
+                        run('cli-'+name,['java','-cp',cp,'jcat.cli.PrimitiveCheck',prepared,source,
+                            fixture+'#'+method+'(I)I',out/name,native,mode],90)
 finally:
     for target,snapshot in protected:
         run('preserve-'+snapshot,[sys.executable,'-B',h.EVIDENCE,'verify',root/target,baseline/(snapshot+'.json')])
     h.write(out/'source-hashes.json',{str(p.relative_to(build)):h.sha(p) for p in sorted((build/'src').rglob('*')) if p.is_file()})
-    h.write(out/'summary.json',dict(checks=checks,harnessSha256=h.sha(Path(__file__)),fullM2='INCOMPLETE'))
+    h.write(out/'summary.json',dict(checks=checks,harnessSha256=h.sha(Path(__file__)),
+                                 executionScope='BUILD_ONLY' if args.build_only else 'FULL_PROFILE',fullM2='INCOMPLETE'))
 print(json.dumps(checks,indent=2))
 sys.exit(0 if all(c['exitCode']==0 for c in checks) else 1)

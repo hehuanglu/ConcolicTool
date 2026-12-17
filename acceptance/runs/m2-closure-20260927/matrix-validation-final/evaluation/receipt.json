@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/validate_arithmetic_trace.py",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-full-profile-20260927",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/matrix-validation-final/evaluation.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1790459978.4983099,
+  "durationSeconds": 1.119497299194336,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

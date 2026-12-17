@@ -1,7 +1,0 @@
-{
-  "check": "snapshot",
-  "verdict": "CAPTURED",
-  "output": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/baseline/manifest.json",
-  "sha256": "84a5f58ac8fa64c3a85c0103557297521d47e3e211bfefeb52aabacfeb66496e",
-  "files": 1
-}

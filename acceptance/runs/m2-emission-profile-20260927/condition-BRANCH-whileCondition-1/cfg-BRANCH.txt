@@ -1,0 +1,41 @@
+coverage=BRANCH
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/ConditionConsumers.java:56/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/ConditionConsumers.java:56/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=src/main/java/ConditionConsumers.java:56/cfg-throw/0/cfg/BRANCH/throw
+NODE	src/main/java/ConditionConsumers.java:56/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/ConditionConsumers.java	300	97	src/main/java/ConditionConsumers.java:56	cfg-entry
+EDGE	src/main/java/ConditionConsumers.java:56/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/ConditionConsumers.java:56/cfg-entry/0/cfg/BRANCH/entry	src/main/java/ConditionConsumers.java:59/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:56/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/ConditionConsumers.java	300	97	src/main/java/ConditionConsumers.java:56	cfg-exit
+NODE	src/main/java/ConditionConsumers.java:56/cfg-throw/0/cfg/BRANCH/throw	THROW	src/main/java/ConditionConsumers.java	300	97	src/main/java/ConditionConsumers.java:56	cfg-throw
+NODE	src/main/java/ConditionConsumers.java:59/cfg/BRANCH/eval	EVAL	src/main/java/ConditionConsumers.java	314	3	src/main/java/ConditionConsumers.java:59	source
+EDGE	src/main/java/ConditionConsumers.java:59/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:59/cfg/BRANCH/eval	src/main/java/ConditionConsumers.java:62/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:62/cfg/BRANCH/eval	EVAL	src/main/java/ConditionConsumers.java	319	3	src/main/java/ConditionConsumers.java:62	source
+EDGE	src/main/java/ConditionConsumers.java:62/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:62/cfg/BRANCH/eval	src/main/java/ConditionConsumers.java:66/expression-value/4/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:65/cfg/BRANCH/while	LOOP	src/main/java/ConditionConsumers.java	332	37	src/main/java/ConditionConsumers.java:65	source
+DECISION_SITE	src/main/java/ConditionConsumers.java:65/cfg/BRANCH/while	src/main/java/ConditionConsumers.java:65
+EDGE	src/main/java/ConditionConsumers.java:65/cfg/BRANCH/while/edge/TRUE/0	src/main/java/ConditionConsumers.java:65/cfg/BRANCH/while	src/main/java/ConditionConsumers.java:77/cfg/BRANCH/eval	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/ConditionConsumers.java:65/cfg/BRANCH/while/edge/FALSE/1	src/main/java/ConditionConsumers.java:65/cfg/BRANCH/while	src/main/java/ConditionConsumers.java:82/cfg/BRANCH/return	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/ConditionConsumers.java:65/while.back/0/cfg/BRANCH/back	JUMP	src/main/java/ConditionConsumers.java	332	37	src/main/java/ConditionConsumers.java:65	while.back
+EDGE	src/main/java/ConditionConsumers.java:65/while.back/0/cfg/BRANCH/back/edge/BACK/0	src/main/java/ConditionConsumers.java:65/while.back/0/cfg/BRANCH/back	src/main/java/ConditionConsumers.java:66/expression-value/4/cfg/BRANCH/eval	BACK	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:66/expression-value/0/cfg/BRANCH/eval	EVAL	src/main/java/ConditionConsumers.java	338	13	src/main/java/ConditionConsumers.java:66	expression-value
+EDGE	src/main/java/ConditionConsumers.java:66/expression-value/0/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:66/expression-value/0/cfg/BRANCH/eval	src/main/java/ConditionConsumers.java:65/cfg/BRANCH/while	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:66/expression-value/1/cfg/BRANCH/eval	EVAL	src/main/java/ConditionConsumers.java	338	13	src/main/java/ConditionConsumers.java:66	expression-value
+EDGE	src/main/java/ConditionConsumers.java:66/expression-value/1/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:66/expression-value/1/cfg/BRANCH/eval	src/main/java/ConditionConsumers.java:66/expression-value/0/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:66/expression-value/2/cfg/BRANCH/eval	EVAL	src/main/java/ConditionConsumers.java	338	13	src/main/java/ConditionConsumers.java:66	expression-value
+EDGE	src/main/java/ConditionConsumers.java:66/expression-value/2/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:66/expression-value/2/cfg/BRANCH/eval	src/main/java/ConditionConsumers.java:66/expression-value/1/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:66/expression-value/3/cfg/BRANCH/eval	EVAL	src/main/java/ConditionConsumers.java	338	13	src/main/java/ConditionConsumers.java:66	expression-value
+EDGE	src/main/java/ConditionConsumers.java:66/expression-value/3/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:66/expression-value/3/cfg/BRANCH/eval	src/main/java/ConditionConsumers.java:66/expression-value/1/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:66/expression-value/4/cfg/BRANCH/eval	EVAL	src/main/java/ConditionConsumers.java	338	13	src/main/java/ConditionConsumers.java:66	expression-value
+EDGE	src/main/java/ConditionConsumers.java:66/expression-value/4/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:66/expression-value/4/cfg/BRANCH/eval	src/main/java/ConditionConsumers.java:68/cfg/BRANCH/ternary-condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:68/cfg/BRANCH/ternary-condition	DECISION	src/main/java/ConditionConsumers.java	339	9	src/main/java/ConditionConsumers.java:68	source
+DECISION_SITE	src/main/java/ConditionConsumers.java:68/cfg/BRANCH/ternary-condition	src/main/java/ConditionConsumers.java:68
+EDGE	src/main/java/ConditionConsumers.java:68/cfg/BRANCH/ternary-condition/edge/TRUE/0	src/main/java/ConditionConsumers.java:68/cfg/BRANCH/ternary-condition	src/main/java/ConditionConsumers.java:66/expression-value/2/cfg/BRANCH/eval	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/ConditionConsumers.java:68/cfg/BRANCH/ternary-condition/edge/FALSE/1	src/main/java/ConditionConsumers.java:68/cfg/BRANCH/ternary-condition	src/main/java/ConditionConsumers.java:66/expression-value/3/cfg/BRANCH/eval	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/ConditionConsumers.java:77/cfg/BRANCH/eval	EVAL	src/main/java/ConditionConsumers.java	354	5	src/main/java/ConditionConsumers.java:77	source
+EDGE	src/main/java/ConditionConsumers.java:77/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/ConditionConsumers.java:77/cfg/BRANCH/eval	src/main/java/ConditionConsumers.java:81/cfg/BRANCH/continue	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:81/cfg/BRANCH/continue	JUMP	src/main/java/ConditionConsumers.java	359	9	src/main/java/ConditionConsumers.java:81	source
+EDGE	src/main/java/ConditionConsumers.java:81/cfg/BRANCH/continue/edge/CONTINUE/0	src/main/java/ConditionConsumers.java:81/cfg/BRANCH/continue	src/main/java/ConditionConsumers.java:66/expression-value/4/cfg/BRANCH/eval	CONTINUE	null	goal=false	decisionOutcome=null
+NODE	src/main/java/ConditionConsumers.java:82/cfg/BRANCH/return	RETURN	src/main/java/ConditionConsumers.java	378	13	src/main/java/ConditionConsumers.java:82	source
+EDGE	src/main/java/ConditionConsumers.java:82/cfg/BRANCH/return/edge/RETURN/0	src/main/java/ConditionConsumers.java:82/cfg/BRANCH/return	src/main/java/ConditionConsumers.java:56/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/ConditionConsumers.java:65/loop-decision	src/main/java/ConditionConsumers.java:77/cfg/BRANCH/eval	src/main/java/ConditionConsumers.java:82/cfg/BRANCH/return	src/main/java/ConditionConsumers.java:65/cfg/BRANCH/while
+DECISION_GROUP	src/main/java/ConditionConsumers.java:68/expression-decision	src/main/java/ConditionConsumers.java:66/expression-value/2/cfg/BRANCH/eval	src/main/java/ConditionConsumers.java:66/expression-value/3/cfg/BRANCH/eval	src/main/java/ConditionConsumers.java:68/cfg/BRANCH/ternary-condition

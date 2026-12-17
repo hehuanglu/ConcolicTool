@@ -1,0 +1,6 @@
+src/main/java/ConditionConsumers.java:227/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:230/cfg/BRANCH/condition/edge/FALSE/1
+src/main/java/ConditionConsumers.java:229/expression-logical-false/1/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:228/cfg/BRANCH/if/edge/FALSE/1
+src/main/java/ConditionConsumers.java:228/decision-outcome-false/0/cfg/BRANCH/outcome-false/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:243/cfg/BRANCH/return/edge/RETURN/0

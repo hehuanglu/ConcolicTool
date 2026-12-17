@@ -1,0 +1,18 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/bounded-source-oracle/classes",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/bounded-source-oracle/BoundedQueue.java",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/bounded-source-oracle/Oracle.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1790458806.846574,
+  "durationSeconds": 0.8908419609069824,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

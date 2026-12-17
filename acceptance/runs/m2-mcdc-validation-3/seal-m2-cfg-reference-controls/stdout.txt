@@ -1,7 +1,0 @@
-{
-  "check": "snapshot",
-  "verdict": "CAPTURED",
-  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-validation-3/m2-cfg-reference-controls-seal.json",
-  "sha256": "e0ef1e422ef5bf69b422ead3444d833955625ab037ed498a7a9d2fe38aadb877",
-  "files": 19
-}

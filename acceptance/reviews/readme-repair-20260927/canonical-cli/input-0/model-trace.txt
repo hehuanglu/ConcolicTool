@@ -1,0 +1,11 @@
+src/main/java/demo/Calculator.java:17/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/demo/Calculator.java:18/cfg/BRANCH/if
+src/main/java/demo/Calculator.java:19
+src/main/java/demo/Calculator.java:20
+src/main/java/demo/Calculator.java:18/decision-outcome-true/0/cfg/BRANCH/outcome-true
+src/main/java/demo/Calculator.java:21/cfg/BRANCH/return
+src/main/java/demo/Calculator.java:22
+src/main/java/demo/Calculator.java:17/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/demo/Calculator.java:20/boolean-value/0=false:(BOOL var:Ldemo/Calculator;.classify(IZ)I#enabled#0#1)
+src/main/java/demo/Calculator.java:19/boolean-value/0=true:(BOOL ! [(BOOL var:Ldemo/Calculator;.classify(IZ)I#enabled#0#1)])
+src/main/java/demo/Calculator.java:18=true:(BOOL ! [(BOOL var:Ldemo/Calculator;.classify(IZ)I#enabled#0#1)])

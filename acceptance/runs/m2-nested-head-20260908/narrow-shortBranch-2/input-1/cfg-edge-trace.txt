@@ -1,4 +1,0 @@
-src/main/java/NarrowingExpressions.java:31/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
-src/main/java/NarrowingExpressions.java:32/expression-value/2/cfg/BRANCH/return/edge/NORMAL/0
-src/main/java/NarrowingExpressions.java:33/cfg/BRANCH/ternary-condition/edge/TRUE/0
-src/main/java/NarrowingExpressions.java:32/expression-value/0/cfg/BRANCH/return/edge/RETURN/0

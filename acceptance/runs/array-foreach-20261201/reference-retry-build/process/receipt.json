@@ -1,0 +1,20 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-Dmaven.repo.local=/tmp/jcat-string-search.88io7O/maven-cache",
+    "-f",
+    "/tmp/jcat-array-foreach.hxiVhP/retry-build/pom.xml",
+    "-Dtest=ReferenceSliceTest#listEmptyNullUnboxingDualAndAliasReplay",
+    "-Djcat.checkpoint.evidence=/tmp/jcat-array-foreach.hxiVhP/reference-retry-build",
+    "-Djcat.corpus=/Users/hahoangloc/Working/ConcolicTool/corpus",
+    "-Djcat.native=/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+    "test"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1796122410.3810308,
+  "durationSeconds": 23.28573226928711,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

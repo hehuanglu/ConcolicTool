@@ -1,0 +1,1 @@
+[(BOOL ! [(BOOL ! [(BOOL > [(INT32 var:LSample;.f(I)I#x#0#0), (INT32 const:0)])])])]

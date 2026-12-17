@@ -1,0 +1,4 @@
+0	src/main/java/ConditionConsumers.java:278/short-circuit/1=true
+1	src/main/java/ConditionConsumers.java:285=true
+2	src/main/java/ConditionConsumers.java:285/mcdc-condition/0=true
+3	src/main/java/ConditionConsumers.java:277=true

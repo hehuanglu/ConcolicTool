@@ -1,0 +1,2 @@
+demo.Calculator#classify(IZ)I
+snapshot=16ba4b771fb9f0b201c676c4abbd80b46b2222b82ab5cd3b73c5c471d29596a2

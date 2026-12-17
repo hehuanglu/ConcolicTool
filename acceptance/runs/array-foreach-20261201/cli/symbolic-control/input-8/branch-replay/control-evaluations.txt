@@ -1,0 +1,2 @@
+0	src/main/java/ArrayForEachFixture.java:154=false
+1	src/main/java/ArrayForEachFixture.java:159=false

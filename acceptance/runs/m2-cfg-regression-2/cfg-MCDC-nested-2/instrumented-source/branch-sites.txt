@@ -1,7 +1,0 @@
-scope=if,ternary,short-circuit,switch-selector;coverage=MCDC;constant-controls-excluded;not-full-coverage
-src/main/java/CfgControls.java:202	src/main/java/CfgControls.java	959	1
-src/main/java/CfgControls.java:206	src/main/java/CfgControls.java	990	3
-SWITCH_ALTERNATIVE	src/main/java/CfgControls.java:202/switch-case/0
-SWITCH_ALTERNATIVE	src/main/java/CfgControls.java:202/switch-case/1
-SWITCH_ALTERNATIVE	src/main/java/CfgControls.java:206/switch-case/0
-SWITCH_ALTERNATIVE	src/main/java/CfgControls.java:206/switch-case/1

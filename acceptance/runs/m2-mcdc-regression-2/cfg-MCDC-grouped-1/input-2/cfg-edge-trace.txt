@@ -1,7 +1,0 @@
-src/main/java/CfgControls.java:83/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
-src/main/java/CfgControls.java:86/cfg/MCDC/eval/edge/NORMAL/0
-src/main/java/CfgControls.java:89/cfg/MCDC/switch/edge/CASE/1
-src/main/java/CfgControls.java:94/cfg/MCDC/case/edge/NORMAL/0
-src/main/java/CfgControls.java:96/cfg/MCDC/eval/edge/NORMAL/0
-src/main/java/CfgControls.java:100/cfg/MCDC/break/edge/BREAK/0
-src/main/java/CfgControls.java:106/cfg/MCDC/return/edge/RETURN/0

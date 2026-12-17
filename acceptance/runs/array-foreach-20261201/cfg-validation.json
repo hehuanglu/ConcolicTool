@@ -1,0 +1,23 @@
+{
+  "checks": [],
+  "errors": [
+    {
+      "run": "mixed-branch",
+      "error": "AssertionError('IMPLICIT_ARRAY_LOOP_TRACE_SCOPE')"
+    },
+    {
+      "run": "mixed-mcdc",
+      "error": "AssertionError('IMPLICIT_ARRAY_LOOP_TRACE_SCOPE')"
+    },
+    {
+      "run": "symbolic-control",
+      "error": "AssertionError('IMPLICIT_ARRAY_LOOP_TRACE_SCOPE')"
+    }
+  ],
+  "scope": "Saved CFG, selected Java control events, and observed masking MC/DC witness pairs; not full CFG or infeasibility certification",
+  "sourceSpanContract": "RAW_UTF8_JDT_UTF16_V1",
+  "checkerHashes": {
+    "validate_cfg_run.py": "04c400933a1757b1cfaf1ea90c1023b0ec36aa10a8e5162f96365075bb680893",
+    "source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a"
+  }
+}

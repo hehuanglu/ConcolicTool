@@ -1,0 +1,16 @@
+STMT src/main/java/DefiniteAssignment.java:164 block
+STMT src/main/java/DefiniteAssignment.java:165 for
+EXPR src/main/java/DefiniteAssignment.java:165/for.condition.true/0 BOOL literal  1 storage=boolean
+STMT src/main/java/DefiniteAssignment.java:165/for.init/0 block
+STMT src/main/java/DefiniteAssignment.java:166 block
+STMT src/main/java/DefiniteAssignment.java:167 if
+EXPR src/main/java/DefiniteAssignment.java:168 BOOL >  0 storage=boolean
+EXPR src/main/java/DefiniteAssignment.java:169 INT32 variable LDefiniteAssignment;.implicitFor(I)I#x#0#0 0 storage=int
+EXPR src/main/java/DefiniteAssignment.java:170 INT32 literal  0 storage=int
+STMT src/main/java/DefiniteAssignment.java:171 break
+STMT src/main/java/DefiniteAssignment.java:167/else.empty/0 block
+STMT src/main/java/DefiniteAssignment.java:172 return
+EXPR src/main/java/DefiniteAssignment.java:173 INT32 literal  0 storage=int
+STMT src/main/java/DefiniteAssignment.java:165/for.update/0 block
+STMT src/main/java/DefiniteAssignment.java:174 return
+EXPR src/main/java/DefiniteAssignment.java:175 INT32 variable LDefiniteAssignment;.implicitFor(I)I#x#0#0 0 storage=int

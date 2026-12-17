@@ -1,0 +1,4 @@
+BOOLEAN_VALUE	src/main/java/CfgControls.java:153/boolean-value/0=false
+CONTROL	src/main/java/CfgControls.java:152/short-circuit/1=false
+CONTROL	src/main/java/CfgControls.java:149/short-circuit/1=true
+CONTROL	src/main/java/CfgControls.java:148=true

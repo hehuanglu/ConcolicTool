@@ -1,8 +1,0 @@
-javac
---release
-11
--proc:none
--d
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-long-green/primitive-overflow-2/input-1/classes
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-long-green/primitive-overflow-2/snapshot/src/main/java/PrimitiveOverflow.java
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-long-green/primitive-overflow-2/input-1/JcatReplay.java

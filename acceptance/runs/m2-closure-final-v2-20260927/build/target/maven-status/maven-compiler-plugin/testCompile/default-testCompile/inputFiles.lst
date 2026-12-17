@@ -1,0 +1,15 @@
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/solver/NativeLifecycleTest.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/cli/PrimitiveBundleTest.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/frontend/JdtFrontendTest.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/cli/StageReportingTest.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/domain/DefiniteAssignmentTraceTest.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/cli/BranchTraceTest.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/domain/BooleanTraceTest.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/domain/NumericCompositionTest.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/domain/PrimitiveSliceTest.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/domain/BranchReplayTest.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/domain/CfgTest.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/domain/PrimitiveCodecTest.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/domain/ArithmeticTraceTest.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/domain/LongSliceTest.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/src/test/java/jcat/domain/UninitializedLocalTest.java

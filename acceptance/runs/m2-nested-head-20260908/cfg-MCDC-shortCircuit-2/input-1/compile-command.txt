@@ -1,8 +1,0 @@
-javac
---release
-11
--proc:none
--d
-/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/cfg-MCDC-shortCircuit-2/input-1/classes
-/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/cfg-MCDC-shortCircuit-2/snapshot/src/main/java/CfgControls.java
-/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-nested-head-20260908/cfg-MCDC-shortCircuit-2/input-1/JcatReplay.java

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-Dmaven.repo.local=/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/dependency-cache",
+    "-f",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/build/pom.xml",
+    "test",
+    "dependency:build-classpath",
+    "-Dmdep.outputFile=/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-final-v2-20260927/classpath.txt",
+    "-Djcat.corpus=/Users/hahoangloc/Working/ConcolicTool/corpus",
+    "-Djcat.native=/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1790458514.733709,
+  "durationSeconds": 410.2102789878845,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

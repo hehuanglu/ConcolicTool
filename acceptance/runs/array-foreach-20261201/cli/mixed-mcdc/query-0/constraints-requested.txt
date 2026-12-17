@@ -1,0 +1,1 @@
+[(BOOL ! [(BOOL != [(INT32 const:-100000), (INT32 const:0)])])]

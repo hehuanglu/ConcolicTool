@@ -1,8 +1,0 @@
-Exception in thread "main" java.io.IOException: JAVA_COMPILE_FAILED: /Users/hahoangloc/Working/JCAT/acceptance/runs/m2-stages-controls/inaccessible/input-0
-	at jcat.driver.JavaReplay.command(JavaReplay.java:79)
-	at jcat.driver.JavaReplay.verify(JavaReplay.java:45)
-	at jcat.cli.PrimitiveCheck.lambda$execute$4(PrimitiveCheck.java:63)
-	at jcat.domain.ConcolicExplorer.explore(ConcolicExplorer.java:43)
-	at jcat.cli.PrimitiveCheck.execute(PrimitiveCheck.java:60)
-	at jcat.cli.PrimitiveCheck.run(PrimitiveCheck.java:26)
-	at jcat.cli.PrimitiveCheck.main(PrimitiveCheck.java:16)

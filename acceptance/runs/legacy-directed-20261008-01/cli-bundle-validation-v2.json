@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "run": "legacy-coverage-directed",
+      "artifacts": 217,
+      "semanticFiles": 138,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "prefix-negation",
+      "artifacts": 310,
+      "semanticFiles": 207,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    }
+  ],
+  "runs": 2,
+  "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+}

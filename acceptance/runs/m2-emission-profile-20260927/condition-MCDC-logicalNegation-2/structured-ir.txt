@@ -1,0 +1,18 @@
+STMT src/main/java/ConditionConsumers.java:276 block
+STMT src/main/java/ConditionConsumers.java:277 if
+EXPR src/main/java/ConditionConsumers.java:278 BOOL &&  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:279 BOOL unary!  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:281 BOOL >  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:282 INT32 variable LConditionConsumers;.logicalNegation(I)I#x#0#0 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:283 INT32 literal  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:285 BOOL ?:  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:286 BOOL <  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:287 INT32 variable LConditionConsumers;.logicalNegation(I)I#x#0#0 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:288 INT32 literal  2 storage=int
+EXPR src/main/java/ConditionConsumers.java:289 BOOL literal  1 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:290 BOOL literal  0 storage=boolean
+STMT src/main/java/ConditionConsumers.java:291 return
+EXPR src/main/java/ConditionConsumers.java:292 INT32 literal  7 storage=int
+STMT src/main/java/ConditionConsumers.java:277/else.empty/0 block
+STMT src/main/java/ConditionConsumers.java:293 return
+EXPR src/main/java/ConditionConsumers.java:294 INT32 literal  9 storage=int

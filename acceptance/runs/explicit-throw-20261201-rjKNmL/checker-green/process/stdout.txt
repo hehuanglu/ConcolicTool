@@ -1,0 +1,46 @@
+{
+  "BRANCH": {
+    "cfg": {
+      "run": "out-BRANCH",
+      "mode": "BRANCH",
+      "nodes": 12,
+      "edges": 12,
+      "inputs": 3,
+      "boundedPaths": 0,
+      "switchDispatchWitnesses": 0,
+      "goals": 4,
+      "witnessedGoals": 4,
+      "mcdcWitnesses": 0,
+      "status": "CONSISTENT_NOT_CERTIFIED"
+    },
+    "stages": {
+      "path": "acceptance/runs/explicit-throw-20261201-rjKNmL/out-BRANCH/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    }
+  },
+  "MCDC": {
+    "cfg": {
+      "run": "out-MCDC",
+      "mode": "MCDC",
+      "nodes": 12,
+      "edges": 12,
+      "inputs": 3,
+      "boundedPaths": 0,
+      "switchDispatchWitnesses": 0,
+      "goals": 4,
+      "witnessedGoals": 4,
+      "mcdcWitnesses": 2,
+      "status": "CONSISTENT_NOT_CERTIFIED"
+    },
+    "stages": {
+      "path": "acceptance/runs/explicit-throw-20261201-rjKNmL/out-MCDC/run-status.json",
+      "process": "PASS",
+      "inputs": 3,
+      "queries": 8,
+      "verdict": "CONSISTENT_NOT_CERTIFIED"
+    }
+  }
+}

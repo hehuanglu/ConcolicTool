@@ -1,0 +1,9 @@
+BOOLEAN_VALUE	src/main/java/ConditionConsumers.java:309/boolean-value/0=true
+CONTROL	src/main/java/ConditionConsumers.java:308/short-circuit/1=true
+BOOLEAN_VALUE	src/main/java/ConditionConsumers.java:312/boolean-value/0=true
+CONTROL	src/main/java/ConditionConsumers.java:312/mcdc-condition/0=true
+CONTROL	src/main/java/ConditionConsumers.java:307/short-circuit/1=true
+BOOLEAN_VALUE	src/main/java/ConditionConsumers.java:317/boolean-value/0=true
+CONTROL	src/main/java/ConditionConsumers.java:316=true
+CONTROL	src/main/java/ConditionConsumers.java:316/mcdc-condition/0=true
+CONTROL	src/main/java/ConditionConsumers.java:305=true

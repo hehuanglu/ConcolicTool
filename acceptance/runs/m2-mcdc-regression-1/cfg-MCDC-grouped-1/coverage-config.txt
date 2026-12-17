@@ -1,4 +1,0 @@
-coverage=MCDC
-scope=statement-CFG;expression-trees
-mcdcPairs=NOT_IMPLEMENTED
-noMatchWithoutDefault=EXECUTION_ONLY

@@ -1,0 +1,13 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java:27	String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java	302	14
+String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java:33/boolean-value/0	String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java	302	14
+String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java:53/operator/1/divisor-nonzero/0	String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java	449	1
+String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java:63/operator/1/divisor-nonzero/0	String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java	489	1
+String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java:69	String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java	535	12
+String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java:70/boolean-value/0	String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java	535	12
+String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java:80	String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java	657	12
+String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java:81/boolean-value/0	String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java	657	12
+String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java:91	String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java	779	12
+String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java:92/boolean-value/0	String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java	779	12
+String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java:102	String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java	902	12
+String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java:103/boolean-value/0	String.GeeksForGeeks/java/ShortestPath2PrintAStringOnScreen.java	902	12

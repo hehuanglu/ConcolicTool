@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "kind": "DECLARED_INPUT_CAPTURE_NOT_CERTIFIED",
+  "repository": "/Users/hahoangloc/Working/ConcolicTool",
+  "command": [
+    "python3",
+    "-B",
+    "acceptance/harness/test_replay_contract.py"
+  ],
+  "before": {
+    "acceptance/harness/test_replay_contract.py": "d48401982c60ea79ff8164e04e506099fe7c46850b9c9787618114e53444557d",
+    "acceptance/harness/validate_replay_contract.py": "8d7a7af5c9682b3ca26805e1b1d1363f666d6133758c8ad6b1e2bddc24aa2313",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+  },
+  "after": {
+    "acceptance/harness/test_replay_contract.py": "d48401982c60ea79ff8164e04e506099fe7c46850b9c9787618114e53444557d",
+    "acceptance/harness/validate_replay_contract.py": "8d7a7af5c9682b3ca26805e1b1d1363f666d6133758c8ad6b1e2bddc24aa2313",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+  },
+  "changedDuringRun": [],
+  "process": {
+    "command": [
+      "python3",
+      "-B",
+      "acceptance/harness/test_replay_contract.py"
+    ],
+    "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+    "startedEpoch": 1796123598.475146,
+    "durationSeconds": 0.1295769214630127,
+    "exitCode": 0,
+    "timedOut": false,
+    "interrupted": false
+  },
+  "captureError": null,
+  "status": "CAPTURED"
+}

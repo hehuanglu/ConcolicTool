@@ -1,4 +1,0 @@
-d7afd0d4f069c653495f398913c701fbca84a6cc84b649a72f219ccf01747f21
-java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
-root:src/main/java
-src/main/java/CfgControls.java:6112162281392504969fd84b5fbf4c322644e28d013adf3035e2c51122018d0c

@@ -1,0 +1,6 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=NOT_APPLICABLE
+src/main/java/demo/Calculator.java:18/cfg/BRANCH/if/edge/TRUE/0	WITNESSED
+src/main/java/demo/Calculator.java:18/cfg/BRANCH/if/edge/FALSE/1	WITNESSED
+src/main/java/demo/Calculator.java:24/cfg/BRANCH/ternary-condition/edge/TRUE/0	WITNESSED
+src/main/java/demo/Calculator.java:24/cfg/BRANCH/ternary-condition/edge/FALSE/1	WITNESSED

@@ -1,0 +1,13 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+Array.TheAlgorithms/java/CountNiceSubarrays.java:56	Array.TheAlgorithms/java/CountNiceSubarrays.java	1371	9
+Array.TheAlgorithms/java/CountNiceSubarrays.java:62/boolean-value/0	Array.TheAlgorithms/java/CountNiceSubarrays.java	1371	9
+Array.TheAlgorithms/java/CountNiceSubarrays.java:69/mcdc-condition/0	Array.TheAlgorithms/java/CountNiceSubarrays.java	1472	22
+Array.TheAlgorithms/java/CountNiceSubarrays.java:69/boolean-value/0	Array.TheAlgorithms/java/CountNiceSubarrays.java	1472	22
+Array.TheAlgorithms/java/CountNiceSubarrays.java:82/mcdc-condition/0	Array.TheAlgorithms/java/CountNiceSubarrays.java	1709	12
+Array.TheAlgorithms/java/CountNiceSubarrays.java:82/boolean-value/0	Array.TheAlgorithms/java/CountNiceSubarrays.java	1709	12
+Array.TheAlgorithms/java/CountNiceSubarrays.java:96/mcdc-condition/0	Array.TheAlgorithms/java/CountNiceSubarrays.java	1984	13
+Array.TheAlgorithms/java/CountNiceSubarrays.java:96/boolean-value/0	Array.TheAlgorithms/java/CountNiceSubarrays.java	1984	13
+Array.TheAlgorithms/java/CountNiceSubarrays.java:101/mcdc-condition/0	Array.TheAlgorithms/java/CountNiceSubarrays.java	2199	15
+Array.TheAlgorithms/java/CountNiceSubarrays.java:101/boolean-value/0	Array.TheAlgorithms/java/CountNiceSubarrays.java	2199	15
+Array.TheAlgorithms/java/CountNiceSubarrays.java:117	Array.TheAlgorithms/java/CountNiceSubarrays.java	2372	21
+Array.TheAlgorithms/java/CountNiceSubarrays.java:118/boolean-value/0	Array.TheAlgorithms/java/CountNiceSubarrays.java	2372	21

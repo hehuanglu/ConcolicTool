@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "kind": "DOCUMENT_DELTA_NOT_READ_PROOF",
+  "capturedEpoch": 1796121872.629395,
+  "repository": "/Users/hahoangloc/Working/ConcolicTool",
+  "previous": "acceptance/runs/array-foreach-20261201/docs",
+  "changed": [
+    "JAVA_SEMANTICS_PROFILE.md"
+  ],
+  "removed": [],
+  "unchanged": [
+    "ACCEPTANCE_CRITERIA.md",
+    "AGENTS.md",
+    "FINAL_APPROVAL.md",
+    "IMPLEMENTATION_PLAN.md",
+    "M2_CONTEXT_HANDOFF.md",
+    "PROPOSED_ARCHITECTURE.md",
+    "TOOLCHAIN.md",
+    "VALIDATION_INDEX.md",
+    "acceptance/M2_WORKFLOW.md",
+    "references/README.md",
+    "skills/jcat-evidence-validation/SKILL.md",
+    "skills/jcat-semantic-change/SKILL.md"
+  ],
+  "hashes": {
+    "FINAL_APPROVAL.md": "9966586869bdb5485b9ab35d29a9f635e27d8aac12b35f611d6bde9792bded84",
+    "AGENTS.md": "1a763c75290bd2e3343257986e8f7ab0201f1b3cbcc215562af6ca609e81dbbd",
+    "VALIDATION_INDEX.md": "50787fd830aa67693dd5f1846db68b59fb70f2427c67ce49a7062ef431857deb",
+    "JAVA_SEMANTICS_PROFILE.md": "98030839b7b600f8cf0efc4ab90804c442fce381fb100bbe14f3418ce1508ff4",
+    "TOOLCHAIN.md": "2c13e5223efdba521e2d07417756d1ddfe25d215ed93d4b69a78443d8ffc4b30",
+    "references/README.md": "fd5d655545824d8f432a7fb414bddd908d69ae246f3854ba1cf8a414376a9160",
+    "PROPOSED_ARCHITECTURE.md": "c7c7261224300ca6e0075a46a4204c345aa5d901db40a4d47e872d3a3d516378",
+    "ACCEPTANCE_CRITERIA.md": "922ab2988203b2b15ab191fe52a4ab4f809fe294beac0657089f3fbf3eedc14f",
+    "IMPLEMENTATION_PLAN.md": "73fb9f5f6823022769df53379fad8192396cdfdcb1e7eb4ff9e12f5cd70c1dd9",
+    "M2_CONTEXT_HANDOFF.md": "070d9ff15ebcade6009e450e42e15202be3f31c8ca9ad7b4b754e10d9c7939a1",
+    "acceptance/M2_WORKFLOW.md": "3efb7eda9e2e9fb51396b67c6596472ff3ecc4a7a2cf580cd34743df38eff59b",
+    "skills/jcat-semantic-change/SKILL.md": "a71feceb883cd26f92a09aa6da966b7ef202a2da0d24f5710bae919f82563a13",
+    "skills/jcat-evidence-validation/SKILL.md": "66271459accb330d7214287500029712864d2d5516e0c5d5b0053e0dd63ffec8"
+  }
+}

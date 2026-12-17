@@ -1,0 +1,12 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=NOT_APPLICABLE
+src/main/java/ArrayForEachFixture.java:1089/cfg/BRANCH/for/edge/TRUE/0	WITNESSED
+src/main/java/ArrayForEachFixture.java:1089/cfg/BRANCH/for/edge/FALSE/1	NOT_WITNESSED
+src/main/java/ArrayForEachFixture.java:1096/cfg/BRANCH/for/edge/TRUE/0	WITNESSED
+src/main/java/ArrayForEachFixture.java:1096/cfg/BRANCH/for/edge/FALSE/1	WITNESSED
+src/main/java/ArrayForEachFixture.java:1102/cfg/BRANCH/if/edge/TRUE/0	WITNESSED
+src/main/java/ArrayForEachFixture.java:1102/cfg/BRANCH/if/edge/FALSE/1	WITNESSED
+src/main/java/ArrayForEachFixture.java:1104/cfg/BRANCH/condition/edge/TRUE/0	WITNESSED
+src/main/java/ArrayForEachFixture.java:1104/cfg/BRANCH/condition/edge/FALSE/1	NOT_WITNESSED
+src/main/java/ArrayForEachFixture.java:1106/cfg/BRANCH/condition/edge/TRUE/0	WITNESSED
+src/main/java/ArrayForEachFixture.java:1106/cfg/BRANCH/condition/edge/FALSE/1	WITNESSED

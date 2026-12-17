@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "run": "mixed-branch",
+      "artifacts": 300,
+      "semanticFiles": 268,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    },
+    {
+      "run": "mixed-mcdc",
+      "artifacts": 252,
+      "semanticFiles": 220,
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+    }
+  ],
+  "runs": 2,
+  "verdict": "INTEGRITY_CONSISTENT_SEMANTICS_NOT_CERTIFIED"
+}

@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 2,
+  "status": "PASS",
+  "build": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/final-full-v2",
+  "checks": [
+    {
+      "label": "final-boundaries",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/final-boundaries-capture/process/receipt.json",
+      "identityReuse": "EXACT_BUILD_SOURCE_UNCHANGED"
+    },
+    {
+      "label": "m2-regression-v2",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/m2-regression-v2-capture/process/receipt.json"
+    },
+    {
+      "label": "rsa-profile",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/rsa-profile-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper-profile",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/wrapper-profile-capture/process/receipt.json"
+    },
+    {
+      "label": "new-api-profile",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/new-api-profile-capture/process/receipt.json",
+      "identityReuse": "COMPLETE_32_EXACT_BUILD_JOBS_ALREADY_CAPTURED"
+    },
+    {
+      "label": "matrix-validation",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/matrix-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "supplement-validation",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/supplement-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "rsa-validation",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/rsa-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper-validation",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/wrapper-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "new-api-validation",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/new-api-validation-capture/process/receipt.json"
+    },
+    {
+      "label": "rsa-controls",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/rsa-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "cfg-controls",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/cfg-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "mcdc-controls",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/mcdc-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "extractor-controls-final",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/extractor-controls-final-capture/process/receipt.json"
+    },
+    {
+      "label": "bounded-extractor-final",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/bounded-extractor-final-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper-typed-controls",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/wrapper-typed-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "bounded-source",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/bounded-source-capture/process/receipt.json"
+    },
+    {
+      "label": "reference-array-codecs",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/reference-array-codecs-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper-codecs",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/wrapper-codecs-capture/process/receipt.json"
+    },
+    {
+      "label": "reference-source-witness",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/reference-source-witness-capture/process/receipt.json"
+    },
+    {
+      "label": "m2-source-witness",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/m2-source-witness-capture/process/receipt.json"
+    },
+    {
+      "label": "wrapper-controls-v2",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/wrapper-controls-v2-capture/process/receipt.json"
+    },
+    {
+      "label": "freeze-extractor-controls",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-extractor-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "freeze-bounded-controls",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-bounded-controls-capture/process/receipt.json"
+    },
+    {
+      "label": "receiver-binding-audit",
+      "exitCode": 0,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/receiver-binding-audit-capture/process/receipt.json"
+    }
+  ],
+  "fullJUnitReceiptSha256": "9b7ed845244277c91b1437af6a717f456b5bc0b25c87052dca63d4111e7a6008",
+  "sourceInventorySha256": "22e0c643b4bdd3657ef889f313299f42902163c747faea88f0ccf6e2907ba06f",
+  "mandatoryProfiles": {
+    "m2Primitive": 176,
+    "m2Supplements": 84,
+    "referenceStringArray": 154,
+    "wrapperMath": 138,
+    "newApi": 32
+  },
+  "policy": "COMPLETE_EXACT_BUILD_PROFILES_VALIDATORS_REPEATS_AND_CONTROLS;PURE_HARNESS_MANIFEST_ASSEMBLY_AND_SAMPLE_REPAIR_WITH_IDENTITY_REUSE;RAW_FAILED_PHASES_UNCHANGED;NO_MILESTONE_ACCEPTANCE",
+  "priorBlockedSummarySha256": "abdb8b8b8a6b5b134657c252cff27dd383131b9e87e1f1b3752b0e8c557e95e3",
+  "supersededControl": {
+    "label": "wrapper-controls",
+    "exitCode": 1,
+    "captureStatus": "CAPTURED",
+    "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/wrapper-controls-capture/process/receipt.json"
+  },
+  "reviewHashes": {
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/wrapper-control-sample-review.json": "328cc9060bc4cf7f41c88e9510dcf27bcb916f0b22ebb2ede2b6a3774222cc56",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/gate-orchestration-repair-review.json": "77ace54272b3688dcee0389a28eb83bc3f3e9b089b9c27718a408e643a54926f",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/matrix-finalization-schema-review.json": "15785f7d9598200a8589ba4de6e9a7fda776731706113bd9bb66c4d10ba00ae0",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/constant-source-argument-green/summary.json": "33bb3138f25d7328d0e29f8b48fd932cc3eb3a9d0981e6d79295ba37f7ad9cf5"
+  }
+}

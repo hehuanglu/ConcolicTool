@@ -1,0 +1,37 @@
+src/main/java/DefiniteAssignment.java:133/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/DefiniteAssignment.java:136/cfg/BRANCH/declare
+src/main/java/DefiniteAssignment.java:140/cfg/BRANCH/condition
+src/main/java/DefiniteAssignment.java:140
+src/main/java/DefiniteAssignment.java:141
+src/main/java/DefiniteAssignment.java:142
+src/main/java/DefiniteAssignment.java:144/cfg/BRANCH/condition
+src/main/java/DefiniteAssignment.java:144
+src/main/java/DefiniteAssignment.java:146
+src/main/java/DefiniteAssignment.java:147
+src/main/java/DefiniteAssignment.java:148
+src/main/java/DefiniteAssignment.java:139/expression-logical-false/4/cfg/BRANCH/eval
+src/main/java/DefiniteAssignment.java:139/consumer-value/1
+src/main/java/DefiniteAssignment.java:139/logical-result-false/0
+src/main/java/DefiniteAssignment.java:138/cfg/BRANCH/if
+src/main/java/DefiniteAssignment.java:139/consumer-value/1
+src/main/java/DefiniteAssignment.java:138/decision-outcome-false/0/cfg/BRANCH/outcome-false
+src/main/java/DefiniteAssignment.java:151/expression-value/2/cfg/BRANCH/eval
+src/main/java/DefiniteAssignment.java:152/ternary-condition-value/0
+src/main/java/DefiniteAssignment.java:153
+src/main/java/DefiniteAssignment.java:152/cfg/BRANCH/ternary-condition
+src/main/java/DefiniteAssignment.java:152/ternary-condition-value/0
+src/main/java/DefiniteAssignment.java:151/expression-value/1/cfg/BRANCH/return
+src/main/java/DefiniteAssignment.java:155
+src/main/java/DefiniteAssignment.java:133/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/DefiniteAssignment.java:140/boolean-value/0=false:(BOOL > [(INT32 var:LDefiniteAssignment;.falseAssignment(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:139/short-circuit/1=false:(BOOL > [(INT32 var:LDefiniteAssignment;.falseAssignment(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:146/boolean-value/0=false:(BOOL < [(INT32 var:LDefiniteAssignment;.falseAssignment(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:144/boolean-value/0=false:(BOOL < [(INT32 var:LDefiniteAssignment;.falseAssignment(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:144/mcdc-condition/0=false:(BOOL < [(INT32 var:LDefiniteAssignment;.falseAssignment(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:139/consumer-value/1/boolean-value/0=false:(BOOL const:0)
+src/main/java/DefiniteAssignment.java:139/consumer-value/1/boolean-value/0=false:(BOOL const:0)
+src/main/java/DefiniteAssignment.java:138=false:(BOOL const:0)
+src/main/java/DefiniteAssignment.java:153/boolean-value/0=false:(BOOL < [(INT32 var:LDefiniteAssignment;.falseAssignment(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:152/ternary-condition-value/0/boolean-value/0=false:(BOOL < [(INT32 var:LDefiniteAssignment;.falseAssignment(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:152/ternary-condition-value/0/boolean-value/0=false:(BOOL < [(INT32 var:LDefiniteAssignment;.falseAssignment(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:152=false:(BOOL < [(INT32 var:LDefiniteAssignment;.falseAssignment(I)I#x#0#0), (INT32 const:0)])

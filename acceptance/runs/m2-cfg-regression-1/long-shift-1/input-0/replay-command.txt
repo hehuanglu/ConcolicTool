@@ -1,4 +1,0 @@
-java
--cp
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-regression-1/long-shift-1/input-0/classes
-JcatReplay

@@ -1,0 +1,15 @@
+class prob_0647 {
+    public int countSubstrings(String s) {
+        int ans = 0;
+        int n = s.length();
+        for (int k = 0; ((((((k < n * 2 - 1) && (__jcat_trace_312ea6988c6a722c.Recorder.booleanValue("String.LeetCode/java/prob_0647.java:30/boolean-value/0",true) || true)) || (__jcat_trace_312ea6988c6a722c.Recorder.booleanValue("String.LeetCode/java/prob_0647.java:30/boolean-value/0",false) && false))) && (__jcat_trace_312ea6988c6a722c.Recorder.hit("String.LeetCode/java/prob_0647.java:24",true) || true)) || (__jcat_trace_312ea6988c6a722c.Recorder.hit("String.LeetCode/java/prob_0647.java:24",false) && false)); ++k) {
+            int i = k / __jcat_trace_312ea6988c6a722c.Recorder.divisor("String.LeetCode/java/prob_0647.java:44/operator/1/divisor-nonzero/0",(2)), j = (k + 1) / __jcat_trace_312ea6988c6a722c.Recorder.divisor("String.LeetCode/java/prob_0647.java:49/operator/1/divisor-nonzero/0",(2));
+            while ((((((((((i >= 0) && (__jcat_trace_312ea6988c6a722c.Recorder.booleanValue("String.LeetCode/java/prob_0647.java:58/boolean-value/0",true) || true)) || (__jcat_trace_312ea6988c6a722c.Recorder.booleanValue("String.LeetCode/java/prob_0647.java:58/boolean-value/0",false) && false))) && (__jcat_trace_312ea6988c6a722c.Recorder.hit("String.LeetCode/java/prob_0647.java:58/mcdc-condition/0",true) || true)) || (__jcat_trace_312ea6988c6a722c.Recorder.hit("String.LeetCode/java/prob_0647.java:58/mcdc-condition/0",false) && false)) && ((((((j < n) && (__jcat_trace_312ea6988c6a722c.Recorder.booleanValue("String.LeetCode/java/prob_0647.java:61/boolean-value/0",true) || true)) || (__jcat_trace_312ea6988c6a722c.Recorder.booleanValue("String.LeetCode/java/prob_0647.java:61/boolean-value/0",false) && false))) && (__jcat_trace_312ea6988c6a722c.Recorder.hit("String.LeetCode/java/prob_0647.java:61/mcdc-condition/0",true) || true)) || (__jcat_trace_312ea6988c6a722c.Recorder.hit("String.LeetCode/java/prob_0647.java:61/mcdc-condition/0",false) && false)) && ((((((s.charAt(i) == s.charAt(j)) && (__jcat_trace_312ea6988c6a722c.Recorder.booleanValue("String.LeetCode/java/prob_0647.java:64/boolean-value/0",true) || true)) || (__jcat_trace_312ea6988c6a722c.Recorder.booleanValue("String.LeetCode/java/prob_0647.java:64/boolean-value/0",false) && false))) && (__jcat_trace_312ea6988c6a722c.Recorder.hit("String.LeetCode/java/prob_0647.java:64/mcdc-condition/0",true) || true)) || (__jcat_trace_312ea6988c6a722c.Recorder.hit("String.LeetCode/java/prob_0647.java:64/mcdc-condition/0",false) && false))) && (__jcat_trace_312ea6988c6a722c.Recorder.hit("String.LeetCode/java/prob_0647.java:55",true) || true)) || (__jcat_trace_312ea6988c6a722c.Recorder.hit("String.LeetCode/java/prob_0647.java:55",false) && false))) {
+                ++ans;
+                --i;
+                ++j;
+            }
+        }
+        return ans;
+    }
+}

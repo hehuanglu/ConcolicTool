@@ -1,0 +1,10 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/evaluation/d004-MCDC/output/input-0/classes
+-cp
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/frozen-engine/classes
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/evaluation/d004-MCDC/output/snapshot/Array.GeeksForGeeks/java/LinearSearch.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/evaluation/d004-MCDC/output/input-0/JcatReplay.java

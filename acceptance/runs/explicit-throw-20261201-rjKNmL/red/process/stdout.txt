@@ -1,0 +1,69 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< org.jcat:finaltool >-------------------------
+[INFO] Building finaltool 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finaltool ---
+[INFO] skip non existing resourceDirectory /Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finaltool ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 53 source files with javac [debug release 11] to target/classes
+[INFO] /Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/frontend/SourceRegistry.java: Some input files use or override a deprecated API.
+[INFO] /Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/frontend/SourceRegistry.java: Recompile with -Xlint:deprecation for details.
+[INFO] /Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/solver/Z3Solver.java: /Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/solver/Z3Solver.java uses unchecked or unsafe operations.
+[INFO] /Users/hahoangloc/Working/ConcolicTool/finaltool/src/main/java/jcat/solver/Z3Solver.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ finaltool ---
+[INFO] Copying 1 resource from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ finaltool ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 62 source files with javac [debug release 11] to target/test-classes
+[INFO] /Users/hahoangloc/Working/ConcolicTool/finaltool/src/test/java/jcat/domain/ValueGraphCodecTest.java: /Users/hahoangloc/Working/ConcolicTool/finaltool/src/test/java/jcat/domain/ValueGraphCodecTest.java uses unchecked or unsafe operations.
+[INFO] /Users/hahoangloc/Working/ConcolicTool/finaltool/src/test/java/jcat/domain/ValueGraphCodecTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ finaltool ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running jcat.domain.ExplicitThrowTest
+[ERROR] Tests run: 3, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 1.31 s <<< FAILURE! - in jcat.domain.ExplicitThrowTest
+[ERROR] cliReplaysCheckedThrowAndEarlierOperandFailure(jcat.domain.ExplicitThrowTest)  Time elapsed: 1.13 s  <<< ERROR!
+java.lang.IllegalArgumentException: UNSUPPORTED_M2: ThrowStatement @ 98
+	at jcat.domain.ExplicitThrowTest.cliReplaysCheckedThrowAndEarlierOperandFailure(ExplicitThrowTest.java:35)
+
+[ERROR] nullThrowTerminatesThroughExceptionalEdge(jcat.domain.ExplicitThrowTest)  Time elapsed: 0.008 s  <<< ERROR!
+java.lang.IllegalArgumentException: UNSUPPORTED_M2: ThrowStatement @ 47
+	at jcat.domain.ExplicitThrowTest.lower(ExplicitThrowTest.java:82)
+	at jcat.domain.ExplicitThrowTest.nullThrowTerminatesThroughExceptionalEdge(ExplicitThrowTest.java:54)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR]   ExplicitThrowTest.cliReplaysCheckedThrowAndEarlierOperandFailure:35 » IllegalArgument
+[ERROR]   ExplicitThrowTest.nullThrowTerminatesThroughExceptionalEdge:54->lower:82 » IllegalArgument
+[INFO] 
+[ERROR] Tests run: 3, Failures: 0, Errors: 2, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  10.926 s
+[INFO] Finished at: 2026-12-01T18:09:21+07:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.22.2:test (default-test) on project finaltool: There are test failures.
+[ERROR] 
+[ERROR] Please refer to /Users/hahoangloc/Working/ConcolicTool/finaltool/target/surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

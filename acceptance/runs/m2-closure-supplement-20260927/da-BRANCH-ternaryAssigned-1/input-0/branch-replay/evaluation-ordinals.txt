@@ -1,0 +1,3 @@
+0	BOOLEAN_VALUE	src/main/java/DefiniteAssignment.java:80/boolean-value/0=false
+1	CONTROL	src/main/java/DefiniteAssignment.java:79/short-circuit/1=false
+2	CONTROL	src/main/java/DefiniteAssignment.java:78=false

@@ -1,0 +1,17 @@
+src/main/java/UninitializedLocals.java:215/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:218/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:224/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:221/cfg/BRANCH/for/edge/TRUE/0
+src/main/java/UninitializedLocals.java:235/cfg/BRANCH/declare/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:237/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:243/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:230/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:221/for.back/0/cfg/BRANCH/back/edge/BACK/0
+src/main/java/UninitializedLocals.java:221/cfg/BRANCH/for/edge/TRUE/0
+src/main/java/UninitializedLocals.java:235/cfg/BRANCH/declare/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:237/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:243/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:230/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/UninitializedLocals.java:221/for.back/0/cfg/BRANCH/back/edge/BACK/0
+src/main/java/UninitializedLocals.java:221/cfg/BRANCH/for/edge/FALSE/1
+src/main/java/UninitializedLocals.java:247/cfg/BRANCH/return/edge/RETURN/0

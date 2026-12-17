@@ -1,0 +1,8 @@
+[(BOOL ! [(BOOL ! [(BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)])])])] => SAT 
+[(BOOL ! [(BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)])]), (BOOL ! [(BOOL ! [(BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)])])])] => UNSAT 
+[(BOOL ! [(BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)])])] => SAT 
+[(BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)]), (BOOL ! [(BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)])])] => UNSAT 
+[(BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)]), (BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)]), (BOOL ! [(BOOL < [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:10)])])] => SAT 
+[(BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)]), (BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)]), (BOOL < [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:10)]), (BOOL ! [(BOOL < [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:10)])])] => UNSAT 
+[(BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)]), (BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)]), (BOOL ! [(BOOL ! [(BOOL < [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:10)])])])] => SAT 
+[(BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)]), (BOOL > [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:0)]), (BOOL ! [(BOOL < [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:10)])]), (BOOL ! [(BOOL ! [(BOOL < [(INT32 var:LCfgControls;.mcdcPair(I)I#x#0#0), (INT32 const:10)])])])] => UNSAT 

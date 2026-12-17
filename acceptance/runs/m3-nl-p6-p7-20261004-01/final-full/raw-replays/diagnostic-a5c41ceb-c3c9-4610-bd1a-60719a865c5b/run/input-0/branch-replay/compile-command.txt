@@ -1,0 +1,11 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/final-full/raw-replays/diagnostic-a5c41ceb-c3c9-4610-bd1a-60719a865c5b/run/input-0/branch-replay/classes
+-cp
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/final-full/build/target/classes
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/final-full/raw-replays/diagnostic-a5c41ceb-c3c9-4610-bd1a-60719a865c5b/run/instrumented-source/Sample.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/final-full/raw-replays/diagnostic-a5c41ceb-c3c9-4610-bd1a-60719a865c5b/run/instrumented-source/__jcat_trace_e11ae080e847d35a/Recorder.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/final-full/raw-replays/diagnostic-a5c41ceb-c3c9-4610-bd1a-60719a865c5b/run/input-0/branch-replay/JcatReplay.java

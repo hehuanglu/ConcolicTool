@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "revision": "rsa-capabilities-v1-20261003",
+  "review": "Assistant technical/oracle review under existing M3 authority; no new approval/acceptance or identity",
+  "profile": "reference-string-array-v1.json",
+  "goalPolicy": "Keep every emitted source-mapped CFG goal; BRANCH plus reviewed MCDC modes; each missing goal gets specific witness/source/bound disposition; bounds never establish infeasibility",
+  "capabilities": [
+    {
+      "id": "reference-identity-heap",
+      "fixtures": [
+        "M3References",
+        "M3ReplayState",
+        "M3ReferenceSupplement"
+      ],
+      "tests": [
+        "ReplayPostStateTest",
+        "ReplayContractTest",
+        "ReferenceModelValidationTest",
+        "ArrayRootLengthTest"
+      ],
+      "requiredAssertions": "alias/distinct/null/rebinding/shadowed and derived roots; allowed IDs and typed heap; reject bad model/graph",
+      "disposition": "EVIDENCE_REQUIRED"
+    },
+    {
+      "id": "immutable-replay-input",
+      "fixtures": [
+        "M3ReplayState"
+      ],
+      "tests": [
+        "ReplayPostStateTest",
+        "ReferenceArtifactIntegrationTest"
+      ],
+      "requiredAssertions": "[1] invocation returns 1 and leaves [2]; original and instrumented; alias and mutation before exception",
+      "disposition": "EVIDENCE_REQUIRED"
+    },
+    {
+      "id": "post-state-alias-oracle",
+      "fixtures": [
+        "M3ReplayState",
+        "M3ReferenceSupplement"
+      ],
+      "tests": [
+        "ReplayPostStateTest",
+        "ReplayPolicyValidationTest",
+        "ReplayContractTest"
+      ],
+      "requiredAssertions": "five-type caller state plus result and exact exception; alias equivalence; wrong/missing mutation, copy/alias, invalid-mask controls",
+      "disposition": "EVIDENCE_REQUIRED"
+    },
+    {
+      "id": "runtime-source-json-codecs",
+      "fixtures": [],
+      "tests": [
+        "ValueGraphCodecTest",
+        "ZeroArityGraphTest"
+      ],
+      "requiredAssertions": "GraphCheckpointWitness preserves content/type/null/alias; length 0/1/8 and String 0/1/16; invalid graph controls",
+      "disposition": "EVIDENCE_REQUIRED"
+    },
+    {
+      "id": "string-utf16",
+      "fixtures": [
+        "M3References",
+        "M3Checkpoint"
+      ],
+      "tests": [
+        "StringSequenceContractTest",
+        "StringSequenceSliceTest",
+        "CheckpointVerificationTest"
+      ],
+      "requiredAssertions": "empty/NUL/quote/backslash/BMP/unpaired/paired surrogates; length 0/1/16",
+      "disposition": "EVIDENCE_REQUIRED"
+    },
+    {
+      "id": "string-four-signatures",
+      "fixtures": [
+        "M3References",
+        "M3StringObjectArg",
+        "M3Checkpoint",
+        "M3ReferenceSupplement"
+      ],
+      "tests": [
+        "LibraryRegistryTest",
+        "StringObjectArgumentTest",
+        "CheckpointVerificationTest"
+      ],
+      "requiredAssertions": "signed int MIN/MAX bounds; substring endpoints; nested calls and argument side effects; equals null/non-String; exact-signature rejection",
+      "disposition": "EVIDENCE_REQUIRED"
+    },
+    {
+      "id": "palindrome-mismatch",
+      "fixtures": [
+        "M3Checkpoint"
+      ],
+      "tests": [
+        "CheckpointVerificationTest"
+      ],
+      "requiredAssertions": "length()==0 guard; SAT first mismatch with length>1 and unequal endpoint UTF-16 units; \uc190 cannot witness mismatch; historical exact run provenance missing",
+      "disposition": "EVIDENCE_REQUIRED"
+    },
+    {
+      "id": "five-integral-array-types",
+      "fixtures": [
+        "M3IntegralArrays",
+        "M3IntegralArrayInitializers",
+        "M3IntArray",
+        "M3Checkpoint"
+      ],
+      "tests": [
+        "IntegralArraySliceTest",
+        "IntegralArrayInitializerTest",
+        "IntArraySliceTest",
+        "CheckpointVerificationTest",
+        "ArrayRootLengthTest"
+      ],
+      "requiredAssertions": "allocation/defaults/initializers/narrowing/overflow; multiwrites symbolic indices aliases; repeated allocations; return alias; order/exceptions/bounds",
+      "disposition": "EVIDENCE_REQUIRED"
+    },
+    {
+      "id": "array-compound-and-element-inc",
+      "fixtures": [
+        "M3CheckpointUnsupported"
+      ],
+      "tests": [
+        "CheckpointVerificationTest"
+      ],
+      "requiredAssertions": "explicitly unsupported element compound assignment and prefix/postfix increment; rejection is required",
+      "disposition": "UNSUPPORTED"
+    },
+    {
+      "id": "string-literal-derived-identity",
+      "fixtures": [
+        "M3CheckpointUnsupported"
+      ],
+      "tests": [
+        "CheckpointVerificationTest",
+        "ReplayPolicyValidationTest"
+      ],
+      "requiredAssertions": "identity guards retained; only derived/literal String outcome alias explicitly unchecked; input and array alias masking rejected",
+      "disposition": "GUARDED_POLICY"
+    },
+    {
+      "id": "out-of-scope",
+      "fixtures": [
+        "M3CheckpointUnsupported"
+      ],
+      "tests": [
+        "CheckpointVerificationTest"
+      ],
+      "requiredAssertions": "isEmpty and other String APIs; multidimensional/object/boolean arrays; general fields/enhanced-for; List/boxed paused",
+      "disposition": "UNSUPPORTED"
+    }
+  ]
+}

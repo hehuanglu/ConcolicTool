@@ -1,0 +1,5 @@
+0	src/main/java/BranchControls.java:101/short-circuit/1=false
+1	src/main/java/BranchControls.java:105/mcdc-condition/0=true
+2	src/main/java/BranchControls.java:100/short-circuit/1=true
+3	src/main/java/BranchControls.java:98=true
+4	src/main/java/BranchControls.java:114=false

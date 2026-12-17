@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/test_diagnostic_packet.py"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791443851.419714,
+  "durationSeconds": 0.13303899765014648,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

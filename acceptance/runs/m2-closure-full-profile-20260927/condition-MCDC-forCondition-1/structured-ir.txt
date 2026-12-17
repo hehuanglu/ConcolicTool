@@ -1,0 +1,32 @@
+STMT src/main/java/ConditionConsumers.java:128 block
+STMT src/main/java/ConditionConsumers.java:129 block
+STMT src/main/java/ConditionConsumers.java:131 eval
+EXPR src/main/java/ConditionConsumers.java:131 INT32 assign LConditionConsumers;.forCondition(I)I#i 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:133 INT32 literal  0 storage=int
+STMT src/main/java/ConditionConsumers.java:134 eval
+EXPR src/main/java/ConditionConsumers.java:134 INT32 assign LConditionConsumers;.forCondition(I)I#r 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:136 INT32 literal  0 storage=int
+STMT src/main/java/ConditionConsumers.java:137 label
+STMT src/main/java/ConditionConsumers.java:139 for
+EXPR src/main/java/ConditionConsumers.java:140 BOOL >  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:142 INT32 ?:  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:143 BOOL <  0 storage=boolean
+EXPR src/main/java/ConditionConsumers.java:144 INT32 variable LConditionConsumers;.forCondition(I)I#i 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:145 INT32 literal  2 storage=int
+EXPR src/main/java/ConditionConsumers.java:146 INT32 literal  1 storage=int
+EXPR src/main/java/ConditionConsumers.java:147 INT32 literal  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:148 INT32 literal  0 storage=int
+STMT src/main/java/ConditionConsumers.java:139/for.init/0 block
+STMT src/main/java/ConditionConsumers.java:151 block
+STMT src/main/java/ConditionConsumers.java:152 eval
+EXPR src/main/java/ConditionConsumers.java:153 INT32 += LConditionConsumers;.forCondition(I)I#r 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:155 INT32 variable LConditionConsumers;.forCondition(I)I#i 0 storage=int
+STMT src/main/java/ConditionConsumers.java:156 continue
+STMT src/main/java/ConditionConsumers.java:139/for.update/0 block
+STMT src/main/java/ConditionConsumers.java:149 eval
+EXPR src/main/java/ConditionConsumers.java:149 INT32 post++ LConditionConsumers;.forCondition(I)I#i 0 storage=int
+STMT src/main/java/ConditionConsumers.java:158 return
+EXPR src/main/java/ConditionConsumers.java:159 INT32 +  0 storage=int
+EXPR src/main/java/ConditionConsumers.java:160 INT32 variable LConditionConsumers;.forCondition(I)I#r 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:161 INT32 variable LConditionConsumers;.forCondition(I)I#i 0 storage=int
+EXPR src/main/java/ConditionConsumers.java:162 INT32 variable LConditionConsumers;.forCondition(I)I#x#0#0 0 storage=int

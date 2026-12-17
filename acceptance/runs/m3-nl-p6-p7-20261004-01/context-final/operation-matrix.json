@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "revision": "m3-nl-operation-matrix-v3-context-decisions",
+  "authority": {
+    "kind": "DELEGATED_TECHNICAL_REVIEW",
+    "delegation": {
+      "ledger": "FINAL_APPROVAL.md",
+      "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+      "timestamp": "2026-09-27T18:39:13.839Z",
+      "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a"
+    },
+    "reviewer": "assistant",
+    "reviewRevision": "m3-nl-context-review-v2",
+    "userReviewedEachOracle": false
+  },
+  "basis": {
+    "acceptance/plans/m3-no-list-20261004/CONTRACTS.md": "a4e3302282590abbeef048d7da0d4d5ee46f381402b54d7fde988f86dc672d0c",
+    "JAVA_SEMANTICS_PROFILE.md": "5aed97f8a3746a533ce976595ed6dfa7fad197d0af3a04da22af114a978db83e",
+    "acceptance/profiles/wrapper-math-context-v1.json": "992484a1c304eeff687367e5442253510f6eb7bb58940ba963489cf524f9dc48",
+    "acceptance/profiles/experience-small-v1.json": "da3122c04ef97ba96ab71960a981ba0b074e2b007181e052ffc638f4bb676b63"
+  },
+  "bounds": {
+    "stringUtf16": 16,
+    "containerLength": 8,
+    "loop": 3,
+    "depth": 3,
+    "paths": 100,
+    "queryMs": 5000,
+    "jobMs": 60000,
+    "seed": 0
+  },
+  "operations": [
+    {
+      "type": "primitive",
+      "operation": "M2 integral/boolean/char + recursive CFG",
+      "contexts": "M2 reviewed profiles",
+      "status": "TECHNICAL_GATE_EVIDENCE_SAVED"
+    },
+    {
+      "type": "reference",
+      "operation": "typed null/alias graph; runtime/source/JSON codec",
+      "contexts": "known input references and scoped derived identity guards",
+      "status": "TECHNICAL_GATE_EVIDENCE_SAVED"
+    },
+    {
+      "type": "java.lang.String",
+      "signatures": [
+        "length()I",
+        "charAt(I)C",
+        "substring(II)Ljava/lang/String;",
+        "equals(Ljava/lang/Object;)Z",
+        "isEmpty()Z",
+        "substring(I)Ljava/lang/String;"
+      ],
+      "contexts": "UTF-16; nullable input alias; exact invocation; derived identity guarded",
+      "status": "SCOPED_P5_FOCUSED_FIX_FULL_GATE_PENDING_RESOURCE_DEBT",
+      "decisionEvidence": "acceptance/M3_NL_P3_P5_CHANGE_20261004.md"
+    },
+    {
+      "type": "byte[]/short[]/char[]/int[]/long[]",
+      "operation": "1D allocation/length/read/simple write/initializer/alias/equality",
+      "contexts": "typed integral promotion; null/bounds exceptions; pre/post-state",
+      "status": "TECHNICAL_GATE_EVIDENCE_SAVED"
+    },
+    {
+      "type": "integral arrays",
+      "operation": "element compound assignment and prefix/postfix increments",
+      "status": "IN_SCOPE_IMPLEMENTATION_GAP",
+      "decisionEvidence": "acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/review.json"
+    },
+    {
+      "type": "java.lang.String",
+      "operation": "concatenation / +=",
+      "status": "IN_SCOPE_IMPLEMENTATION_GAP",
+      "decisionEvidence": "acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/review.json"
+    },
+    {
+      "type": "Integer/Boolean/Character/Math",
+      "signatures": {
+        "java.lang.Integer": [
+          "valueOf(I)Ljava/lang/Integer;",
+          "intValue()I",
+          "byteValue()B",
+          "shortValue()S",
+          "longValue()J",
+          "equals(Ljava/lang/Object;)Z",
+          "compare(II)I"
+        ],
+        "java.lang.Boolean": [
+          "valueOf(Z)Ljava/lang/Boolean;",
+          "booleanValue()Z",
+          "equals(Ljava/lang/Object;)Z",
+          "compare(ZZ)I"
+        ],
+        "java.lang.Character": [
+          "valueOf(C)Ljava/lang/Character;",
+          "charValue()C",
+          "equals(Ljava/lang/Object;)Z",
+          "compare(CC)I"
+        ],
+        "java.lang.Math": [
+          "abs(I)I",
+          "abs(J)J",
+          "min(II)I",
+          "min(JJ)J",
+          "max(II)I",
+          "max(JJ)J",
+          "addExact(II)I",
+          "addExact(JJ)J",
+          "subtractExact(II)I",
+          "subtractExact(JJ)J",
+          "multiplyExact(II)I",
+          "multiplyExact(JJ)J"
+        ]
+      },
+      "contexts": [
+        {
+          "context": "parameters",
+          "decision": "typed wrapper input/null/alias; general Object rejected"
+        },
+        {
+          "context": "local initialization",
+          "decision": "identity-preserving reference or exact primitive boxing"
+        },
+        {
+          "context": "assignment",
+          "decision": "same as initialization; rebinding keeps original caller root"
+        },
+        {
+          "context": "returns",
+          "decision": "input alias or scoped boxing; unproven derived identities guarded"
+        },
+        {
+          "context": "conditional",
+          "decision": "JDT Java11 result type; selected branch converted exactly once"
+        },
+        {
+          "context": "primitive expression",
+          "decision": "unbox before later operands; numeric promotion or Bool"
+        },
+        {
+          "context": "invocation argument",
+          "decision": "resolved parameter conversions in evaluation order"
+        },
+        {
+          "context": "equals Object argument",
+          "decision": "scoped wrapper/String/array/List/null or boxed scoped primitive only"
+        },
+        {
+          "context": "primitive cast",
+          "decision": "unbox then primitive narrowing/widening"
+        },
+        {
+          "context": "wrapper cast",
+          "decision": "explicit UNSUPPORTED"
+        },
+        {
+          "context": "boxed increment/compound",
+          "decision": "explicit UNSUPPORTED"
+        },
+        {
+          "context": "switch wrapper selector",
+          "decision": "explicit UNSUPPORTED"
+        },
+        {
+          "context": "primitive array initializer/write/index/length",
+          "decision": "shared unboxing before primitive carrier conversion; existing array kinds/bounds only"
+        },
+        {
+          "context": "constant narrowing plus Character boxing",
+          "decision": "Java11 assignment context only, validated source; invocation narrowing excluded"
+        }
+      ],
+      "identity": {
+        "input": "fresh constructor materialization per graph ID with supported alias roots",
+        "derived": "Boolean all, Integer -128..127, Character 0..127 cache IDs; outside guard reference equality and escaping identity; payload operations supported"
+      },
+      "status": "TECHNICAL_GATE_EVIDENCE_SAVED"
+    },
+    {
+      "type": "constants",
+      "operation": "resolved static primitive compile-time constants",
+      "contexts": "type/static-import/implicit qualification; expression qualification guarded",
+      "status": "TECHNICAL_GATE_EVIDENCE_SAVED"
+    }
+  ],
+  "deferred": [
+    "List development; existing List regressions remain mandatory",
+    "fields/global mutable state",
+    "helper inline/mock",
+    "FP",
+    "multidimensional/reference/boolean arrays",
+    "arbitrary JDK APIs",
+    "enhanced-for outside no-List checkpoint",
+    "try/catch/finally"
+  ],
+  "labels": {
+    "M3_NL_READY": "PENDING",
+    "M3_FULL": "M3_FULL_PENDING_LIST",
+    "DATA_TECHNICALLY_CLEAN": "PENDING",
+    "COVERAGE_TARGET_READY": "PENDING"
+  },
+  "continuationContextReview": {
+    "revision": "m3-nl-context-review-v2",
+    "arrayElementCompoundIncrement": "IN_SCOPE_IMPLEMENTATION_GAP",
+    "boundedStringConcatCharInt": "IN_SCOPE_IMPLEMENTATION_GAP",
+    "boundsUnchanged": true,
+    "ListDevelopment": "PAUSED_EXISTING_TESTS_REQUIRED",
+    "review": "acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/review.json"
+  }
+}

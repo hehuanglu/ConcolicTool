@@ -1,0 +1,4 @@
+(define-fun |LLinearSearch;.search([II)I/reference-pool/1/length| () (_ BitVec 32)
+  #x00000000)
+(define-fun |LLinearSearch;.search([II)I#arr#0#0| () (_ BitVec 32)
+  #x00000000)

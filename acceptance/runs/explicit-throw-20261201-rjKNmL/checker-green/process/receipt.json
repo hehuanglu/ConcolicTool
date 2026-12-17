@@ -1,0 +1,14 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "acceptance/runs/explicit-throw-20261201-rjKNmL/check-cli.py",
+    "acceptance/runs/explicit-throw-20261201-rjKNmL"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1796123598.276733,
+  "durationSeconds": 0.13136005401611328,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

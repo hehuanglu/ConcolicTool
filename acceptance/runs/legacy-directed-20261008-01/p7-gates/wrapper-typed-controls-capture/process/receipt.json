@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/test_wrapper_replay_contract.py"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791443791.534029,
+  "durationSeconds": 0.07815194129943848,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

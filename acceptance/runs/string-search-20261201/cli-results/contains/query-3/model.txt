@@ -1,0 +1,4 @@
+(define-fun |LSearchCli;.contains(Ljava/lang/String;)Z/reference-pool/1/content| () (Seq (_ BitVec 16))
+  (seq.unit #x0061))
+(define-fun |LSearchCli;.contains(Ljava/lang/String;)Z#text#0#0| () (_ BitVec 32)
+  #x00000001)

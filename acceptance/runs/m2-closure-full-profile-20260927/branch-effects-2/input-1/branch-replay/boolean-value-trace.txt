@@ -1,0 +1,3 @@
+src/main/java/BranchControls.java:22/boolean-value/0=true
+src/main/java/BranchControls.java:25/boolean-value/0=true
+src/main/java/BranchControls.java:29/boolean-value/0=true

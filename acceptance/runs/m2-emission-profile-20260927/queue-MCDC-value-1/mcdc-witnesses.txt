@@ -1,0 +1,5 @@
+policy=MASKING_SHORT_CIRCUIT
+scope=observed-witness-pairs;not-infeasibility-proof
+WITNESS	src/main/java/BoundedQueue.java:33/decision	src/main/java/BoundedQueue.java:34/cfg/MCDC/condition	input-0	input-1	condition=false->true	decision=false->true	evaluation=0->0
+NOT_WITNESSED	src/main/java/BoundedQueue.java:13/decision	src/main/java/BoundedQueue.java:14/cfg/MCDC/condition
+NOT_WITNESSED	src/main/java/BoundedQueue.java:23/loop-decision	src/main/java/BoundedQueue.java:23/cfg/MCDC/while

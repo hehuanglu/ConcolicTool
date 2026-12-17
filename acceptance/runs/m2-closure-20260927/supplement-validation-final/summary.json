@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "label": "cfg",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "label": "stage",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "label": "evaluation",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "label": "producer",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "label": "repeat",
+      "exitCode": 0,
+      "timedOut": false
+    }
+  ],
+  "scope": "VALIDATION_OF_FRESH_PROFILE_NOT_USER_SIGNOFF",
+  "fullM2": "INCOMPLETE"
+}

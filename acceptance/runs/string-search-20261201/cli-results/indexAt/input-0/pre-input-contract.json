@@ -1,0 +1,1 @@
+{"schema":"jcat-replay-observation","schemaVersion":2,"exception":"","uncheckedAliasRoots":[],"roots":{"LSearchCli;.indexAt(Ljava/lang/String;I)Z#offset#0#1":{"type":"int","kind":"PRIMITIVE","bits":"0"},"LSearchCli;.indexAt(Ljava/lang/String;I)Z#text#0#0":{"type":"java.lang.String","kind":"NULL"}}}

@@ -1,0 +1,29 @@
+{
+  "id": "1a6e935a65f1457eb3df15a7fdf44f58",
+  "filename": "FibonacciNumbers.java",
+  "sha256": "57ddb2187cd2b4644c04f27623b64ef906ce55f1e109d2e9a24f96c3ecb001be",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-live-20260927-fibonacci-fixed-v2/upload-1a6e935a65f1457eb3df15a7fdf44f58/upload/FibonacciNumbers.java",
+  "methods": [
+    {
+      "signature": "com.github.pedrovgs.problem7.FibonacciNumbers#getIterative(J)J",
+      "label": "com.github.pedrovgs.problem7.FibonacciNumbers.getIterative(long) → long",
+      "limitation": "UNSUPPORTED_M2_TYPE: void"
+    },
+    {
+      "signature": "com.github.pedrovgs.problem7.FibonacciNumbers#getRecursive(J)J",
+      "label": "com.github.pedrovgs.problem7.FibonacciNumbers.getRecursive(long) → long",
+      "limitation": "UNSUPPORTED_M2_TYPE: void"
+    },
+    {
+      "signature": "com.github.pedrovgs.problem7.FibonacciNumbers#getRecursiveWithCaching(I)J",
+      "label": "com.github.pedrovgs.problem7.FibonacciNumbers.getRecursiveWithCaching(int) → long",
+      "limitation": "UNSUPPORTED_M2_TYPE: void"
+    },
+    {
+      "signature": "com.github.pedrovgs.problem7.FibonacciNumbers#validateInput(J)V",
+      "label": "com.github.pedrovgs.problem7.FibonacciNumbers.validateInput(long) → void",
+      "limitation": "UNSUPPORTED_M2_TYPE: void"
+    }
+  ],
+  "diagnostics": []
+}

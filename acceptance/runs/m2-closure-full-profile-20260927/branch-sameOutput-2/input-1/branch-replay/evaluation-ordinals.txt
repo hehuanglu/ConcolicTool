@@ -1,0 +1,2 @@
+0	BOOLEAN_VALUE	src/main/java/BranchControls.java:47/boolean-value/0=true
+1	CONTROL	src/main/java/BranchControls.java:46=true

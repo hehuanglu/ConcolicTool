@@ -1,0 +1,4 @@
+policy=MASKING_SHORT_CIRCUIT
+scope=observed-witness-pairs;not-infeasibility-proof
+NOT_WITNESSED	src/main/java/ChainedLabels.java:87/loop-decision	src/main/java/ChainedLabels.java:87/cfg/MCDC/for
+NOT_WITNESSED	src/main/java/ChainedLabels.java:94/decision	src/main/java/ChainedLabels.java:95/cfg/MCDC/condition

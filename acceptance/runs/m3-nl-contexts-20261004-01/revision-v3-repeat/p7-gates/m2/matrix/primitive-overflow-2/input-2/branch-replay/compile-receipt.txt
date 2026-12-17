@@ -1,0 +1,5 @@
+exit=137
+finished=false
+stage=compile
+failureKind=TIMEOUT
+elapsedNanos=4240304959

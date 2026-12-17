@@ -1,0 +1,6 @@
+{
+  "acceptance/runs/array-foreach-20261201/build-inputs.sha256": "938f330912b55146f97acf214ad291cbaefa94a880a3b879b576e682560ff491",
+  "finaltool/src/test/resources/jcat/ArrayForEachFixture.java": "fc00f9ed7c892af89a50a5c339e1e1a6cfdc8fd114da40411577fd23e394e46f",
+  "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+  "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+}

@@ -1,0 +1,2 @@
+exhaust:boolean/BOOL=1
+returnType=int

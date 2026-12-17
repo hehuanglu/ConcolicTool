@@ -1,0 +1,62 @@
+src/main/java/NumericCompositions.java:18/cfg-entry/0/cfg/MCDC/entry
+src/main/java/NumericCompositions.java:21/cfg/MCDC/eval
+src/main/java/NumericCompositions.java:21
+src/main/java/NumericCompositions.java:23
+src/main/java/NumericCompositions.java:25
+src/main/java/NumericCompositions.java:28/cfg/MCDC/eval
+src/main/java/NumericCompositions.java:28
+src/main/java/NumericCompositions.java:30
+src/main/java/NumericCompositions.java:33
+src/main/java/NumericCompositions.java:34
+src/main/java/NumericCompositions.java:35
+src/main/java/NumericCompositions.java:38/cfg/MCDC/eval
+src/main/java/NumericCompositions.java:38
+src/main/java/NumericCompositions.java:40
+src/main/java/NumericCompositions.java:43
+src/main/java/NumericCompositions.java:44
+src/main/java/NumericCompositions.java:45
+src/main/java/NumericCompositions.java:48/cfg/MCDC/eval
+src/main/java/NumericCompositions.java:48
+src/main/java/NumericCompositions.java:50
+src/main/java/NumericCompositions.java:52
+src/main/java/NumericCompositions.java:53
+src/main/java/NumericCompositions.java:55
+src/main/java/NumericCompositions.java:56
+src/main/java/NumericCompositions.java:57
+src/main/java/NumericCompositions.java:59
+src/main/java/NumericCompositions.java:60
+src/main/java/NumericCompositions.java:61
+src/main/java/NumericCompositions.java:62/expression-value/6/cfg/MCDC/eval
+src/main/java/NumericCompositions.java:63/compound-operation/0/nested-value/0
+src/main/java/NumericCompositions.java:63/compound-left/0
+src/main/java/NumericCompositions.java:62/expression-value/5/cfg/MCDC/eval
+src/main/java/NumericCompositions.java:65/nested-value/2
+src/main/java/NumericCompositions.java:66
+src/main/java/NumericCompositions.java:62/expression-value/4/cfg/MCDC/eval
+src/main/java/NumericCompositions.java:68/ternary-condition-value/4
+src/main/java/NumericCompositions.java:69
+src/main/java/NumericCompositions.java:70
+src/main/java/NumericCompositions.java:71
+src/main/java/NumericCompositions.java:68/cfg/MCDC/ternary-condition
+src/main/java/NumericCompositions.java:68/ternary-condition-value/4
+src/main/java/NumericCompositions.java:62/expression-value/3/cfg/MCDC/eval
+src/main/java/NumericCompositions.java:65/nested-value/3
+src/main/java/NumericCompositions.java:73
+src/main/java/NumericCompositions.java:62/expression-value/1/cfg/MCDC/eval
+src/main/java/NumericCompositions.java:63/compound-operation/0/nested-value/1
+src/main/java/NumericCompositions.java:65
+src/main/java/NumericCompositions.java:65/nested-value/2
+src/main/java/NumericCompositions.java:65/nested-value/3
+src/main/java/NumericCompositions.java:62/expression-value/0/cfg/MCDC/eval
+src/main/java/NumericCompositions.java:63
+src/main/java/NumericCompositions.java:63/compound-operation/0
+src/main/java/NumericCompositions.java:63/compound-operation/0/nested-value/0
+src/main/java/NumericCompositions.java:63/compound-operation/0/nested-value/1
+src/main/java/NumericCompositions.java:74/cfg/MCDC/return
+src/main/java/NumericCompositions.java:75
+src/main/java/NumericCompositions.java:18/cfg-exit/0/cfg/MCDC/exit
+src/main/java/NumericCompositions.java:69/boolean-value/0=false:(BOOL == [(INT32 var:LNumericCompositions;.mixed(IJI)J#distance#0#2), (INT32 const:0)])
+src/main/java/NumericCompositions.java:68/ternary-condition-value/4/boolean-value/0=false:(BOOL == [(INT32 var:LNumericCompositions;.mixed(IJI)J#distance#0#2), (INT32 const:0)])
+src/main/java/NumericCompositions.java:68/ternary-condition-value/4/boolean-value/0=false:(BOOL == [(INT32 var:LNumericCompositions;.mixed(IJI)J#distance#0#2), (INT32 const:0)])
+src/main/java/NumericCompositions.java:68=false:(BOOL == [(INT32 var:LNumericCompositions;.mixed(IJI)J#distance#0#2), (INT32 const:0)])
+src/main/java/NumericCompositions.java:65/operator/1/divisor-nonzero/0=true:(BOOL != [(INT32 var:LNumericCompositions;.mixed(IJI)J#distance#0#2), (INT32 const:0)])

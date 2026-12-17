@@ -1,0 +1,4 @@
+cb174a40ab79e5a560df36c60229c7f49fc911b0b91742abd2d23d8766bc1907
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:src/main/java
+src/main/java/Guard.java:0024d3b580adf27f9b91a15df3edce83cfc4f740c28c48f41a3cf952533a7bd4

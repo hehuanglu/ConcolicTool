@@ -1,0 +1,11 @@
+src/main/java/LongExpressions.java:31	src/main/java/LongExpressions.java:31	source	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	213	21
+src/main/java/LongExpressions.java:31/cfg-entry/0	src/main/java/LongExpressions.java:31	cfg-entry	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	213	21
+src/main/java/LongExpressions.java:31/cfg-exit/0	src/main/java/LongExpressions.java:31	cfg-exit	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	213	21
+src/main/java/LongExpressions.java:31/cfg-throw/0	src/main/java/LongExpressions.java:31	cfg-throw	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	213	21
+src/main/java/LongExpressions.java:32	src/main/java/LongExpressions.java:32	source	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	215	17
+src/main/java/LongExpressions.java:33	src/main/java/LongExpressions.java:33	source	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	222	9
+src/main/java/LongExpressions.java:33/operator/1	src/main/java/LongExpressions.java:33	operator	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	222	9
+src/main/java/LongExpressions.java:33/operator/2	src/main/java/LongExpressions.java:33	operator	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	222	9
+src/main/java/LongExpressions.java:34	src/main/java/LongExpressions.java:34	source	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	222	1
+src/main/java/LongExpressions.java:35	src/main/java/LongExpressions.java:35	source	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	226	1
+src/main/java/LongExpressions.java:36	src/main/java/LongExpressions.java:36	source	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	230	1

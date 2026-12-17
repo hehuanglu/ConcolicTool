@@ -1,0 +1,14 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=NOT_APPLICABLE
+src/main/java/M3Checkpoint.java:342/cfg/BRANCH/condition/edge/TRUE/0	WITNESSED
+src/main/java/M3Checkpoint.java:342/cfg/BRANCH/condition/edge/FALSE/1	WITNESSED
+src/main/java/M3Checkpoint.java:343/cfg/BRANCH/condition/edge/TRUE/0	WITNESSED
+src/main/java/M3Checkpoint.java:343/cfg/BRANCH/condition/edge/FALSE/1	WITNESSED
+src/main/java/M3Checkpoint.java:344/cfg/BRANCH/condition/edge/TRUE/0	WITNESSED
+src/main/java/M3Checkpoint.java:344/cfg/BRANCH/condition/edge/FALSE/1	WITNESSED
+src/main/java/M3Checkpoint.java:347/cfg/BRANCH/condition/edge/TRUE/0	WITNESSED
+src/main/java/M3Checkpoint.java:347/cfg/BRANCH/condition/edge/FALSE/1	WITNESSED
+src/main/java/M3Checkpoint.java:350/cfg/BRANCH/condition/edge/TRUE/0	WITNESSED
+src/main/java/M3Checkpoint.java:350/cfg/BRANCH/condition/edge/FALSE/1	WITNESSED
+src/main/java/M3Checkpoint.java:355/cfg/BRANCH/condition/edge/TRUE/0	WITNESSED
+src/main/java/M3Checkpoint.java:355/cfg/BRANCH/condition/edge/FALSE/1	WITNESSED

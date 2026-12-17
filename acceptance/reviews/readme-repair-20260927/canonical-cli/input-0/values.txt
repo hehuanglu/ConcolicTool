@@ -1,0 +1,4 @@
+value:int/INT32=0
+enabled:boolean/BOOL=0
+returnType=int
+outcome=0

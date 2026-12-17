@@ -1,0 +1,39 @@
+{
+  "id": "f8ac6fc2cc594333bc5676e1a7a117ac",
+  "filename": "Division.java",
+  "sha256": "47f3c3cc660b6d5099eaacc53af9cd2c46d4840589576fbf44f25c4fe9dd5fd6",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-6cn5f2s4/upload-f8ac6fc2cc594333bc5676e1a7a117ac/upload/Division.java",
+  "methods": [
+    {
+      "signature": "mathematics.Division#division(II)J",
+      "label": "mathematics.Division.division(int, int) → long",
+      "limitation": ""
+    },
+    {
+      "signature": "mathematics.Division#divisionUsingLogs(II)J",
+      "label": "mathematics.Division.divisionUsingLogs(int, int) → long",
+      "limitation": "UNSUPPORTED_M2: MethodInvocation @ 2384"
+    },
+    {
+      "signature": "mathematics.Division#divisionUsingLoop(II)J",
+      "label": "mathematics.Division.divisionUsingLoop(int, int) → long",
+      "limitation": "UNSUPPORTED_M2: MethodInvocation @ 260"
+    },
+    {
+      "signature": "mathematics.Division#divisionUsingMultiplication(II)J",
+      "label": "mathematics.Division.divisionUsingMultiplication(int, int) → long",
+      "limitation": "UNSUPPORTED_M2: MethodInvocation @ 1092"
+    },
+    {
+      "signature": "mathematics.Division#divisionUsingRecursion(II)J",
+      "label": "mathematics.Division.divisionUsingRecursion(int, int) → long",
+      "limitation": "UNSUPPORTED_M2: MethodInvocation @ 638"
+    },
+    {
+      "signature": "mathematics.Division#divisionUsingShift(II)J",
+      "label": "mathematics.Division.divisionUsingShift(int, int) → long",
+      "limitation": "UNSUPPORTED_M2: MethodInvocation @ 1625"
+    }
+  ],
+  "diagnostics": []
+}

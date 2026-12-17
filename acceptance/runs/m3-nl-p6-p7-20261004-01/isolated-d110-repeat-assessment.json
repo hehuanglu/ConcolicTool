@@ -1,0 +1,134 @@
+{
+  "status": "RESOURCE_REPEAT_FAILURE_RETAINED_NO_ELIGIBLE_SCORE",
+  "attempts": [
+    {
+      "attempt": "initial",
+      "mode": "BRANCH",
+      "wallSeconds": 57.929654121398926,
+      "exitCode": 0,
+      "errors": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "inputs": 27,
+      "queries": 107,
+      "codes": [
+        "DIA-002",
+        "EXP-002",
+        "EXP-002",
+        "EXP-002",
+        "EXP-002",
+        "EXP-002",
+        "EXP-002"
+      ],
+      "loadAfter": [
+        10.2978515625,
+        8.98193359375,
+        12.76171875
+      ],
+      "path": "acceptance/runs/m3-nl-p6-p7-20261004-01/p7-gates/isolated-d110/d110/BRANCH/output"
+    },
+    {
+      "attempt": "initial",
+      "mode": "MCDC",
+      "wallSeconds": 59.447757959365845,
+      "exitCode": 0,
+      "errors": [],
+      "stages": {
+        "process": "PASS",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "PARTIAL"
+      },
+      "inputs": 27,
+      "queries": 107,
+      "codes": [
+        "DIA-002",
+        "EXP-002",
+        "EXP-002",
+        "EXP-002",
+        "EXP-002",
+        "EXP-002",
+        "EXP-002"
+      ],
+      "loadAfter": [
+        10.2978515625,
+        8.98193359375,
+        12.76171875
+      ],
+      "path": "acceptance/runs/m3-nl-p6-p7-20261004-01/p7-gates/isolated-d110/d110/MCDC/output"
+    },
+    {
+      "attempt": "repeat",
+      "mode": "BRANCH",
+      "wallSeconds": 61.30055618286133,
+      "exitCode": 1,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/p7-checker-successor/isolated-d110-repeat/d110/BRANCH/output/input-19/values.txt'",
+        "cfg: ",
+        "PROCESS_FAILED"
+      ],
+      "stages": {
+        "process": "FAIL",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "FAIL",
+        "oracle": "FAIL"
+      },
+      "inputs": 20,
+      "queries": 83,
+      "codes": [
+        "DIA-002",
+        "EXP-002",
+        "EXP-002",
+        "SYS-003"
+      ],
+      "loadAfter": [
+        12.1767578125,
+        11.38623046875,
+        14.88671875
+      ],
+      "path": "acceptance/runs/m3-nl-p6-p7-20261004-01/p7-checker-successor/isolated-d110-repeat/d110/BRANCH/output"
+    },
+    {
+      "attempt": "repeat",
+      "mode": "MCDC",
+      "wallSeconds": 60.71647596359253,
+      "exitCode": 1,
+      "errors": [
+        "producer: [Errno 2] No such file or directory: '/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/p7-checker-successor/isolated-d110-repeat/d110/MCDC/output/input-17/values.txt'",
+        "cfg: ",
+        "PROCESS_FAILED"
+      ],
+      "stages": {
+        "process": "FAIL",
+        "solver": "PASS",
+        "materialization": "PASS",
+        "driver": "PASS",
+        "oracle": "FAIL"
+      },
+      "inputs": 18,
+      "queries": 67,
+      "codes": [
+        "DIA-002",
+        "SYS-003"
+      ],
+      "loadAfter": [
+        12.1767578125,
+        11.38623046875,
+        14.88671875
+      ],
+      "path": "acceptance/runs/m3-nl-p6-p7-20261004-01/p7-checker-successor/isolated-d110-repeat/d110/MCDC/output"
+    }
+  ],
+  "boundsUnchanged": true,
+  "sourceUnchanged": true,
+  "interpretation": "First serialized pair completed; second pair failed SYS-003 with missing required replay artifacts. No resource closure or scheduling SLA. Host is not isolated; retained load metadata is not M6 certification.",
+  "repeatByteComparison": "NOT_ELIGIBLE_INCOMPLETE_SECOND_ATTEMPTS",
+  "coverageScoreEligible": false
+}

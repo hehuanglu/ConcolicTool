@@ -1,0 +1,4 @@
+0	src/main/java/CfgControls.java:223/switch-case/0=true
+1	src/main/java/CfgControls.java:223/switch-case/1=false
+2	src/main/java/CfgControls.java:227/switch-case/0=true
+3	src/main/java/CfgControls.java:227/switch-case/1=false

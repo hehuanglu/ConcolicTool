@@ -1,0 +1,6 @@
+src/main/java/ArrayForEachFixture.java:142/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/ArrayForEachFixture.java:145/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/ArrayForEachFixture.java:148/foreach.capture/0/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/ArrayForEachFixture.java:148/foreach.index/0/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/ArrayForEachFixture.java:148/cfg/BRANCH/for/edge/FALSE/1
+src/main/java/ArrayForEachFixture.java:168/cfg/BRANCH/return/edge/RETURN/0

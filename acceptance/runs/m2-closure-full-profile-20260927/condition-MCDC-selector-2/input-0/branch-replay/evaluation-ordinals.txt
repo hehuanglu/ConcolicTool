@@ -1,0 +1,4 @@
+0	BOOLEAN_VALUE	src/main/java/ConditionConsumers.java:176/boolean-value/0=false
+1	CONTROL	src/main/java/ConditionConsumers.java:175=false
+2	CONTROL	src/main/java/ConditionConsumers.java:172/switch-case/0=false
+3	CONTROL	src/main/java/ConditionConsumers.java:172/switch-case/1=true

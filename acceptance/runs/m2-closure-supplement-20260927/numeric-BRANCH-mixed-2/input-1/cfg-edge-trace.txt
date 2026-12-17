@@ -1,0 +1,13 @@
+src/main/java/NumericCompositions.java:18/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/NumericCompositions.java:21/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:28/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:38/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:48/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:62/expression-value/6/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:62/expression-value/5/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:62/expression-value/4/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:68/cfg/BRANCH/ternary-condition/edge/FALSE/1
+src/main/java/NumericCompositions.java:62/expression-value/3/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:62/expression-value/1/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:62/expression-value/0/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/NumericCompositions.java:74/cfg/BRANCH/return/edge/RETURN/0

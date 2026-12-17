@@ -91,6 +91,7 @@ public final class JdtFrontend {
         List<Diagnostic> diagnostics = new ArrayList<>();
         for (Map.Entry<String, CompilationUnit> entry : units.entrySet()) {
             String fileId = entry.getKey();
+            registry.registerSourceHash(fileId,hash(contents.get(fileId)));
             CompilationUnit unit = entry.getValue();
             int[] ordinal = {0};
             unit.accept(new ASTVisitor() { @Override public void preVisit(ASTNode node) {
@@ -147,7 +148,8 @@ public final class JdtFrontend {
                         if (value == null) { unresolved((ASTNode)arg, "ARGUMENT"); return true; }
                         arguments.add(value);
                     }
-                    calls.add(new TypedInvoke(registry.referenceOf(node), method, kind, receiver, arguments));
+                    TypedInvoke call=new TypedInvoke(registry.referenceOf(node), method, kind, receiver, arguments);
+                    calls.add(call);registry.registerInvocation(call);
                     return true;
                 }
                 @Override public boolean visit(SuperMethodInvocation node) {

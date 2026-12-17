@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "kind": "DECLARED_INPUT_CAPTURE_NOT_CERTIFIED",
+  "repository": "/Users/hahoangloc/Working/ConcolicTool",
+  "command": [
+    "mvn",
+    "-o",
+    "-Dmaven.repo.local=/tmp/jcat-string-search.88io7O/maven-cache",
+    "-f",
+    "/tmp/jcat-array-foreach.hxiVhP/retry-build/pom.xml",
+    "-Dtest=CheckpointVerificationTest#explicitUnsupportedOperationDispositions",
+    "-Djcat.checkpoint.evidence=/tmp/jcat-array-foreach.hxiVhP/updated-checkpoint",
+    "-Djcat.corpus=/Users/hahoangloc/Working/ConcolicTool/corpus",
+    "-Djcat.native=/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+    "test"
+  ],
+  "before": {
+    "finaltool/src/test/java/jcat/domain/CheckpointVerificationTest.java": "847ee24658b7f125fdb5f3e5cfad4231ba06b8878650d27b8d7760a6faaff1bc",
+    "acceptance/fixtures/M3CheckpointUnsupported.java": "01964fcb30acd5534e8c9e6c6e5ae813904c7762cda0003042183ddd84738501",
+    "finaltool/src/main/java/jcat/frontend/PrimitiveLowerer.java": "811855c782b5de4f4bbceac670fbe2d8561d4a86fd372aba532be94836825da0",
+    "acceptance/runs/array-foreach-20261201/build-inputs.sha256": "938f330912b55146f97acf214ad291cbaefa94a880a3b879b576e682560ff491",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+  },
+  "after": {
+    "finaltool/src/test/java/jcat/domain/CheckpointVerificationTest.java": "847ee24658b7f125fdb5f3e5cfad4231ba06b8878650d27b8d7760a6faaff1bc",
+    "acceptance/fixtures/M3CheckpointUnsupported.java": "01964fcb30acd5534e8c9e6c6e5ae813904c7762cda0003042183ddd84738501",
+    "finaltool/src/main/java/jcat/frontend/PrimitiveLowerer.java": "811855c782b5de4f4bbceac670fbe2d8561d4a86fd372aba532be94836825da0",
+    "acceptance/runs/array-foreach-20261201/build-inputs.sha256": "938f330912b55146f97acf214ad291cbaefa94a880a3b879b576e682560ff491",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+  },
+  "changedDuringRun": [],
+  "process": {
+    "command": [
+      "mvn",
+      "-o",
+      "-Dmaven.repo.local=/tmp/jcat-string-search.88io7O/maven-cache",
+      "-f",
+      "/tmp/jcat-array-foreach.hxiVhP/retry-build/pom.xml",
+      "-Dtest=CheckpointVerificationTest#explicitUnsupportedOperationDispositions",
+      "-Djcat.checkpoint.evidence=/tmp/jcat-array-foreach.hxiVhP/updated-checkpoint",
+      "-Djcat.corpus=/Users/hahoangloc/Working/ConcolicTool/corpus",
+      "-Djcat.native=/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+      "test"
+    ],
+    "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+    "startedEpoch": 1796122552.5069408,
+    "durationSeconds": 29.51892113685608,
+    "exitCode": 0,
+    "timedOut": false,
+    "interrupted": false
+  },
+  "captureError": null,
+  "status": "CAPTURED"
+}

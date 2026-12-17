@@ -1,0 +1,16 @@
+STMT src/main/java/NestedEvaluationOrder.java:103 block
+STMT src/main/java/NestedEvaluationOrder.java:104 block
+STMT src/main/java/NestedEvaluationOrder.java:106 eval
+EXPR src/main/java/NestedEvaluationOrder.java:106 INT32 assign LNestedEvaluationOrder;.narrowing(I)I#y 0 storage=byte
+EXPR src/main/java/NestedEvaluationOrder.java:108 INT32 literal  127 storage=int
+STMT src/main/java/NestedEvaluationOrder.java:109 eval
+EXPR src/main/java/NestedEvaluationOrder.java:110 INT32 += LNestedEvaluationOrder;.narrowing(I)I#y 0 storage=byte
+EXPR src/main/java/NestedEvaluationOrder.java:113 INT32 ?:  0 storage=int
+EXPR src/main/java/NestedEvaluationOrder.java:114 BOOL >  0 storage=boolean
+EXPR src/main/java/NestedEvaluationOrder.java:115 INT32 variable LNestedEvaluationOrder;.narrowing(I)I#x#0#0 0 storage=int
+EXPR src/main/java/NestedEvaluationOrder.java:116 INT32 literal  0 storage=int
+EXPR src/main/java/NestedEvaluationOrder.java:118 INT32 assign LNestedEvaluationOrder;.narrowing(I)I#y 0 storage=byte
+EXPR src/main/java/NestedEvaluationOrder.java:120 INT32 literal  2 storage=int
+EXPR src/main/java/NestedEvaluationOrder.java:121 INT32 literal  0 storage=int
+STMT src/main/java/NestedEvaluationOrder.java:122 return
+EXPR src/main/java/NestedEvaluationOrder.java:123 INT32 variable LNestedEvaluationOrder;.narrowing(I)I#y 0 storage=int

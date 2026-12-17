@@ -1,0 +1,5 @@
+0	BOOLEAN_VALUE	src/main/java/ConditionConsumers.java:281/boolean-value/0=false
+1	CONTROL	src/main/java/ConditionConsumers.java:281/mcdc-condition/0=false
+2	BOOLEAN_VALUE	src/main/java/ConditionConsumers.java:286/boolean-value/0=true
+3	CONTROL	src/main/java/ConditionConsumers.java:285=true
+4	CONTROL	src/main/java/ConditionConsumers.java:285/mcdc-condition/0=true

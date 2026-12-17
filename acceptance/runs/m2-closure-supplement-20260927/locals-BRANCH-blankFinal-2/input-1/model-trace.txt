@@ -1,0 +1,15 @@
+src/main/java/UninitializedLocals.java:257/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/UninitializedLocals.java:261/cfg/BRANCH/declare
+src/main/java/UninitializedLocals.java:263/cfg/BRANCH/if
+src/main/java/UninitializedLocals.java:264
+src/main/java/UninitializedLocals.java:265
+src/main/java/UninitializedLocals.java:266
+src/main/java/UninitializedLocals.java:263/decision-outcome-true/0/cfg/BRANCH/outcome-true
+src/main/java/UninitializedLocals.java:267/cfg/BRANCH/eval
+src/main/java/UninitializedLocals.java:268
+src/main/java/UninitializedLocals.java:270
+src/main/java/UninitializedLocals.java:275/cfg/BRANCH/return
+src/main/java/UninitializedLocals.java:276
+src/main/java/UninitializedLocals.java:257/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/UninitializedLocals.java:264/boolean-value/0=true:(BOOL > [(INT32 var:LUninitializedLocals;.blankFinal(I)I#x#0#0), (INT32 const:0)])
+src/main/java/UninitializedLocals.java:263=true:(BOOL > [(INT32 var:LUninitializedLocals;.blankFinal(I)I#x#0#0), (INT32 const:0)])

@@ -1,0 +1,9 @@
+src/main/java/ConditionConsumers.java:171/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:173/expression-value/4/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:175/cfg/MCDC/ternary-condition/edge/TRUE/0
+src/main/java/ConditionConsumers.java:173/expression-value/2/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:173/expression-value/1/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:173/expression-value/0/cfg/MCDC/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:172/cfg/MCDC/switch/edge/CASE/0
+src/main/java/ConditionConsumers.java:184/cfg/MCDC/case/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:186/cfg/MCDC/return/edge/RETURN/0

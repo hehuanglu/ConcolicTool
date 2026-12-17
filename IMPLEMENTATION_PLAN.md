@@ -1,6 +1,6 @@
 # JCAT — kế hoạch triển khai theo gate
 
-Revision: **final-review-v1 / 2026-09-03 — Mức A đã duyệt; M0/M1 đã báo cáo, M2 đang triển khai**. Mức B/M6–M7 chưa xin duyệt. Spike không hoàn thành milestone. Scope theo [FINAL_APPROVAL.md](FINAL_APPROVAL.md); nghiệm thu theo [ACCEPTANCE_CRITERIA.md](ACCEPTANCE_CRITERIA.md). Trạng thái và điểm tiếp tục: [M2_CONTEXT_HANDOFF.md](M2_CONTEXT_HANDOFF.md). M2 chưa qua gate; M3–M5 chưa triển khai; đích tool là `finaltool/`.
+Revision: **final-review-v1 / 2026-09-03 — Mức A đã duyệt; M0/M1 đã báo cáo; M2 technical gates ready trong primitive profile**. Mức B/M6–M7 chưa xin duyệt. Spike không hoàn thành milestone. Scope theo [FINAL_APPROVAL.md](FINAL_APPROVAL.md); nghiệm thu theo [ACCEPTANCE_CRITERIA.md](ACCEPTANCE_CRITERIA.md). M2 handoff: [M2_CONTEXT_HANDOFF.md](M2_CONTEXT_HANDOFF.md). M3 đã có plan, oracle và focused drafts nhưng chưa có semantic pass/closure; điểm tiếp tục là [checkpoint reference–String–array](acceptance/M3_REFERENCE_STRING_ARRAY_CHECKPOINT_20260928.md). M2 chưa tự ghi milestone signoff; đích tool là `finaltool/`.
 
 ## Nguyên tắc thực hiện
 
@@ -34,6 +34,41 @@ Exit: A02; parse original String/List binding, copied/synthetic provenance, cust
 
 ## M2 — Primitive vertical slice end-to-end
 
+27/09/2026: [gói closure](acceptance/M2_CLOSURE_RESULTS_20260927.md) đạt điều kiện
+đóng kỹ thuật A03/A04/primitive A05 trong profile đã kiểm định. 143 tests,
+full176 + supplement84 CLI, 638+638 replays, 130 repeat pairs không khác;
+88/88 pinned configs có golden và mọi goal thiếu có disposition. Giữ actual
+coverage PARTIAL/bounded prefixes và legacy candidate metadata, không tự ghi
+user milestone signoff. Parent validation producer chain gắn oracle/spec trước
+launch; giới hạn và bằng chứng cụ thể trong report. Không thay dependency hoặc
+quyền M3/M6–M7 từ kết quả này. Các checkpoint dưới đây là lịch sử.
+
+27/09/2026: [CFG chained labels/basic-for initializer](acceptance/M2_LABELS_INITIALIZERS_CHANGE.md)
+đã sửa trong M2 theo [quyết định được ủy quyền](acceptance/M2_CFG_DECISIONS_20260927.md).
+115 tests, full176 + supplement28 CLI, 486+486 replays và full source/target
+checks; M2 INCOMPLETE. Tiếp tục declarations chưa initializer và A03 remaining
+golden/evaluation trace, rồi A04/primitive A05; dependency/gates giữ nguyên.
+
+27/09/2026: [A03 candidate golden/profile](acceptance/M2_A03_PROFILE_CHANGE.md)
+đã có 10 nhóm/19 configs và inventory từng gap của 23 PARTIAL configs. Selected
+fresh evidence không thay full regression; candidate review và các gate vẫn pending.
+
+Tiếp tục 27/09/2026: [bounded-attempt emission tại producer](acceptance/M2_EMISSION_CHANGE.md).
+Explorer chuyển bounded execution attempt tới sink trước candidate kế tiếp;
+CLI giữ prefix/provenance khi một failure ngăn explore trả về. Lát cắt này
+không thay bounds, oracle hoặc dependency; A03/A04/primitive A05 vẫn là gate M2.
+
+Ngày 27/09/2026: [bounded candidate scheduling, provenance và path budget](acceptance/M2_QUEUE_CHANGE.md).
+Thay đổi nằm trong D08/A03/A04/primitive A05; dependency và các gate không đổi.
+
+Lượt tiếp tục chỉ M2: [recursive conditions/selectors, provenance và trace/coverage contract v2](acceptance/M2_CONDITIONS_CHANGE.md).
+Implementation và validation mới không thay dependency hoặc điều kiện nghiệm thu;
+M2 vẫn cần đủ gate A03/A04/primitive A05 trước khi chuyển M3.
+
+Cập nhật 08/09/2026: [đối chiếu Level A và sửa lỗi evaluation order/trace](acceptance/LEVEL_A_PROGRESS_20260908.md).
+92 tests và 24 CLI regression runs đạt; đây chưa phải đóng gate M2 hoặc hoàn tất
+Level A. Plan/dependency M0 → M1 → M2 → M3 → M4 → M5 không đổi.
+
 Ưu tiên tiếp tục đã được user xác định: CFG BRANCH và MCDC riêng; integral switch
 chọn case trực tiếp, default/fall-through đúng Java 11; tạm hoãn object/null với
 diagnostic rõ. [M2_CFG_CHANGE.md](acceptance/M2_CFG_CHANGE.md) ghi diễn tiến và
@@ -58,6 +93,16 @@ Exit: A03/A04/A05 trên primitive + ternary/logical fixtures; phải sửa nguy�
 ## M3 — String, arrays, List và codec
 
 RC-3/4/11. Library registry theo signature/owner, receiver identity; bốn String models; array/List length + content; typed graph/JSON/source/runtime encoders; bounds và null/empty distinctions.
+
+Thứ tự thực hiện hiện tại: [checkpoint reference–String–array trước List](acceptance/M3_REFERENCE_STRING_ARRAY_CHECKPOINT_20260928.md). Lượt này chứng minh identity/graph/codec dùng chung và các semantics riêng của String, mảng integral 1D; chỉ lập đề xuất tái dùng cho List từ evidence đó. `List<Integer>` size/get và boxed-null/unboxing vẫn là deliverable/exit của M3 ở dưới, chưa được tính pass hoặc bỏ khỏi milestone.
+
+Hợp đồng reference chung trước các lát cắt String/Array: [M3 reference plan](acceptance/M3_REFERENCE_PLAN_20260928.md). `BindingId → RefValue(ObjectId|Null)` là lớp identity; `ObjectId` trỏ tới typed String/Array/List record, không đồng nhất với content/biến tên text. Input pool giữ alias/null; derived allocations có ID ổn định; state fork giữ ID, array write cập nhật version cùng ID. `ValueGraph`/ba encoder phải giữ roots, outcome và derived objects với type/alias/provenance; StringTerm và ArrayTerm chỉ mô tả content. Đây là điều chỉnh kế hoạch M3, chưa là code hoặc evidence pass.
+
+Wrapper theo [M3 wrapper plan](acceptance/M3_WRAPPER_PLAN_20260928.md): cùng `RefValue(ObjectId|Null)` nhưng `BoxedRecord` giữ primitive payload theo type, không coi JDT `SimpleType` là Z3 sort. Exit M3 cần `List<Integer>` size/get, boxed-null/unboxing, NPE khi unbox null, typed value/codec và Java replay/trace; boxed identity/cache chỉ claim khi có policy/oracle riêng, còn không thì explicit unsupported cho tình huống quan sát identity. `Boolean`/`Double` và các wrapper methods khác là hướng mở rộng, không cộng vào M3 pass; float/double solving vẫn ngoài D01/v1.
+
+Lộ trình String chi tiết: [M3 String sequence plan](acceptance/M3_STRING_SEQUENCE_PLAN_20260928.md), dựa trên [báo cáo kiến trúc String](STRING_SYMBOLIC_ARCHITECTURE_PROPOSAL_20260928.md). Biểu diễn đích ở domain là `StringTerm` immutable, solver-neutral trên UTF-16 code units; local giữ `BindingId → RefValue`, heap giữ `ObjectId → StringRecord` (concrete units, symbolic content, provenance). AST resolved binding hạ thành exact `TypedInvoke/StringOp`; CFG xử lý thứ tự đánh giá, null/bounds/exception trước term thuần; Z3 adapter thử `Seq<BV16>` và cầu nối signed BV32↔Int. Đây là kế hoạch thiết kế, chưa là capability đã kiểm chứng: probe Java 11/Z3 pin phải chứng minh encoding, model decode và hiệu năng trong budget trước khi chọn backend. Bốn signatures M3 giữ nguyên; method khác chỉ là candidate sau review scope/oracle riêng.
+
+Lộ trình Array chi tiết: [M3 Array plan](acceptance/M3_ARRAY_PLAN_20260928.md), dựa trên [báo cáo Array](ARRAY_SYMBOLIC_ARCHITECTURE_REPORT_20260928.md). M3 đã duyệt hoàn thiện mảng integral 1D bằng `BindingId → RefValue(ArrayId|Null)` và `ArrayId → ArrayRecord(length, typed content, version)` trong state immutable; AST/type binding hạ thành typed allocation/read/write/length, CFG bảo toàn order và NPE/bounds/negative-size paths, solver-neutral `Select/Store` được hạ tại Z3 adapter, model đi qua ValueGraph và ba encoder. Với mảng nhiều chiều, outer elements sẽ là reference/null tới array object con có identity/length riêng, giữ jagged rows và alias; đây là **candidate mở rộng D10**, cần review scope, budget và oracle trước triển khai/claim support. Legacy `select/store` là ý tưởng được học, không lấy tên text, mutable AST memory hay kết quả cũ làm Java oracle.
 
 Exit: A05/A06 trên hai String, array-index, list-get-size và negative/dual-List fixtures. Concrete replay xác nhận size 0 → empty List → kết quả -1; nonempty List → first element. Không còn `new int{0}` parse vòng lại hoặc array `[I@...]` trong canonical result. Library method cùng tên trên non-List không nhận List model.
 

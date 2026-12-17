@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "eligibleBuild": "acceptance/runs/checkpoint-wbm-20261003-01/final-full-v3",
+  "records": [
+    {
+      "phase": "m2-regression-v3/matrix",
+      "runs": 176,
+      "inputs": 446,
+      "queries": {
+        "UNSAT": 1666,
+        "SAT": 404
+      },
+      "stages": {
+        "process": {
+          "PASS": 176
+        },
+        "solver": {
+          "PASS": 166,
+          "NOT_RUN": 10
+        },
+        "materialization": {
+          "PASS": 176
+        },
+        "driver": {
+          "PASS": 176
+        },
+        "oracle": {
+          "PARTIAL": 176
+        }
+      },
+      "rawCoverage": {
+        "PARTIAL": 46,
+        "PASS": 130
+      },
+      "repeatPairs": 88,
+      "repeatVerdict": "CONSISTENT_SCOPED_BYTES",
+      "validatorSummary": "acceptance/runs/checkpoint-wbm-20261003-01/matrix-validation-v3/summary.json"
+    },
+    {
+      "phase": "m2-regression-v3/supplement",
+      "runs": 84,
+      "inputs": 164,
+      "queries": {
+        "SAT": 144,
+        "UNSAT": 650
+      },
+      "stages": {
+        "process": {
+          "PASS": 84
+        },
+        "solver": {
+          "PASS": 76,
+          "NOT_RUN": 8
+        },
+        "materialization": {
+          "PASS": 84
+        },
+        "driver": {
+          "PASS": 84
+        },
+        "oracle": {
+          "PARTIAL": 84
+        }
+      },
+      "rawCoverage": {
+        "PARTIAL": 20,
+        "PASS": 64
+      },
+      "repeatPairs": 42,
+      "repeatVerdict": "CONSISTENT_SCOPED_BYTES",
+      "validatorSummary": "acceptance/runs/checkpoint-wbm-20261003-01/supplement-validation-v3/summary.json"
+    },
+    {
+      "phase": "rsa-profile-v3",
+      "runs": 154,
+      "inputs": 680,
+      "queries": {
+        "SAT": 766,
+        "UNSAT": 892
+      },
+      "stages": {
+        "process": {
+          "PASS": 154
+        },
+        "solver": {
+          "PASS": 144,
+          "NOT_RUN": 10
+        },
+        "materialization": {
+          "PASS": 154
+        },
+        "driver": {
+          "PASS": 154
+        },
+        "oracle": {
+          "PARTIAL": 154
+        }
+      },
+      "rawCoverage": {
+        "PASS": 132,
+        "PARTIAL": 22
+      },
+      "repeatPairs": 77,
+      "repeatVerdict": "CONSISTENT_SCOPED_BYTES",
+      "validatorSummary": "acceptance/runs/checkpoint-wbm-20261003-01/rsa-validation-v3/summary.json"
+    },
+    {
+      "phase": "wrapper-profile-v3",
+      "runs": 138,
+      "inputs": 406,
+      "queries": {
+        "SAT": 408,
+        "UNSAT": 374
+      },
+      "stages": {
+        "process": {
+          "PASS": 138
+        },
+        "solver": {
+          "NOT_RUN": 30,
+          "PASS": 108
+        },
+        "materialization": {
+          "PASS": 138
+        },
+        "driver": {
+          "PASS": 138
+        },
+        "oracle": {
+          "PARTIAL": 138
+        }
+      },
+      "rawCoverage": {
+        "PASS": 138
+      },
+      "repeatPairs": 69,
+      "repeatVerdict": "CONSISTENT_SCOPED_BYTES",
+      "validatorSummary": "acceptance/runs/checkpoint-wbm-20261003-01/wrapper-validation-v3/summary.json"
+    }
+  ],
+  "runs": 552,
+  "inputs": 1696,
+  "queries": {
+    "SAT": 1722,
+    "UNSAT": 3582,
+    "UNKNOWN": 0,
+    "ERROR": 0
+  },
+  "repeatPairs": 276,
+  "rawCoverage": {
+    "PARTIAL": 88,
+    "PASS": 464
+  },
+  "stages": {
+    "process": {
+      "PASS": 552
+    },
+    "solver": {
+      "PASS": 494,
+      "NOT_RUN": 58
+    },
+    "materialization": {
+      "PASS": 552
+    },
+    "driver": {
+      "PASS": 552
+    },
+    "oracle": {
+      "PARTIAL": 552
+    }
+  },
+  "sourceWitnessReplays": {
+    "M2": "28 original + 28 instrumented",
+    "reference": "10 original + 10 instrumented"
+  },
+  "policy": "TECHNICAL_SCOPED_VALIDATION;RAW_ORACLE_PARTIAL_UNCHANGED;NO_MILESTONE_OR_M6_DETERMINISM",
+  "revision": "final-gate-ledger-v2"
+}

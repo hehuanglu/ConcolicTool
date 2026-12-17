@@ -1,0 +1,9 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-full-profile-20260927/narrow-byteBranch-1/input-1/branch-replay/classes
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-full-profile-20260927/narrow-byteBranch-1/instrumented-source/NarrowingExpressions.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-full-profile-20260927/narrow-byteBranch-1/instrumented-source/__jcat_trace_f666ead022d8feef/Recorder.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-full-profile-20260927/narrow-byteBranch-1/input-1/branch-replay/JcatReplay.java

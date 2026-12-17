@@ -1,0 +1,12 @@
+coverage=BRANCH
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/M3Checkpoint.java:81/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/M3Checkpoint.java:81/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=src/main/java/M3Checkpoint.java:81/cfg-throw/0/cfg/BRANCH/throw
+NODE	src/main/java/M3Checkpoint.java:81/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/M3Checkpoint.java	389	42	src/main/java/M3Checkpoint.java:81	cfg-entry
+EDGE	src/main/java/M3Checkpoint.java:81/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/M3Checkpoint.java:81/cfg-entry/0/cfg/BRANCH/entry	src/main/java/M3Checkpoint.java:82/cfg/BRANCH/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/M3Checkpoint.java:81/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/M3Checkpoint.java	389	42	src/main/java/M3Checkpoint.java:81	cfg-exit
+NODE	src/main/java/M3Checkpoint.java:81/cfg-throw/0/cfg/BRANCH/throw	THROW	src/main/java/M3Checkpoint.java	389	42	src/main/java/M3Checkpoint.java:81	cfg-throw
+NODE	src/main/java/M3Checkpoint.java:82/cfg/BRANCH/return	RETURN	src/main/java/M3Checkpoint.java	390	40	src/main/java/M3Checkpoint.java:82	source
+EDGE	src/main/java/M3Checkpoint.java:82/cfg/BRANCH/return/edge/RETURN/0	src/main/java/M3Checkpoint.java:82/cfg/BRANCH/return	src/main/java/M3Checkpoint.java:81/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+EDGE	src/main/java/M3Checkpoint.java:82/cfg/BRANCH/return/edge/THROW/1	src/main/java/M3Checkpoint.java:82/cfg/BRANCH/return	src/main/java/M3Checkpoint.java:81/cfg-throw/0/cfg/BRANCH/throw	THROW	null	goal=false	decisionOutcome=null

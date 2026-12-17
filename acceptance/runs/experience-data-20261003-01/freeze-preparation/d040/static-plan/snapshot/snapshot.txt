@@ -1,0 +1,4 @@
+719e8755a01d8ab4044bb6b245ae824f35455dc7cdb6d4618206cf72adb0eb2c
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.TheAlgorithms/java
+Array.TheAlgorithms/java/InterpolationSearch.java:e7eafe28b448e653fdf8099220b54176ad1a98ccbfc34d3e65460b315ecd7659

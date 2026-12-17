@@ -1,7 +1,0 @@
-{
-  "check": "snapshot",
-  "verdict": "CAPTURED",
-  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-validation-3/m2-cfg-red-seal.json",
-  "sha256": "675424fd5612abad14af7cf4afd8694b39e28126f1adede56c18a91f12fcf009",
-  "files": 117
-}

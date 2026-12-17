@@ -1,0 +1,12 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+String.LeetCode/java/prob_0032.java:37	String.LeetCode/java/prob_0032.java	176	6
+String.LeetCode/java/prob_0032.java:43/boolean-value/0	String.LeetCode/java/prob_0032.java	176	6
+String.LeetCode/java/prob_0032.java:49	String.LeetCode/java/prob_0032.java	207	22
+String.LeetCode/java/prob_0032.java:50/boolean-value/0	String.LeetCode/java/prob_0032.java	207	22
+String.LeetCode/java/prob_0032.java:59	String.LeetCode/java/prob_0032.java	253	22
+String.LeetCode/java/prob_0032.java:60/boolean-value/0	String.LeetCode/java/prob_0032.java	253	22
+String.LeetCode/java/prob_0032.java:94	String.LeetCode/java/prob_0032.java	415	31
+String.LeetCode/java/prob_0032.java:95/short-circuit/1	String.LeetCode/java/prob_0032.java	415	5
+String.LeetCode/java/prob_0032.java:99/mcdc-condition/0	String.LeetCode/java/prob_0032.java	424	22
+String.LeetCode/java/prob_0032.java:96/boolean-value/0	String.LeetCode/java/prob_0032.java	415	5
+String.LeetCode/java/prob_0032.java:99/boolean-value/0	String.LeetCode/java/prob_0032.java	424	22

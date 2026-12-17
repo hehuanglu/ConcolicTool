@@ -1,0 +1,4 @@
+e11ae080e847d35aac3a8e9374e679e0234db67e6abe970cc2aa53f12611fa2c
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:src/main/java
+src/main/java/Sample.java:d71890c4a7dd5d840a1cda806c875e7da29f4e0842f9bbeb5eb581a49d6578fa

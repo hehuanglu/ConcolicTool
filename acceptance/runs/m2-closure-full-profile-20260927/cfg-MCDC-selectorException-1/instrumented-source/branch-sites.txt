@@ -1,0 +1,5 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+src/main/java/CfgControls.java:259	src/main/java/CfgControls.java	1291	4
+src/main/java/CfgControls.java:260/operator/1/divisor-nonzero/0	src/main/java/CfgControls.java	1294	1
+SWITCH_ALTERNATIVE	src/main/java/CfgControls.java:259/switch-case/0
+SWITCH_ALTERNATIVE	src/main/java/CfgControls.java:259/switch-case/1

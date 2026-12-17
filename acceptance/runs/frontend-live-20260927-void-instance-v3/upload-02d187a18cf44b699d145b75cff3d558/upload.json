@@ -1,0 +1,14 @@
+{
+  "id": "02d187a18cf44b699d145b75cff3d558",
+  "filename": "IsEven.java",
+  "sha256": "cec02a2d0968091ccb58660fe248febf4e2c14c8d92564a2486b537030fae22d",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-live-20260927-void-instance-v3/upload-02d187a18cf44b699d145b75cff3d558/upload/IsEven.java",
+  "methods": [
+    {
+      "signature": "com.github.pedrovgs.problem68.IsEven#check(I)Z",
+      "label": "com.github.pedrovgs.problem68.IsEven.check(int) → boolean",
+      "limitation": ""
+    }
+  ],
+  "diagnostics": []
+}

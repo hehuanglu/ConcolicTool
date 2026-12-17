@@ -1,0 +1,20 @@
+{
+  "inputs": [
+    -2147483648,
+    -1,
+    0,
+    1,
+    2147483647
+  ],
+  "negative": "-1 for both methods",
+  "zero": {
+    "value": 0,
+    "exception": 10
+  },
+  "positive": {
+    "value": 1,
+    "exception": "java.lang.ArithmeticException"
+  },
+  "loop": "FOUR_BODY_ITERATIONS_FOR_NEGATIVE_INPUT;NOT_A_COMPLETED_M2_BOUND_THREE_WITNESS",
+  "review": "SOURCE_AND_JAVA11_UNDER_TECHNICAL_DELEGATION"
+}

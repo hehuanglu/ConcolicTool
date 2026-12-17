@@ -1,3 +1,0 @@
-int y=x + 1;
-===false===false===1---end---y < x===false===true===2---end---return 0;
-===false===false===2---end---0.652958===0

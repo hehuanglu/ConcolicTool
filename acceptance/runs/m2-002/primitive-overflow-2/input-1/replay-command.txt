@@ -1,4 +1,0 @@
-java
--cp
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-002/primitive-overflow-2/input-1/classes
-JcatReplay

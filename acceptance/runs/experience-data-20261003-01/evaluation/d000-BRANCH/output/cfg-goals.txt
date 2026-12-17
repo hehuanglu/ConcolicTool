@@ -1,0 +1,8 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=NOT_APPLICABLE
+Array.GeeksForGeeks/java/BinarySearch.java:29/cfg/BRANCH/while/edge/TRUE/0	WITNESSED
+Array.GeeksForGeeks/java/BinarySearch.java:29/cfg/BRANCH/while/edge/FALSE/1	WITNESSED
+Array.GeeksForGeeks/java/BinarySearch.java:46/cfg/BRANCH/if/edge/TRUE/0	WITNESSED
+Array.GeeksForGeeks/java/BinarySearch.java:46/cfg/BRANCH/if/edge/FALSE/1	WITNESSED
+Array.GeeksForGeeks/java/BinarySearch.java:54/cfg/BRANCH/if/edge/TRUE/0	WITNESSED
+Array.GeeksForGeeks/java/BinarySearch.java:54/cfg/BRANCH/if/edge/FALSE/1	WITNESSED

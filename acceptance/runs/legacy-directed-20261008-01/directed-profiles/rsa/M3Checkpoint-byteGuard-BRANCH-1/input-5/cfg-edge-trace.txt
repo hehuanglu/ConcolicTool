@@ -1,0 +1,10 @@
+src/main/java/M3Checkpoint.java:339/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/M3Checkpoint.java:344/cfg/BRANCH/condition/edge/TRUE/0
+src/main/java/M3Checkpoint.java:347/cfg/BRANCH/condition/edge/TRUE/0
+src/main/java/M3Checkpoint.java:343/expression-logical-true/4/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/M3Checkpoint.java:343/cfg/BRANCH/condition/edge/TRUE/0
+src/main/java/M3Checkpoint.java:350/cfg/BRANCH/condition/edge/TRUE/0
+src/main/java/M3Checkpoint.java:342/expression-logical-true/2/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/M3Checkpoint.java:342/cfg/BRANCH/condition/edge/TRUE/0
+src/main/java/M3Checkpoint.java:355/cfg/BRANCH/condition/edge/TRUE/0
+src/main/java/M3Checkpoint.java:340/expression-logical-true/0/cfg/BRANCH/return/edge/RETURN/0

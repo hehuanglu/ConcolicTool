@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "kind": "DECLARED_INPUT_CAPTURE_NOT_CERTIFIED",
+  "repository": "/Users/hahoangloc/Working/ConcolicTool",
+  "command": [
+    "mvn",
+    "-o",
+    "-Dmaven.repo.local=/tmp/jcat-string-search.88io7O/maven-cache",
+    "-f",
+    "/tmp/jcat-array-foreach.hxiVhP/retry-build/pom.xml",
+    "-DforkCount=1",
+    "-Dtest=NullableStringConversionTest,ArithmeticTraceTest",
+    "-Djcat.checkpoint.evidence=/tmp/jcat-array-foreach.hxiVhP/retry-checkpoints",
+    "-Djcat.corpus=/Users/hahoangloc/Working/ConcolicTool/corpus",
+    "-Djcat.native=/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+    "test"
+  ],
+  "before": {
+    "acceptance/runs/array-foreach-20261201/build-inputs.sha256": "938f330912b55146f97acf214ad291cbaefa94a880a3b879b576e682560ff491",
+    "finaltool/src/main/java/jcat/frontend/PrimitiveLowerer.java": "811855c782b5de4f4bbceac670fbe2d8561d4a86fd372aba532be94836825da0",
+    "finaltool/src/main/java/jcat/frontend/BranchInstrumentation.java": "b0b583eb001db55820b05639adff1936ea13a167498dd9fea5f01714057aaf15",
+    "finaltool/src/test/java/jcat/domain/NullableStringConversionTest.java": "d7686904ed390ab94ec9ae03e4277dd945627dd78259a12509e9d94a60d68a43",
+    "finaltool/src/test/java/jcat/domain/ArithmeticTraceTest.java": "39f8f5ef03ef78b343da95ca322f21b3f1a2ce14a4c840a6f85d5178bd50a980",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+  },
+  "after": {
+    "acceptance/runs/array-foreach-20261201/build-inputs.sha256": "938f330912b55146f97acf214ad291cbaefa94a880a3b879b576e682560ff491",
+    "finaltool/src/main/java/jcat/frontend/PrimitiveLowerer.java": "811855c782b5de4f4bbceac670fbe2d8561d4a86fd372aba532be94836825da0",
+    "finaltool/src/main/java/jcat/frontend/BranchInstrumentation.java": "b0b583eb001db55820b05639adff1936ea13a167498dd9fea5f01714057aaf15",
+    "finaltool/src/test/java/jcat/domain/NullableStringConversionTest.java": "d7686904ed390ab94ec9ae03e4277dd945627dd78259a12509e9d94a60d68a43",
+    "finaltool/src/test/java/jcat/domain/ArithmeticTraceTest.java": "39f8f5ef03ef78b343da95ca322f21b3f1a2ce14a4c840a6f85d5178bd50a980",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+  },
+  "changedDuringRun": [],
+  "process": {
+    "command": [
+      "mvn",
+      "-o",
+      "-Dmaven.repo.local=/tmp/jcat-string-search.88io7O/maven-cache",
+      "-f",
+      "/tmp/jcat-array-foreach.hxiVhP/retry-build/pom.xml",
+      "-DforkCount=1",
+      "-Dtest=NullableStringConversionTest,ArithmeticTraceTest",
+      "-Djcat.checkpoint.evidence=/tmp/jcat-array-foreach.hxiVhP/retry-checkpoints",
+      "-Djcat.corpus=/Users/hahoangloc/Working/ConcolicTool/corpus",
+      "-Djcat.native=/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+      "test"
+    ],
+    "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+    "startedEpoch": 1796121995.135324,
+    "durationSeconds": 178.85504603385925,
+    "exitCode": 0,
+    "timedOut": false,
+    "interrupted": false
+  },
+  "captureError": null,
+  "status": "CAPTURED"
+}

@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "status": "FOCUSED_IMPLEMENTATION_EVIDENCE_NOT_CLOSURE",
+  "build": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p3-p5-20261004-01/final-focused",
+  "junit": {
+    "tests": 63,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "receipt": {
+      "command": [
+        "mvn",
+        "-o",
+        "-f",
+        "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p3-p5-20261004-01/final-focused/build/pom.xml",
+        "-Dmaven.repo.local=/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p3-p5-20261004-01/dependency-cache",
+        "-Djcat.corpus=/Users/hahoangloc/Working/ConcolicTool/corpus",
+        "-Djcat.native=/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+        "-Djcat.checkpoint.evidence=/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p3-p5-20261004-01/final-focused/raw-replays",
+        "-Dtest=NullableStringConversionTest,ReplayProcessReceiptTest,TypedInvocationReplayTest,ReplayTimingTest,ReplayPostStateTest,StringObjectArgumentTest,ArrayRootLengthTest,DiagnosticFoundationTest,StageReportingTest,BranchTraceTest,PrimitiveBundleTest,ReferenceSliceTest,WrapperMathTest#identityEqualsAliasRebindingAndReturnedInput+reviewedConversionsAndConditionalPromotion+listNullSourceMaterialization+orderAndNullConversionsBeforeLaterArguments",
+        "test",
+        "dependency:build-classpath",
+        "-Dmdep.outputFile=/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p3-p5-20261004-01/final-focused/classpath.txt"
+      ],
+      "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+      "startedEpoch": 1791116555.762401,
+      "durationSeconds": 774.8342678546906,
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    "classes": [
+      {
+        "name": "jcat.domain.ReplayTimingTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 7.676
+      },
+      {
+        "name": "jcat.cli.StageReportingTest",
+        "tests": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 41.552
+      },
+      {
+        "name": "jcat.driver.ReplayProcessReceiptTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 1.55
+      },
+      {
+        "name": "jcat.cli.PrimitiveBundleTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 4.397
+      },
+      {
+        "name": "jcat.domain.ReplayPostStateTest",
+        "tests": 7,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 39.08
+      },
+      {
+        "name": "jcat.domain.TypedInvocationReplayTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 19.314
+      },
+      {
+        "name": "jcat.domain.ArrayRootLengthTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 0.837
+      },
+      {
+        "name": "jcat.cli.BranchTraceTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 23.026
+      },
+      {
+        "name": "jcat.domain.ReferenceSliceTest",
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 132.377
+      },
+      {
+        "name": "jcat.domain.NullableStringConversionTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 88.711
+      },
+      {
+        "name": "jcat.domain.WrapperMathTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 343.382
+      },
+      {
+        "name": "jcat.cli.DiagnosticFoundationTest",
+        "tests": 14,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 44.557
+      },
+      {
+        "name": "jcat.domain.StringObjectArgumentTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 8.785
+      }
+    ]
+  },
+  "checkerSuite": [
+    {
+      "phase": "replay",
+      "exit": 0
+    },
+    {
+      "phase": "wrapper",
+      "exit": 0
+    },
+    {
+      "phase": "packet",
+      "exit": 0
+    },
+    {
+      "phase": "witness",
+      "exit": 0
+    },
+    {
+      "phase": "diagnostic",
+      "exit": 0
+    },
+    {
+      "phase": "cfg",
+      "exit": 0
+    },
+    {
+      "phase": "mcdc",
+      "exit": 0
+    },
+    {
+      "phase": "extractor",
+      "exit": 0
+    }
+  ],
+  "producerControls": {
+    "checks": [
+      {
+        "control": "unchanged",
+        "passed": true,
+        "diagnostic": "ACCEPTED"
+      },
+      {
+        "control": "missing-artifact",
+        "passed": true,
+        "diagnostic": "UNSEALED_OR_MISSING_ARTIFACT"
+      },
+      {
+        "control": "hash-mismatch",
+        "passed": true,
+        "diagnostic": "ARTIFACT_HASH_MISMATCH"
+      },
+      {
+        "control": "wrong-owner",
+        "passed": true,
+        "diagnostic": "WRONG_RUN_OWNERSHIP"
+      },
+      {
+        "control": "forged-oracle",
+        "passed": true,
+        "diagnostic": "UNREVIEWED_ORACLE_CLAIM"
+      },
+      {
+        "control": "invalid-typed-range",
+        "passed": true,
+        "diagnostic": "TYPED_VALUE_RANGE"
+      },
+      {
+        "control": "invalid-stage",
+        "passed": true,
+        "diagnostic": "DIAGNOSTIC_CONTRADICTION: ['canonical diagnostic status contradiction']"
+      },
+      {
+        "control": "missing-primitive-actual",
+        "passed": true,
+        "diagnostic": "[Errno 2] No such file or directory: 'acceptance/runs/m3-nl-p3-p5-20261004-01/p3-producer-fixtures-v2/missing-primitive-actual/input-1/actual-post-state.json'"
+      },
+      {
+        "control": "corrupt-primitive-actual",
+        "passed": true,
+        "diagnostic": "POST_STATE_OR_ALIAS_MISMATCH"
+      },
+      {
+        "control": "missing-instrumented-actual",
+        "passed": true,
+        "diagnostic": "[Errno 2] No such file or directory: 'acceptance/runs/m3-nl-p3-p5-20261004-01/p3-producer-fixtures-v2/missing-instrumented-actual/input-1/branch-replay/actual-post-state.json'"
+      },
+      {
+        "control": "wrong-trace-same-output",
+        "passed": true,
+        "diagnostic": "trace mismatch"
+      }
+    ],
+    "scope": "SYNTHETIC_CHECKER_CONTROLS_NOT_PRODUCT_CASES"
+  },
+  "pathLimitCheckerFix": {
+    "command": [
+      "python3",
+      "-B",
+      "acceptance/harness/test_diagnostic_validator.py"
+    ],
+    "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+    "startedEpoch": 1791117507.533337,
+    "durationSeconds": 3.265336751937866,
+    "exitCode": 0,
+    "timedOut": false,
+    "interrupted": false
+  },
+  "preservation": {
+    "status": "UNCHANGED",
+    "count": 1324098,
+    "durationSeconds": 760.5019577079947,
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "packages": {
+    "P3": "IMPLEMENTATION_READY_FULL_GATE_PENDING",
+    "P4": "PARTIAL_FOUNDATION_BLOCKED_BY_CONTROL_TRIPLES_AND_FULL_GATE",
+    "P5": "SCOPED_FIX_VALIDATED_FOCUSED_D110_RESOURCE_BLOCKER_REMAINS"
+  },
+  "oracle": "INDEPENDENT_TYPED_INVOCATION_AND_SELECTED_TRACE;NO_MILESTONE_APPROVAL",
+  "fullGate": "P7_PENDING",
+  "runtimeNote": "Parent attempt durations and child compile/replay times are nested, not additive; some development runs overlapped, not isolated benchmarks.",
+  "selectedSummaries": {
+    "acceptance/runs/m3-nl-p3-p5-20261004-01/final-focused-d064-selected-summary.json": "8978295d09a468883a74e730c69c082c097f4f547b6bf3c4577f0a19a7e8ce05",
+    "acceptance/runs/m3-nl-p3-p5-20261004-01/final-focused-selected-summary.json": "85a94cbe64904519c0da9809004544bddff4dcace1bbb29ba832c1603edb256d",
+    "acceptance/runs/m3-nl-p3-p5-20261004-01/p5-neighbors-v3-selected-summary.json": "1022d59e36cf889d4b9bf92ec24e882e0bcadcf46cb685936a553c182786bc3a"
+  },
+  "pinnedDiagnosticLink": {
+    "path": "acceptance/runs/m3-nl-p3-p5-20261004-01/p5-rejected-candidate-java-link.json",
+    "sha256": "a0577b8d8a26964cea5af5a4f0f9848aa818adcf567cd7b439738fa30f0672de"
+  }
+}

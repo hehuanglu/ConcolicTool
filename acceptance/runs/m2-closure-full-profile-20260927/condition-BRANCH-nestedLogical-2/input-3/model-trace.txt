@@ -1,0 +1,51 @@
+src/main/java/ConditionConsumers.java:303/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/ConditionConsumers.java:309/cfg/BRANCH/condition
+src/main/java/ConditionConsumers.java:309
+src/main/java/ConditionConsumers.java:310
+src/main/java/ConditionConsumers.java:311
+src/main/java/ConditionConsumers.java:312/cfg/BRANCH/condition
+src/main/java/ConditionConsumers.java:312
+src/main/java/ConditionConsumers.java:313
+src/main/java/ConditionConsumers.java:314
+src/main/java/ConditionConsumers.java:308/expression-logical-true/7/cfg/BRANCH/eval
+src/main/java/ConditionConsumers.java:308/consumer-value/3
+src/main/java/ConditionConsumers.java:308/logical-result-true/0
+src/main/java/ConditionConsumers.java:308/cfg/BRANCH/condition
+src/main/java/ConditionConsumers.java:308/consumer-value/3
+src/main/java/ConditionConsumers.java:316/expression-value/6/cfg/BRANCH/eval
+src/main/java/ConditionConsumers.java:316/ternary-condition-value/2
+src/main/java/ConditionConsumers.java:317
+src/main/java/ConditionConsumers.java:318
+src/main/java/ConditionConsumers.java:319
+src/main/java/ConditionConsumers.java:316/cfg/BRANCH/ternary-condition
+src/main/java/ConditionConsumers.java:316/ternary-condition-value/2
+src/main/java/ConditionConsumers.java:316/expression-value/5/cfg/BRANCH/eval
+src/main/java/ConditionConsumers.java:316/consumer-value/1
+src/main/java/ConditionConsumers.java:321
+src/main/java/ConditionConsumers.java:316/cfg/BRANCH/condition
+src/main/java/ConditionConsumers.java:316/consumer-value/1
+src/main/java/ConditionConsumers.java:304/expression-logical-false/3/cfg/BRANCH/eval
+src/main/java/ConditionConsumers.java:305/ternary-condition-value/0
+src/main/java/ConditionConsumers.java:307/logical-result-false/0
+src/main/java/ConditionConsumers.java:305/cfg/BRANCH/ternary-condition
+src/main/java/ConditionConsumers.java:305/ternary-condition-value/0
+src/main/java/ConditionConsumers.java:304/expression-value/1/cfg/BRANCH/return
+src/main/java/ConditionConsumers.java:323
+src/main/java/ConditionConsumers.java:303/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/ConditionConsumers.java:309/boolean-value/0=true:(BOOL > [(INT32 var:LConditionConsumers;.nestedLogical(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:308/short-circuit/1=true:(BOOL > [(INT32 var:LConditionConsumers;.nestedLogical(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:312/boolean-value/0=true:(BOOL < [(INT32 var:LConditionConsumers;.nestedLogical(I)I#x#0#0), (INT32 const:3)])
+src/main/java/ConditionConsumers.java:312/mcdc-condition/0=true:(BOOL < [(INT32 var:LConditionConsumers;.nestedLogical(I)I#x#0#0), (INT32 const:3)])
+src/main/java/ConditionConsumers.java:308/consumer-value/3/boolean-value/0=true:(BOOL const:1)
+src/main/java/ConditionConsumers.java:308/consumer-value/3/boolean-value/0=true:(BOOL const:1)
+src/main/java/ConditionConsumers.java:307/short-circuit/1=true:(BOOL const:1)
+src/main/java/ConditionConsumers.java:317/boolean-value/0=false:(BOOL == [(INT32 var:LConditionConsumers;.nestedLogical(I)I#x#0#0), (INT32 const:1)])
+src/main/java/ConditionConsumers.java:316/ternary-condition-value/2/boolean-value/0=false:(BOOL == [(INT32 var:LConditionConsumers;.nestedLogical(I)I#x#0#0), (INT32 const:1)])
+src/main/java/ConditionConsumers.java:316/ternary-condition-value/2/boolean-value/0=false:(BOOL == [(INT32 var:LConditionConsumers;.nestedLogical(I)I#x#0#0), (INT32 const:1)])
+src/main/java/ConditionConsumers.java:316=false:(BOOL == [(INT32 var:LConditionConsumers;.nestedLogical(I)I#x#0#0), (INT32 const:1)])
+src/main/java/ConditionConsumers.java:316/consumer-value/1/boolean-value/0=false:(BOOL const:0)
+src/main/java/ConditionConsumers.java:316/consumer-value/1/boolean-value/0=false:(BOOL const:0)
+src/main/java/ConditionConsumers.java:316/mcdc-condition/0=false:(BOOL const:0)
+src/main/java/ConditionConsumers.java:305/ternary-condition-value/0/boolean-value/0=false:(BOOL const:0)
+src/main/java/ConditionConsumers.java:305/ternary-condition-value/0/boolean-value/0=false:(BOOL const:0)
+src/main/java/ConditionConsumers.java:305=false:(BOOL const:0)

@@ -1,0 +1,4 @@
+(define-fun |LInsertionSort;.sort([I)[I/reference-pool/1/length| () (_ BitVec 32)
+  #x00000000)
+(define-fun |LInsertionSort;.sort([I)[I#arr#0#0| () (_ BitVec 32)
+  #x00000000)

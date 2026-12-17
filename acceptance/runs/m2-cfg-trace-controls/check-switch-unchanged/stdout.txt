@@ -1,1 +1,0 @@
-{"reports": 1, "inputs": 5, "verdict": "CONSISTENT_NOT_CERTIFIED"}

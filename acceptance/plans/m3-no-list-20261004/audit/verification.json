@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "changedPreexistingInputs": [],
+  "hashedInputsChecked": 4467,
+  "brokenLocalLinks": [],
+  "protectedChecks": [
+    {
+      "command": [
+        "python3",
+        "-B",
+        "/Users/hahoangloc/.codex/skills/jcat-evidence-validation/scripts/evidence.py",
+        "verify",
+        "corpus",
+        "/Users/hahoangloc/Working/ConcolicTool/acceptance/plans/m3-no-list-20261004/audit/corpus-before.json"
+      ],
+      "exitCode": 0,
+      "result": {
+        "check": "baseline",
+        "verdict": "UNCHANGED",
+        "files": 148,
+        "snapshotSha256": "1271b234b885f083b3f4e7455707a594fd36914bd6b35743f8eae6e16e6b8c9d"
+      }
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "/Users/hahoangloc/.codex/skills/jcat-evidence-validation/scripts/evidence.py",
+        "verify",
+        "spike-results",
+        "/Users/hahoangloc/Working/ConcolicTool/acceptance/plans/m3-no-list-20261004/audit/spike-before.json"
+      ],
+      "exitCode": 0,
+      "result": {
+        "check": "baseline",
+        "verdict": "UNCHANGED",
+        "files": 72,
+        "snapshotSha256": "836a2140dace537b93b632e5102202b464b7bd399fa2c0b4eebfbcb8ef896ef9"
+      }
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "/Users/hahoangloc/.codex/skills/jcat-evidence-validation/scripts/evidence.py",
+        "verify",
+        "CORPUS_MANIFEST.md",
+        "/Users/hahoangloc/Working/ConcolicTool/acceptance/plans/m3-no-list-20261004/audit/manifest-before.json"
+      ],
+      "exitCode": 0,
+      "result": {
+        "check": "baseline",
+        "verdict": "UNCHANGED",
+        "files": 1,
+        "snapshotSha256": "84a5f58ac8fa64c3a85c0103557297521d47e3e211bfefeb52aabacfeb66496e"
+      }
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "/Users/hahoangloc/.codex/skills/jcat-evidence-validation/scripts/evidence.py",
+        "verify",
+        "original-tool/experienceData",
+        "/Users/hahoangloc/Working/ConcolicTool/acceptance/plans/m3-no-list-20261004/audit/data-before.json"
+      ],
+      "exitCode": 0,
+      "result": {
+        "check": "baseline",
+        "verdict": "UNCHANGED",
+        "files": 163,
+        "snapshotSha256": "b6f3cff19c7989aad281820c3ff096ef3764792591f882e582570549d1ab5dba"
+      }
+    }
+  ],
+  "legacyAuditExitCode": 2,
+  "legacyVerdict": "LEGACY_INCOMPLETE",
+  "boundaryExitCode": 0,
+  "boundaryVerdict": "NO_DIRECT_REFERENCES_FOUND",
+  "limits": [
+    "Snapshot interval starts after initial read-only investigation",
+    "Selected input hashes, not exhaustive saved evidence preservation",
+    "No Java build, engine run, or semantic revalidation",
+    "Canvas SDK props reviewed; runtime rendering/typecheck not verified"
+  ]
+}

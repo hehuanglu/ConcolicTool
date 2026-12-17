@@ -1,0 +1,1 @@
+src/main/java/demo/Calculator.java:20/boolean-value/0=false

@@ -1,0 +1,3 @@
+policy=MASKING_SHORT_CIRCUIT
+scope=observed-witness-pairs;not-infeasibility-proof
+NOT_WITNESSED	src/main/java/UninitializedLocals.java:79/loop-decision	src/main/java/UninitializedLocals.java:79/cfg/MCDC/for

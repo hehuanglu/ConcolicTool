@@ -1,0 +1,21 @@
+src/main/java/DefiniteAssignment.java:42/cfg-entry/0/cfg/MCDC/entry
+src/main/java/DefiniteAssignment.java:45/cfg/MCDC/declare
+src/main/java/DefiniteAssignment.java:49/cfg/MCDC/condition
+src/main/java/DefiniteAssignment.java:49
+src/main/java/DefiniteAssignment.java:50
+src/main/java/DefiniteAssignment.java:51
+src/main/java/DefiniteAssignment.java:52/cfg/MCDC/condition
+src/main/java/DefiniteAssignment.java:52
+src/main/java/DefiniteAssignment.java:54
+src/main/java/DefiniteAssignment.java:56
+src/main/java/DefiniteAssignment.java:57
+src/main/java/DefiniteAssignment.java:58
+src/main/java/DefiniteAssignment.java:59
+src/main/java/DefiniteAssignment.java:47/decision-outcome-false/0/cfg/MCDC/outcome-false
+src/main/java/DefiniteAssignment.java:62/cfg/MCDC/return
+src/main/java/DefiniteAssignment.java:63
+src/main/java/DefiniteAssignment.java:42/cfg-exit/0/cfg/MCDC/exit
+src/main/java/DefiniteAssignment.java:49/boolean-value/0=false:(BOOL > [(INT32 var:LDefiniteAssignment;.guardedOrElse(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:49/mcdc-condition/0=false:(BOOL > [(INT32 var:LDefiniteAssignment;.guardedOrElse(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:52/boolean-value/0=false:(BOOL > [(INT32 - [(INT32 var:LDefiniteAssignment;.guardedOrElse(I)I#x#0#0), (INT32 const:1)]), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:52/mcdc-condition/0=false:(BOOL > [(INT32 - [(INT32 var:LDefiniteAssignment;.guardedOrElse(I)I#x#0#0), (INT32 const:1)]), (INT32 const:0)])

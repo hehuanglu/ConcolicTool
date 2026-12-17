@@ -1,0 +1,1 @@
+{"expectedValues":"MODEL_OUTCOME_REPLAY_ASSERTIONS","independentGoldenReview":"NOT_ATTACHED","inputPolicy":"IMMUTABLE_PRE_INPUT","policy":"ORIGINAL_JAVA_AND_INDEPENDENT_CONTROL_REPLAY","postStatePolicy":"TYPED_CONTENT_NULL_AND_SUPPORTED_ALIAS","replayObservationSchema":2,"schemaVersion":1,"semanticCertification":"NOT_CLAIMED"}

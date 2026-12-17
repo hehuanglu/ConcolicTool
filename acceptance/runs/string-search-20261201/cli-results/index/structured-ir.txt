@@ -1,0 +1,7 @@
+STMT src/main/java/SearchCli.java:77 block
+STMT src/main/java/SearchCli.java:78 return
+EXPR src/main/java/SearchCli.java:79 BOOL ==  0 storage=boolean
+EXPR src/main/java/SearchCli.java:80 INT32 lib:STRING_INDEX_OF java.lang.String 0 storage=int
+EXPR src/main/java/SearchCli.java:81 REFERENCE variable LSearchCli;.index(Ljava/lang/String;)Z#text#0#0 0 storage=java.lang.String
+EXPR src/main/java/SearchCli.java:83 REFERENCE string-literal a 0 storage=java.lang.String
+EXPR src/main/java/SearchCli.java:84 INT32 literal  1 storage=int

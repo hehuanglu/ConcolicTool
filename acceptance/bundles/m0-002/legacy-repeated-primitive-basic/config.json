@@ -1,8 +1,0 @@
-{
-  "revision": "m0-config-v1",
-  "javaRelease": 11,
-  "coverage": "BRANCH",
-  "approvedBounds": {"loopIterations":3,"callDepth":3,"paths":100,"solverTimeoutSeconds":5,"jobTimeoutSeconds":60,"stringUtf16Length":16,"containerLength":8,"seed":0},
-  "legacyEnforcement": "Only outer process deadline is enforced by M0 harness; no claim legacy honors the approved solver/domain/seed bounds.",
-  "oracleReview": "PENDING_USER_REVIEW"
-}

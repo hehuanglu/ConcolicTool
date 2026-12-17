@@ -1,0 +1,15 @@
+src/main/java/TernaryReturn.java:12/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/TernaryReturn.java:13/expression-value/2/cfg/BRANCH/eval
+src/main/java/TernaryReturn.java:14/ternary-condition-value/0
+src/main/java/TernaryReturn.java:15
+src/main/java/TernaryReturn.java:16
+src/main/java/TernaryReturn.java:17
+src/main/java/TernaryReturn.java:14/cfg/BRANCH/ternary-condition
+src/main/java/TernaryReturn.java:14/ternary-condition-value/0
+src/main/java/TernaryReturn.java:13/expression-value/0/cfg/BRANCH/return
+src/main/java/TernaryReturn.java:18
+src/main/java/TernaryReturn.java:12/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/TernaryReturn.java:15/boolean-value/0=true:(BOOL > [(INT32 var:LTernaryReturn;.choose(I)I#x#0#0), (INT32 const:0)])
+src/main/java/TernaryReturn.java:14/ternary-condition-value/0/boolean-value/0=true:(BOOL > [(INT32 var:LTernaryReturn;.choose(I)I#x#0#0), (INT32 const:0)])
+src/main/java/TernaryReturn.java:14/ternary-condition-value/0/boolean-value/0=true:(BOOL > [(INT32 var:LTernaryReturn;.choose(I)I#x#0#0), (INT32 const:0)])
+src/main/java/TernaryReturn.java:14=true:(BOOL > [(INT32 var:LTernaryReturn;.choose(I)I#x#0#0), (INT32 const:0)])

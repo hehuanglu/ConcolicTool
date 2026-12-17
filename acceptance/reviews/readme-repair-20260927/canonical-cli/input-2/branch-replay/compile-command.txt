@@ -1,0 +1,9 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/ConcolicTool/acceptance/reviews/readme-repair-20260927/canonical-cli/input-2/branch-replay/classes
+/Users/hahoangloc/Working/ConcolicTool/acceptance/reviews/readme-repair-20260927/canonical-cli/instrumented-source/__jcat_trace_16ba4b771fb9f0b2/Recorder.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/reviews/readme-repair-20260927/canonical-cli/instrumented-source/demo/Calculator.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/reviews/readme-repair-20260927/canonical-cli/input-2/branch-replay/JcatReplay.java

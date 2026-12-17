@@ -1,7 +1,0 @@
-STMT src/main/java/LongExpressions.java:13 block
-STMT src/main/java/LongExpressions.java:14 return
-EXPR src/main/java/LongExpressions.java:15 BOOL <  0 storage=boolean
-EXPR src/main/java/LongExpressions.java:16 INT64 +  0 storage=long
-EXPR src/main/java/LongExpressions.java:17 INT64 variable LLongExpressions;.overflow(J)Z#x#0#0 0 storage=long
-EXPR src/main/java/LongExpressions.java:18 INT32 literal  1 storage=int
-EXPR src/main/java/LongExpressions.java:19 INT64 variable LLongExpressions;.overflow(J)Z#x#0#0 0 storage=long

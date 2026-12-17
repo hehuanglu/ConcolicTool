@@ -1,0 +1,5 @@
+STMT src/main/java/M3References.java:71 block
+STMT src/main/java/M3References.java:72 return
+EXPR src/main/java/M3References.java:73 INT32 array-read  0 storage=int
+EXPR src/main/java/M3References.java:74 REFERENCE variable LM3References;.array([II)I#a#0#0 0 storage=int[]
+EXPR src/main/java/M3References.java:75 INT32 variable LM3References;.array([II)I#i#0#1 0 storage=int

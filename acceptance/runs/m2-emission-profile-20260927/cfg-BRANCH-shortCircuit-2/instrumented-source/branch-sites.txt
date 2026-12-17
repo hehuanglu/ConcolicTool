@@ -1,0 +1,6 @@
+scope=if,ternary,short-circuit,switch-selector;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/CfgControls.java:148	src/main/java/CfgControls.java	725	24
+src/main/java/CfgControls.java:149/short-circuit/1	src/main/java/CfgControls.java	725	15
+src/main/java/CfgControls.java:160/mcdc-condition/0	src/main/java/CfgControls.java	744	5
+src/main/java/CfgControls.java:152/short-circuit/1	src/main/java/CfgControls.java	727	3
+src/main/java/CfgControls.java:156/mcdc-condition/0	src/main/java/CfgControls.java	734	5

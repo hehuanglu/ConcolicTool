@@ -1,0 +1,71 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< org.jcat:finaltool >-------------------------
+[INFO] Building finaltool 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finaltool ---
+[INFO] skip non existing resourceDirectory /tmp/jcat-array-foreach.hxiVhP/baseline-build/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finaltool ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ finaltool ---
+[INFO] Copying 1 resource from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ finaltool ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 61 source files with javac [debug release 11] to target/test-classes
+[INFO] /tmp/jcat-array-foreach.hxiVhP/baseline-build/src/test/java/jcat/domain/ValueGraphCodecTest.java: /tmp/jcat-array-foreach.hxiVhP/baseline-build/src/test/java/jcat/domain/ValueGraphCodecTest.java uses unchecked or unsafe operations.
+[INFO] /tmp/jcat-array-foreach.hxiVhP/baseline-build/src/test/java/jcat/domain/ValueGraphCodecTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ finaltool ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running jcat.domain.WrapperMathTest
+[ERROR] Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 1.903 s <<< FAILURE! - in jcat.domain.WrapperMathTest
+[ERROR] listTernaryRuntimeRedAndNull(jcat.domain.WrapperMathTest)  Time elapsed: 1.65 s  <<< FAILURE!
+org.junit.ComparisonFailure: expected:<[java.lang.NullPointerException]> but was:<[]>
+	at jcat.domain.WrapperMathTest.listTernaryRuntimeRedAndNull(WrapperMathTest.java:41)
+
+[ERROR] listNullSourceMaterialization(jcat.domain.WrapperMathTest)  Time elapsed: 0.21 s  <<< FAILURE!
+org.junit.ComparisonFailure: first expected:<[java.lang.NullPointerException]> but was:<[]>
+	at jcat.domain.WrapperMathTest.check(WrapperMathTest.java:28)
+	at jcat.domain.WrapperMathTest.listNullSourceMaterialization(WrapperMathTest.java:44)
+
+[INFO] Running jcat.domain.CheckpointVerificationTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 20.614 s <<< FAILURE! - in jcat.domain.CheckpointVerificationTest
+[ERROR] explicitUnsupportedOperationDispositions(jcat.domain.CheckpointVerificationTest)  Time elapsed: 20.612 s  <<< FAILURE!
+java.lang.AssertionError: multidimensional accepted
+	at jcat.domain.CheckpointVerificationTest.explicitUnsupportedOperationDispositions(CheckpointVerificationTest.java:93)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   CheckpointVerificationTest.explicitUnsupportedOperationDispositions:93 multidimensional accepted
+[ERROR]   WrapperMathTest.listNullSourceMaterialization:44->check:28 first expected:<[java.lang.NullPointerException]> but was:<[]>
+[ERROR]   WrapperMathTest.listTernaryRuntimeRedAndNull:41 expected:<[java.lang.NullPointerException]> but was:<[]>
+[INFO] 
+[ERROR] Tests run: 3, Failures: 3, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  29.049 s
+[INFO] Finished at: 2026-12-01T17:55:54+07:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.22.2:test (default-test) on project finaltool: There are test failures.
+[ERROR] 
+[ERROR] Please refer to /tmp/jcat-array-foreach.hxiVhP/baseline-build/target/surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

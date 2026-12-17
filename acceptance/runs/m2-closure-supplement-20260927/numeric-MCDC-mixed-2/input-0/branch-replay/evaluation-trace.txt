@@ -1,0 +1,3 @@
+BOOLEAN_VALUE	src/main/java/NumericCompositions.java:69/boolean-value/0=true
+CONTROL	src/main/java/NumericCompositions.java:68=true
+ARITHMETIC	src/main/java/NumericCompositions.java:65/operator/1/divisor-nonzero/0=true

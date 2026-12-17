@@ -1,0 +1,13 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java:32/boolean-value/0	Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java	900	21
+Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java:39	Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java	939	12
+Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java:40/boolean-value/0	Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java	939	12
+Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java:50/operator/1/divisor-nonzero/0	Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java	1004	1
+Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java:57/mcdc-condition/0	Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java	1102	21
+Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java:57/boolean-value/0	Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java	1102	21
+Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java:66/mcdc-condition/0	Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java	1231	6
+Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java:66/boolean-value/0	Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java	1231	6
+Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java:69/mcdc-condition/0	Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java	1296	20
+Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java:69/boolean-value/0	Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java	1296	20
+Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java:90/mcdc-condition/0	Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java	1518	20
+Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java:90/boolean-value/0	Array.TheAlgorithms/java/OrderAgnosticBinarySearch.java	1518	20

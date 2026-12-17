@@ -1,4 +1,0 @@
-e39c53a4ea6a47e432dcb83c3ed816597ce1c2277713e1927a98705b3b25750c
-java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
-root:src/main/java
-src/main/java/LogicalAssignment.java:156567abd854cbe85f0813444ccd8f15b6925b88445e1d2d165d7ed85fc96b0b

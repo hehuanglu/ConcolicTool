@@ -1,2 +1,0 @@
-(define-fun |LBranchControls;.effects(I)I#x#0#0| () (_ BitVec 32)
-  #xffffffff)

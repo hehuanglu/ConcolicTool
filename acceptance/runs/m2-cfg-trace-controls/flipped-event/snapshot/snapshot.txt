@@ -1,4 +1,0 @@
-aa9505e420667dc34821512c3ed6f821aeb2ea154273d3c81c08cc82d79c87bc
-java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
-root:src/main/java
-src/main/java/PrimitiveBasic.java:c20c40118bd47abe7c55ff864d40daff0b38472945a118c71394d369b5f648c6

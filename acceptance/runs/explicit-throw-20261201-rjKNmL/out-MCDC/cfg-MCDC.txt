@@ -1,0 +1,33 @@
+coverage=MCDC
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/Guard.java:13/cfg-entry/0/cfg/MCDC/entry
+exit=src/main/java/Guard.java:13/cfg-exit/0/cfg/MCDC/exit
+exceptionalExit=src/main/java/Guard.java:13/cfg-throw/0/cfg/MCDC/throw
+NODE	src/main/java/Guard.java:13/cfg-entry/0/cfg/MCDC/entry	ENTRY	src/main/java/Guard.java	66	136	src/main/java/Guard.java:13	cfg-entry
+EDGE	src/main/java/Guard.java:13/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0	src/main/java/Guard.java:13/cfg-entry/0/cfg/MCDC/entry	src/main/java/Guard.java:15/cfg/MCDC/condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/Guard.java:13/cfg-exit/0/cfg/MCDC/exit	EXIT	src/main/java/Guard.java	66	136	src/main/java/Guard.java:13	cfg-exit
+NODE	src/main/java/Guard.java:13/cfg-throw/0/cfg/MCDC/throw	THROW	src/main/java/Guard.java	66	136	src/main/java/Guard.java:13	cfg-throw
+NODE	src/main/java/Guard.java:14/decision-outcome-false/0/cfg/MCDC/outcome-false	JUMP	src/main/java/Guard.java	76	62	src/main/java/Guard.java:14	decision-outcome-false
+EDGE	src/main/java/Guard.java:14/decision-outcome-false/0/cfg/MCDC/outcome-false/edge/NORMAL/0	src/main/java/Guard.java:14/decision-outcome-false/0/cfg/MCDC/outcome-false	src/main/java/Guard.java:24/cfg/MCDC/condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/Guard.java:14/decision-outcome-true/0/cfg/MCDC/outcome-true	JUMP	src/main/java/Guard.java	76	62	src/main/java/Guard.java:14	decision-outcome-true
+EDGE	src/main/java/Guard.java:14/decision-outcome-true/0/cfg/MCDC/outcome-true/edge/NORMAL/0	src/main/java/Guard.java:14/decision-outcome-true/0/cfg/MCDC/outcome-true	src/main/java/Guard.java:18/cfg/MCDC/throw	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/Guard.java:15/cfg/MCDC/condition	DECISION	src/main/java/Guard.java	80	9	src/main/java/Guard.java:15	source
+DECISION_SITE	src/main/java/Guard.java:15/cfg/MCDC/condition	src/main/java/Guard.java:15/mcdc-condition/0
+EDGE	src/main/java/Guard.java:15/cfg/MCDC/condition/edge/TRUE/0	src/main/java/Guard.java:15/cfg/MCDC/condition	src/main/java/Guard.java:14/decision-outcome-true/0/cfg/MCDC/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/Guard.java:15/cfg/MCDC/condition/edge/FALSE/1	src/main/java/Guard.java:15/cfg/MCDC/condition	src/main/java/Guard.java:14/decision-outcome-false/0/cfg/MCDC/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/Guard.java:18/cfg/MCDC/throw	THROW_STATEMENT	src/main/java/Guard.java	91	47	src/main/java/Guard.java:18	source
+EDGE	src/main/java/Guard.java:18/cfg/MCDC/throw/edge/THROW/0	src/main/java/Guard.java:18/cfg/MCDC/throw	src/main/java/Guard.java:13/cfg-throw/0/cfg/MCDC/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	src/main/java/Guard.java:23/decision-outcome-false/0/cfg/MCDC/outcome-false	JUMP	src/main/java/Guard.java	147	27	src/main/java/Guard.java:23	decision-outcome-false
+EDGE	src/main/java/Guard.java:23/decision-outcome-false/0/cfg/MCDC/outcome-false/edge/NORMAL/0	src/main/java/Guard.java:23/decision-outcome-false/0/cfg/MCDC/outcome-false	src/main/java/Guard.java:29/cfg/MCDC/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/Guard.java:23/decision-outcome-true/0/cfg/MCDC/outcome-true	JUMP	src/main/java/Guard.java	147	27	src/main/java/Guard.java:23	decision-outcome-true
+EDGE	src/main/java/Guard.java:23/decision-outcome-true/0/cfg/MCDC/outcome-true/edge/NORMAL/0	src/main/java/Guard.java:23/decision-outcome-true/0/cfg/MCDC/outcome-true	src/main/java/Guard.java:27/cfg/MCDC/throw	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/Guard.java:24/cfg/MCDC/condition	DECISION	src/main/java/Guard.java	151	10	src/main/java/Guard.java:24	source
+DECISION_SITE	src/main/java/Guard.java:24/cfg/MCDC/condition	src/main/java/Guard.java:24/mcdc-condition/0
+EDGE	src/main/java/Guard.java:24/cfg/MCDC/condition/edge/TRUE/0	src/main/java/Guard.java:24/cfg/MCDC/condition	src/main/java/Guard.java:23/decision-outcome-true/0/cfg/MCDC/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/Guard.java:24/cfg/MCDC/condition/edge/FALSE/1	src/main/java/Guard.java:24/cfg/MCDC/condition	src/main/java/Guard.java:23/decision-outcome-false/0/cfg/MCDC/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/Guard.java:27/cfg/MCDC/throw	THROW_STATEMENT	src/main/java/Guard.java	163	11	src/main/java/Guard.java:27	source
+EDGE	src/main/java/Guard.java:27/cfg/MCDC/throw/edge/THROW/0	src/main/java/Guard.java:27/cfg/MCDC/throw	src/main/java/Guard.java:13/cfg-throw/0/cfg/MCDC/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	src/main/java/Guard.java:29/cfg/MCDC/return	RETURN	src/main/java/Guard.java	183	13	src/main/java/Guard.java:29	source
+EDGE	src/main/java/Guard.java:29/cfg/MCDC/return/edge/RETURN/0	src/main/java/Guard.java:29/cfg/MCDC/return	src/main/java/Guard.java:13/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/Guard.java:14/decision	src/main/java/Guard.java:14/decision-outcome-true/0/cfg/MCDC/outcome-true	src/main/java/Guard.java:14/decision-outcome-false/0/cfg/MCDC/outcome-false	src/main/java/Guard.java:15/cfg/MCDC/condition
+DECISION_GROUP	src/main/java/Guard.java:23/decision	src/main/java/Guard.java:23/decision-outcome-true/0/cfg/MCDC/outcome-true	src/main/java/Guard.java:23/decision-outcome-false/0/cfg/MCDC/outcome-false	src/main/java/Guard.java:24/cfg/MCDC/condition

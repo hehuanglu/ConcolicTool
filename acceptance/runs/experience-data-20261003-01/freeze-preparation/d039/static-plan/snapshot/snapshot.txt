@@ -1,0 +1,4 @@
+8df945cdbe37fd19544d11afa7bacf797cc431c29ff0de0d68ad5d35220e40f6
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.TheAlgorithms/java
+Array.TheAlgorithms/java/HowManyTimesRotated.java:96ca76534a42b730470dfdd36193d1af98e88598d614ba2637f0e3e287d572eb

@@ -1,0 +1,364 @@
+{
+  "check": "legacy",
+  "verdict": "LEGACY_INCOMPLETE",
+  "cases": [
+    {
+      "caseId": "array-index",
+      "declaredStatus": "success",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/array-collection/array-index/status.json",
+      "statusSha256": "e09d935a1a9f34b569b94a188d787cb508a53685ceace07281ec1ad2ba91ea03",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/array-collection/array-index/run-log.txt",
+      "logSha256": "ad670fa6466a501b52d1f84624ad395d1cfda7ceed34252be649809f1c77c96a",
+      "observedMarkers": [],
+      "resultLines": [
+        {
+          "line": 29,
+          "text": "CORPUS_RESULT=[[[I@15f8701f, 8]]"
+        }
+      ]
+    },
+    {
+      "caseId": "list-get-size",
+      "declaredStatus": "success",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/array-collection/list-get-size/status.json",
+      "statusSha256": "292738b8d8ed9ec2c42be701109d113b1e94e28abcab425010322dd3dd1a9e20",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/array-collection/list-get-size/run-log.txt",
+      "logSha256": "f8d81e57d41756c2fc6ba306d7b34d0447e3d53bd9ad52499fbfee4f4f9f290a",
+      "observedMarkers": [
+        {
+          "line": 36,
+          "marker": "Lỗi ép kiểu dữ liệu từ Z3"
+        },
+        {
+          "line": 58,
+          "marker": "Lỗi ép kiểu dữ liệu từ Z3"
+        },
+        {
+          "line": 75,
+          "marker": "Lỗi ép kiểu dữ liệu từ Z3"
+        },
+        {
+          "line": 92,
+          "marker": "Lỗi ép kiểu dữ liệu từ Z3"
+        },
+        {
+          "line": 109,
+          "marker": "Lỗi ép kiểu dữ liệu từ Z3"
+        },
+        {
+          "line": 126,
+          "marker": "Lỗi ép kiểu dữ liệu từ Z3"
+        }
+      ],
+      "resultLines": [
+        {
+          "line": 137,
+          "text": "CORPUS_RESULT=[[[8, 8, 8, 8, 8, 8, 8, 8, 8, 8]], [null]]"
+        }
+      ]
+    },
+    {
+      "caseId": "repeated-primitive-basic",
+      "declaredStatus": "success",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/determinism/repeated-primitive-basic/status.json",
+      "statusSha256": "d861723a9a39ac3b4a64d01e454517fced109ef4e54ce32de154c8250819a2c3",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/determinism/repeated-primitive-basic/run-log.txt",
+      "logSha256": "831c88e5398a7dcd47460c80eddc549e4efae1747edd34c4da05ada418d856df",
+      "observedMarkers": [],
+      "resultLines": [
+        {
+          "line": 45,
+          "text": "CORPUS_RESULT=[[8, false], [0, true], [11, true]]"
+        }
+      ]
+    },
+    {
+      "caseId": "loop-enhanced-for",
+      "declaredStatus": "success",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/loop/loop-enhanced-for/status.json",
+      "statusSha256": "66a07df65624c08633eb2f6db849ce4edcf30f8dd1961a8b2568e0a1c96799bb",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/loop/loop-enhanced-for/run-log.txt",
+      "logSha256": "0a217d32d5acce29669eac01e0ffd916299a3f89983a0df273367555d9b61bb5",
+      "observedMarkers": [],
+      "resultLines": [
+        {
+          "line": 97,
+          "text": "CORPUS_RESULT=[[[I@6bda1d19], [[I@5c84624f]]"
+        }
+      ]
+    },
+    {
+      "caseId": "loop-for-while",
+      "declaredStatus": "success",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/loop/loop-for-while/status.json",
+      "statusSha256": "58c36415defc990ccf3c58ce6d7ba09f044caf0cf97f95ecd919fb418adfe9d0",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/loop/loop-for-while/run-log.txt",
+      "logSha256": "a93e90bfef31fe7036c697ddc48baea18b1d03a26298d45d8bd215688ed9fcc2",
+      "observedMarkers": [],
+      "resultLines": [
+        {
+          "line": 33,
+          "text": "CORPUS_RESULT=[[8]]"
+        }
+      ]
+    },
+    {
+      "caseId": "mock-object-return",
+      "declaredStatus": "crash",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/mock-boundary/mock-object-return/status.json",
+      "statusSha256": "4c2e32309ca940e4266770b7970ae91b4a15130cad16466122529cae04666e12",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/mock-boundary/mock-object-return/run-log.txt",
+      "logSha256": "bd1c3529e3d1919ca3a5e2f99187075ce945151c2b52cc9a042da7d5b70e15d3",
+      "observedMarkers": [
+        {
+          "line": 49,
+          "marker": "Compilation failed"
+        },
+        {
+          "line": 59,
+          "marker": "Lỗi nghiêm trọng làm dừng quá trình Test"
+        }
+      ],
+      "resultLines": [
+        {
+          "line": 70,
+          "text": "CORPUS_RESULT=[]"
+        }
+      ]
+    },
+    {
+      "caseId": "mock-static",
+      "declaredStatus": "crash",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/mock-boundary/mock-static/status.json",
+      "statusSha256": "b123c70808d5029c9ec210608bfbb4ef32afc609a4d71d6cbd267fc8c98bff13",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/mock-boundary/mock-static/run-log.txt",
+      "logSha256": "280e70c470aa1c7f19c2b8b0a0dd7b2568a54c7fc963ae97c6a87ec85d38e259",
+      "observedMarkers": [
+        {
+          "line": 32,
+          "marker": "Compilation failed"
+        },
+        {
+          "line": 44,
+          "marker": "Lỗi nghiêm trọng làm dừng quá trình Test"
+        }
+      ],
+      "resultLines": [
+        {
+          "line": 55,
+          "text": "CORPUS_RESULT=[]"
+        }
+      ]
+    },
+    {
+      "caseId": "object-alias-shadow",
+      "declaredStatus": "success",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/object-field/object-alias-shadow/status.json",
+      "statusSha256": "c84099fdfec06d30deafea26eb4424022f0c43cc0ed05e4d93a482ee14d8faf9",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/object-field/object-alias-shadow/run-log.txt",
+      "logSha256": "5de4ab9cfe685e4f12c2cf73770279b86ae8ab016812e8ef4b0b02ddf8fc59fa",
+      "observedMarkers": [],
+      "resultLines": [
+        {
+          "line": 29,
+          "text": "CORPUS_RESULT=[[8]]"
+        }
+      ]
+    },
+    {
+      "caseId": "object-field-basic",
+      "declaredStatus": "success",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/object-field/object-field-basic/status.json",
+      "statusSha256": "3d6eba04834119a225e2b4c8cc2eb8f8816aed6f01cedab54c0a92b4f573617d",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/object-field/object-field-basic/run-log.txt",
+      "logSha256": "5de4ab9cfe685e4f12c2cf73770279b86ae8ab016812e8ef4b0b02ddf8fc59fa",
+      "observedMarkers": [],
+      "resultLines": [
+        {
+          "line": 29,
+          "text": "CORPUS_RESULT=[[8]]"
+        }
+      ]
+    },
+    {
+      "caseId": "nested-source-root",
+      "declaredStatus": "crash",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/package-relocation/nested-source-root/status.json",
+      "statusSha256": "3abd080df2a18dc70c66dbd9a099f291c8a63ab20f4c2a9e4331e86ee8930d1e",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/package-relocation/nested-source-root/run-log.txt",
+      "logSha256": "f25a76912aff052e113833e9c2c954807f0b8f13c66c682fee5707022cadb2f1",
+      "observedMarkers": [
+        {
+          "line": 35,
+          "marker": "Compilation failed"
+        },
+        {
+          "line": 45,
+          "marker": "Lỗi nghiêm trọng làm dừng quá trình Test"
+        }
+      ],
+      "resultLines": [
+        {
+          "line": 56,
+          "text": "CORPUS_RESULT=[]"
+        }
+      ]
+    },
+    {
+      "caseId": "package-basic",
+      "declaredStatus": "success",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/package-relocation/package-basic/status.json",
+      "statusSha256": "e4c0198d4a625a3b435c799757c85c321f9cd18cd2bbe4a963b7cde25f4cb6f4",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/package-relocation/package-basic/run-log.txt",
+      "logSha256": "68e5c80b412180cdffb57d852cd11816ec18a66f8d09a08ab366ff95670e287a",
+      "observedMarkers": [],
+      "resultLines": [
+        {
+          "line": 29,
+          "text": "CORPUS_RESULT=[[8]]"
+        }
+      ]
+    },
+    {
+      "caseId": "primitive-basic",
+      "declaredStatus": "success",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/primitive/primitive-basic/status.json",
+      "statusSha256": "c579b33b88772e4d4eecad7a89f5e1da20a80498de4c9f6cf9defd3fb620b701",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/primitive/primitive-basic/run-log.txt",
+      "logSha256": "d23ab1020bb8c0af5164b240f990608ced592b47eff57abb7e537dd70f036f1a",
+      "observedMarkers": [],
+      "resultLines": [
+        {
+          "line": 47,
+          "text": "CORPUS_RESULT=[[8, true], [0, false], [11, true]]"
+        }
+      ]
+    },
+    {
+      "caseId": "primitive-overflow",
+      "declaredStatus": "success",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/primitive/primitive-overflow/status.json",
+      "statusSha256": "a055b94bd90b2f12d7a930bfa8dfa2e34445c2bab254b889c784a60b782d3142",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/primitive/primitive-overflow/run-log.txt",
+      "logSha256": "cc78e5d546175f978a2af321504af55102337866540323282d3cd3c7907cc3d7",
+      "observedMarkers": [],
+      "resultLines": [
+        {
+          "line": 60,
+          "text": "CORPUS_RESULT=[[8]]"
+        }
+      ]
+    },
+    {
+      "caseId": "string-basic",
+      "declaredStatus": "success",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/string/string-basic/status.json",
+      "statusSha256": "8f738f90beb9af29a9e221f8093176c063feb3da825f7009677cc21100c8dfd0",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/string/string-basic/run-log.txt",
+      "logSha256": "72663f048afde2917cddd6eace67375469e4c11bfac7d65a10a2544759f985c9",
+      "observedMarkers": [],
+      "resultLines": [
+        {
+          "line": 39,
+          "text": "CORPUS_RESULT=[[dummy String], [Aі섨]]"
+        }
+      ]
+    },
+    {
+      "caseId": "string-substring",
+      "declaredStatus": "success",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/string/string-substring/status.json",
+      "statusSha256": "e80bd6830e41c410180559c4815050dd4874eb7c48073bf3cda7764b122afd91",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/string/string-substring/run-log.txt",
+      "logSha256": "7ab39ac4e2c35357d806885070984146418e9c4c3b789eeb01bde44dfcea3c59",
+      "observedMarkers": [],
+      "resultLines": [
+        {
+          "line": 41,
+          "text": "CORPUS_RESULT=[[dummy String], [bc]]"
+        }
+      ]
+    },
+    {
+      "caseId": "logical-assignment",
+      "declaredStatus": "crash",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/ternary-logical/logical-assignment/status.json",
+      "statusSha256": "8e39de2feee2b501301e6b0ba2519ee65efd44d000b0c54b64fe03191be4093a",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/ternary-logical/logical-assignment/run-log.txt",
+      "logSha256": "20032de6b4a16568f5a077844b5ed502421781072e7d03195d215f2fd112075c",
+      "observedMarkers": [
+        {
+          "line": 32,
+          "marker": "Compilation failed"
+        },
+        {
+          "line": 52,
+          "marker": "Compilation failed"
+        },
+        {
+          "line": 73,
+          "marker": "Compilation failed"
+        },
+        {
+          "line": 94,
+          "marker": "Compilation failed"
+        },
+        {
+          "line": 115,
+          "marker": "Compilation failed"
+        },
+        {
+          "line": 136,
+          "marker": "Compilation failed"
+        },
+        {
+          "line": 157,
+          "marker": "Compilation failed"
+        },
+        {
+          "line": 179,
+          "marker": "Compilation failed"
+        },
+        {
+          "line": 200,
+          "marker": "Compilation failed"
+        },
+        {
+          "line": 221,
+          "marker": "Compilation failed"
+        },
+        {
+          "line": 242,
+          "marker": "Compilation failed"
+        },
+        {
+          "line": 255,
+          "marker": "Lỗi nghiêm trọng làm dừng quá trình Test"
+        }
+      ],
+      "resultLines": [
+        {
+          "line": 266,
+          "text": "CORPUS_RESULT=[]"
+        }
+      ]
+    },
+    {
+      "caseId": "ternary-return",
+      "declaredStatus": "success",
+      "statusFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/ternary-logical/ternary-return/status.json",
+      "statusSha256": "fe5326015086934741ef0342c54a682904aa177ef15229566d3ef0cbd766b0b4",
+      "logFile": "/Users/hahoangloc/Working/ConcolicTool/spike-results/ternary-logical/ternary-return/run-log.txt",
+      "logSha256": "b3d49564815816b9f56754edbed53c4033d9efdaac20792eb30562db75865372",
+      "observedMarkers": [],
+      "resultLines": [
+        {
+          "line": 36,
+          "text": "CORPUS_RESULT=[[8], [0]]"
+        }
+      ]
+    }
+  ],
+  "semanticCorrectness": "NOT_CERTIFIED",
+  "freshness": "NOT_VERIFIED"
+}

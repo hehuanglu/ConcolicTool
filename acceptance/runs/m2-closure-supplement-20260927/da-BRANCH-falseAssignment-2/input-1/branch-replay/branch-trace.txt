@@ -1,0 +1,2 @@
+src/main/java/DefiniteAssignment.java:139/short-circuit/1=true
+src/main/java/DefiniteAssignment.java:138=true

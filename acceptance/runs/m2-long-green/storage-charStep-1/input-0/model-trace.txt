@@ -1,5 +1,0 @@
-src/main/java/NarrowStorage.java:74
-src/main/java/NarrowStorage.java:75
-src/main/java/NarrowStorage.java:76
-src/main/java/NarrowStorage.java:78
-src/main/java/NarrowStorage.java:79

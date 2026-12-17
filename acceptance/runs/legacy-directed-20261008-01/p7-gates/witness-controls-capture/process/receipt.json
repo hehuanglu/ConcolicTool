@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/test_goal_witness.py"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791443851.634806,
+  "durationSeconds": 0.1298530101776123,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

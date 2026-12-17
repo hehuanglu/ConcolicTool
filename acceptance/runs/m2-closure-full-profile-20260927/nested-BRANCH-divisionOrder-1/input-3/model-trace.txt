@@ -1,0 +1,27 @@
+src/main/java/NestedEvaluationOrder.java:83/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/NestedEvaluationOrder.java:84/expression-value/4/cfg/BRANCH/eval
+src/main/java/NestedEvaluationOrder.java:85/left-associative/2/nested-value/0
+src/main/java/NestedEvaluationOrder.java:85/left-associative/1
+src/main/java/NestedEvaluationOrder.java:86
+src/main/java/NestedEvaluationOrder.java:87
+src/main/java/NestedEvaluationOrder.java:84/expression-value/3/cfg/BRANCH/eval
+src/main/java/NestedEvaluationOrder.java:89/ternary-condition-value/2
+src/main/java/NestedEvaluationOrder.java:90
+src/main/java/NestedEvaluationOrder.java:91
+src/main/java/NestedEvaluationOrder.java:92
+src/main/java/NestedEvaluationOrder.java:89/cfg/BRANCH/ternary-condition
+src/main/java/NestedEvaluationOrder.java:89/ternary-condition-value/2
+src/main/java/NestedEvaluationOrder.java:84/expression-value/2/cfg/BRANCH/eval
+src/main/java/NestedEvaluationOrder.java:85/left-associative/2/nested-value/1
+src/main/java/NestedEvaluationOrder.java:94
+src/main/java/NestedEvaluationOrder.java:84/expression-value/0/cfg/BRANCH/return
+src/main/java/NestedEvaluationOrder.java:85/left-associative/2
+src/main/java/NestedEvaluationOrder.java:85/left-associative/2/nested-value/0
+src/main/java/NestedEvaluationOrder.java:85/left-associative/2/nested-value/1
+src/main/java/NestedEvaluationOrder.java:83/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/NestedEvaluationOrder.java:85/operator/1/divisor-nonzero/0=true:(BOOL != [(INT32 var:LNestedEvaluationOrder;.divisionOrder(I)I#x#0#0), (INT32 const:0)])
+src/main/java/NestedEvaluationOrder.java:90/boolean-value/0=false:(BOOL > [(INT32 var:LNestedEvaluationOrder;.divisionOrder(I)I#x#0#0), (INT32 const:0)])
+src/main/java/NestedEvaluationOrder.java:89/ternary-condition-value/2/boolean-value/0=false:(BOOL > [(INT32 var:LNestedEvaluationOrder;.divisionOrder(I)I#x#0#0), (INT32 const:0)])
+src/main/java/NestedEvaluationOrder.java:89/ternary-condition-value/2/boolean-value/0=false:(BOOL > [(INT32 var:LNestedEvaluationOrder;.divisionOrder(I)I#x#0#0), (INT32 const:0)])
+src/main/java/NestedEvaluationOrder.java:89=false:(BOOL > [(INT32 var:LNestedEvaluationOrder;.divisionOrder(I)I#x#0#0), (INT32 const:0)])
+src/main/java/NestedEvaluationOrder.java:85/operator/2/divisor-nonzero/0=true:(BOOL != [(INT32 const:2), (INT32 const:0)])

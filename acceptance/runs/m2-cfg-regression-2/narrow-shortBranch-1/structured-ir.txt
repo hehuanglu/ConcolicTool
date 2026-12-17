@@ -1,9 +1,0 @@
-STMT src/main/java/NarrowingExpressions.java:31 block
-STMT src/main/java/NarrowingExpressions.java:32 return
-EXPR src/main/java/NarrowingExpressions.java:33 INT32 ?:  0 storage=int
-EXPR src/main/java/NarrowingExpressions.java:34 BOOL <  0 storage=boolean
-EXPR src/main/java/NarrowingExpressions.java:35 INT32 cast:short  0 storage=int
-EXPR src/main/java/NarrowingExpressions.java:37 INT32 variable LNarrowingExpressions;.shortBranch(I)I#x#0#0 0 storage=int
-EXPR src/main/java/NarrowingExpressions.java:38 INT32 literal  0 storage=int
-EXPR src/main/java/NarrowingExpressions.java:39 INT32 literal  1 storage=int
-EXPR src/main/java/NarrowingExpressions.java:40 INT32 literal  0 storage=int

@@ -1,0 +1,2 @@
+Exception in thread "main" java.lang.AssertionError: wrong oracle rejected
+	at BadOracle.main(BadOracle.java:1)

@@ -1,9 +1,0 @@
-javac
---release
-11
--proc:none
--d
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-regression/primitive-overflow-2/input-2/branch-replay/classes
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-regression/primitive-overflow-2/instrumented-source/PrimitiveOverflow.java
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-regression/primitive-overflow-2/instrumented-source/__jcat_trace_145557d2169bf7e2/Recorder.java
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-labeled-regression/primitive-overflow-2/input-2/branch-replay/JcatReplay.java

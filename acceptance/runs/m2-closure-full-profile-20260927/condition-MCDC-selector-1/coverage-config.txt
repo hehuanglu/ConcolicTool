@@ -1,0 +1,7 @@
+coverage=MCDC
+scope=recursive-primitive-control;while-do-for;labeled-break-continue
+loopBound=3
+mcdcPolicy=MASKING_SHORT_CIRCUIT
+mcdcProof=OBSERVED_PAIRS_NOT_INFEASIBILITY
+noMatchWithoutDefault=EXECUTION_ONLY
+traceContract=CFG_CONTROL_SITES_V2

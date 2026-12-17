@@ -1,0 +1,3 @@
+policy=MASKING_SHORT_CIRCUIT
+scope=observed-witness-pairs;not-infeasibility-proof
+WITNESS	src/main/java/UninitializedLocals.java:263/decision	src/main/java/UninitializedLocals.java:264/cfg/MCDC/condition	input-0	input-1	condition=false->true	decision=false->true	evaluation=0->0

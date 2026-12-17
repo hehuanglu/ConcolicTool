@@ -1,0 +1,3 @@
+ARITHMETIC	src/main/java/CfgControls.java:260/operator/1/divisor-nonzero/0=true
+CONTROL	src/main/java/CfgControls.java:259/switch-case/0=true
+CONTROL	src/main/java/CfgControls.java:259/switch-case/1=false

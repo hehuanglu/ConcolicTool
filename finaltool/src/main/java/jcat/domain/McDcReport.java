@@ -11,15 +11,19 @@ public final class McDcReport {
     public static final class Witness {
         public final String groupId,conditionId;
         public final int leftInput,rightInput;
+        public final int leftEvaluation,rightEvaluation;
         public final boolean leftCondition,rightCondition,leftDecision,rightDecision;
-        Witness(String group,String condition,int left,int right,boolean lc,boolean rc,boolean ld,boolean rd) {
+        Witness(String group,String condition,int left,int right,int le,int re,boolean lc,boolean rc,boolean ld,boolean rd) {
             groupId=group;conditionId=condition;leftInput=left;rightInput=right;
+            leftEvaluation=le;rightEvaluation=re;
             leftCondition=lc;rightCondition=rc;leftDecision=ld;rightDecision=rd;
         }
     }
     private static final class Observation {
-        final int input;final Map<String,Boolean> values;final Boolean outcome;
-        Observation(int input,Map<String,Boolean> values,Boolean outcome) {this.input=input;this.values=values;this.outcome=outcome;}
+        final int input,evaluation;final Map<String,Boolean> values;final Boolean outcome;
+        Observation(int input,int evaluation,Map<String,Boolean> values,Boolean outcome) {
+            this.input=input;this.evaluation=evaluation;this.values=Map.copyOf(values);this.outcome=outcome;
+        }
     }
     public final Map<String,Witness> witnesses;
     public final Set<String> missing;
@@ -38,17 +42,20 @@ public final class McDcReport {
             }
             List<Observation> observations=new ArrayList<>();
             for(int i=0;i<tests.size();i++) {
-                Map<String,Boolean> values=new LinkedHashMap<>();Boolean outcome=null;
+                Map<String,Boolean> values=new LinkedHashMap<>();int evaluation=0;
                 for(String edgeId:tests.get(i).outcome.cfgEdges) {
                     Edge edge=edges.get(edgeId);String source=sources.get(edgeId);
                     if(!group.conditions.contains(source))continue;
+                    if(edge.kind==EdgeKind.THROW) {values.clear();continue;}
                     if(edge.kind!=EdgeKind.TRUE && edge.kind!=EdgeKind.FALSE)throw new IllegalStateException("INVALID_MCDC_CONDITION_EDGE");
                     values.put(source,edge.kind==EdgeKind.TRUE);
-                    if(edge.target.equals(group.trueTarget))outcome=true;
-                    if(edge.target.equals(group.falseTarget))outcome=false;
+                    if(edge.decisionOutcome!=null) {
+                        observations.add(new Observation(i,evaluation++,values,edge.decisionOutcome));
+                        values.clear();
+                    }
                 }
-                if(!values.isEmpty() && outcome==null)throw new IllegalStateException("MISSING_MCDC_DECISION_OUTCOME: "+group.id);
-                observations.add(new Observation(i,values,outcome));
+                // An exception/partial evaluation has no decision result. It
+                // cannot witness MC/DC, nor contaminate another loop iteration.
             }
             for(String condition:group.conditions) {
                 Witness witness=find(group,condition,observations);
@@ -60,6 +67,7 @@ public final class McDcReport {
     private static Witness find(DecisionGroup group,String condition,List<Observation> values) {
         for(int left=0;left<values.size();left++)for(int right=left+1;right<values.size();right++) {
             Observation a=values.get(left),b=values.get(right);
+            if(a.input==b.input)continue; // pairs remain between distinct test inputs
             if(a.outcome==null || b.outcome==null || a.outcome.equals(b.outcome))continue;
             Boolean av=a.values.get(condition),bv=b.values.get(condition);
             if(av==null || bv==null || av.equals(bv))continue;
@@ -68,7 +76,7 @@ public final class McDcReport {
                 Boolean ao=a.values.get(other),bo=b.values.get(other);
                 if(ao!=null && bo!=null && !ao.equals(bo)){conflict=true;break;}
             }
-            if(!conflict)return new Witness(group.id,condition,a.input,b.input,av,bv,a.outcome,b.outcome);
+            if(!conflict)return new Witness(group.id,condition,a.input,b.input,a.evaluation,b.evaluation,av,bv,a.outcome,b.outcome);
         }
         return null;
     }
@@ -77,7 +85,8 @@ public final class McDcReport {
         List<String> lines=new ArrayList<>(List.of("policy="+POLICY,"scope=observed-witness-pairs;not-infeasibility-proof"));
         for(Map.Entry<String,Witness> item:witnesses.entrySet()) {
             Witness w=item.getValue();lines.add("WITNESS\t"+w.groupId+"\t"+w.conditionId+"\tinput-"+w.leftInput+"\tinput-"+w.rightInput+
-                "\tcondition="+w.leftCondition+"->"+w.rightCondition+"\tdecision="+w.leftDecision+"->"+w.rightDecision);
+                "\tcondition="+w.leftCondition+"->"+w.rightCondition+"\tdecision="+w.leftDecision+"->"+w.rightDecision+
+                "\tevaluation="+w.leftEvaluation+"->"+w.rightEvaluation);
         }
         for(String value:missing) {int split=value.indexOf('|');lines.add("NOT_WITNESSED\t"+value.substring(0,split)+"\t"+value.substring(split+1));}
         return List.copyOf(lines);

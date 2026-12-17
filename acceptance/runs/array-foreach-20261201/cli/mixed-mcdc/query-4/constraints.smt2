@@ -1,0 +1,5 @@
+(assert (not (= #xfffe7960 #x00000000)))
+(assert (bvslt #x00000000 #x00000002))
+(assert (bvslt #x00000000 #x00000002))
+(assert (not (= #xfffe7960 #x00000000)))
+(assert (not (and (bvsge #x00000000 #x00000000) (bvslt #x00000000 #x00000002))))

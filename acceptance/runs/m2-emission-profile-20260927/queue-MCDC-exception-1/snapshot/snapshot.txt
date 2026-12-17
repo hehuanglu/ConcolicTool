@@ -1,0 +1,4 @@
+e76b7b87145f5e79aad5873a423f8dd771c62579f34939daf9e7cb9e85058c78
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:src/main/java
+src/main/java/BoundedQueue.java:da7e8897acd9fa02b2b79e00a157f264dc244c676a61751a4a39eca58ef644a2

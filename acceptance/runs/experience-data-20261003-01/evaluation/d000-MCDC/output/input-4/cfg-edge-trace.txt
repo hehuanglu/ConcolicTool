@@ -1,0 +1,8 @@
+Array.GeeksForGeeks/java/BinarySearch.java:16/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+Array.GeeksForGeeks/java/BinarySearch.java:19/cfg/MCDC/eval/edge/NORMAL/0
+Array.GeeksForGeeks/java/BinarySearch.java:22/cfg/MCDC/eval/edge/NORMAL/0
+Array.GeeksForGeeks/java/BinarySearch.java:29/cfg/MCDC/while/edge/TRUE/0
+Array.GeeksForGeeks/java/BinarySearch.java:36/cfg/MCDC/eval/edge/NORMAL/0
+Array.GeeksForGeeks/java/BinarySearch.java:47/cfg/MCDC/condition/edge/TRUE/0
+Array.GeeksForGeeks/java/BinarySearch.java:46/decision-outcome-true/0/cfg/MCDC/outcome-true/edge/NORMAL/0
+Array.GeeksForGeeks/java/BinarySearch.java:52/cfg/MCDC/return/edge/RETURN/0

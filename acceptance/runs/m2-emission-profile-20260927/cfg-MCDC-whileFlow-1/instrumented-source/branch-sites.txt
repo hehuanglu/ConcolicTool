@@ -1,0 +1,4 @@
+scope=if,ternary,short-circuit,switch-selector;coverage=MCDC;constant-controls-excluded;not-full-coverage
+src/main/java/CfgControls.java:284	src/main/java/CfgControls.java	1411	3
+src/main/java/CfgControls.java:293/mcdc-condition/0	src/main/java/CfgControls.java	1424	4
+src/main/java/CfgControls.java:298/mcdc-condition/0	src/main/java/CfgControls.java	1441	4

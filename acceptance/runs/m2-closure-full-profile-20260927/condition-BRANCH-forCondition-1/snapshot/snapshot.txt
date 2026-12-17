@@ -1,0 +1,4 @@
+cdb6b094e9e6030fb73986c8f8dcd856531767c1562e5662d7adf56dab1ef132
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:src/main/java
+src/main/java/ConditionConsumers.java:a9f893fc168bcd8a4f610999eaf6ba49e9e68d7a3e9f260158ede4ea972ae9ea

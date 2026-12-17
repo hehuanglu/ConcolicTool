@@ -1,0 +1,14 @@
+{
+  "id": "5420fca262da4686a6fca402ed942db3",
+  "filename": "PerfectNumber.java",
+  "sha256": "2c4f85e3576a85ce7f3bf8481ec72d714009dc8142baf1a22989a8f8b7b9f6b2",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-bpp7scnm/upload-5420fca262da4686a6fca402ed942db3/upload/PerfectNumber.java",
+  "methods": [
+    {
+      "signature": "PerfectNumber.PerfectNumber#PerfectNumber(I)Z",
+      "label": "PerfectNumber.PerfectNumber.PerfectNumber(int) → boolean",
+      "limitation": ""
+    }
+  ],
+  "diagnostics": []
+}

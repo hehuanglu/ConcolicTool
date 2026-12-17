@@ -1,0 +1,1 @@
+{"schema":"jcat-replay-observation","schemaVersion":3,"returnType":"int","outcomeKind":"VALUE","exception":"","uncheckedAliasRoots":[],"roots":{"$outcome":{"type":"int","kind":"PRIMITIVE","bits":"3"},"LArrayForEachFixture;.cliMixed(Z)I#exhaust#0#0":{"type":"boolean","kind":"PRIMITIVE","bits":"0"}}}

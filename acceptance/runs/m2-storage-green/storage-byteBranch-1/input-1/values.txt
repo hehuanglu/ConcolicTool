@@ -1,3 +1,0 @@
-x:byte/INT32=127
-returnType=int
-outcome=1

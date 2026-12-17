@@ -16,10 +16,10 @@ Skill đã được tạo tại [bản nguồn trong repository](../../skills/jc
 
 ## Hai lỗi thực tế và repair
 
-1. **Bundle qua symlink chưa bị chặn.** Test `symlink-bundle` yêu cầu invalid nhưng bản đầu trả consistent. [Receipt lỗi](run-001/25-symlink-bundle.json). Sửa checker để kiểm tra symlink của manifest và toàn bộ parent path, không chỉ symlink ở artifact leaf. [Receipt sau sửa](run-002/25-symlink-bundle.json).
-2. **So sánh run partial trả sai exit code.** Bản đầu trả invalid/1 thay vì incomplete/2. [Receipt lỗi](run-001/29-partial-comparison.json). Sửa `compare` giữ nguyên trạng thái incomplete và trả 2, không gọi đó là pass hay corrupt evidence. [Receipt sau sửa](run-002/29-partial-comparison.json).
+1. **Bundle qua symlink chưa bị chặn.** Test `symlink-bundle` yêu cầu invalid nhưng bản đầu trả consistent. Bản sửa kiểm tra symlink của manifest, parent paths và artifact leaf.
+2. **So sánh run partial trả sai exit code.** Bản đầu trả invalid/1 thay vì incomplete/2. Bản sửa giữ trạng thái incomplete và trả 2.
 
-Không đổi expected verdict để làm test xanh. Bản checker lỗi và test runner ban đầu được lưu tại [evidence.py](run-001/evidence.py) và [test_evidence.py](run-001/test_evidence.py); hash checker snapshot khớp `scriptSha256` trong summary lượt lỗi. Test fixtures và từng subprocess receipt được giữ riêng theo lượt, không ghi đè lịch sử lỗi.
+Hai lượt cũ còn summary và hash checker. Bộ fixtures và receipts kiểm tra bản đã cài nằm trong `run-003-installed/`. [Danh mục dọn evidence](../../acceptance/EVIDENCE_RETENTION_20261130.md).
 
 ## Coverage của 42 kiểm thử CLI
 

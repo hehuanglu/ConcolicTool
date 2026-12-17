@@ -1,0 +1,1336 @@
+{
+  "schemaVersion": 1,
+  "revision": "rsa-profile-v1-20261003",
+  "review": "Assistant technical/oracle review under existing M3 delegation; no new user approval or milestone acceptance",
+  "oracle": "Java 11 source invocation once, typed caller post-state and supported alias equivalence, instrumented control trace",
+  "bounds": {
+    "stringUtf16": 16,
+    "arrayLength": 8,
+    "loop": 3,
+    "depth": 3,
+    "paths": 100,
+    "queryMillis": 5000,
+    "jobMillis": 60000,
+    "seed": 0
+  },
+  "repeats": 2,
+  "cases": [
+    {
+      "id": "M3References-basic-BRANCH",
+      "fixture": "acceptance/fixtures/M3References.java",
+      "fixtureSha256": "be853b24e4c86f45b1131b4cac2352387bafdbd8956349b5d0fe06cf27b90406",
+      "method": "M3References#basic(Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 55,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "four-exact-String-signatures",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3References-basic-MCDC",
+      "fixture": "acceptance/fixtures/M3References.java",
+      "fixtureSha256": "be853b24e4c86f45b1131b4cac2352387bafdbd8956349b5d0fe06cf27b90406",
+      "method": "M3References#basic(Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "declarationOffset": 55,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "four-exact-String-signatures",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3References-substring-BRANCH",
+      "fixture": "acceptance/fixtures/M3References.java",
+      "fixtureSha256": "be853b24e4c86f45b1131b4cac2352387bafdbd8956349b5d0fe06cf27b90406",
+      "method": "M3References#substring(Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 140,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "four-exact-String-signatures",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3References-substring-MCDC",
+      "fixture": "acceptance/fixtures/M3References.java",
+      "fixtureSha256": "be853b24e4c86f45b1131b4cac2352387bafdbd8956349b5d0fe06cf27b90406",
+      "method": "M3References#substring(Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "declarationOffset": 140,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "four-exact-String-signatures",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3References-array-BRANCH",
+      "fixture": "acceptance/fixtures/M3References.java",
+      "fixtureSha256": "be853b24e4c86f45b1131b4cac2352387bafdbd8956349b5d0fe06cf27b90406",
+      "method": "M3References#array([II)I",
+      "mode": "BRANCH",
+      "declarationOffset": 243,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3References-length-BRANCH",
+      "fixture": "acceptance/fixtures/M3References.java",
+      "fixtureSha256": "be853b24e4c86f45b1131b4cac2352387bafdbd8956349b5d0fe06cf27b90406",
+      "method": "M3References#length([I)I",
+      "mode": "BRANCH",
+      "declarationOffset": 301,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3References-longArray-BRANCH",
+      "fixture": "acceptance/fixtures/M3References.java",
+      "fixtureSha256": "be853b24e4c86f45b1131b4cac2352387bafdbd8956349b5d0fe06cf27b90406",
+      "method": "M3References#longArray([JI)J",
+      "mode": "BRANCH",
+      "declarationOffset": 358,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3References-charArray-BRANCH",
+      "fixture": "acceptance/fixtures/M3References.java",
+      "fixtureSha256": "be853b24e4c86f45b1131b4cac2352387bafdbd8956349b5d0fe06cf27b90406",
+      "method": "M3References#charArray([CI)C",
+      "mode": "BRANCH",
+      "declarationOffset": 422,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3References-charAt-BRANCH",
+      "fixture": "acceptance/fixtures/M3References.java",
+      "fixtureSha256": "be853b24e4c86f45b1131b4cac2352387bafdbd8956349b5d0fe06cf27b90406",
+      "method": "M3References#charAt(Ljava/lang/String;I)C",
+      "mode": "BRANCH",
+      "declarationOffset": 823,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "four-exact-String-signatures",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3References-slice-BRANCH",
+      "fixture": "acceptance/fixtures/M3References.java",
+      "fixtureSha256": "be853b24e4c86f45b1131b4cac2352387bafdbd8956349b5d0fe06cf27b90406",
+      "method": "M3References#slice(Ljava/lang/String;II)Ljava/lang/String;",
+      "mode": "BRANCH",
+      "declarationOffset": 891,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "four-exact-String-signatures",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3References-equalsText-BRANCH",
+      "fixture": "acceptance/fixtures/M3References.java",
+      "fixtureSha256": "be853b24e4c86f45b1131b4cac2352387bafdbd8956349b5d0fe06cf27b90406",
+      "method": "M3References#equalsText(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 983,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "four-exact-String-signatures",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3References-order-BRANCH",
+      "fixture": "acceptance/fixtures/M3References.java",
+      "fixtureSha256": "be853b24e4c86f45b1131b4cac2352387bafdbd8956349b5d0fe06cf27b90406",
+      "method": "M3References#order([II)I",
+      "mode": "BRANCH",
+      "declarationOffset": 1061,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3References-nested-BRANCH",
+      "fixture": "acceptance/fixtures/M3References.java",
+      "fixtureSha256": "be853b24e4c86f45b1131b4cac2352387bafdbd8956349b5d0fe06cf27b90406",
+      "method": "M3References#nested(Ljava/lang/String;I)C",
+      "mode": "BRANCH",
+      "declarationOffset": 1123,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "four-exact-String-signatures",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3References-nested-MCDC",
+      "fixture": "acceptance/fixtures/M3References.java",
+      "fixtureSha256": "be853b24e4c86f45b1131b4cac2352387bafdbd8956349b5d0fe06cf27b90406",
+      "method": "M3References#nested(Ljava/lang/String;I)C",
+      "mode": "MCDC",
+      "declarationOffset": 1123,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "four-exact-String-signatures",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntArray-defaults-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntArray.java",
+      "fixtureSha256": "a035b16a1a97469d7a49db9b330f02a0944ca4875bdd7fc6bcab4d5eccc36558",
+      "method": "M3IntArray#defaults(I)I",
+      "mode": "BRANCH",
+      "declarationOffset": 30,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntArray-aliasWrite-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntArray.java",
+      "fixtureSha256": "a035b16a1a97469d7a49db9b330f02a0944ca4875bdd7fc6bcab4d5eccc36558",
+      "method": "M3IntArray#aliasWrite([III)I",
+      "mode": "BRANCH",
+      "declarationOffset": 127,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntArray-symbolicWrite-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntArray.java",
+      "fixtureSha256": "a035b16a1a97469d7a49db9b330f02a0944ca4875bdd7fc6bcab4d5eccc36558",
+      "method": "M3IntArray#symbolicWrite([IIII)I",
+      "mode": "BRANCH",
+      "declarationOffset": 223,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntArray-branchAfterWrite-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntArray.java",
+      "fixtureSha256": "a035b16a1a97469d7a49db9b330f02a0944ca4875bdd7fc6bcab4d5eccc36558",
+      "method": "M3IntArray#branchAfterWrite([IIII)I",
+      "mode": "BRANCH",
+      "declarationOffset": 316,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntArray-dualAliasWrite-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntArray.java",
+      "fixtureSha256": "a035b16a1a97469d7a49db9b330f02a0944ca4875bdd7fc6bcab4d5eccc36558",
+      "method": "M3IntArray#dualAliasWrite([I[III)I",
+      "mode": "BRANCH",
+      "declarationOffset": 425,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntArray-allocationOrder-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntArray.java",
+      "fixtureSha256": "a035b16a1a97469d7a49db9b330f02a0944ca4875bdd7fc6bcab4d5eccc36558",
+      "method": "M3IntArray#allocationOrder(I)I",
+      "mode": "BRANCH",
+      "declarationOffset": 521,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntArray-readOrder-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntArray.java",
+      "fixtureSha256": "a035b16a1a97469d7a49db9b330f02a0944ca4875bdd7fc6bcab4d5eccc36558",
+      "method": "M3IntArray#readOrder([II)I",
+      "mode": "BRANCH",
+      "declarationOffset": 602,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntArray-writeOrder-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntArray.java",
+      "fixtureSha256": "a035b16a1a97469d7a49db9b330f02a0944ca4875bdd7fc6bcab4d5eccc36558",
+      "method": "M3IntArray#writeOrder([II)I",
+      "mode": "BRANCH",
+      "declarationOffset": 671,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntArray-nullBeforeBounds-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntArray.java",
+      "fixtureSha256": "a035b16a1a97469d7a49db9b330f02a0944ca4875bdd7fc6bcab4d5eccc36558",
+      "method": "M3IntArray#nullBeforeBounds([II)I",
+      "mode": "BRANCH",
+      "declarationOffset": 749,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntArray-rhsBeforeNull-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntArray.java",
+      "fixtureSha256": "a035b16a1a97469d7a49db9b330f02a0944ca4875bdd7fc6bcab4d5eccc36558",
+      "method": "M3IntArray#rhsBeforeNull([III)I",
+      "mode": "BRANCH",
+      "declarationOffset": 821,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntArray-initializer-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntArray.java",
+      "fixtureSha256": "a035b16a1a97469d7a49db9b330f02a0944ca4875bdd7fc6bcab4d5eccc36558",
+      "method": "M3IntArray#initializer()I",
+      "mode": "BRANCH",
+      "declarationOffset": 909,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntArray-make-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntArray.java",
+      "fixtureSha256": "a035b16a1a97469d7a49db9b330f02a0944ca4875bdd7fc6bcab4d5eccc36558",
+      "method": "M3IntArray#make(I)[I",
+      "mode": "BRANCH",
+      "declarationOffset": 993,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntegralArrays-byteWrite-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntegralArrays.java",
+      "fixtureSha256": "430f6dd84a5b04959ec39c622f2a62cfff96d402b56aedc859fba6f273116a99",
+      "method": "M3IntegralArrays#byteWrite([BIB)I",
+      "mode": "BRANCH",
+      "declarationOffset": 36,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntegralArrays-shortWrite-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntegralArrays.java",
+      "fixtureSha256": "430f6dd84a5b04959ec39c622f2a62cfff96d402b56aedc859fba6f273116a99",
+      "method": "M3IntegralArrays#shortWrite([SIS)I",
+      "mode": "BRANCH",
+      "declarationOffset": 190,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntegralArrays-charWrite-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntegralArrays.java",
+      "fixtureSha256": "430f6dd84a5b04959ec39c622f2a62cfff96d402b56aedc859fba6f273116a99",
+      "method": "M3IntegralArrays#charWrite([CIC)I",
+      "mode": "BRANCH",
+      "declarationOffset": 348,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntegralArrays-longWrite-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntegralArrays.java",
+      "fixtureSha256": "430f6dd84a5b04959ec39c622f2a62cfff96d402b56aedc859fba6f273116a99",
+      "method": "M3IntegralArrays#longWrite([JIJ)J",
+      "mode": "BRANCH",
+      "declarationOffset": 502,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntegralArrays-newBytes-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntegralArrays.java",
+      "fixtureSha256": "430f6dd84a5b04959ec39c622f2a62cfff96d402b56aedc859fba6f273116a99",
+      "method": "M3IntegralArrays#newBytes(I)[B",
+      "mode": "BRANCH",
+      "declarationOffset": 657,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntegralArrays-newShorts-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntegralArrays.java",
+      "fixtureSha256": "430f6dd84a5b04959ec39c622f2a62cfff96d402b56aedc859fba6f273116a99",
+      "method": "M3IntegralArrays#newShorts(I)[S",
+      "mode": "BRANCH",
+      "declarationOffset": 803,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntegralArrays-newChars-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntegralArrays.java",
+      "fixtureSha256": "430f6dd84a5b04959ec39c622f2a62cfff96d402b56aedc859fba6f273116a99",
+      "method": "M3IntegralArrays#newChars(I)[C",
+      "mode": "BRANCH",
+      "declarationOffset": 955,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntegralArrays-newLongs-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntegralArrays.java",
+      "fixtureSha256": "430f6dd84a5b04959ec39c622f2a62cfff96d402b56aedc859fba6f273116a99",
+      "method": "M3IntegralArrays#newLongs(I)[J",
+      "mode": "BRANCH",
+      "declarationOffset": 1105,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntegralArrays-longBranch-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntegralArrays.java",
+      "fixtureSha256": "430f6dd84a5b04959ec39c622f2a62cfff96d402b56aedc859fba6f273116a99",
+      "method": "M3IntegralArrays#longBranch([JI)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 1275,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntegralArrays-longAfterWrite-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntegralArrays.java",
+      "fixtureSha256": "430f6dd84a5b04959ec39c622f2a62cfff96d402b56aedc859fba6f273116a99",
+      "method": "M3IntegralArrays#longAfterWrite([JIJ)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 1397,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntegralArrayInitializers-bytes-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntegralArrayInitializers.java",
+      "fixtureSha256": "26e5d235c3df460563b8cd0a159029965a0de220749f0f726e9be3aa9899e6c7",
+      "method": "M3IntegralArrayInitializers#bytes()I",
+      "mode": "BRANCH",
+      "declarationOffset": 47,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntegralArrayInitializers-shorts-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntegralArrayInitializers.java",
+      "fixtureSha256": "26e5d235c3df460563b8cd0a159029965a0de220749f0f726e9be3aa9899e6c7",
+      "method": "M3IntegralArrayInitializers#shorts()I",
+      "mode": "BRANCH",
+      "declarationOffset": 148,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntegralArrayInitializers-chars-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntegralArrayInitializers.java",
+      "fixtureSha256": "26e5d235c3df460563b8cd0a159029965a0de220749f0f726e9be3aa9899e6c7",
+      "method": "M3IntegralArrayInitializers#chars()I",
+      "mode": "BRANCH",
+      "declarationOffset": 255,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3IntegralArrayInitializers-longs-BRANCH",
+      "fixture": "acceptance/fixtures/M3IntegralArrayInitializers.java",
+      "fixtureSha256": "26e5d235c3df460563b8cd0a159029965a0de220749f0f726e9be3aa9899e6c7",
+      "method": "M3IntegralArrayInitializers#longs()J",
+      "mode": "BRANCH",
+      "declarationOffset": 365,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "five-integral-array-types",
+        "Select-Store"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3StringObjectArg-equalsArray-BRANCH",
+      "fixture": "acceptance/fixtures/M3StringObjectArg.java",
+      "fixtureSha256": "ad6215dfef180a4ae7b697c2887aad83679a48fcf66f7b57f38f4f85982550d7",
+      "method": "M3StringObjectArg#equalsArray(Ljava/lang/String;[I)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 37,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "four-exact-String-signatures",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3StringObjectArg-equalsNull-BRANCH",
+      "fixture": "acceptance/fixtures/M3StringObjectArg.java",
+      "fixtureSha256": "ad6215dfef180a4ae7b697c2887aad83679a48fcf66f7b57f38f4f85982550d7",
+      "method": "M3StringObjectArg#equalsNull(Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 144,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "four-exact-String-signatures",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3ReplayState-mutate-BRANCH",
+      "fixture": "acceptance/fixtures/M3ReplayState.java",
+      "fixtureSha256": "b8d5da64ffba6525734b726d3298b19d555a96945a9dac74db7b32af10454e1c",
+      "method": "M3ReplayState#mutate([I)I",
+      "mode": "BRANCH",
+      "declarationOffset": 112,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "immutable-pre-input",
+        "mutation-post-state",
+        "return-alias"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3ReplayState-alias-BRANCH",
+      "fixture": "acceptance/fixtures/M3ReplayState.java",
+      "fixtureSha256": "b8d5da64ffba6525734b726d3298b19d555a96945a9dac74db7b32af10454e1c",
+      "method": "M3ReplayState#alias([I[I)I",
+      "mode": "BRANCH",
+      "declarationOffset": 188,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "immutable-pre-input",
+        "mutation-post-state",
+        "return-alias"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3ReplayState-mutationOnly-BRANCH",
+      "fixture": "acceptance/fixtures/M3ReplayState.java",
+      "fixtureSha256": "b8d5da64ffba6525734b726d3298b19d555a96945a9dac74db7b32af10454e1c",
+      "method": "M3ReplayState#mutationOnly([I)I",
+      "mode": "BRANCH",
+      "declarationOffset": 260,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "immutable-pre-input",
+        "mutation-post-state",
+        "return-alias"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3ReplayState-exception-BRANCH",
+      "fixture": "acceptance/fixtures/M3ReplayState.java",
+      "fixtureSha256": "b8d5da64ffba6525734b726d3298b19d555a96945a9dac74db7b32af10454e1c",
+      "method": "M3ReplayState#exception([I)I",
+      "mode": "BRANCH",
+      "declarationOffset": 328,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "immutable-pre-input",
+        "mutation-post-state",
+        "return-alias"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3ReplayState-identity-BRANCH",
+      "fixture": "acceptance/fixtures/M3ReplayState.java",
+      "fixtureSha256": "b8d5da64ffba6525734b726d3298b19d555a96945a9dac74db7b32af10454e1c",
+      "method": "M3ReplayState#identity([I)[I",
+      "mode": "BRANCH",
+      "declarationOffset": 395,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "immutable-pre-input",
+        "mutation-post-state",
+        "return-alias"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3ReplayState-copy-BRANCH",
+      "fixture": "acceptance/fixtures/M3ReplayState.java",
+      "fixtureSha256": "b8d5da64ffba6525734b726d3298b19d555a96945a9dac74db7b32af10454e1c",
+      "method": "M3ReplayState#copy([I)[I",
+      "mode": "BRANCH",
+      "declarationOffset": 449,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "immutable-pre-input",
+        "mutation-post-state",
+        "return-alias"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3ReplayState-voidMutation-BRANCH",
+      "fixture": "acceptance/fixtures/M3ReplayState.java",
+      "fixtureSha256": "b8d5da64ffba6525734b726d3298b19d555a96945a9dac74db7b32af10454e1c",
+      "method": "M3ReplayState#voidMutation([I)V",
+      "mode": "BRANCH",
+      "declarationOffset": 513,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "immutable-pre-input",
+        "mutation-post-state",
+        "return-alias"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3ReplayState-rebind-BRANCH",
+      "fixture": "acceptance/fixtures/M3ReplayState.java",
+      "fixtureSha256": "b8d5da64ffba6525734b726d3298b19d555a96945a9dac74db7b32af10454e1c",
+      "method": "M3ReplayState#rebind([I)[I",
+      "mode": "BRANCH",
+      "declarationOffset": 573,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "immutable-pre-input",
+        "mutation-post-state",
+        "return-alias"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-stringLength-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#stringLength(Ljava/lang/String;)I",
+      "mode": "BRANCH",
+      "declarationOffset": 99,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-stringIdentity-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#stringIdentity(Ljava/lang/String;Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 165,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-stringRebind-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#stringRebind(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
+      "mode": "BRANCH",
+      "declarationOffset": 240,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-nestedSlice-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#nestedSlice(Ljava/lang/String;III)C",
+      "mode": "BRANCH",
+      "declarationOffset": 324,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-substringOrder-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#substringOrder(Ljava/lang/String;II)Ljava/lang/String;",
+      "mode": "BRANCH",
+      "declarationOffset": 436,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-palindrome-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#palindrome(Ljava/lang/String;)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 545,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-palindrome-MCDC",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#palindrome(Ljava/lang/String;)Z",
+      "mode": "MCDC",
+      "declarationOffset": 545,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-repeated-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#repeated(I)[I",
+      "mode": "BRANCH",
+      "declarationOffset": 778,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-repeatedDistinct-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#repeatedDistinct(I)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 891,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-byteMultiple-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#byteMultiple([B[BIIB)[B",
+      "mode": "BRANCH",
+      "declarationOffset": 1020,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-byteGuard-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#byteGuard([BI)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 1148,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-byteGuard-MCDC",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#byteGuard([BI)Z",
+      "mode": "MCDC",
+      "declarationOffset": 1148,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-shortMultiple-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#shortMultiple([S[SIIS)[S",
+      "mode": "BRANCH",
+      "declarationOffset": 1251,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-shortGuard-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#shortGuard([SI)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 1386,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-shortGuard-MCDC",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#shortGuard([SI)Z",
+      "mode": "MCDC",
+      "declarationOffset": 1386,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-charMultiple-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#charMultiple([C[CIIC)[C",
+      "mode": "BRANCH",
+      "declarationOffset": 1491,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-charGuard-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#charGuard([CI)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 1619,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-charGuard-MCDC",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#charGuard([CI)Z",
+      "mode": "MCDC",
+      "declarationOffset": 1619,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-intMultiple-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#intMultiple([I[IIII)[I",
+      "mode": "BRANCH",
+      "declarationOffset": 1722,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-intGuard-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#intGuard([II)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 1833,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-intGuard-MCDC",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#intGuard([II)Z",
+      "mode": "MCDC",
+      "declarationOffset": 1833,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-longMultiple-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#longMultiple([J[JIIJ)[J",
+      "mode": "BRANCH",
+      "declarationOffset": 1934,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-longGuard-BRANCH",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#longGuard([JI)Z",
+      "mode": "BRANCH",
+      "declarationOffset": 2050,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3Checkpoint-longGuard-MCDC",
+      "fixture": "acceptance/fixtures/M3Checkpoint.java",
+      "fixtureSha256": "d1e83798c2c989ef264c8222676408094501365ab3ef2e0587d8e47acdf9151e",
+      "method": "M3Checkpoint#longGuard([JI)Z",
+      "mode": "MCDC",
+      "declarationOffset": 2050,
+      "capabilities": [
+        "typed-replay",
+        "null-exception",
+        "runtime-source-json",
+        "reference-identity",
+        "multiple-writes",
+        "repeated-allocation",
+        "utf16"
+      ],
+      "goals": "Every emitted source-mapped CFG edge; masking MC/DC where mode=MCDC. Missing goals require specific witness/source/bound disposition."
+    },
+    {
+      "id": "M3ZeroArity-array-BRANCH",
+      "fixture": "acceptance/fixtures/M3ZeroArity.java",
+      "fixtureSha256": "4949fadf53f24785759398e2b3a4c1528d22ce8c3697c22f9dc003231cb3ea2b",
+      "method": "M3ZeroArity#array()[I",
+      "mode": "BRANCH",
+      "capabilities": [
+        "zero-arity-pre-graph",
+        "derived-root",
+        "runtime-source-json",
+        "typed-replay"
+      ],
+      "goals": "Every emitted CFG edge; zero-arity input graph is empty, not missing."
+    },
+    {
+      "id": "M3ZeroArity-text-BRANCH",
+      "fixture": "acceptance/fixtures/M3ZeroArity.java",
+      "fixtureSha256": "4949fadf53f24785759398e2b3a4c1528d22ce8c3697c22f9dc003231cb3ea2b",
+      "method": "M3ZeroArity#text()Ljava/lang/String;",
+      "mode": "BRANCH",
+      "capabilities": [
+        "zero-arity-pre-graph",
+        "derived-root",
+        "runtime-source-json",
+        "typed-replay"
+      ],
+      "goals": "Every emitted CFG edge; zero-arity input graph is empty, not missing."
+    },
+    {
+      "id": "M3ZeroArity-emptyText-BRANCH",
+      "fixture": "acceptance/fixtures/M3ZeroArity.java",
+      "fixtureSha256": "4949fadf53f24785759398e2b3a4c1528d22ce8c3697c22f9dc003231cb3ea2b",
+      "method": "M3ZeroArity#emptyText()Ljava/lang/String;",
+      "mode": "BRANCH",
+      "capabilities": [
+        "zero-arity-pre-graph",
+        "derived-root",
+        "runtime-source-json",
+        "typed-replay"
+      ],
+      "goals": "Every emitted CFG edge; zero-arity input graph is empty, not missing."
+    }
+  ],
+  "unsupported": {
+    "arrayCompoundAssignment": "Explicit frontend rejection; M3CheckpointUnsupported.compound",
+    "arrayElementIncrement": "Explicit prefix/postfix rejection",
+    "StringDerivedAndLiteralIdentity": "Keep identity guards; returned derived String alias is NOT_CHECKED_UNSUPPORTED_POLICY",
+    "additionalStringAPIs": "Exact-signature rejection including isEmpty and substring(int)",
+    "otherArrays": "Multidimensional, object, boolean excluded",
+    "ListBoxing": "Paused dependency; not checkpoint implementation"
+  },
+  "requiredJUnit": [
+    "ReplayPostStateTest",
+    "ReplayContractTest",
+    "CheckpointVerificationTest",
+    "ReferenceModelValidationTest",
+    "ValueGraphCodecTest",
+    "StringSequenceContractTest",
+    "StringSequenceSliceTest",
+    "StringObjectArgumentTest",
+    "IntArraySliceTest",
+    "IntegralArraySliceTest",
+    "IntegralArrayInitializerTest",
+    "LibraryRegistryTest",
+    "ZeroArityGraphTest",
+    "ReplayPolicyValidationTest"
+  ],
+  "boundaryMatrix": [
+    "alias/distinct/null/rebinding/derived roots",
+    "invalid graph and model",
+    "all three codecs",
+    "UTF16 empty/NUL/escaping/BMP/unpaired/paired surrogates; lengths 0/1/16",
+    "signed charAt and substring bounds/nesting/equals null/non-String",
+    "five array types: default/initializer/narrowing/overflow",
+    "symbolic multiple writes/aliases/allocations/return alias",
+    "source order/side effects/exception/bounds",
+    "palindrome first mismatch: length>1 and unequal endpoints; single-unit 손 invalid for that path"
+  ]
+}

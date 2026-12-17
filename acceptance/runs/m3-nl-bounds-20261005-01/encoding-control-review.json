@@ -1,0 +1,537 @@
+{
+  "rows": [
+    {
+      "index": 0,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 4.6217992305755615,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "96193ba7c2635d4f5f59fd469ea0a7a742b1b8f61ab0d2b86edb635085756a43",
+      "queryShape": {
+        "expandedTermVisitsSaturated": 37,
+        "decisions": 5,
+        "index": 0,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 26,
+        "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+        "sourceSHA": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78"
+      }
+    },
+    {
+      "index": 1,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 6.365636825561523,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "cb934d5b15b3eeab35a20aae6233ddb07f2ae0589d37e82f76d1940b53271033",
+      "queryShape": {
+        "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+        "sourceSHA": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "expandedTermVisitsSaturated": 1937105701,
+        "decisions": 165,
+        "index": 1,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 1292
+      }
+    },
+    {
+      "index": 2,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 9.909123182296753,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "583e5a51535c5d2aa26be5e6a63a8d27cfd08e3ea3680e1f4e5ab3a1ea9fa4e2",
+      "queryShape": {
+        "index": 2,
+        "decisions": 285,
+        "expandedTermVisitsSaturated": 26868792738357325,
+        "sourceSHA": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+        "uniqueTermObjects": 3811,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER"
+      }
+    },
+    {
+      "index": 3,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 4.880149841308594,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "ab172c6cc326ab09e3254eef4b8712c43e8421852c4368f2ba8eed0dbad0d4cd",
+      "queryShape": {
+        "uniqueTermObjects": 16,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 3,
+        "decisions": 3,
+        "expandedTermVisitsSaturated": 18,
+        "sourceSHA": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I"
+      }
+    },
+    {
+      "index": 4,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 6.365894079208374,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "e0d0b530ce0989da3b8401057705767bf954d35ea87a531cd59e66f28e9ac94d",
+      "queryShape": {
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 40,
+        "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+        "sourceSHA": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "expandedTermVisitsSaturated": 78,
+        "decisions": 9,
+        "index": 4
+      }
+    },
+    {
+      "index": 5,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 9.400590896606445,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "fc8105613674af5dea4b697634ba1f86bfc2bc97f6e88c90f7dd7d771beb0390",
+      "queryShape": {
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 5,
+        "decisions": 167,
+        "expandedTermVisitsSaturated": 4845,
+        "sourceSHA": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+        "uniqueTermObjects": 446
+      }
+    },
+    {
+      "index": 6,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 10.351048946380615,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "6b18864a97134c2fe13f44feecef732601c0ec2918a144b0f5e7dbd0324e0afd",
+      "queryShape": {
+        "expandedTermVisitsSaturated": 604,
+        "sourceSHA": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+        "uniqueTermObjects": 113,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 6,
+        "decisions": 26
+      }
+    },
+    {
+      "index": 7,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 9.103241920471191,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "ecc09ffb722c4b0e86849832473c2a9531a433d6c9cb05ae73750a6da1d1d092",
+      "queryShape": {
+        "index": 7,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 5086,
+        "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+        "sourceSHA": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "expandedTermVisitsSaturated": 1951230258860995549,
+        "decisions": 343
+      }
+    },
+    {
+      "index": 8,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 6.069260835647583,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "1b88a0be7d64df1f44ee6b601b371d221b12566c4998b476234fcddf54a44121",
+      "queryShape": {
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 4,
+        "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+        "sourceSHA": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "expandedTermVisitsSaturated": 4,
+        "decisions": 1,
+        "index": 8
+      }
+    },
+    {
+      "index": 9,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 5.652989864349365,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "1ac0c4aa12227f59201e4fbaae6aacbf13fe4b7aa5f147d322e85185704108c5",
+      "queryShape": {
+        "index": 9,
+        "decisions": 13,
+        "expandedTermVisitsSaturated": 163,
+        "sourceSHA": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+        "uniqueTermObjects": 64,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER"
+      }
+    },
+    {
+      "index": 10,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 6.732709169387817,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "87c9dcb0c3e6b5531c1891098b6d62577e4deb975eb29f6e23400a361b6d5656",
+      "queryShape": {
+        "decisions": 24,
+        "expandedTermVisitsSaturated": 392,
+        "sourceSHA": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+        "uniqueTermObjects": 103,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 10
+      }
+    },
+    {
+      "index": 11,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 11.869231939315796,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "4443bd770e1b4f28dae80b93ad13632400ebeacc432bf457cd30525291e7b799",
+      "queryShape": {
+        "sourceSHA": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+        "uniqueTermObjects": 2338,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 11,
+        "decisions": 264,
+        "expandedTermVisitsSaturated": 38913421684418480
+      }
+    },
+    {
+      "index": 12,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 4.896001100540161,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "9296fa0a552220847d50ccc825aae04af9a4bf4927838da0809a7bf1a263e05e",
+      "queryShape": {
+        "uniqueTermObjects": 68,
+        "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+        "sourceSHA": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "expandedTermVisitsSaturated": 179,
+        "decisions": 14,
+        "index": 12,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER"
+      }
+    },
+    {
+      "index": 13,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 7.2065041065216064,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "351b8a5d3728191696d201f2cf0581ceb048d4f1fdac3677f0ff5daec0040a18",
+      "queryShape": {
+        "index": 13,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 34,
+        "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+        "sourceSHA": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "expandedTermVisitsSaturated": 51,
+        "decisions": 6
+      }
+    },
+    {
+      "index": 14,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 5.639459848403931,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "2f6a1af534ae9503a573d751c531255afaae23d8687c4572c30dd6813dac0b26",
+      "queryShape": {
+        "index": 14,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 63,
+        "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+        "sourceSHA": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "expandedTermVisitsSaturated": 138,
+        "decisions": 12
+      }
+    },
+    {
+      "index": 15,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 6.87411093711853,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "d910f5fc1879755b4452695525e77deff2e9f5f0f1dcf5d20a9514b98d96d5d5",
+      "queryShape": {
+        "expandedTermVisitsSaturated": 253,
+        "decisions": 19,
+        "index": 15,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 72,
+        "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+        "sourceSHA": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b"
+      }
+    },
+    {
+      "index": 16,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 8.293108940124512,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "60e3f536674db1e25479dc602b5f5a188be3dc3a111c8337b9ebfb3e260c83b3",
+      "queryShape": {
+        "uniqueTermObjects": 1864,
+        "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+        "sourceSHA": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "expandedTermVisitsSaturated": 22039925625,
+        "decisions": 231,
+        "index": 16,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER"
+      }
+    },
+    {
+      "index": 17,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 4.341681003570557,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "5dbf132d068504011e390fd133057825a6bcd59ad19836c1a775337eff52ad39",
+      "queryShape": {
+        "index": 17,
+        "decisions": 3,
+        "expandedTermVisitsSaturated": 18,
+        "sourceSHA": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+        "uniqueTermObjects": 16,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER"
+      }
+    },
+    {
+      "index": 18,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 1020.2294096946716,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "PARTIAL_MEASURED_WALL_EXCEEDS_CONFIGURED_HARNESS_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "d08429781ca5dc2960cf0df78d58c9df44555cad161e6c95997b638059ee4f5d",
+      "queryShape": {
+        "sourceSHA": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+        "uniqueTermObjects": 41,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 18,
+        "decisions": 9,
+        "expandedTermVisitsSaturated": 80
+      }
+    },
+    {
+      "index": 19,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 902.2289199829102,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "PARTIAL_MEASURED_WALL_EXCEEDS_CONFIGURED_HARNESS_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "742307d79cad681781ed22e218aade8ac805250c65b28c84b8b9d126ee19c9d3",
+      "queryShape": {
+        "expandedTermVisitsSaturated": 170,
+        "sourceSHA": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+        "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+        "uniqueTermObjects": 72,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 19,
+        "decisions": 14
+      }
+    },
+    {
+      "index": 20,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 136.5151002407074,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "PARTIAL_MEASURED_WALL_EXCEEDS_CONFIGURED_HARNESS_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "d7c925128666a5d93c7d610f4a8f78653492713afa7989969418dc14083fde96",
+      "queryShape": {
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 2309,
+        "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+        "sourceSHA": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+        "expandedTermVisitsSaturated": 38913421684417510,
+        "decisions": 232,
+        "index": 20
+      }
+    },
+    {
+      "index": 21,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 6.401956081390381,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "2d42733c7fc4d345450a3d6de3d86b84bc0f6d713e353168153053adae2fbea2",
+      "queryShape": {
+        "index": 21,
+        "decisions": 8,
+        "expandedTermVisitsSaturated": 70,
+        "sourceSHA": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+        "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+        "uniqueTermObjects": 51,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER"
+      }
+    },
+    {
+      "index": 22,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 6.199280023574829,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "8927b4ca28076114113a85d2525364680f84cfe14b3593d7c03a4dbaf52fe705",
+      "queryShape": {
+        "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+        "sourceSHA": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+        "expandedTermVisitsSaturated": 18,
+        "decisions": 3,
+        "index": 22,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 16
+      }
+    },
+    {
+      "index": 23,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 14.779725074768066,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "3e2fdf852f84b84c0952c672f1cf5142efaf82dd5d11c837be444996266d951c",
+      "queryShape": {
+        "decisions": 10,
+        "expandedTermVisitsSaturated": 108,
+        "sourceSHA": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+        "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+        "uniqueTermObjects": 61,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 23
+      }
+    },
+    {
+      "index": 24,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 6.967493057250977,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "9ca01e37995fc85eae18dee517107388f48634e14b371e0ef2816715ad931955",
+      "queryShape": {
+        "expandedTermVisitsSaturated": 601,
+        "sourceSHA": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+        "uniqueTermObjects": 94,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 24,
+        "decisions": 21
+      }
+    },
+    {
+      "index": 25,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 8.2517991065979,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "e4f6f99513bba70779b197a0c316f4f688536f6b40d0f96a6d0e078c50a05da8",
+      "queryShape": {
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 25,
+        "decisions": 133,
+        "expandedTermVisitsSaturated": 4123837865,
+        "sourceSHA": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+        "uniqueTermObjects": 871
+      }
+    },
+    {
+      "index": 26,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 919.213828086853,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "PARTIAL_MEASURED_WALL_EXCEEDS_CONFIGURED_HARNESS_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "6cb2b8d0ef6d8e5c8d40dbf19e8c210ad8f7294a1b1c26bc7e8be0c1cf7be126",
+      "queryShape": {
+        "sourceSHA": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "expandedTermVisitsSaturated": 18166215778988249,
+        "decisions": 197,
+        "index": 26,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 2189,
+        "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I"
+      }
+    },
+    {
+      "index": 27,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 56.07157492637634,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "f84f4d605f216afcfa98e0d20b8fda7454ac042a7e925e11a6fb62b3f7a3c655",
+      "queryShape": {
+        "decisions": 3,
+        "expandedTermVisitsSaturated": 18,
+        "sourceSHA": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+        "uniqueTermObjects": 16,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 27
+      }
+    },
+    {
+      "index": 28,
+      "semanticVerdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "wallSeconds": 12.137820959091187,
+      "configuredOuterTimeoutSeconds": 60,
+      "operationalVerdict": "WITHIN_RECORDED_WALL_LIMIT",
+      "timeoutFlag": false,
+      "receiptSha256": "ec4ff6312f747073535b9f15a411811315f1bcad065c599a2ff00cd340b6a7bb",
+      "queryShape": {
+        "uniqueTermObjects": 41,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 28,
+        "decisions": 9,
+        "expandedTermVisitsSaturated": 80,
+        "sourceSHA": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I"
+      }
+    }
+  ],
+  "semanticCounts": {
+    "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS": 29
+  },
+  "operationalCounts": {
+    "WITHIN_RECORDED_WALL_LIMIT": 25,
+    "PARTIAL_MEASURED_WALL_EXCEEDS_CONFIGURED_HARNESS_LIMIT": 4
+  },
+  "parentReceiptSha256": "037d7c8483ebd50f6f63bef09468e8ca7ae4485f867e3c99705f344b4c100c15",
+  "parentPhase": "MISSING_COMPLETE_JSON;POSIXPATH_SERIALIZATION_ERROR_RETAINED;NOT_RECONSTRUCTED",
+  "currentInputsEqualDeclaredBefore": true,
+  "timeLimitDiscrepancy": "WALL_EXCEEDANCE_WITHOUT_TIMEOUT_FLAG_CAUSE_NOT_ESTABLISHED;NO_OPERATIONAL_ACCEPTANCE_OR_MATCHED_SPEEDUP_CLAIM"
+}

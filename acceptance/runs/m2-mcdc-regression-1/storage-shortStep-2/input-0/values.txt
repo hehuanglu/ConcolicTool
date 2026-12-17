@@ -1,3 +1,0 @@
-x:short/INT32=0
-returnType=short
-outcome=1

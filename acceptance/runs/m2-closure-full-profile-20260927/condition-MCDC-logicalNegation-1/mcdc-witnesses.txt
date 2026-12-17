@@ -1,0 +1,5 @@
+policy=MASKING_SHORT_CIRCUIT
+scope=observed-witness-pairs;not-infeasibility-proof
+WITNESS	src/main/java/ConditionConsumers.java:277/decision	src/main/java/ConditionConsumers.java:281/cfg/MCDC/condition	input-0	input-1	condition=false->true	decision=true->false	evaluation=0->0
+NOT_WITNESSED	src/main/java/ConditionConsumers.java:277/decision	src/main/java/ConditionConsumers.java:285/cfg/MCDC/condition
+NOT_WITNESSED	src/main/java/ConditionConsumers.java:285/expression-decision	src/main/java/ConditionConsumers.java:285/cfg/MCDC/ternary-condition

@@ -1,2 +1,0 @@
-src/main/java/NarrowStorage.java:37=false
-src/main/java/NarrowStorage.java:44=false

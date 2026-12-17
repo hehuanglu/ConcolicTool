@@ -1,9 +1,0 @@
-coverage=BRANCH
-scope=statement-cfg;expressions-are-trees;mcdc-pairs-not-certified
-entry=src/main/java/NarrowStorage.java:13/cfg-entry/0/cfg/BRANCH/entry
-exit=src/main/java/NarrowStorage.java:13/cfg-exit/0/cfg/BRANCH/exit
-NODE	src/main/java/NarrowStorage.java:13/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/NarrowStorage.java	159	15	src/main/java/NarrowStorage.java:13	cfg-entry
-EDGE	src/main/java/NarrowStorage.java:13/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/NarrowStorage.java:13/cfg-entry/0/cfg/BRANCH/entry	src/main/java/NarrowStorage.java:14/cfg/BRANCH/return	NORMAL	null	goal=false
-NODE	src/main/java/NarrowStorage.java:13/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/NarrowStorage.java	159	15	src/main/java/NarrowStorage.java:13	cfg-exit
-NODE	src/main/java/NarrowStorage.java:14/cfg/BRANCH/return	RETURN	src/main/java/NarrowStorage.java	161	11	src/main/java/NarrowStorage.java:14	source
-EDGE	src/main/java/NarrowStorage.java:14/cfg/BRANCH/return/edge/RETURN/0	src/main/java/NarrowStorage.java:14/cfg/BRANCH/return	src/main/java/NarrowStorage.java:13/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false

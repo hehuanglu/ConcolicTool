@@ -1,0 +1,12 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-ternaryAssigned-2/input-2/branch-replay/classes
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-ternaryAssigned-2/instrumented-source/ChainedLabels.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-ternaryAssigned-2/instrumented-source/DefiniteAssignment.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-ternaryAssigned-2/instrumented-source/NumericCompositions.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-ternaryAssigned-2/instrumented-source/UninitializedLocals.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-ternaryAssigned-2/instrumented-source/__jcat_trace_bcabd9f484945f1d/Recorder.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927/da-BRANCH-ternaryAssigned-2/input-2/branch-replay/JcatReplay.java

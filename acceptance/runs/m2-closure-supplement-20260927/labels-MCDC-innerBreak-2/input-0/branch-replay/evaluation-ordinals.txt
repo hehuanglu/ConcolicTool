@@ -1,0 +1,2 @@
+0	BOOLEAN_VALUE	src/main/java/ChainedLabels.java:24/boolean-value/0=false
+1	CONTROL	src/main/java/ChainedLabels.java:24/mcdc-condition/0=false

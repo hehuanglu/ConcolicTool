@@ -1,0 +1,17 @@
+{
+  "command": [
+    "javac",
+    "--release",
+    "11",
+    "-proc:none",
+    "-d",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-preparation/d188/compile-classes",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-preparation/d188/project/String.TheAlgorithms/java/com/thealgorithms/strings/LengthOfLastWord.java"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791106378.672262,
+  "durationSeconds": 0.6499290466308594,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

@@ -1,0 +1,12 @@
+{
+  "command": [
+    "java",
+    "-version"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1790458513.013958,
+  "durationSeconds": 0.24414300918579102,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

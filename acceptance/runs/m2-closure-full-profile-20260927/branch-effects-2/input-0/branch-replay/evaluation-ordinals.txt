@@ -1,0 +1,4 @@
+0	BOOLEAN_VALUE	src/main/java/BranchControls.java:22/boolean-value/0=false
+1	CONTROL	src/main/java/BranchControls.java:21/short-circuit/1=false
+2	CONTROL	src/main/java/BranchControls.java:20/short-circuit/1=false
+3	CONTROL	src/main/java/BranchControls.java:19=false

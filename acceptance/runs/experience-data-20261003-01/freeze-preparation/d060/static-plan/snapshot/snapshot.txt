@@ -1,0 +1,4 @@
+b4cc2377a82708e91430352516185f8129127833518f3769437e32686e4d93d7
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.TheAlgorithms/java
+Array.TheAlgorithms/java/MinSumKSizeSubarray.java:21946478844188cdfc49c8152ffe9b081acdb5e895dc941e2bbe66db80ba1be5

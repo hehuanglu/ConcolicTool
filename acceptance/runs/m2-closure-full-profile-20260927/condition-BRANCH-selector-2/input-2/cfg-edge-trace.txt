@@ -1,0 +1,9 @@
+src/main/java/ConditionConsumers.java:171/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:173/expression-value/4/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:175/cfg/BRANCH/ternary-condition/edge/TRUE/0
+src/main/java/ConditionConsumers.java:173/expression-value/2/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:173/expression-value/1/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:173/expression-value/0/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:172/cfg/BRANCH/switch/edge/DEFAULT/1
+src/main/java/ConditionConsumers.java:188/cfg/BRANCH/case/edge/NORMAL/0
+src/main/java/ConditionConsumers.java:189/cfg/BRANCH/return/edge/RETURN/0

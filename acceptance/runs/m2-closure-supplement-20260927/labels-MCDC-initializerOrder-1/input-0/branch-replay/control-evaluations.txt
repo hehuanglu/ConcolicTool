@@ -1,0 +1,4 @@
+0	src/main/java/ChainedLabels.java:265=false
+1	src/main/java/ChainedLabels.java:259=true
+2	src/main/java/ChainedLabels.java:259=true
+3	src/main/java/ChainedLabels.java:259=false

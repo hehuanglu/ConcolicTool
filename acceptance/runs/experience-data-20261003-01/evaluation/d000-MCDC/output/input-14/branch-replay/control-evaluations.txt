@@ -1,0 +1,10 @@
+0	Array.GeeksForGeeks/java/BinarySearch.java:29=true
+1	Array.GeeksForGeeks/java/BinarySearch.java:47/mcdc-condition/0=false
+2	Array.GeeksForGeeks/java/BinarySearch.java:55/mcdc-condition/0=false
+3	Array.GeeksForGeeks/java/BinarySearch.java:29=true
+4	Array.GeeksForGeeks/java/BinarySearch.java:47/mcdc-condition/0=false
+5	Array.GeeksForGeeks/java/BinarySearch.java:55/mcdc-condition/0=true
+6	Array.GeeksForGeeks/java/BinarySearch.java:29=true
+7	Array.GeeksForGeeks/java/BinarySearch.java:47/mcdc-condition/0=false
+8	Array.GeeksForGeeks/java/BinarySearch.java:55/mcdc-condition/0=false
+9	Array.GeeksForGeeks/java/BinarySearch.java:29=false

@@ -1,0 +1,5 @@
+src/main/java/ConditionConsumers.java:18
+src/main/java/ConditionConsumers.java:19/short-circuit/1
+src/main/java/ConditionConsumers.java:22
+src/main/java/ConditionConsumers.java:31/mcdc-condition/0
+src/main/java/ConditionConsumers.java:33

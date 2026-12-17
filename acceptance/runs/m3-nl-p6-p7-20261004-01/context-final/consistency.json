@@ -1,0 +1,16 @@
+{
+  "status": "PASS_SCOPE_DISPOSITIONS_NOT_IMPLEMENTATION_CERTIFICATION",
+  "scopeSummary": {
+    "IN_SCOPE": 63,
+    "OUT_OF_SCOPE_OTHER": 102,
+    "NON_ENTRY": 101,
+    "OUT_OF_SCOPE_LIST": 6
+  },
+  "compileControls": 11,
+  "compilePass": 11,
+  "parentReviewSha256": "4a3acd15e754ba65aad2875ac770eb8a535e16f5fb06449209282e1110f2655c",
+  "scopeLedgerSha256": "6eebb986c9b704b47e0e76523512c7765b9f0af22c8051fb704edecaf55b115b",
+  "operationMatrixSha256": "d1b0c73a371cb467273956c4be684dc29f217176608d2023636a87bc53fa6831",
+  "supersedes": "acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/operation-matrix.json",
+  "reason": "Reconcile operation status fields with reviewed dispositions; retain first view and its compile receipts"
+}

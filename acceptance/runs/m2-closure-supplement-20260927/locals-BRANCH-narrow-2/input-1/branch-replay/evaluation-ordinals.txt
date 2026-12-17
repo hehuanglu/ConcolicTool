@@ -1,0 +1,4 @@
+0	BOOLEAN_VALUE	src/main/java/UninitializedLocals.java:150/boolean-value/0=true
+1	BOOLEAN_VALUE	src/main/java/UninitializedLocals.java:148/boolean-value/0=true
+2	BOOLEAN_VALUE	src/main/java/UninitializedLocals.java:160/boolean-value/0=true
+3	CONTROL	src/main/java/UninitializedLocals.java:159=true

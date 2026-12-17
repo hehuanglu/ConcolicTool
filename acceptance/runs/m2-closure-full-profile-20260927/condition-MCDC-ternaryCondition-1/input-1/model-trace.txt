@@ -1,0 +1,32 @@
+src/main/java/ConditionConsumers.java:253/cfg-entry/0/cfg/MCDC/entry
+src/main/java/ConditionConsumers.java:254/expression-value/6/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:259/ternary-condition-value/3
+src/main/java/ConditionConsumers.java:260
+src/main/java/ConditionConsumers.java:261
+src/main/java/ConditionConsumers.java:262
+src/main/java/ConditionConsumers.java:259/cfg/MCDC/ternary-condition
+src/main/java/ConditionConsumers.java:259/ternary-condition-value/3
+src/main/java/ConditionConsumers.java:254/expression-value/4/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:257/nested-value/1
+src/main/java/ConditionConsumers.java:263
+src/main/java/ConditionConsumers.java:254/expression-value/3/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:257/nested-value/2
+src/main/java/ConditionConsumers.java:265
+src/main/java/ConditionConsumers.java:254/expression-value/2/cfg/MCDC/eval
+src/main/java/ConditionConsumers.java:256/ternary-condition-value/0
+src/main/java/ConditionConsumers.java:257
+src/main/java/ConditionConsumers.java:257/nested-value/1
+src/main/java/ConditionConsumers.java:257/nested-value/2
+src/main/java/ConditionConsumers.java:256/cfg/MCDC/ternary-condition
+src/main/java/ConditionConsumers.java:256/ternary-condition-value/0
+src/main/java/ConditionConsumers.java:254/expression-value/0/cfg/MCDC/return
+src/main/java/ConditionConsumers.java:266
+src/main/java/ConditionConsumers.java:253/cfg-exit/0/cfg/MCDC/exit
+src/main/java/ConditionConsumers.java:260/boolean-value/0=true:(BOOL > [(INT32 var:LConditionConsumers;.ternaryCondition(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:259/ternary-condition-value/3/boolean-value/0=true:(BOOL > [(INT32 var:LConditionConsumers;.ternaryCondition(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:259/ternary-condition-value/3/boolean-value/0=true:(BOOL > [(INT32 var:LConditionConsumers;.ternaryCondition(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:259=true:(BOOL > [(INT32 var:LConditionConsumers;.ternaryCondition(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:257/boolean-value/0=true:(BOOL > [(INT32 const:1), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:256/ternary-condition-value/0/boolean-value/0=true:(BOOL > [(INT32 const:1), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:256/ternary-condition-value/0/boolean-value/0=true:(BOOL > [(INT32 const:1), (INT32 const:0)])
+src/main/java/ConditionConsumers.java:256=true:(BOOL > [(INT32 const:1), (INT32 const:0)])

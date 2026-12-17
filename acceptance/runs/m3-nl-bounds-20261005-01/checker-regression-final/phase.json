@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "kind": "DECLARED_INPUT_CAPTURE_NOT_CERTIFIED",
+  "repository": "/Users/hahoangloc/Working/ConcolicTool",
+  "command": [
+    "python3",
+    "-B",
+    "-c",
+    "import sys,unittest;sys.path.insert(0,\"acceptance/harness\");suite=unittest.defaultTestLoader.loadTestsFromNames([\"test_nl_smt_check\",\"test_nl_model_link_scalars\",\"test_nl_prefix_link\",\"test_nl_saved_java_link\",\"test_nl_session\",\"test_replay_contract\",\"test_wrapper_replay_contract\",\"test_diagnostic_packet\",\"test_diagnostic_validator\"]);r=unittest.TextTestRunner(verbosity=1).run(suite);sys.exit(not r.wasSuccessful())"
+  ],
+  "before": {
+    "acceptance/harness/validate_replay_contract.py": "a45d04a106cf2206d090100d850a25264dbec87ea694cf7b345d44af1e909581",
+    "acceptance/harness/validate_producer_bundle.py": "d7ace4a9e6c6c8b09d35bcd34eb1dfcd3849283c4d2e58a12fab9c3a93254c89",
+    "acceptance/harness/nl_bounds_contract.py": "a766a59f05db5b8ee45aec262af6e113dd76c895298406b8abf0c9d590aae4e7",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+  },
+  "after": {
+    "acceptance/harness/validate_replay_contract.py": "a45d04a106cf2206d090100d850a25264dbec87ea694cf7b345d44af1e909581",
+    "acceptance/harness/validate_producer_bundle.py": "d7ace4a9e6c6c8b09d35bcd34eb1dfcd3849283c4d2e58a12fab9c3a93254c89",
+    "acceptance/harness/nl_bounds_contract.py": "a766a59f05db5b8ee45aec262af6e113dd76c895298406b8abf0c9d590aae4e7",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4"
+  },
+  "changedDuringRun": [],
+  "process": {
+    "command": [
+      "python3",
+      "-B",
+      "-c",
+      "import sys,unittest;sys.path.insert(0,\"acceptance/harness\");suite=unittest.defaultTestLoader.loadTestsFromNames([\"test_nl_smt_check\",\"test_nl_model_link_scalars\",\"test_nl_prefix_link\",\"test_nl_saved_java_link\",\"test_nl_session\",\"test_replay_contract\",\"test_wrapper_replay_contract\",\"test_diagnostic_packet\",\"test_diagnostic_validator\"]);r=unittest.TextTestRunner(verbosity=1).run(suite);sys.exit(not r.wasSuccessful())"
+    ],
+    "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+    "startedEpoch": 1791196185.6377091,
+    "durationSeconds": 14.593595743179321,
+    "exitCode": 0,
+    "timedOut": false,
+    "interrupted": false
+  },
+  "captureError": null,
+  "status": "CAPTURED"
+}

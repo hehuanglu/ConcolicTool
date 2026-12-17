@@ -1,0 +1,41 @@
+STMT src/main/java/ChainedLabels.java:201 block
+STMT src/main/java/ChainedLabels.java:202 block
+STMT src/main/java/ChainedLabels.java:204 eval
+EXPR src/main/java/ChainedLabels.java:204 INT32 assign LChainedLabels;.forDeclContinue(I)I#r 0 storage=int
+EXPR src/main/java/ChainedLabels.java:206 INT32 literal  0 storage=int
+STMT src/main/java/ChainedLabels.java:207 label
+STMT src/main/java/ChainedLabels.java:209 label
+STMT src/main/java/ChainedLabels.java:211 for
+EXPR src/main/java/ChainedLabels.java:222 BOOL <  0 storage=boolean
+EXPR src/main/java/ChainedLabels.java:223 INT32 variable LChainedLabels;.forDeclContinue(I)I#0#i 0 storage=int
+EXPR src/main/java/ChainedLabels.java:224 INT32 literal  2 storage=int
+STMT src/main/java/ChainedLabels.java:211/for.init/0 block
+STMT src/main/java/ChainedLabels.java:212 block
+STMT src/main/java/ChainedLabels.java:214 eval
+EXPR src/main/java/ChainedLabels.java:214 INT32 assign LChainedLabels;.forDeclContinue(I)I#0#i 0 storage=int
+EXPR src/main/java/ChainedLabels.java:216 INT32 literal  0 storage=int
+STMT src/main/java/ChainedLabels.java:217 eval
+EXPR src/main/java/ChainedLabels.java:217 INT32 assign LChainedLabels;.forDeclContinue(I)I#0#j 0 storage=int
+EXPR src/main/java/ChainedLabels.java:219 INT32 +  0 storage=int
+EXPR src/main/java/ChainedLabels.java:220 INT32 variable LChainedLabels;.forDeclContinue(I)I#0#i 0 storage=int
+EXPR src/main/java/ChainedLabels.java:221 INT32 literal  1 storage=int
+STMT src/main/java/ChainedLabels.java:230 block
+STMT src/main/java/ChainedLabels.java:231 if
+EXPR src/main/java/ChainedLabels.java:232 BOOL ==  0 storage=boolean
+EXPR src/main/java/ChainedLabels.java:233 INT32 variable LChainedLabels;.forDeclContinue(I)I#0#i 0 storage=int
+EXPR src/main/java/ChainedLabels.java:234 INT32 literal  0 storage=int
+STMT src/main/java/ChainedLabels.java:235 continue
+STMT src/main/java/ChainedLabels.java:231/else.empty/0 block
+STMT src/main/java/ChainedLabels.java:237 eval
+EXPR src/main/java/ChainedLabels.java:238 INT32 += LChainedLabels;.forDeclContinue(I)I#r 0 storage=int
+EXPR src/main/java/ChainedLabels.java:240 INT32 variable LChainedLabels;.forDeclContinue(I)I#0#j 0 storage=int
+STMT src/main/java/ChainedLabels.java:211/for.update/0 block
+STMT src/main/java/ChainedLabels.java:225 eval
+EXPR src/main/java/ChainedLabels.java:225 INT32 post++ LChainedLabels;.forDeclContinue(I)I#0#i 0 storage=int
+STMT src/main/java/ChainedLabels.java:227 eval
+EXPR src/main/java/ChainedLabels.java:227 INT32 += LChainedLabels;.forDeclContinue(I)I#0#j 0 storage=int
+EXPR src/main/java/ChainedLabels.java:229 INT32 literal  2 storage=int
+STMT src/main/java/ChainedLabels.java:241 return
+EXPR src/main/java/ChainedLabels.java:242 INT32 +  0 storage=int
+EXPR src/main/java/ChainedLabels.java:243 INT32 variable LChainedLabels;.forDeclContinue(I)I#r 0 storage=int
+EXPR src/main/java/ChainedLabels.java:244 INT32 variable LChainedLabels;.forDeclContinue(I)I#x#0#0 0 storage=int

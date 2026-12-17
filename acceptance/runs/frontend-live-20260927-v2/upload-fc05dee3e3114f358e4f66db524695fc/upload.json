@@ -1,0 +1,14 @@
+{
+  "id": "fc05dee3e3114f358e4f66db524695fc",
+  "filename": "MyAtoi.java",
+  "sha256": "156110498def15b6b42f9a25d64f6e5f71b34cfc95d53783621ceb5b1579e238",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-live-20260927-v2/upload-fc05dee3e3114f358e4f66db524695fc/upload/MyAtoi.java",
+  "methods": [
+    {
+      "signature": "com.thealgorithms.strings.MyAtoi#myAtoi(Ljava/lang/String;)I",
+      "label": "com.thealgorithms.strings.MyAtoi.myAtoi(java.lang.String) → int",
+      "limitation": "UNSUPPORTED_OBJECT_NULL: java.lang.String; reference execution deferred"
+    }
+  ],
+  "diagnostics": []
+}

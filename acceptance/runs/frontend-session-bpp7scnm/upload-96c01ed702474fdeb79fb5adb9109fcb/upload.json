@@ -1,0 +1,14 @@
+{
+  "id": "96c01ed702474fdeb79fb5adb9109fcb",
+  "filename": "FibonacciNumber.java",
+  "sha256": "d3ce82c7d7f57cda242eae634a0275118096347f35ab119af26e42cfbdc8d7b9",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-bpp7scnm/upload-96c01ed702474fdeb79fb5adb9109fcb/upload/FibonacciNumber.java",
+  "methods": [
+    {
+      "signature": "FibonacciNumber.FibonacciNumber#FibonacciNumber(I)I",
+      "label": "FibonacciNumber.FibonacciNumber.FibonacciNumber(int) → int",
+      "limitation": ""
+    }
+  ],
+  "diagnostics": []
+}

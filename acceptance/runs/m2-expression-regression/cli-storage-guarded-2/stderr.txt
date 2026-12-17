@@ -1,7 +1,0 @@
-Exception in thread "main" java.io.IOException: JAVA_BRANCH_TRACE_MISMATCH
-	at jcat.driver.JavaBranchReplay.verify(JavaBranchReplay.java:25)
-	at jcat.cli.PrimitiveCheck.lambda$execute$4(PrimitiveCheck.java:72)
-	at jcat.domain.ConcolicExplorer.explore(ConcolicExplorer.java:46)
-	at jcat.cli.PrimitiveCheck.execute(PrimitiveCheck.java:67)
-	at jcat.cli.PrimitiveCheck.run(PrimitiveCheck.java:27)
-	at jcat.cli.PrimitiveCheck.main(PrimitiveCheck.java:17)

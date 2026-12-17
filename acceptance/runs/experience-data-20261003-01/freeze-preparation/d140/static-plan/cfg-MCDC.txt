@@ -1,0 +1,61 @@
+coverage=MCDC
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=String.LeetCode/java/prob_0696.java:11/cfg-entry/0/cfg/MCDC/entry
+exit=String.LeetCode/java/prob_0696.java:11/cfg-exit/0/cfg/MCDC/exit
+exceptionalExit=String.LeetCode/java/prob_0696.java:11/cfg-throw/0/cfg/MCDC/throw
+NODE	String.LeetCode/java/prob_0696.java:11/cfg-entry/0/cfg/MCDC/entry	ENTRY	String.LeetCode/java/prob_0696.java	65	380	String.LeetCode/java/prob_0696.java:11	cfg-entry
+EDGE	String.LeetCode/java/prob_0696.java:11/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0	String.LeetCode/java/prob_0696.java:11/cfg-entry/0/cfg/MCDC/entry	String.LeetCode/java/prob_0696.java:14/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:11/cfg-exit/0/cfg/MCDC/exit	EXIT	String.LeetCode/java/prob_0696.java	65	380	String.LeetCode/java/prob_0696.java:11	cfg-exit
+NODE	String.LeetCode/java/prob_0696.java:11/cfg-throw/0/cfg/MCDC/throw	THROW	String.LeetCode/java/prob_0696.java	65	380	String.LeetCode/java/prob_0696.java:11	cfg-throw
+NODE	String.LeetCode/java/prob_0696.java:14/cfg/MCDC/eval	EVAL	String.LeetCode/java/prob_0696.java	79	14	String.LeetCode/java/prob_0696.java:14	source
+EDGE	String.LeetCode/java/prob_0696.java:14/cfg/MCDC/eval/edge/NORMAL/0	String.LeetCode/java/prob_0696.java:14/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:21/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+EDGE	String.LeetCode/java/prob_0696.java:14/cfg/MCDC/eval/edge/THROW/1	String.LeetCode/java/prob_0696.java:14/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:11/cfg-throw/0/cfg/MCDC/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:21/cfg/MCDC/eval	EVAL	String.LeetCode/java/prob_0696.java	107	7	String.LeetCode/java/prob_0696.java:21	source
+EDGE	String.LeetCode/java/prob_0696.java:21/cfg/MCDC/eval/edge/NORMAL/0	String.LeetCode/java/prob_0696.java:21/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:26/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:26/cfg/MCDC/eval	EVAL	String.LeetCode/java/prob_0696.java	128	5	String.LeetCode/java/prob_0696.java:26	source
+EDGE	String.LeetCode/java/prob_0696.java:26/cfg/MCDC/eval/edge/NORMAL/0	String.LeetCode/java/prob_0696.java:26/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:31/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:31/cfg/MCDC/eval	EVAL	String.LeetCode/java/prob_0696.java	147	7	String.LeetCode/java/prob_0696.java:31	source
+EDGE	String.LeetCode/java/prob_0696.java:31/cfg/MCDC/eval/edge/NORMAL/0	String.LeetCode/java/prob_0696.java:31/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:34/cfg/MCDC/while	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:34/cfg/MCDC/while	LOOP	String.LeetCode/java/prob_0696.java	164	255	String.LeetCode/java/prob_0696.java:34	source
+DECISION_SITE	String.LeetCode/java/prob_0696.java:34/cfg/MCDC/while	String.LeetCode/java/prob_0696.java:34
+EDGE	String.LeetCode/java/prob_0696.java:34/cfg/MCDC/while/edge/TRUE/0	String.LeetCode/java/prob_0696.java:34/cfg/MCDC/while	String.LeetCode/java/prob_0696.java:41/cfg/MCDC/eval	TRUE	null	goal=true	decisionOutcome=true
+EDGE	String.LeetCode/java/prob_0696.java:34/cfg/MCDC/while/edge/FALSE/1	String.LeetCode/java/prob_0696.java:34/cfg/MCDC/while	String.LeetCode/java/prob_0696.java:87/cfg/MCDC/return	FALSE	null	goal=true	decisionOutcome=false
+NODE	String.LeetCode/java/prob_0696.java:34/while.back/0/cfg/MCDC/back	JUMP	String.LeetCode/java/prob_0696.java	164	255	String.LeetCode/java/prob_0696.java:34	while.back
+EDGE	String.LeetCode/java/prob_0696.java:34/while.back/0/cfg/MCDC/back/edge/BACK/0	String.LeetCode/java/prob_0696.java:34/while.back/0/cfg/MCDC/back	String.LeetCode/java/prob_0696.java:34/cfg/MCDC/while	BACK	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:41/cfg/MCDC/eval	EVAL	String.LeetCode/java/prob_0696.java	196	9	String.LeetCode/java/prob_0696.java:41	source
+EDGE	String.LeetCode/java/prob_0696.java:41/cfg/MCDC/eval/edge/NORMAL/0	String.LeetCode/java/prob_0696.java:41/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:48/cfg/MCDC/condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:46/cfg/MCDC/while	LOOP	String.LeetCode/java/prob_0696.java	219	80	String.LeetCode/java/prob_0696.java:46	source
+DECISION_SITE	String.LeetCode/java/prob_0696.java:46/cfg/MCDC/while	String.LeetCode/java/prob_0696.java:46
+EDGE	String.LeetCode/java/prob_0696.java:46/cfg/MCDC/while/edge/TRUE/0	String.LeetCode/java/prob_0696.java:46/cfg/MCDC/while	String.LeetCode/java/prob_0696.java:61/cfg/MCDC/eval	TRUE	null	goal=true	decisionOutcome=true
+EDGE	String.LeetCode/java/prob_0696.java:46/cfg/MCDC/while/edge/FALSE/1	String.LeetCode/java/prob_0696.java:46/cfg/MCDC/while	String.LeetCode/java/prob_0696.java:66/cfg/MCDC/eval	FALSE	null	goal=true	decisionOutcome=false
+NODE	String.LeetCode/java/prob_0696.java:46/while.back/0/cfg/MCDC/back	JUMP	String.LeetCode/java/prob_0696.java	219	80	String.LeetCode/java/prob_0696.java:46	while.back
+EDGE	String.LeetCode/java/prob_0696.java:46/while.back/0/cfg/MCDC/back/edge/BACK/0	String.LeetCode/java/prob_0696.java:46/while.back/0/cfg/MCDC/back	String.LeetCode/java/prob_0696.java:48/cfg/MCDC/condition	BACK	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:47/expression-logical-false/1/cfg/MCDC/eval	EVAL	String.LeetCode/java/prob_0696.java	226	35	String.LeetCode/java/prob_0696.java:47	expression-logical-false
+EDGE	String.LeetCode/java/prob_0696.java:47/expression-logical-false/1/cfg/MCDC/eval/edge/NORMAL/0	String.LeetCode/java/prob_0696.java:47/expression-logical-false/1/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:46/cfg/MCDC/while	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:47/expression-logical-true/0/cfg/MCDC/eval	EVAL	String.LeetCode/java/prob_0696.java	226	35	String.LeetCode/java/prob_0696.java:47	expression-logical-true
+EDGE	String.LeetCode/java/prob_0696.java:47/expression-logical-true/0/cfg/MCDC/eval/edge/NORMAL/0	String.LeetCode/java/prob_0696.java:47/expression-logical-true/0/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:46/cfg/MCDC/while	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:48/cfg/MCDC/condition	DECISION	String.LeetCode/java/prob_0696.java	226	5	String.LeetCode/java/prob_0696.java:48	source
+DECISION_SITE	String.LeetCode/java/prob_0696.java:48/cfg/MCDC/condition	String.LeetCode/java/prob_0696.java:48/mcdc-condition/0
+EDGE	String.LeetCode/java/prob_0696.java:48/cfg/MCDC/condition/edge/TRUE/0	String.LeetCode/java/prob_0696.java:48/cfg/MCDC/condition	String.LeetCode/java/prob_0696.java:51/cfg/MCDC/condition	TRUE	null	goal=true	decisionOutcome=null
+EDGE	String.LeetCode/java/prob_0696.java:48/cfg/MCDC/condition/edge/FALSE/1	String.LeetCode/java/prob_0696.java:48/cfg/MCDC/condition	String.LeetCode/java/prob_0696.java:47/expression-logical-false/1/cfg/MCDC/eval	FALSE	null	goal=true	decisionOutcome=false
+NODE	String.LeetCode/java/prob_0696.java:51/cfg/MCDC/condition	DECISION	String.LeetCode/java/prob_0696.java	235	26	String.LeetCode/java/prob_0696.java:51	source
+DECISION_SITE	String.LeetCode/java/prob_0696.java:51/cfg/MCDC/condition	String.LeetCode/java/prob_0696.java:51/mcdc-condition/0
+EDGE	String.LeetCode/java/prob_0696.java:51/cfg/MCDC/condition/edge/TRUE/0	String.LeetCode/java/prob_0696.java:51/cfg/MCDC/condition	String.LeetCode/java/prob_0696.java:47/expression-logical-true/0/cfg/MCDC/eval	TRUE	null	goal=true	decisionOutcome=true
+EDGE	String.LeetCode/java/prob_0696.java:51/cfg/MCDC/condition/edge/FALSE/1	String.LeetCode/java/prob_0696.java:51/cfg/MCDC/condition	String.LeetCode/java/prob_0696.java:47/expression-logical-false/1/cfg/MCDC/eval	FALSE	null	goal=true	decisionOutcome=false
+EDGE	String.LeetCode/java/prob_0696.java:51/cfg/MCDC/condition/edge/THROW/2	String.LeetCode/java/prob_0696.java:51/cfg/MCDC/condition	String.LeetCode/java/prob_0696.java:11/cfg-throw/0/cfg/MCDC/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:61/cfg/MCDC/eval	EVAL	String.LeetCode/java/prob_0696.java	281	4	String.LeetCode/java/prob_0696.java:61	source
+EDGE	String.LeetCode/java/prob_0696.java:61/cfg/MCDC/eval/edge/NORMAL/0	String.LeetCode/java/prob_0696.java:61/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:46/while.back/0/cfg/MCDC/back	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:66/cfg/MCDC/eval	EVAL	String.LeetCode/java/prob_0696.java	316	11	String.LeetCode/java/prob_0696.java:66	source
+EDGE	String.LeetCode/java/prob_0696.java:66/cfg/MCDC/eval/edge/NORMAL/0	String.LeetCode/java/prob_0696.java:66/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:71/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:71/cfg/MCDC/eval	EVAL	String.LeetCode/java/prob_0696.java	341	26	String.LeetCode/java/prob_0696.java:71	source
+EDGE	String.LeetCode/java/prob_0696.java:71/cfg/MCDC/eval/edge/NORMAL/0	String.LeetCode/java/prob_0696.java:71/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:79/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+EDGE	String.LeetCode/java/prob_0696.java:71/cfg/MCDC/eval/edge/THROW/1	String.LeetCode/java/prob_0696.java:71/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:11/cfg-throw/0/cfg/MCDC/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:79/cfg/MCDC/eval	EVAL	String.LeetCode/java/prob_0696.java	380	10	String.LeetCode/java/prob_0696.java:79	source
+EDGE	String.LeetCode/java/prob_0696.java:79/cfg/MCDC/eval/edge/NORMAL/0	String.LeetCode/java/prob_0696.java:79/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:83/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:83/cfg/MCDC/eval	EVAL	String.LeetCode/java/prob_0696.java	403	6	String.LeetCode/java/prob_0696.java:83	source
+EDGE	String.LeetCode/java/prob_0696.java:83/cfg/MCDC/eval/edge/NORMAL/0	String.LeetCode/java/prob_0696.java:83/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:34/while.back/0/cfg/MCDC/back	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0696.java:87/cfg/MCDC/return	RETURN	String.LeetCode/java/prob_0696.java	428	11	String.LeetCode/java/prob_0696.java:87	source
+EDGE	String.LeetCode/java/prob_0696.java:87/cfg/MCDC/return/edge/RETURN/0	String.LeetCode/java/prob_0696.java:87/cfg/MCDC/return	String.LeetCode/java/prob_0696.java:11/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	String.LeetCode/java/prob_0696.java:34/loop-decision	String.LeetCode/java/prob_0696.java:41/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:87/cfg/MCDC/return	String.LeetCode/java/prob_0696.java:34/cfg/MCDC/while
+DECISION_GROUP	String.LeetCode/java/prob_0696.java:46/loop-decision	String.LeetCode/java/prob_0696.java:61/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:66/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:46/cfg/MCDC/while
+DECISION_GROUP	String.LeetCode/java/prob_0696.java:47/expression-decision	String.LeetCode/java/prob_0696.java:47/expression-logical-true/0/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:47/expression-logical-false/1/cfg/MCDC/eval	String.LeetCode/java/prob_0696.java:48/cfg/MCDC/condition,String.LeetCode/java/prob_0696.java:51/cfg/MCDC/condition

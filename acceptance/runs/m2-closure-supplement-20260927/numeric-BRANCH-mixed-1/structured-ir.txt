@@ -1,0 +1,44 @@
+STMT src/main/java/NumericCompositions.java:18 block
+STMT src/main/java/NumericCompositions.java:19 block
+STMT src/main/java/NumericCompositions.java:21 eval
+EXPR src/main/java/NumericCompositions.java:21 INT32 assign LNumericCompositions;.mixed(IJI)J#b 0 storage=byte
+EXPR src/main/java/NumericCompositions.java:23 INT32 cast:byte  0 storage=int
+EXPR src/main/java/NumericCompositions.java:25 INT32 variable LNumericCompositions;.mixed(IJI)J#x#0#0 0 storage=int
+STMT src/main/java/NumericCompositions.java:26 block
+STMT src/main/java/NumericCompositions.java:28 eval
+EXPR src/main/java/NumericCompositions.java:28 INT32 assign LNumericCompositions;.mixed(IJI)J#s 0 storage=short
+EXPR src/main/java/NumericCompositions.java:30 INT32 cast:short  0 storage=int
+EXPR src/main/java/NumericCompositions.java:33 INT64 >>>  0 storage=long
+EXPR src/main/java/NumericCompositions.java:34 INT64 variable LNumericCompositions;.mixed(IJI)J#y#0#1 0 storage=long
+EXPR src/main/java/NumericCompositions.java:35 INT32 variable LNumericCompositions;.mixed(IJI)J#distance#0#2 0 storage=int
+STMT src/main/java/NumericCompositions.java:36 block
+STMT src/main/java/NumericCompositions.java:38 eval
+EXPR src/main/java/NumericCompositions.java:38 INT32 assign LNumericCompositions;.mixed(IJI)J#c 0 storage=char
+EXPR src/main/java/NumericCompositions.java:40 INT32 cast:char  0 storage=int
+EXPR src/main/java/NumericCompositions.java:43 INT64 +  0 storage=long
+EXPR src/main/java/NumericCompositions.java:44 INT32 variable LNumericCompositions;.mixed(IJI)J#x#0#0 0 storage=int
+EXPR src/main/java/NumericCompositions.java:45 INT64 variable LNumericCompositions;.mixed(IJI)J#y#0#1 0 storage=long
+STMT src/main/java/NumericCompositions.java:46 block
+STMT src/main/java/NumericCompositions.java:48 eval
+EXPR src/main/java/NumericCompositions.java:48 INT64 assign LNumericCompositions;.mixed(IJI)J#r 0 storage=long
+EXPR src/main/java/NumericCompositions.java:50 INT64 ^  0 storage=long
+EXPR src/main/java/NumericCompositions.java:52 INT64 +  0 storage=long
+EXPR src/main/java/NumericCompositions.java:53 INT64 cast:long  0 storage=long
+EXPR src/main/java/NumericCompositions.java:55 INT32 variable LNumericCompositions;.mixed(IJI)J#b 0 storage=int
+EXPR src/main/java/NumericCompositions.java:56 INT32 variable LNumericCompositions;.mixed(IJI)J#s 0 storage=int
+EXPR src/main/java/NumericCompositions.java:57 INT32 variable LNumericCompositions;.mixed(IJI)J#c 0 storage=int
+EXPR src/main/java/NumericCompositions.java:59 INT64 >>  0 storage=long
+EXPR src/main/java/NumericCompositions.java:60 INT64 variable LNumericCompositions;.mixed(IJI)J#y#0#1 0 storage=long
+EXPR src/main/java/NumericCompositions.java:61 INT32 variable LNumericCompositions;.mixed(IJI)J#distance#0#2 0 storage=int
+STMT src/main/java/NumericCompositions.java:62 eval
+EXPR src/main/java/NumericCompositions.java:63 INT64 += LNumericCompositions;.mixed(IJI)J#r 0 storage=long
+EXPR src/main/java/NumericCompositions.java:65 INT32 /  0 storage=int
+EXPR src/main/java/NumericCompositions.java:66 INT32 variable LNumericCompositions;.mixed(IJI)J#x#0#0 0 storage=int
+EXPR src/main/java/NumericCompositions.java:68 INT32 ?:  0 storage=int
+EXPR src/main/java/NumericCompositions.java:69 BOOL ==  0 storage=boolean
+EXPR src/main/java/NumericCompositions.java:70 INT32 variable LNumericCompositions;.mixed(IJI)J#distance#0#2 0 storage=int
+EXPR src/main/java/NumericCompositions.java:71 INT32 literal  0 storage=int
+EXPR src/main/java/NumericCompositions.java:72 INT32 literal  1 storage=int
+EXPR src/main/java/NumericCompositions.java:73 INT32 variable LNumericCompositions;.mixed(IJI)J#distance#0#2 0 storage=int
+STMT src/main/java/NumericCompositions.java:74 return
+EXPR src/main/java/NumericCompositions.java:75 INT64 variable LNumericCompositions;.mixed(IJI)J#r 0 storage=long

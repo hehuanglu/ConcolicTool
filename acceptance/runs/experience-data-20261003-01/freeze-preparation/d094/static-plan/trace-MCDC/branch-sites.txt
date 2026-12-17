@@ -1,0 +1,7 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+String.GeeksForGeeks/java/CheckForRotation.java:49	String.GeeksForGeeks/java/CheckForRotation.java	356	5
+String.GeeksForGeeks/java/CheckForRotation.java:50/boolean-value/0	String.GeeksForGeeks/java/CheckForRotation.java	356	5
+String.GeeksForGeeks/java/CheckForRotation.java:55/mcdc-condition/0	String.GeeksForGeeks/java/CheckForRotation.java	482	32
+String.GeeksForGeeks/java/CheckForRotation.java:55/boolean-value/0	String.GeeksForGeeks/java/CheckForRotation.java	482	32
+String.GeeksForGeeks/java/CheckForRotation.java:79/mcdc-condition/0	String.GeeksForGeeks/java/CheckForRotation.java	782	8
+String.GeeksForGeeks/java/CheckForRotation.java:79/boolean-value/0	String.GeeksForGeeks/java/CheckForRotation.java	782	8

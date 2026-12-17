@@ -1,4 +1,0 @@
-scope=CFG-edge-witnesses;not-full-coverage-certificate
-mcdcPairs=NOT_IMPLEMENTED
-src/main/java/NarrowStorage.java:144/cfg/BRANCH/if/edge/TRUE/0	WITNESSED
-src/main/java/NarrowStorage.java:144/cfg/BRANCH/if/edge/FALSE/1	WITNESSED

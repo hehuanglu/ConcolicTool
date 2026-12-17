@@ -1,0 +1,9 @@
+src/main/java/LongExpressions.java:45	src/main/java/LongExpressions.java:45	source	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	275	37
+src/main/java/LongExpressions.java:45/cfg-entry/0	src/main/java/LongExpressions.java:45	cfg-entry	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	275	37
+src/main/java/LongExpressions.java:45/cfg-exit/0	src/main/java/LongExpressions.java:45	cfg-exit	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	275	37
+src/main/java/LongExpressions.java:45/cfg-throw/0	src/main/java/LongExpressions.java:45	cfg-throw	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	275	37
+src/main/java/LongExpressions.java:46	src/main/java/LongExpressions.java:46	source	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	277	33
+src/main/java/LongExpressions.java:47	src/main/java/LongExpressions.java:47	source	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	284	25
+src/main/java/LongExpressions.java:47/arithmetic-exception/0	src/main/java/LongExpressions.java:47	arithmetic-exception	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	284	25
+src/main/java/LongExpressions.java:48	src/main/java/LongExpressions.java:48	source	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	284	21
+src/main/java/LongExpressions.java:49	src/main/java/LongExpressions.java:49	source	3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f	src/main/java/LongExpressions.java	308	1

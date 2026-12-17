@@ -1,0 +1,4 @@
+a:java.lang.String/REFERENCE=1
+b:java.lang.String/REFERENCE=2
+returnType=boolean
+outcome=0

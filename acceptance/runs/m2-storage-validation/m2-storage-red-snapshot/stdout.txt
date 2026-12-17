@@ -1,7 +1,0 @@
-{
-  "check": "snapshot",
-  "verdict": "CAPTURED",
-  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-storage-red-seal.json",
-  "sha256": "fb9f48d89922fea0abc5e5a2c970526de12490914659dab1d685083992d7f591",
-  "files": 149
-}

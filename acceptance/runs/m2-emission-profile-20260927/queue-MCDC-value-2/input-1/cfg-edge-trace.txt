@@ -1,0 +1,6 @@
+src/main/java/BoundedQueue.java:12/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0
+src/main/java/BoundedQueue.java:14/cfg/MCDC/condition/edge/FALSE/1
+src/main/java/BoundedQueue.java:13/decision-outcome-false/0/cfg/MCDC/outcome-false/edge/NORMAL/0
+src/main/java/BoundedQueue.java:34/cfg/MCDC/condition/edge/TRUE/0
+src/main/java/BoundedQueue.java:33/decision-outcome-true/0/cfg/MCDC/outcome-true/edge/NORMAL/0
+src/main/java/BoundedQueue.java:37/cfg/MCDC/return/edge/RETURN/0

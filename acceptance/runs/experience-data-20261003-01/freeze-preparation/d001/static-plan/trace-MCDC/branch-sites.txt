@@ -1,0 +1,12 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+Array.GeeksForGeeks/java/BubbleSort.java:35	Array.GeeksForGeeks/java/BubbleSort.java	212	9
+Array.GeeksForGeeks/java/BubbleSort.java:39/boolean-value/0	Array.GeeksForGeeks/java/BubbleSort.java	212	9
+Array.GeeksForGeeks/java/BubbleSort.java:48/boolean-value/0	Array.GeeksForGeeks/java/BubbleSort.java	243	15
+Array.GeeksForGeeks/java/BubbleSort.java:51	Array.GeeksForGeeks/java/BubbleSort.java	285	13
+Array.GeeksForGeeks/java/BubbleSort.java:55/boolean-value/0	Array.GeeksForGeeks/java/BubbleSort.java	285	13
+Array.GeeksForGeeks/java/BubbleSort.java:65/mcdc-condition/0	Array.GeeksForGeeks/java/BubbleSort.java	328	19
+Array.GeeksForGeeks/java/BubbleSort.java:65/boolean-value/0	Array.GeeksForGeeks/java/BubbleSort.java	328	19
+Array.GeeksForGeeks/java/BubbleSort.java:100/boolean-value/0	Array.GeeksForGeeks/java/BubbleSort.java	561	14
+Array.GeeksForGeeks/java/BubbleSort.java:104/mcdc-condition/0	Array.GeeksForGeeks/java/BubbleSort.java	720	16
+Array.GeeksForGeeks/java/BubbleSort.java:104/boolean-value/0	Array.GeeksForGeeks/java/BubbleSort.java	720	16
+Array.GeeksForGeeks/java/BubbleSort.java:105/boolean-value/0	Array.GeeksForGeeks/java/BubbleSort.java	720	7

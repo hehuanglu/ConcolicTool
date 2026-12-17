@@ -1,0 +1,2 @@
+src/main/java/M3Checkpoint.java:344/boolean-value/0=true
+src/main/java/M3Checkpoint.java:347/boolean-value/0=false

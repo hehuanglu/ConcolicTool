@@ -1,0 +1,14 @@
+STMT src/main/java/demo/Calculator.java:17 block
+STMT src/main/java/demo/Calculator.java:18 if
+EXPR src/main/java/demo/Calculator.java:19 BOOL unary!  0 storage=boolean
+EXPR src/main/java/demo/Calculator.java:20 BOOL variable Ldemo/Calculator;.classify(IZ)I#enabled#0#1 0 storage=boolean
+STMT src/main/java/demo/Calculator.java:21 return
+EXPR src/main/java/demo/Calculator.java:22 INT32 literal  0 storage=int
+STMT src/main/java/demo/Calculator.java:18/else.empty/0 block
+STMT src/main/java/demo/Calculator.java:23 return
+EXPR src/main/java/demo/Calculator.java:24 INT32 ?:  0 storage=int
+EXPR src/main/java/demo/Calculator.java:25 BOOL >  0 storage=boolean
+EXPR src/main/java/demo/Calculator.java:26 INT32 variable Ldemo/Calculator;.classify(IZ)I#value#0#0 0 storage=int
+EXPR src/main/java/demo/Calculator.java:27 INT32 literal  10 storage=int
+EXPR src/main/java/demo/Calculator.java:28 INT32 literal  1 storage=int
+EXPR src/main/java/demo/Calculator.java:29 INT32 literal  -1 storage=int

@@ -1,3 +1,0 @@
-x:int/INT32=32768
-returnType=int
-outcome=1

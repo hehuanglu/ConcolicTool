@@ -1,4 +1,0 @@
-x:int/INT32=1
-y:long/INT64=0
-returnType=long
-outcome=2

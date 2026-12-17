@@ -1,0 +1,28 @@
+coverage=BRANCH
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/UninitializedLocals.java:73/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/UninitializedLocals.java:73/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=src/main/java/UninitializedLocals.java:73/cfg-throw/0/cfg/BRANCH/throw
+NODE	src/main/java/UninitializedLocals.java:100/cfg/BRANCH/return	RETURN	src/main/java/UninitializedLocals.java	266	11	src/main/java/UninitializedLocals.java:100	source
+EDGE	src/main/java/UninitializedLocals.java:100/cfg/BRANCH/return/edge/RETURN/0	src/main/java/UninitializedLocals.java:100/cfg/BRANCH/return	src/main/java/UninitializedLocals.java:73/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/UninitializedLocals.java:73/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/UninitializedLocals.java	224	54	src/main/java/UninitializedLocals.java:73	cfg-entry
+EDGE	src/main/java/UninitializedLocals.java:73/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/UninitializedLocals.java:73/cfg-entry/0/cfg/BRANCH/entry	src/main/java/UninitializedLocals.java:76/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/UninitializedLocals.java:73/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/UninitializedLocals.java	224	54	src/main/java/UninitializedLocals.java:73	cfg-exit
+NODE	src/main/java/UninitializedLocals.java:73/cfg-throw/0/cfg/BRANCH/throw	THROW	src/main/java/UninitializedLocals.java	224	54	src/main/java/UninitializedLocals.java:73	cfg-throw
+NODE	src/main/java/UninitializedLocals.java:76/cfg/BRANCH/eval	EVAL	src/main/java/UninitializedLocals.java	229	3	src/main/java/UninitializedLocals.java:76	source
+EDGE	src/main/java/UninitializedLocals.java:76/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/UninitializedLocals.java:76/cfg/BRANCH/eval	src/main/java/UninitializedLocals.java:82/cfg/BRANCH/declare	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/UninitializedLocals.java:79/cfg/BRANCH/for	LOOP	src/main/java/UninitializedLocals.java	233	33	src/main/java/UninitializedLocals.java:79	source
+DECISION_SITE	src/main/java/UninitializedLocals.java:79/cfg/BRANCH/for	src/main/java/UninitializedLocals.java:79
+EDGE	src/main/java/UninitializedLocals.java:79/cfg/BRANCH/for/edge/TRUE/0	src/main/java/UninitializedLocals.java:79/cfg/BRANCH/for	src/main/java/UninitializedLocals.java:96/cfg/BRANCH/eval	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/UninitializedLocals.java:79/cfg/BRANCH/for/edge/FALSE/1	src/main/java/UninitializedLocals.java:79/cfg/BRANCH/for	src/main/java/UninitializedLocals.java:100/cfg/BRANCH/return	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/UninitializedLocals.java:79/for.back/0/cfg/BRANCH/back	JUMP	src/main/java/UninitializedLocals.java	233	33	src/main/java/UninitializedLocals.java:79	for.back
+EDGE	src/main/java/UninitializedLocals.java:79/for.back/0/cfg/BRANCH/back/edge/BACK/0	src/main/java/UninitializedLocals.java:79/for.back/0/cfg/BRANCH/back	src/main/java/UninitializedLocals.java:79/cfg/BRANCH/for	BACK	null	goal=false	decisionOutcome=null
+NODE	src/main/java/UninitializedLocals.java:82/cfg/BRANCH/declare	DECLARE	src/main/java/UninitializedLocals.java	241	1	src/main/java/UninitializedLocals.java:82	source
+EDGE	src/main/java/UninitializedLocals.java:82/cfg/BRANCH/declare/edge/NORMAL/0	src/main/java/UninitializedLocals.java:82/cfg/BRANCH/declare	src/main/java/UninitializedLocals.java:84/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/UninitializedLocals.java:84/cfg/BRANCH/eval	EVAL	src/main/java/UninitializedLocals.java	243	3	src/main/java/UninitializedLocals.java:84	source
+EDGE	src/main/java/UninitializedLocals.java:84/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/UninitializedLocals.java:84/cfg/BRANCH/eval	src/main/java/UninitializedLocals.java:79/cfg/BRANCH/for	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/UninitializedLocals.java:93/cfg/BRANCH/eval	EVAL	src/main/java/UninitializedLocals.java	255	3	src/main/java/UninitializedLocals.java:93	source
+EDGE	src/main/java/UninitializedLocals.java:93/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/UninitializedLocals.java:93/cfg/BRANCH/eval	src/main/java/UninitializedLocals.java:79/for.back/0/cfg/BRANCH/back	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/UninitializedLocals.java:96/cfg/BRANCH/eval	EVAL	src/main/java/UninitializedLocals.java	260	5	src/main/java/UninitializedLocals.java:96	source
+EDGE	src/main/java/UninitializedLocals.java:96/cfg/BRANCH/eval/edge/NORMAL/0	src/main/java/UninitializedLocals.java:96/cfg/BRANCH/eval	src/main/java/UninitializedLocals.java:93/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/UninitializedLocals.java:79/loop-decision	src/main/java/UninitializedLocals.java:96/cfg/BRANCH/eval	src/main/java/UninitializedLocals.java:100/cfg/BRANCH/return	src/main/java/UninitializedLocals.java:79/cfg/BRANCH/for

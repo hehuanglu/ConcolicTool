@@ -1,0 +1,7 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+Array.TheAlgorithms/java/MaxSumKSizeSubarray.java:23	Array.TheAlgorithms/java/MaxSumKSizeSubarray.java	788	14
+Array.TheAlgorithms/java/MaxSumKSizeSubarray.java:24/boolean-value/0	Array.TheAlgorithms/java/MaxSumKSizeSubarray.java	788	14
+Array.TheAlgorithms/java/MaxSumKSizeSubarray.java:42	Array.TheAlgorithms/java/MaxSumKSizeSubarray.java	995	5
+Array.TheAlgorithms/java/MaxSumKSizeSubarray.java:48/boolean-value/0	Array.TheAlgorithms/java/MaxSumKSizeSubarray.java	995	5
+Array.TheAlgorithms/java/MaxSumKSizeSubarray.java:64	Array.TheAlgorithms/java/MaxSumKSizeSubarray.java	1150	14
+Array.TheAlgorithms/java/MaxSumKSizeSubarray.java:70/boolean-value/0	Array.TheAlgorithms/java/MaxSumKSizeSubarray.java	1150	14

@@ -1,0 +1,4 @@
+d7bfcea8e71791b32213a38852a5d3557bba65ad5259b175ab6dfe8109c3867f
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:String.LeetCode/java
+String.LeetCode/java/prob_0246.java:18704f3cb327a2e827356ac0e33c6313a7db1d3462aace9207c9d7fa2586c34c

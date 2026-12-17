@@ -1,0 +1,4 @@
+0	BOOLEAN_VALUE	src/main/java/Guard.java:15/boolean-value/0=false
+1	CONTROL	src/main/java/Guard.java:14=false
+2	BOOLEAN_VALUE	src/main/java/Guard.java:24/boolean-value/0=false
+3	CONTROL	src/main/java/Guard.java:23=false

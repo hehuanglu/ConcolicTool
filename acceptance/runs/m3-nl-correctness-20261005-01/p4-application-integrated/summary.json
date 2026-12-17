@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "revision": "m3-nl-correctness-v1",
+  "runs": 628,
+  "queries": {
+    "NOT_APPLICABLE_NON_SAT": 5147,
+    "ASSIGNMENT_SATISFIES_EMITTED_SMT": 2028
+  },
+  "inputs": {
+    "UNSUPPORTED_JOIN": 608,
+    "SCOPED_SAT_HEAP_JAVA_JOIN": 1260,
+    "MISSING_OR_INVALID_JOIN": 37
+  },
+  "durationSeconds": 96.27461475000018,
+  "checkerHashes": {
+    "acceptance/harness/nl_smt_check.py": "cf9f0833ab602f2c333e75bc88d7290589bbdaf676f101676d63f4e8a484054b",
+    "acceptance/harness/nl_assignment_link.py": "3e0239f059fc7f0f33552172831ac46b5168ce2f03f6dfa0c7fc2c72b7fffb26",
+    "acceptance/harness/nl_model_link.py": "788791f7558dc24ad53ce6d9fc62fa4614edacc902e83d8ef8e72a68327aaac1",
+    "acceptance/harness/nl_prefix_link.py": "b852a9aa9e8a7f03fff4e83493dc2221af8f3bffc91854f1dfc060a82b89d75c",
+    "acceptance/harness/nl_trace_link.py": "f270183555d98f4a0b7b84b999739a7884b5ea038b0073c71a8a44a866b9c144",
+    "acceptance/harness/source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a",
+    "acceptance/harness/validate_cfg_run.py": "4083a55a047ef344dd8ca26cfc433bfc1e99fdb3f2a1cfd6e29fbb8e4fd3d98a",
+    "acceptance/harness/validate_replay_contract.py": "10eb55b9d0c6679d1b89ed34c5e0e00cc9d1c573ea121691c6e315cbe8d7799a"
+  },
+  "policy": "READ_ONLY_ALL628_SAVED_ATTEMPTS;NO_ENGINE_REPLAY_OR_DGN_CLOSURE;NO_FALSE_UNSAT_PROOF;UNSUPPORTED_MISSING_AND_RETRIES_RETAINED",
+  "recordsSha256": "fb9c29dd9612ee2920ebf3288646fe5933098498fdd049b8ccc39775bf099838"
+}

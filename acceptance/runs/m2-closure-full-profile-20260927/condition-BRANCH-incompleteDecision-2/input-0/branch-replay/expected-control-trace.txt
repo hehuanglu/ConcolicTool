@@ -1,0 +1,2 @@
+src/main/java/ConditionConsumers.java:229/short-circuit/1=false
+src/main/java/ConditionConsumers.java:228=false

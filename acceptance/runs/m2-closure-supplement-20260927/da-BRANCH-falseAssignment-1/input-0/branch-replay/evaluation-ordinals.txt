@@ -1,0 +1,8 @@
+0	BOOLEAN_VALUE	src/main/java/DefiniteAssignment.java:140/boolean-value/0=false
+1	CONTROL	src/main/java/DefiniteAssignment.java:139/short-circuit/1=false
+2	BOOLEAN_VALUE	src/main/java/DefiniteAssignment.java:146/boolean-value/0=false
+3	BOOLEAN_VALUE	src/main/java/DefiniteAssignment.java:144/boolean-value/0=false
+4	CONTROL	src/main/java/DefiniteAssignment.java:144/mcdc-condition/0=false
+5	CONTROL	src/main/java/DefiniteAssignment.java:138=false
+6	BOOLEAN_VALUE	src/main/java/DefiniteAssignment.java:153/boolean-value/0=false
+7	CONTROL	src/main/java/DefiniteAssignment.java:152=false

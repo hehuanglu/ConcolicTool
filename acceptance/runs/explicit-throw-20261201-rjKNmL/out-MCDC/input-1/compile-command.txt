@@ -1,0 +1,10 @@
+javac
+--release
+11
+-proc:none
+-d
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/explicit-throw-20261201-rjKNmL/out-MCDC/input-1/classes
+-cp
+/Users/hahoangloc/Working/ConcolicTool/finaltool/target/classes
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/explicit-throw-20261201-rjKNmL/out-MCDC/snapshot/src/main/java/Guard.java
+/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/explicit-throw-20261201-rjKNmL/out-MCDC/input-1/JcatReplay.java

@@ -1,0 +1,9 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/BranchControls.java:19	src/main/java/BranchControls.java	103	22
+src/main/java/BranchControls.java:20/short-circuit/1	src/main/java/BranchControls.java	103	13
+src/main/java/BranchControls.java:29/mcdc-condition/0	src/main/java/BranchControls.java	120	5
+src/main/java/BranchControls.java:21/short-circuit/1	src/main/java/BranchControls.java	103	4
+src/main/java/BranchControls.java:25/mcdc-condition/0	src/main/java/BranchControls.java	111	5
+src/main/java/BranchControls.java:22/boolean-value/0	src/main/java/BranchControls.java	103	4
+src/main/java/BranchControls.java:25/boolean-value/0	src/main/java/BranchControls.java	111	5
+src/main/java/BranchControls.java:29/boolean-value/0	src/main/java/BranchControls.java	120	5

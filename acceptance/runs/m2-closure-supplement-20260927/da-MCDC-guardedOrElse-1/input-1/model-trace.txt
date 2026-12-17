@@ -1,0 +1,12 @@
+src/main/java/DefiniteAssignment.java:42/cfg-entry/0/cfg/MCDC/entry
+src/main/java/DefiniteAssignment.java:45/cfg/MCDC/declare
+src/main/java/DefiniteAssignment.java:49/cfg/MCDC/condition
+src/main/java/DefiniteAssignment.java:49
+src/main/java/DefiniteAssignment.java:50
+src/main/java/DefiniteAssignment.java:51
+src/main/java/DefiniteAssignment.java:47/decision-outcome-true/0/cfg/MCDC/outcome-true
+src/main/java/DefiniteAssignment.java:60/cfg/MCDC/return
+src/main/java/DefiniteAssignment.java:61
+src/main/java/DefiniteAssignment.java:42/cfg-exit/0/cfg/MCDC/exit
+src/main/java/DefiniteAssignment.java:49/boolean-value/0=true:(BOOL > [(INT32 var:LDefiniteAssignment;.guardedOrElse(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:49/mcdc-condition/0=true:(BOOL > [(INT32 var:LDefiniteAssignment;.guardedOrElse(I)I#x#0#0), (INT32 const:0)])

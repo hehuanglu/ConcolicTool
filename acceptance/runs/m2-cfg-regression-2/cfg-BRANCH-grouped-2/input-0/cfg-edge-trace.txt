@@ -1,6 +1,0 @@
-src/main/java/CfgControls.java:83/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
-src/main/java/CfgControls.java:86/cfg/BRANCH/eval/edge/NORMAL/0
-src/main/java/CfgControls.java:89/cfg/BRANCH/switch/edge/DEFAULT/2
-src/main/java/CfgControls.java:101/cfg/BRANCH/case/edge/NORMAL/0
-src/main/java/CfgControls.java:102/cfg/BRANCH/eval/edge/NORMAL/0
-src/main/java/CfgControls.java:106/cfg/BRANCH/return/edge/RETURN/0

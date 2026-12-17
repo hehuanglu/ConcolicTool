@@ -1,0 +1,4 @@
+c38904ac27ee5a79b6d353782808fb4f55404bc383a1f7b602f528898d61d446
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:src/main/java
+src/main/java/NestedEvaluationOrder.java:846d58dd746513bb88037de34c6ad8bbbac9d12be83dc9ecfaed9caf1e08c12e

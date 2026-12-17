@@ -1,0 +1,6 @@
+STMT src/main/java/M3References.java:287 block
+STMT src/main/java/M3References.java:288 return
+EXPR src/main/java/M3References.java:289 BOOL lib:STRING_EQUALS java.lang.String 0 storage=boolean
+EXPR src/main/java/M3References.java:290 REFERENCE variable LM3References;.equalsText(Ljava/lang/String;Ljava/lang/String;)Z#a#0#0 0 storage=java.lang.String
+EXPR src/main/java/M3References.java:292/conversion/0 REFERENCE convert  0 storage=java.lang.Object
+EXPR src/main/java/M3References.java:292 REFERENCE variable LM3References;.equalsText(Ljava/lang/String;Ljava/lang/String;)Z#b#0#1 0 storage=java.lang.String

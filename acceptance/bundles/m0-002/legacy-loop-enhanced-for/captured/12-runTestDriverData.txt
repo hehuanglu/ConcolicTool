@@ -1,4 +1,0 @@
-int total=0;
-===false===false===1---end---values===true===false===2---end---total+=value;
-===false===false===2---end---return total;
-===false===false===3---end---0.720333===0

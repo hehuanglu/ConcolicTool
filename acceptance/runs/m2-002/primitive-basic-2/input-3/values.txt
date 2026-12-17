@@ -1,3 +1,0 @@
-x:INT32=10
-enabled:BOOL=1
-outcome=-1

@@ -1,0 +1,6 @@
+jcat.domain.ConcolicExplorer$PrefixMismatch: SOLVER_REPLAY_PREFIX_MISMATCH
+	at jcat.domain.ConcolicExplorer.explore(ConcolicExplorer.java:103)
+	at jcat.cli.PrimitiveCheck.execute(PrimitiveCheck.java:194)
+	at jcat.cli.PrimitiveCheck.run(PrimitiveCheck.java:55)
+	at jcat.cli.PrimitiveCheck.run(PrimitiveCheck.java:34)
+	at jcat.cli.PrimitiveCheck.main(PrimitiveCheck.java:31)

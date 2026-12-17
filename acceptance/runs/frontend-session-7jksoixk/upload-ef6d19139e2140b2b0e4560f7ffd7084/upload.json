@@ -1,0 +1,19 @@
+{
+  "id": "ef6d19139e2140b2b0e4560f7ffd7084",
+  "filename": "LongestIncreasingSubsequenceNLogN.java",
+  "sha256": "2d11852b54ec40a5597454dca1b27b7b571548c41c4614a62492b181ca56af21",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-7jksoixk/upload-ef6d19139e2140b2b0e4560f7ffd7084/upload/LongestIncreasingSubsequenceNLogN.java",
+  "methods": [
+    {
+      "signature": "LongestIncreasingSubsequenceNLogN#lengthOfLIS([I)I",
+      "label": "LongestIncreasingSubsequenceNLogN.lengthOfLIS(int[]) → int",
+      "limitation": "UNSUPPORTED_M2: EnhancedForStatement @ 1974"
+    },
+    {
+      "signature": "LongestIncreasingSubsequenceNLogN#lowerBound([III)I",
+      "label": "LongestIncreasingSubsequenceNLogN.lowerBound(int[], int, int) → int",
+      "limitation": ""
+    }
+  ],
+  "diagnostics": []
+}

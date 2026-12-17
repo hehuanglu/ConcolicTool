@@ -1,0 +1,29 @@
+src/main/java/DefiniteAssignment.java:42/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/DefiniteAssignment.java:45/cfg/BRANCH/declare
+src/main/java/DefiniteAssignment.java:49/cfg/BRANCH/condition
+src/main/java/DefiniteAssignment.java:49
+src/main/java/DefiniteAssignment.java:50
+src/main/java/DefiniteAssignment.java:51
+src/main/java/DefiniteAssignment.java:52/cfg/BRANCH/condition
+src/main/java/DefiniteAssignment.java:52
+src/main/java/DefiniteAssignment.java:54
+src/main/java/DefiniteAssignment.java:56
+src/main/java/DefiniteAssignment.java:57
+src/main/java/DefiniteAssignment.java:58
+src/main/java/DefiniteAssignment.java:59
+src/main/java/DefiniteAssignment.java:48/expression-logical-true/0/cfg/BRANCH/eval
+src/main/java/DefiniteAssignment.java:48/consumer-value/0
+src/main/java/DefiniteAssignment.java:48/logical-result-true/0
+src/main/java/DefiniteAssignment.java:47/cfg/BRANCH/if
+src/main/java/DefiniteAssignment.java:48/consumer-value/0
+src/main/java/DefiniteAssignment.java:47/decision-outcome-true/0/cfg/BRANCH/outcome-true
+src/main/java/DefiniteAssignment.java:60/cfg/BRANCH/return
+src/main/java/DefiniteAssignment.java:61
+src/main/java/DefiniteAssignment.java:42/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/DefiniteAssignment.java:49/boolean-value/0=false:(BOOL > [(INT32 var:LDefiniteAssignment;.guardedOrElse(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:48/short-circuit/1=false:(BOOL > [(INT32 var:LDefiniteAssignment;.guardedOrElse(I)I#x#0#0), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:52/boolean-value/0=true:(BOOL > [(INT32 - [(INT32 var:LDefiniteAssignment;.guardedOrElse(I)I#x#0#0), (INT32 const:1)]), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:52/mcdc-condition/0=true:(BOOL > [(INT32 - [(INT32 var:LDefiniteAssignment;.guardedOrElse(I)I#x#0#0), (INT32 const:1)]), (INT32 const:0)])
+src/main/java/DefiniteAssignment.java:48/consumer-value/0/boolean-value/0=true:(BOOL const:1)
+src/main/java/DefiniteAssignment.java:48/consumer-value/0/boolean-value/0=true:(BOOL const:1)
+src/main/java/DefiniteAssignment.java:47=true:(BOOL const:1)

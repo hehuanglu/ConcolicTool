@@ -61,6 +61,7 @@ backend-service/project-service/src/main/resources/application.properties
 
 # Generated files under the active Maven implementation
 /finaltool/target/
+/finaltool/.local/
 
 # Generated files under the archived legacy tool after repository reorganization
 /original-tool/**/target/

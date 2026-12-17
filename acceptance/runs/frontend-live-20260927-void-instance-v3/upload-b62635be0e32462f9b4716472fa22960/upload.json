@@ -1,0 +1,19 @@
+{
+  "id": "b62635be0e32462f9b4716472fa22960",
+  "filename": "InstanceVoid.java",
+  "sha256": "02993f1c1c1c65ed5debaade7380702190b0bce8cd3ed87fec888876163e359e",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-live-20260927-void-instance-v3/upload-b62635be0e32462f9b4716472fa22960/upload/InstanceVoid.java",
+  "methods": [
+    {
+      "signature": "demo.InstanceVoid#absolute(I)I",
+      "label": "demo.InstanceVoid.absolute(int) → int",
+      "limitation": ""
+    },
+    {
+      "signature": "demo.InstanceVoid#check(I)V",
+      "label": "demo.InstanceVoid.check(int) → void",
+      "limitation": ""
+    }
+  ],
+  "diagnostics": []
+}

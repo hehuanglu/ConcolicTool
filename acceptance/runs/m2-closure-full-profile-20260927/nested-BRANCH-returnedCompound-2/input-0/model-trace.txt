@@ -1,0 +1,27 @@
+src/main/java/NestedEvaluationOrder.java:132/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/NestedEvaluationOrder.java:135/cfg/BRANCH/eval
+src/main/java/NestedEvaluationOrder.java:135
+src/main/java/NestedEvaluationOrder.java:137
+src/main/java/NestedEvaluationOrder.java:138/expression-value/4/cfg/BRANCH/eval
+src/main/java/NestedEvaluationOrder.java:139/compound-operation/0/nested-value/0
+src/main/java/NestedEvaluationOrder.java:139/compound-left/0
+src/main/java/NestedEvaluationOrder.java:138/expression-value/3/cfg/BRANCH/eval
+src/main/java/NestedEvaluationOrder.java:142/ternary-condition-value/2
+src/main/java/NestedEvaluationOrder.java:143
+src/main/java/NestedEvaluationOrder.java:144
+src/main/java/NestedEvaluationOrder.java:145
+src/main/java/NestedEvaluationOrder.java:142/cfg/BRANCH/ternary-condition
+src/main/java/NestedEvaluationOrder.java:142/ternary-condition-value/2
+src/main/java/NestedEvaluationOrder.java:138/expression-value/2/cfg/BRANCH/eval
+src/main/java/NestedEvaluationOrder.java:139/compound-operation/0/nested-value/1
+src/main/java/NestedEvaluationOrder.java:150
+src/main/java/NestedEvaluationOrder.java:138/expression-value/0/cfg/BRANCH/return
+src/main/java/NestedEvaluationOrder.java:139
+src/main/java/NestedEvaluationOrder.java:139/compound-operation/0
+src/main/java/NestedEvaluationOrder.java:139/compound-operation/0/nested-value/0
+src/main/java/NestedEvaluationOrder.java:139/compound-operation/0/nested-value/1
+src/main/java/NestedEvaluationOrder.java:132/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/NestedEvaluationOrder.java:143/boolean-value/0=false:(BOOL > [(INT32 var:LNestedEvaluationOrder;.returnedCompound(I)I#x#0#0), (INT32 const:0)])
+src/main/java/NestedEvaluationOrder.java:142/ternary-condition-value/2/boolean-value/0=false:(BOOL > [(INT32 var:LNestedEvaluationOrder;.returnedCompound(I)I#x#0#0), (INT32 const:0)])
+src/main/java/NestedEvaluationOrder.java:142/ternary-condition-value/2/boolean-value/0=false:(BOOL > [(INT32 var:LNestedEvaluationOrder;.returnedCompound(I)I#x#0#0), (INT32 const:0)])
+src/main/java/NestedEvaluationOrder.java:142=false:(BOOL > [(INT32 var:LNestedEvaluationOrder;.returnedCompound(I)I#x#0#0), (INT32 const:0)])

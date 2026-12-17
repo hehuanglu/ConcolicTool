@@ -1,6 +1,0 @@
-STMT src/main/java/NarrowStorage.java:59 block
-STMT src/main/java/NarrowStorage.java:60 eval
-EXPR src/main/java/NarrowStorage.java:61 INT32 += LNarrowStorage;.shortStep(S)S#x#0#0 0 storage=short
-EXPR src/main/java/NarrowStorage.java:63 INT32 literal  1 storage=int
-STMT src/main/java/NarrowStorage.java:64 return
-EXPR src/main/java/NarrowStorage.java:65 INT32 variable LNarrowStorage;.shortStep(S)S#x#0#0 0 storage=int

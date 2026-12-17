@@ -1,1 +1,0 @@
-public class UnsupportedReference {public static int f(int x){Object a=null;return a==null?1:2;}}

@@ -1,0 +1,3 @@
+src/main/java/LogicalAssignment.java:21/boolean-value/0=true
+src/main/java/LogicalAssignment.java:24/boolean-value/0=true
+src/main/java/LogicalAssignment.java:31/boolean-value/0=true

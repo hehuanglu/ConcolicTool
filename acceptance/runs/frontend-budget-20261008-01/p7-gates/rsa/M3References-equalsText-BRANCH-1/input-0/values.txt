@@ -1,0 +1,4 @@
+a:java.lang.String/REFERENCE=0
+b:java.lang.String/REFERENCE=0
+returnType=boolean
+outcome=java.lang.NullPointerException

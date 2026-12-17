@@ -1,0 +1,4 @@
+5ea23952697facc4facb0b29aa083230ae4e5aad7ff1ab9184e3a8e825f596ef
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.TheAlgorithms/java
+Array.TheAlgorithms/java/MaxSumKSizeSubarray.java:60ab953732f48f99fe48aaeb71df9acb9d239d0e42994b874e61b26a8cc08644

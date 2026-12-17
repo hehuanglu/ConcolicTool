@@ -1,0 +1,8 @@
+0	BOOLEAN_VALUE	src/main/java/M3Checkpoint.java:344/boolean-value/0=true
+1	CONTROL	src/main/java/M3Checkpoint.java:344/mcdc-condition/0=true
+2	BOOLEAN_VALUE	src/main/java/M3Checkpoint.java:347/boolean-value/0=true
+3	CONTROL	src/main/java/M3Checkpoint.java:347/mcdc-condition/0=true
+4	BOOLEAN_VALUE	src/main/java/M3Checkpoint.java:350/boolean-value/0=true
+5	CONTROL	src/main/java/M3Checkpoint.java:350/mcdc-condition/0=true
+6	BOOLEAN_VALUE	src/main/java/M3Checkpoint.java:355/boolean-value/0=false
+7	CONTROL	src/main/java/M3Checkpoint.java:355/mcdc-condition/0=false

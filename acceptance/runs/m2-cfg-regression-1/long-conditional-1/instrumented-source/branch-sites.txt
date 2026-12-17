@@ -1,2 +1,0 @@
-scope=if,ternary,short-circuit,switch-selector;coverage=BRANCH;constant-controls-excluded;not-full-coverage
-src/main/java/LongExpressions.java:109	src/main/java/LongExpressions.java	546	5

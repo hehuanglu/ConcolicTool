@@ -1,7 +1,0 @@
-{
-  "check": "snapshot",
-  "verdict": "CAPTURED",
-  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-validator-controls-seal.json",
-  "sha256": "e45c51b348552ae180cca9e25c8f90af4eb9f910fb841bea03928b200dff9bf4",
-  "files": 545
-}

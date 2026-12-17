@@ -1,0 +1,21 @@
+{
+  "scope": "PREVIEW_FROM_REAL_LOCAL_FIXTURE_OUTPUT;NOT_HTTP_UPLOAD_E2E",
+  "initialFitPercent": 48,
+  "zoomInPercent": 58,
+  "restoredFitPercent": 48,
+  "invocations": [
+    "DisplayFixture.f(null, 0)",
+    "DisplayFixture.f(\"\", 0)",
+    "DisplayFixture.f(\"ABC\", 0)"
+  ],
+  "nativePinch": "EVENT_CONTROLS_ONLY;PHYSICAL_TOUCHPAD_NOT_EXERCISED",
+  "hashes": {
+    "acceptance/runs/frontend-budget-20261008-01/ui-preview/index.html": "29e684c1c0077008f40cfc559a758b61a2762f1d0f39e23d303759649eee6f20",
+    "acceptance/runs/frontend-budget-20261008-01/ui-preview/frontend.js": "5ced038994a52b546914cc8c4340077dc5b93630845dab0c2d84b6b28c910e95",
+    "acceptance/runs/frontend-budget-20261008-01/display-probe-result.json": "af7ab7d9762bddb3e4463adcba557740b885cd2809472f103e422207e278691e",
+    "acceptance/runs/frontend-budget-20261008-01/concrete-input-preview.png": "81719476e5a0a241c2a064c8b3044270a4f4e475150573875b38467432a3fd7f",
+    "acceptance/runs/frontend-budget-20261008-01/cfg-real-preview.png": "2d0ab6dbb5c8830625a73530c62b4f243922715d36b71abbf348b2acb2c1a627",
+    "finaltool/tools/frontend.js": "b2c7b04f7b07001cdc2fb910f33aadda3934bfb53cd7e43fa3ee0e54a99cd74e",
+    "finaltool/tools/frontend.html": "1532ef30b1a925f163461ba649a029ab0b64bfb0a634ed91f7dd7c383ff66e79"
+  }
+}

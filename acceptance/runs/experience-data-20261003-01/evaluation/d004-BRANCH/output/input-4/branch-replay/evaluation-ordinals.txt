@@ -1,0 +1,6 @@
+0	BOOLEAN_VALUE	Array.GeeksForGeeks/java/LinearSearch.java:24/boolean-value/0=true
+1	CONTROL	Array.GeeksForGeeks/java/LinearSearch.java:18=true
+2	BOOLEAN_VALUE	Array.GeeksForGeeks/java/LinearSearch.java:33/boolean-value/0=false
+3	CONTROL	Array.GeeksForGeeks/java/LinearSearch.java:32=false
+4	BOOLEAN_VALUE	Array.GeeksForGeeks/java/LinearSearch.java:24/boolean-value/0=false
+5	CONTROL	Array.GeeksForGeeks/java/LinearSearch.java:18=false

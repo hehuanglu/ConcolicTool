@@ -1,0 +1,1478 @@
+{
+  "rows": [
+    {
+      "index": 0,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+          "sourceSHA256": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "0",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-00/raw/six-bounds-3f289943-d526-481d-beb4-624808e6233f/prob_0003-526b4420-12d0-457b-b207-d9b23611fcc2-source-query.txt": "6f8b8d033e9b1152b5cf57ee8d26bf43c507b00898e1372442f8cc49f0359850",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-00/raw/six-bounds-3f289943-d526-481d-beb4-624808e6233f/prob_0003-526b4420-12d0-457b-b207-d9b23611fcc2.smt2": "9df772dda3d0ca119271a031a099c45f572b8f23db79cfd66ac133e787ebb1d7",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-00/raw/six-bounds-3f289943-d526-481d-beb4-624808e6233f/prob_0003-526b4420-12d0-457b-b207-d9b23611fcc2.model": "39dfc1e9ccb8cef0dae3ff35073bd66c2a9524efa3aaae0e32bdfda369b91d71",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-00/raw/six-bounds-3f289943-d526-481d-beb4-624808e6233f/prob_0003-526b4420-12d0-457b-b207-d9b23611fcc2-input.json": "76a04cf6e4554181db0f79b87df6f34fc92b5bd99edacdffbf275cacf84c3a3c",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-00/raw/six-bounds-3f289943-d526-481d-beb4-624808e6233f/prob_0003-526b4420-12d0-457b-b207-d9b23611fcc2-domain-post.json": "1c56ec22759d9ac38fb28d18886988bfaf35bc881d7bada613427e3f77d01f8e",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-00/raw/six-bounds-3f289943-d526-481d-beb4-624808e6233f/prob_0003-526b4420-12d0-457b-b207-d9b23611fcc2-wrong.smt2": "860c7b597ae556d6779cfb2f118c7f791cb8c5ac6e320398837f2ca6f0802408"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "da3403faf68b9bd27e870b25d92dea7fbfe7018e69e8a959319f2527ab69a85d",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-00/raw/six-bounds-3f289943-d526-481d-beb4-624808e6233f/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-00/raw/six-bounds-3f289943-d526-481d-beb4-624808e6233f/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-00/raw/six-bounds-3f289943-d526-481d-beb4-624808e6233f/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-00/raw/six-bounds-3f289943-d526-481d-beb4-624808e6233f/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-00/raw/six-bounds-3f289943-d526-481d-beb4-624808e6233f/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-00/raw/six-bounds-3f289943-d526-481d-beb4-624808e6233f/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "expandedTermVisitsSaturated": 37,
+        "decisions": 5,
+        "index": 0,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 26,
+        "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+        "sourceSHA": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78"
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-00/process/receipt.json",
+      "receiptSha256": "96193ba7c2635d4f5f59fd469ea0a7a742b1b8f61ab0d2b86edb635085756a43"
+    },
+    {
+      "index": 1,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+          "sourceSHA256": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "16",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-01/raw/six-bounds-3d429074-40ff-4e2d-aabf-c994b478a127/prob_0003-1dc59ada-7765-4e1d-84e9-0d843611752e-source-query.txt": "20aae8b951aa196ea3ab1720da470a05bf0255568c89d36cdbca088a1a388751",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-01/raw/six-bounds-3d429074-40ff-4e2d-aabf-c994b478a127/prob_0003-1dc59ada-7765-4e1d-84e9-0d843611752e.smt2": "11a17b679a92a579e4fa678bc6a61df9462ddc6c16df5efa02c91233da59d296",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-01/raw/six-bounds-3d429074-40ff-4e2d-aabf-c994b478a127/prob_0003-1dc59ada-7765-4e1d-84e9-0d843611752e.model": "a2f09e54ad10068c71ee7b71e189c519db8c92d4d344919c071457c8f034d8ff",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-01/raw/six-bounds-3d429074-40ff-4e2d-aabf-c994b478a127/prob_0003-1dc59ada-7765-4e1d-84e9-0d843611752e-input.json": "1b762db9798fbdc9680dc834d33eb9f01db4af5e14315159b430a86e8ce2df94",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-01/raw/six-bounds-3d429074-40ff-4e2d-aabf-c994b478a127/prob_0003-1dc59ada-7765-4e1d-84e9-0d843611752e-domain-post.json": "4cba2006b23cac16dc19b54e0588ebf5afb698617610dfd1bf99bde1e3de93b1",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-01/raw/six-bounds-3d429074-40ff-4e2d-aabf-c994b478a127/prob_0003-1dc59ada-7765-4e1d-84e9-0d843611752e-wrong.smt2": "56da41520234b61cacb4aebc88fd841ae4e96235e78062ba8fecb5650584e479"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "d76a37710a48b53fee367ce8165c2624dcb6a1c584e5888f68c6f18ff5f9f281",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-01/raw/six-bounds-3d429074-40ff-4e2d-aabf-c994b478a127/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-01/raw/six-bounds-3d429074-40ff-4e2d-aabf-c994b478a127/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-01/raw/six-bounds-3d429074-40ff-4e2d-aabf-c994b478a127/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-01/raw/six-bounds-3d429074-40ff-4e2d-aabf-c994b478a127/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-01/raw/six-bounds-3d429074-40ff-4e2d-aabf-c994b478a127/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-01/raw/six-bounds-3d429074-40ff-4e2d-aabf-c994b478a127/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+        "sourceSHA": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "expandedTermVisitsSaturated": 1937105701,
+        "decisions": 165,
+        "index": 1,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 1292
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-01/process/receipt.json",
+      "receiptSha256": "cb934d5b15b3eeab35a20aae6233ddb07f2ae0589d37e82f76d1940b53271033"
+    },
+    {
+      "index": 2,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+          "sourceSHA256": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "1",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-02/raw/six-bounds-6430622a-bc29-42ea-8561-34eb98bad99b/prob_0003-42e79596-74eb-48a9-8987-f685133608ca-source-query.txt": "84d9ba7f23b293b8e047cd928d05e695d56f73c246f5cca431ad1062e75c9736",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-02/raw/six-bounds-6430622a-bc29-42ea-8561-34eb98bad99b/prob_0003-42e79596-74eb-48a9-8987-f685133608ca.smt2": "78794457444081df3bc7287796563c231812c62441bf9c5c55b7a3cb093c3465",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-02/raw/six-bounds-6430622a-bc29-42ea-8561-34eb98bad99b/prob_0003-42e79596-74eb-48a9-8987-f685133608ca.model": "fdf7269035e37a415d4501ecc8253e3a99fce32d3073bc4da9ab270ddcbd9815",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-02/raw/six-bounds-6430622a-bc29-42ea-8561-34eb98bad99b/prob_0003-42e79596-74eb-48a9-8987-f685133608ca-input.json": "5a18acf719cfd7fb99f79dd4f55ebe573fad2450d55f8d614d842bca0b3cf6c8",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-02/raw/six-bounds-6430622a-bc29-42ea-8561-34eb98bad99b/prob_0003-42e79596-74eb-48a9-8987-f685133608ca-domain-post.json": "408493af884edf310ff13e76d7091145a081bfa35427dca45280bbb013f67b5f",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-02/raw/six-bounds-6430622a-bc29-42ea-8561-34eb98bad99b/prob_0003-42e79596-74eb-48a9-8987-f685133608ca-wrong.smt2": "c5e76b00191bbca4a6ba07345818c9db2ea52d72b3e5d7ae2bed953f25165cfe"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "bf4d466f378213bd3e2b0cff63734d8792702aac950b99ce5ee546222d7dfa20",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-02/raw/six-bounds-6430622a-bc29-42ea-8561-34eb98bad99b/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-02/raw/six-bounds-6430622a-bc29-42ea-8561-34eb98bad99b/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-02/raw/six-bounds-6430622a-bc29-42ea-8561-34eb98bad99b/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-02/raw/six-bounds-6430622a-bc29-42ea-8561-34eb98bad99b/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-02/raw/six-bounds-6430622a-bc29-42ea-8561-34eb98bad99b/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-02/raw/six-bounds-6430622a-bc29-42ea-8561-34eb98bad99b/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "index": 2,
+        "decisions": 285,
+        "expandedTermVisitsSaturated": 26868792738357325,
+        "sourceSHA": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+        "uniqueTermObjects": 3811,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER"
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-02/process/receipt.json",
+      "receiptSha256": "583e5a51535c5d2aa26be5e6a63a8d27cfd08e3ea3680e1f4e5ab3a1ea9fa4e2"
+    },
+    {
+      "index": 3,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+          "sourceSHA256": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "null",
+          "independentJavaException": "java.lang.NullPointerException",
+          "negativeNormalOutcomeAssertion": "NOT_APPLICABLE_EXCEPTION_WITNESS",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-03/raw/six-bounds-0e07824a-ef07-4878-8375-95676f20394d/prob_0003-4965de0b-9951-409f-bb1f-b8c676051978-source-query.txt": "604605055a8bfefa71d1303dd227785c2faaa30df55f8daae7b691985d8a3f53",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-03/raw/six-bounds-0e07824a-ef07-4878-8375-95676f20394d/prob_0003-4965de0b-9951-409f-bb1f-b8c676051978.smt2": "55b8fc3d87d2ec0a0ba5425c790fa7fb5e166ea1d346f942a2f055b1024d1008",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-03/raw/six-bounds-0e07824a-ef07-4878-8375-95676f20394d/prob_0003-4965de0b-9951-409f-bb1f-b8c676051978.model": "dac0164c821acb15019ce856d5abcf40cd6478be86ce9782a4c4cf3aee9bcb8a",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-03/raw/six-bounds-0e07824a-ef07-4878-8375-95676f20394d/prob_0003-4965de0b-9951-409f-bb1f-b8c676051978-input.json": "60d706005630c105358a6e9b60c5e2be6b91421368319236100fe238131afcf1",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-03/raw/six-bounds-0e07824a-ef07-4878-8375-95676f20394d/prob_0003-4965de0b-9951-409f-bb1f-b8c676051978-domain-post.json": "60d706005630c105358a6e9b60c5e2be6b91421368319236100fe238131afcf1"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "54bd7bb81a5800429338f4c077eb1a1d7e04753b31b7571dfecd9d0e41ec1de7",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-03/raw/six-bounds-0e07824a-ef07-4878-8375-95676f20394d/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-03/raw/six-bounds-0e07824a-ef07-4878-8375-95676f20394d/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-03/raw/six-bounds-0e07824a-ef07-4878-8375-95676f20394d/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-03/raw/six-bounds-0e07824a-ef07-4878-8375-95676f20394d/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-03/raw/six-bounds-0e07824a-ef07-4878-8375-95676f20394d/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-03/raw/six-bounds-0e07824a-ef07-4878-8375-95676f20394d/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "uniqueTermObjects": 16,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 3,
+        "decisions": 3,
+        "expandedTermVisitsSaturated": 18,
+        "sourceSHA": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I"
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-03/process/receipt.json",
+      "receiptSha256": "ab172c6cc326ab09e3254eef4b8712c43e8421852c4368f2ba8eed0dbad0d4cd"
+    },
+    {
+      "index": 4,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+          "sourceSHA256": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "null",
+          "independentJavaException": "java.lang.ArrayIndexOutOfBoundsException",
+          "negativeNormalOutcomeAssertion": "NOT_APPLICABLE_EXCEPTION_WITNESS",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-04/raw/six-bounds-47f5d4b6-4c3e-4095-af28-b73f1fec8540/prob_0003-792c7b6d-fed0-4775-a3f9-73f69caaab74-source-query.txt": "92c0ecd47ca7421a1f040091ce23384bed1eb5dfb3c23316dc2fcf985dc671e8",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-04/raw/six-bounds-47f5d4b6-4c3e-4095-af28-b73f1fec8540/prob_0003-792c7b6d-fed0-4775-a3f9-73f69caaab74.smt2": "d873a5831a2615b5aa3a798eebcd67317ea35f5a177e01ea3a49246e9b34ec9c",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-04/raw/six-bounds-47f5d4b6-4c3e-4095-af28-b73f1fec8540/prob_0003-792c7b6d-fed0-4775-a3f9-73f69caaab74.model": "060978f0920cf7c63c4326415a67118f052bb6a26389afb006e6bb7d8a04f5bc",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-04/raw/six-bounds-47f5d4b6-4c3e-4095-af28-b73f1fec8540/prob_0003-792c7b6d-fed0-4775-a3f9-73f69caaab74-input.json": "c67750287fb3d315f89578bcabe26265044f8592f45e26087892c2be825b6912",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-04/raw/six-bounds-47f5d4b6-4c3e-4095-af28-b73f1fec8540/prob_0003-792c7b6d-fed0-4775-a3f9-73f69caaab74-domain-post.json": "c67750287fb3d315f89578bcabe26265044f8592f45e26087892c2be825b6912"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "a828118f61c4f2c51b8dc466162b525ef4e9851773010659d5044a101eeb8b24",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-04/raw/six-bounds-47f5d4b6-4c3e-4095-af28-b73f1fec8540/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-04/raw/six-bounds-47f5d4b6-4c3e-4095-af28-b73f1fec8540/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-04/raw/six-bounds-47f5d4b6-4c3e-4095-af28-b73f1fec8540/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-04/raw/six-bounds-47f5d4b6-4c3e-4095-af28-b73f1fec8540/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-04/raw/six-bounds-47f5d4b6-4c3e-4095-af28-b73f1fec8540/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-04/raw/six-bounds-47f5d4b6-4c3e-4095-af28-b73f1fec8540/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 40,
+        "bindingId": "Lprob_0003;.lengthOfLongestSubstring(Ljava/lang/String;)I",
+        "sourceSHA": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "expandedTermVisitsSaturated": 78,
+        "decisions": 9,
+        "index": 4
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-04/process/receipt.json",
+      "receiptSha256": "e0d0b530ce0989da3b8401057705767bf954d35ea87a531cd59e66f28e9ac94d"
+    },
+    {
+      "index": 5,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+          "sourceSHA256": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "true",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-05/raw/six-bounds-3a1726b6-3db7-4ba9-bd30-dfe89e8d61c5/prob_0242-431f7396-58ee-49c5-b186-be3ee379db2b-source-query.txt": "b4006fc519da623511b0d899f7bf6bd63d59c1549a815909f863fcf84f8b66c2",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-05/raw/six-bounds-3a1726b6-3db7-4ba9-bd30-dfe89e8d61c5/prob_0242-431f7396-58ee-49c5-b186-be3ee379db2b.smt2": "152a847c151419f7dbeef7392ca7d9642e5c80d67c70a389518f127dfd06eb59",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-05/raw/six-bounds-3a1726b6-3db7-4ba9-bd30-dfe89e8d61c5/prob_0242-431f7396-58ee-49c5-b186-be3ee379db2b.model": "e7bea3e4a019b184b043c2243d4e6b69762dc81a9ebb5302eaa25233edc63d07",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-05/raw/six-bounds-3a1726b6-3db7-4ba9-bd30-dfe89e8d61c5/prob_0242-431f7396-58ee-49c5-b186-be3ee379db2b-input.json": "352f9c47e6e3277c209ba6fa4b22a421f79957bded58ba271a9adb81e2b98360",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-05/raw/six-bounds-3a1726b6-3db7-4ba9-bd30-dfe89e8d61c5/prob_0242-431f7396-58ee-49c5-b186-be3ee379db2b-domain-post.json": "d28a2e3c5b963e8d744f31ec0394ea719ea6d452ffd2a09655cf4cbdc8e95cc7",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-05/raw/six-bounds-3a1726b6-3db7-4ba9-bd30-dfe89e8d61c5/prob_0242-431f7396-58ee-49c5-b186-be3ee379db2b-wrong.smt2": "781f31be66a55c42f8db59f8dc79116d835912b794f3f3bdd9ccdebbbcc1c4b2"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "8a2aa93694cd46f413d6ee8e8ed04ba6736d837cd93d4b0892aa5c52b58effda",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-05/raw/six-bounds-3a1726b6-3db7-4ba9-bd30-dfe89e8d61c5/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-05/raw/six-bounds-3a1726b6-3db7-4ba9-bd30-dfe89e8d61c5/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-05/raw/six-bounds-3a1726b6-3db7-4ba9-bd30-dfe89e8d61c5/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-05/raw/six-bounds-3a1726b6-3db7-4ba9-bd30-dfe89e8d61c5/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-05/raw/six-bounds-3a1726b6-3db7-4ba9-bd30-dfe89e8d61c5/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-05/raw/six-bounds-3a1726b6-3db7-4ba9-bd30-dfe89e8d61c5/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 5,
+        "decisions": 167,
+        "expandedTermVisitsSaturated": 4845,
+        "sourceSHA": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+        "uniqueTermObjects": 446
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-05/process/receipt.json",
+      "receiptSha256": "fc8105613674af5dea4b697634ba1f86bfc2bc97f6e88c90f7dd7d771beb0390"
+    },
+    {
+      "index": 6,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+          "sourceSHA256": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "false",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-06/raw/six-bounds-d2191bda-6ccb-43f0-a6b2-969b24b1b747/prob_0242-a867aeb5-26f2-4dec-9c7f-4ea10ef6b7eb-source-query.txt": "fc469c7b999b8ada16ea51597c3fe0fa272ec3486aad70ed6e87663948c5789a",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-06/raw/six-bounds-d2191bda-6ccb-43f0-a6b2-969b24b1b747/prob_0242-a867aeb5-26f2-4dec-9c7f-4ea10ef6b7eb.smt2": "a9331513136e22e13c6a10ad88f60c8d0138cbc0293e32b54c0257238c03aebe",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-06/raw/six-bounds-d2191bda-6ccb-43f0-a6b2-969b24b1b747/prob_0242-a867aeb5-26f2-4dec-9c7f-4ea10ef6b7eb.model": "a860bb202a46fd57e685138ed76a4273885f1adaea936717588028bbbb1b9a0a",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-06/raw/six-bounds-d2191bda-6ccb-43f0-a6b2-969b24b1b747/prob_0242-a867aeb5-26f2-4dec-9c7f-4ea10ef6b7eb-input.json": "ad480afd13d4bcb6edff168e7ed9a6d529506f40f4ee57e92d0a47ebfc64d084",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-06/raw/six-bounds-d2191bda-6ccb-43f0-a6b2-969b24b1b747/prob_0242-a867aeb5-26f2-4dec-9c7f-4ea10ef6b7eb-domain-post.json": "5123a50b4fbac4598c4c76ea9079c9a4af52672eb43d552e7cd278b11214fb86",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-06/raw/six-bounds-d2191bda-6ccb-43f0-a6b2-969b24b1b747/prob_0242-a867aeb5-26f2-4dec-9c7f-4ea10ef6b7eb-wrong.smt2": "34edeb461d99ca5a7dbfb3f2e35470630ccf11a97885d21a63956d5b8b7200ba"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "1207ccd3831c2344ac435a2ab840e4d87b9a59cb27d902aca6f0a0c1cb78c757",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-06/raw/six-bounds-d2191bda-6ccb-43f0-a6b2-969b24b1b747/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-06/raw/six-bounds-d2191bda-6ccb-43f0-a6b2-969b24b1b747/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-06/raw/six-bounds-d2191bda-6ccb-43f0-a6b2-969b24b1b747/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-06/raw/six-bounds-d2191bda-6ccb-43f0-a6b2-969b24b1b747/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-06/raw/six-bounds-d2191bda-6ccb-43f0-a6b2-969b24b1b747/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-06/raw/six-bounds-d2191bda-6ccb-43f0-a6b2-969b24b1b747/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "expandedTermVisitsSaturated": 604,
+        "sourceSHA": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+        "uniqueTermObjects": 113,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 6,
+        "decisions": 26
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-06/process/receipt.json",
+      "receiptSha256": "6b18864a97134c2fe13f44feecef732601c0ec2918a144b0f5e7dbd0324e0afd"
+    },
+    {
+      "index": 7,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+          "sourceSHA256": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "true",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-07/raw/six-bounds-ac75c47a-c25a-4d3a-91b8-2a10ac0e9816/prob_0242-3dbfa9dd-ab7e-4467-9a3c-9b48f805e17f-source-query.txt": "b4006fc519da623511b0d899f7bf6bd63d59c1549a815909f863fcf84f8b66c2",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-07/raw/six-bounds-ac75c47a-c25a-4d3a-91b8-2a10ac0e9816/prob_0242-3dbfa9dd-ab7e-4467-9a3c-9b48f805e17f.smt2": "e3868e5b2e5da955a771d53cca1e10a3645b405ef35440dfee5e1d61ae1420ba",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-07/raw/six-bounds-ac75c47a-c25a-4d3a-91b8-2a10ac0e9816/prob_0242-3dbfa9dd-ab7e-4467-9a3c-9b48f805e17f.model": "28f254f9b93a860182f3211765a8d74bccc60123aa8fc4c85e350f564b72455b",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-07/raw/six-bounds-ac75c47a-c25a-4d3a-91b8-2a10ac0e9816/prob_0242-3dbfa9dd-ab7e-4467-9a3c-9b48f805e17f-input.json": "cb1ac2e00fb6bd81f8b0c8b7feb0d14c6d4cea2db08b0c842d61de5259bee203",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-07/raw/six-bounds-ac75c47a-c25a-4d3a-91b8-2a10ac0e9816/prob_0242-3dbfa9dd-ab7e-4467-9a3c-9b48f805e17f-domain-post.json": "1011094d6164156473eb44f8c1e5cbb37798453f80d3201d0d0e6165479943ee",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-07/raw/six-bounds-ac75c47a-c25a-4d3a-91b8-2a10ac0e9816/prob_0242-3dbfa9dd-ab7e-4467-9a3c-9b48f805e17f-wrong.smt2": "891b7b5fe04e3ef99dd332bd909da05b11a095e4b4ccf4189f949dce92b4f944"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "e8318487247176d8b8ede4c1dc5648e51835fa129efe0d98f05f345c376a1c7d",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-07/raw/six-bounds-ac75c47a-c25a-4d3a-91b8-2a10ac0e9816/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-07/raw/six-bounds-ac75c47a-c25a-4d3a-91b8-2a10ac0e9816/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-07/raw/six-bounds-ac75c47a-c25a-4d3a-91b8-2a10ac0e9816/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-07/raw/six-bounds-ac75c47a-c25a-4d3a-91b8-2a10ac0e9816/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-07/raw/six-bounds-ac75c47a-c25a-4d3a-91b8-2a10ac0e9816/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-07/raw/six-bounds-ac75c47a-c25a-4d3a-91b8-2a10ac0e9816/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "index": 7,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 5086,
+        "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+        "sourceSHA": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "expandedTermVisitsSaturated": 1951230258860995549,
+        "decisions": 343
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-07/process/receipt.json",
+      "receiptSha256": "ecc09ffb722c4b0e86849832473c2a9531a433d6c9cb05ae73750a6da1d1d092"
+    },
+    {
+      "index": 8,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+          "sourceSHA256": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "null",
+          "independentJavaException": "java.lang.NullPointerException",
+          "negativeNormalOutcomeAssertion": "NOT_APPLICABLE_EXCEPTION_WITNESS",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-08/raw/six-bounds-d38d010d-85a8-48d8-a1cc-45c53fdca6df/prob_0242-705e2097-ff19-426b-abb8-ac523db50aaf-source-query.txt": "813873fb2970088ab897caef7f9aed0a1733e5b1210758c448098fe1d849bf05",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-08/raw/six-bounds-d38d010d-85a8-48d8-a1cc-45c53fdca6df/prob_0242-705e2097-ff19-426b-abb8-ac523db50aaf.smt2": "a5bb5ffbf4722d612782962523bbfb0b5d7d9ea6fb0499177a85c9cfa749a646",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-08/raw/six-bounds-d38d010d-85a8-48d8-a1cc-45c53fdca6df/prob_0242-705e2097-ff19-426b-abb8-ac523db50aaf.model": "3102273085338049e427e7e2dd949b79ff5f6ffd683b2c6fc31a04524ee827bc",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-08/raw/six-bounds-d38d010d-85a8-48d8-a1cc-45c53fdca6df/prob_0242-705e2097-ff19-426b-abb8-ac523db50aaf-input.json": "39743a2a3241a72f3ffcce9bf847723a29106a8744c0dfac8aee393dc61e96c9",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-08/raw/six-bounds-d38d010d-85a8-48d8-a1cc-45c53fdca6df/prob_0242-705e2097-ff19-426b-abb8-ac523db50aaf-domain-post.json": "39743a2a3241a72f3ffcce9bf847723a29106a8744c0dfac8aee393dc61e96c9"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "e914f70bc8ead6b1023b934f39f3588f6af8d0dae9a6399615765f9802d7c76f",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-08/raw/six-bounds-d38d010d-85a8-48d8-a1cc-45c53fdca6df/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-08/raw/six-bounds-d38d010d-85a8-48d8-a1cc-45c53fdca6df/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-08/raw/six-bounds-d38d010d-85a8-48d8-a1cc-45c53fdca6df/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-08/raw/six-bounds-d38d010d-85a8-48d8-a1cc-45c53fdca6df/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-08/raw/six-bounds-d38d010d-85a8-48d8-a1cc-45c53fdca6df/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-08/raw/six-bounds-d38d010d-85a8-48d8-a1cc-45c53fdca6df/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 4,
+        "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+        "sourceSHA": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "expandedTermVisitsSaturated": 4,
+        "decisions": 1,
+        "index": 8
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-08/process/receipt.json",
+      "receiptSha256": "1b88a0be7d64df1f44ee6b601b371d221b12566c4998b476234fcddf54a44121"
+    },
+    {
+      "index": 9,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+          "sourceSHA256": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "null",
+          "independentJavaException": "java.lang.ArrayIndexOutOfBoundsException",
+          "negativeNormalOutcomeAssertion": "NOT_APPLICABLE_EXCEPTION_WITNESS",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-09/raw/six-bounds-b17cbd4c-2655-4fe1-8392-8cb6c420e366/prob_0242-3f217b1e-09aa-4be2-b2f6-9bd531ea05f7-source-query.txt": "3962f14fcb3c88d5c97e8ea2ed1279ed442cc689d0e1daaa96733db99af2cbf0",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-09/raw/six-bounds-b17cbd4c-2655-4fe1-8392-8cb6c420e366/prob_0242-3f217b1e-09aa-4be2-b2f6-9bd531ea05f7.smt2": "559db11f16cead03f13c26a944895e8912cfe37c9ad01afcdd8846217a283ddb",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-09/raw/six-bounds-b17cbd4c-2655-4fe1-8392-8cb6c420e366/prob_0242-3f217b1e-09aa-4be2-b2f6-9bd531ea05f7.model": "9c921684d92fe625b5edbc29f6d5b0f80fa73c8363eee0b75aee0f2a5517383c",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-09/raw/six-bounds-b17cbd4c-2655-4fe1-8392-8cb6c420e366/prob_0242-3f217b1e-09aa-4be2-b2f6-9bd531ea05f7-input.json": "dda0a802a76e16c63e5ffcd9558c4e9ae542e08e8147d4c242348bdd17099a67",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-09/raw/six-bounds-b17cbd4c-2655-4fe1-8392-8cb6c420e366/prob_0242-3f217b1e-09aa-4be2-b2f6-9bd531ea05f7-domain-post.json": "dda0a802a76e16c63e5ffcd9558c4e9ae542e08e8147d4c242348bdd17099a67"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "4e64a3db5153f259d41ab3400e688bfa9a32213fc6679aa7bc8eff0d5bfdaffe",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-09/raw/six-bounds-b17cbd4c-2655-4fe1-8392-8cb6c420e366/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-09/raw/six-bounds-b17cbd4c-2655-4fe1-8392-8cb6c420e366/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-09/raw/six-bounds-b17cbd4c-2655-4fe1-8392-8cb6c420e366/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-09/raw/six-bounds-b17cbd4c-2655-4fe1-8392-8cb6c420e366/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-09/raw/six-bounds-b17cbd4c-2655-4fe1-8392-8cb6c420e366/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-09/raw/six-bounds-b17cbd4c-2655-4fe1-8392-8cb6c420e366/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "index": 9,
+        "decisions": 13,
+        "expandedTermVisitsSaturated": 163,
+        "sourceSHA": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "bindingId": "Lprob_0242;.isAnagram(Ljava/lang/String;Ljava/lang/String;)Z",
+        "uniqueTermObjects": 64,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER"
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-09/process/receipt.json",
+      "receiptSha256": "1ac0c4aa12227f59201e4fbaae6aacbf13fe4b7aa5f147d322e85185704108c5"
+    },
+    {
+      "index": 10,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+          "sourceSHA256": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "true",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-10/raw/six-bounds-39476729-27bd-4c5f-bfbd-62c7dc8641c1/prob_0383-5145356a-2235-454f-b4d4-7e58e84d5725-source-query.txt": "749779283036648c4bf7cc5a7147e0651fd886ba521b7929286ca7c7609c782d",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-10/raw/six-bounds-39476729-27bd-4c5f-bfbd-62c7dc8641c1/prob_0383-5145356a-2235-454f-b4d4-7e58e84d5725.smt2": "2e5ae04e7d3f387f0823a6384f7c6842f07b29fd776e347a947bfcd20752ccb2",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-10/raw/six-bounds-39476729-27bd-4c5f-bfbd-62c7dc8641c1/prob_0383-5145356a-2235-454f-b4d4-7e58e84d5725.model": "aba985b04917be6962b5e302282f3a6d60c908271912fe358231af6d77a0e98f",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-10/raw/six-bounds-39476729-27bd-4c5f-bfbd-62c7dc8641c1/prob_0383-5145356a-2235-454f-b4d4-7e58e84d5725-input.json": "11eea912c76cf142864ae276044b94c77dd102dd9c0e39d67644056bc43958bd",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-10/raw/six-bounds-39476729-27bd-4c5f-bfbd-62c7dc8641c1/prob_0383-5145356a-2235-454f-b4d4-7e58e84d5725-domain-post.json": "048502bbddcabccaf9b4959dd30a27147fe8b10ef5ebdef8eb3c0a8ab0233747",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-10/raw/six-bounds-39476729-27bd-4c5f-bfbd-62c7dc8641c1/prob_0383-5145356a-2235-454f-b4d4-7e58e84d5725-wrong.smt2": "19a54d9967c96c6a222be53aa3665552f2dc723bb26c154cfd29db8888719c44"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "cc05c42f7270152c7197ce25e2fc4d800f1a5ce62d8478a130a48ca19ddb7f8b",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-10/raw/six-bounds-39476729-27bd-4c5f-bfbd-62c7dc8641c1/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-10/raw/six-bounds-39476729-27bd-4c5f-bfbd-62c7dc8641c1/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-10/raw/six-bounds-39476729-27bd-4c5f-bfbd-62c7dc8641c1/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-10/raw/six-bounds-39476729-27bd-4c5f-bfbd-62c7dc8641c1/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-10/raw/six-bounds-39476729-27bd-4c5f-bfbd-62c7dc8641c1/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-10/raw/six-bounds-39476729-27bd-4c5f-bfbd-62c7dc8641c1/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "decisions": 24,
+        "expandedTermVisitsSaturated": 392,
+        "sourceSHA": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+        "uniqueTermObjects": 103,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 10
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-10/process/receipt.json",
+      "receiptSha256": "87c9dcb0c3e6b5531c1891098b6d62577e4deb975eb29f6e23400a361b6d5656"
+    },
+    {
+      "index": 11,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+          "sourceSHA256": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "true",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-11/raw/six-bounds-6a071f40-dc33-473f-99a0-48598428d36e/prob_0383-2590ba9c-f272-4556-8756-736e39e57661-source-query.txt": "749779283036648c4bf7cc5a7147e0651fd886ba521b7929286ca7c7609c782d",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-11/raw/six-bounds-6a071f40-dc33-473f-99a0-48598428d36e/prob_0383-2590ba9c-f272-4556-8756-736e39e57661.smt2": "777d0fd9d841559cf09338463bad3743249c57e4bdaf3f8186ac216e641775f9",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-11/raw/six-bounds-6a071f40-dc33-473f-99a0-48598428d36e/prob_0383-2590ba9c-f272-4556-8756-736e39e57661.model": "8538e55e354aafe9b8feecc13b0e156b64d86f017d5c24fca8319eb6665fe6a3",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-11/raw/six-bounds-6a071f40-dc33-473f-99a0-48598428d36e/prob_0383-2590ba9c-f272-4556-8756-736e39e57661-input.json": "a11f1f8ab233623c536b83604d3cffb53ec87a9e1d3757476afd431c092e7b6f",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-11/raw/six-bounds-6a071f40-dc33-473f-99a0-48598428d36e/prob_0383-2590ba9c-f272-4556-8756-736e39e57661-domain-post.json": "aa026b968054adc207f0adb334146bd23429528537ed2d619e3641f5cb5efe1e",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-11/raw/six-bounds-6a071f40-dc33-473f-99a0-48598428d36e/prob_0383-2590ba9c-f272-4556-8756-736e39e57661-wrong.smt2": "4a129caa838126483f5186a7bb86b484599b81d807d4853880fab5a933c25393"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "23fafdea4b0310132b8f32cbb5aa7a07d4c8ed6c512e3e99852048cb261a0b6b",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-11/raw/six-bounds-6a071f40-dc33-473f-99a0-48598428d36e/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-11/raw/six-bounds-6a071f40-dc33-473f-99a0-48598428d36e/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-11/raw/six-bounds-6a071f40-dc33-473f-99a0-48598428d36e/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-11/raw/six-bounds-6a071f40-dc33-473f-99a0-48598428d36e/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-11/raw/six-bounds-6a071f40-dc33-473f-99a0-48598428d36e/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-11/raw/six-bounds-6a071f40-dc33-473f-99a0-48598428d36e/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "sourceSHA": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+        "uniqueTermObjects": 2338,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 11,
+        "decisions": 264,
+        "expandedTermVisitsSaturated": 38913421684418480
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-11/process/receipt.json",
+      "receiptSha256": "4443bd770e1b4f28dae80b93ad13632400ebeacc432bf457cd30525291e7b799"
+    },
+    {
+      "index": 12,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+          "sourceSHA256": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "false",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-12/raw/six-bounds-7a05f70b-1fa7-408e-a8f2-b19580c56af8/prob_0383-770b1efa-d663-4524-bed3-b8f6f3dee72c-source-query.txt": "5bea57fc96bc90c43ae0e65952a6bef4b6e4c2bb5d3afc2b7feeef34e502e0f6",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-12/raw/six-bounds-7a05f70b-1fa7-408e-a8f2-b19580c56af8/prob_0383-770b1efa-d663-4524-bed3-b8f6f3dee72c.smt2": "c9fc7342a5b4721737088e2a010509a993bf45d6c9440bd3ce80e5287437b9b3",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-12/raw/six-bounds-7a05f70b-1fa7-408e-a8f2-b19580c56af8/prob_0383-770b1efa-d663-4524-bed3-b8f6f3dee72c.model": "54161bf9a3c612551ffb8f039cdc933a64f78d30df7176e778cb89f872d1b85e",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-12/raw/six-bounds-7a05f70b-1fa7-408e-a8f2-b19580c56af8/prob_0383-770b1efa-d663-4524-bed3-b8f6f3dee72c-input.json": "81870f90d23bddfd46966767f6cfceac33bb64c4c32070d9b69339cb79b60e18",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-12/raw/six-bounds-7a05f70b-1fa7-408e-a8f2-b19580c56af8/prob_0383-770b1efa-d663-4524-bed3-b8f6f3dee72c-domain-post.json": "5a1283c9bc4a8a7350252c6597787f4841fa631802f932abc517913e3c681c5f",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-12/raw/six-bounds-7a05f70b-1fa7-408e-a8f2-b19580c56af8/prob_0383-770b1efa-d663-4524-bed3-b8f6f3dee72c-wrong.smt2": "ac98436c9a7ebeb7415e3422eb6724908c3ed142b1d31bfb3fdc54ad5064042d"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "c3db7493854900b555ecfe1b251a3b0b5ddbdfa94a638bc93d7ffe42ded5cfa1",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-12/raw/six-bounds-7a05f70b-1fa7-408e-a8f2-b19580c56af8/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-12/raw/six-bounds-7a05f70b-1fa7-408e-a8f2-b19580c56af8/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-12/raw/six-bounds-7a05f70b-1fa7-408e-a8f2-b19580c56af8/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-12/raw/six-bounds-7a05f70b-1fa7-408e-a8f2-b19580c56af8/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-12/raw/six-bounds-7a05f70b-1fa7-408e-a8f2-b19580c56af8/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-12/raw/six-bounds-7a05f70b-1fa7-408e-a8f2-b19580c56af8/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "uniqueTermObjects": 68,
+        "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+        "sourceSHA": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "expandedTermVisitsSaturated": 179,
+        "decisions": 14,
+        "index": 12,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER"
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-12/process/receipt.json",
+      "receiptSha256": "9296fa0a552220847d50ccc825aae04af9a4bf4927838da0809a7bf1a263e05e"
+    },
+    {
+      "index": 13,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+          "sourceSHA256": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "null",
+          "independentJavaException": "java.lang.NullPointerException",
+          "negativeNormalOutcomeAssertion": "NOT_APPLICABLE_EXCEPTION_WITNESS",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-13/raw/six-bounds-32278210-0dbc-4a91-9872-dc385f3f1188/prob_0383-07103d8e-c090-48b1-9392-f07dd0d89d39-source-query.txt": "e5f66cfb23d5d125f0e52312760de5d463772e5ba354d62f3a942015d6b8054b",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-13/raw/six-bounds-32278210-0dbc-4a91-9872-dc385f3f1188/prob_0383-07103d8e-c090-48b1-9392-f07dd0d89d39.smt2": "80ddef082ebea6def3342b6e1d2da9450507b05b1f2d60085ca17b7933a97c5a",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-13/raw/six-bounds-32278210-0dbc-4a91-9872-dc385f3f1188/prob_0383-07103d8e-c090-48b1-9392-f07dd0d89d39.model": "d84f84e97780c01bcbb49fb0fa2b0f26ede1062dbff25db72eefd18c716157ec",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-13/raw/six-bounds-32278210-0dbc-4a91-9872-dc385f3f1188/prob_0383-07103d8e-c090-48b1-9392-f07dd0d89d39-input.json": "989a52655f73d8dcf0d9ee8e1f27ff574dd98b131dc4d0760d99f1496fa119fc",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-13/raw/six-bounds-32278210-0dbc-4a91-9872-dc385f3f1188/prob_0383-07103d8e-c090-48b1-9392-f07dd0d89d39-domain-post.json": "989a52655f73d8dcf0d9ee8e1f27ff574dd98b131dc4d0760d99f1496fa119fc"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "31091ba83d246084cc0ef8425449065c4ce73769480da1b75a9c12e6746c97ba",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-13/raw/six-bounds-32278210-0dbc-4a91-9872-dc385f3f1188/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-13/raw/six-bounds-32278210-0dbc-4a91-9872-dc385f3f1188/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-13/raw/six-bounds-32278210-0dbc-4a91-9872-dc385f3f1188/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-13/raw/six-bounds-32278210-0dbc-4a91-9872-dc385f3f1188/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-13/raw/six-bounds-32278210-0dbc-4a91-9872-dc385f3f1188/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-13/raw/six-bounds-32278210-0dbc-4a91-9872-dc385f3f1188/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "index": 13,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 34,
+        "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+        "sourceSHA": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "expandedTermVisitsSaturated": 51,
+        "decisions": 6
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-13/process/receipt.json",
+      "receiptSha256": "351b8a5d3728191696d201f2cf0581ceb048d4f1fdac3677f0ff5daec0040a18"
+    },
+    {
+      "index": 14,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+          "sourceSHA256": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "null",
+          "independentJavaException": "java.lang.ArrayIndexOutOfBoundsException",
+          "negativeNormalOutcomeAssertion": "NOT_APPLICABLE_EXCEPTION_WITNESS",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-14/raw/six-bounds-9c046a45-f24c-4568-bf99-413fe797aeb4/prob_0383-e1eb48fd-6ff3-4bd8-86f9-91681982b6b4-source-query.txt": "f0b438039efc68ce650cc721ad605772994920576426a4ddade9266b1c6c63fe",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-14/raw/six-bounds-9c046a45-f24c-4568-bf99-413fe797aeb4/prob_0383-e1eb48fd-6ff3-4bd8-86f9-91681982b6b4.smt2": "417402377e96a18f99b76f40d84ffb960afde44ce8326cfa42cb5dff826011f1",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-14/raw/six-bounds-9c046a45-f24c-4568-bf99-413fe797aeb4/prob_0383-e1eb48fd-6ff3-4bd8-86f9-91681982b6b4.model": "69f0ef33eb30515661d25873bfa086cb71c75dc1a857fdf827c36cff35e43b19",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-14/raw/six-bounds-9c046a45-f24c-4568-bf99-413fe797aeb4/prob_0383-e1eb48fd-6ff3-4bd8-86f9-91681982b6b4-input.json": "79e157b6a50435f2f83f60acb1c6980822921e9062a0806bcd6d1b024c0dce64",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-14/raw/six-bounds-9c046a45-f24c-4568-bf99-413fe797aeb4/prob_0383-e1eb48fd-6ff3-4bd8-86f9-91681982b6b4-domain-post.json": "79e157b6a50435f2f83f60acb1c6980822921e9062a0806bcd6d1b024c0dce64"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "47e58c8dd4aab47646e83de7e6e4a5733ba01e1b438682018e6e137185c7237d",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-14/raw/six-bounds-9c046a45-f24c-4568-bf99-413fe797aeb4/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-14/raw/six-bounds-9c046a45-f24c-4568-bf99-413fe797aeb4/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-14/raw/six-bounds-9c046a45-f24c-4568-bf99-413fe797aeb4/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-14/raw/six-bounds-9c046a45-f24c-4568-bf99-413fe797aeb4/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-14/raw/six-bounds-9c046a45-f24c-4568-bf99-413fe797aeb4/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-14/raw/six-bounds-9c046a45-f24c-4568-bf99-413fe797aeb4/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "index": 14,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 63,
+        "bindingId": "Lprob_0383;.canConstruct(Ljava/lang/String;Ljava/lang/String;)Z",
+        "sourceSHA": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "expandedTermVisitsSaturated": 138,
+        "decisions": 12
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-14/process/receipt.json",
+      "receiptSha256": "2f6a1af534ae9503a573d751c531255afaae23d8687c4572c30dd6813dac0b26"
+    },
+    {
+      "index": 15,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+          "sourceSHA256": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "0",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-15/raw/six-bounds-4fa707b1-a695-4ae2-9ee0-118afd00eb7b/prob_0387-6021afd0-6906-4f1d-9a88-eb88f2c4e8f8-source-query.txt": "24de48d008ea93fca92097b825a12eb3bd4e042164d98b35a3e95c8dfac1b188",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-15/raw/six-bounds-4fa707b1-a695-4ae2-9ee0-118afd00eb7b/prob_0387-6021afd0-6906-4f1d-9a88-eb88f2c4e8f8.smt2": "5ace67c5f2b04bb002131d6065f2de42dc572e90905d4941109927fea09af4f5",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-15/raw/six-bounds-4fa707b1-a695-4ae2-9ee0-118afd00eb7b/prob_0387-6021afd0-6906-4f1d-9a88-eb88f2c4e8f8.model": "e15336acf19cdbecc3e801e64b78254e93b2c73eee8a65983f6581dcf3375ad1",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-15/raw/six-bounds-4fa707b1-a695-4ae2-9ee0-118afd00eb7b/prob_0387-6021afd0-6906-4f1d-9a88-eb88f2c4e8f8-input.json": "cb8cadeb47377b66a1108d81ab1245edbc371f56251d195c60fd5bead4f2029a",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-15/raw/six-bounds-4fa707b1-a695-4ae2-9ee0-118afd00eb7b/prob_0387-6021afd0-6906-4f1d-9a88-eb88f2c4e8f8-domain-post.json": "ae3186ae1c43e8613b7fc5d627ad00785a6f4e60d5a6925a322f15c86d08a6db",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-15/raw/six-bounds-4fa707b1-a695-4ae2-9ee0-118afd00eb7b/prob_0387-6021afd0-6906-4f1d-9a88-eb88f2c4e8f8-wrong.smt2": "c010e88e04f2ba16ecd696b42a090489a50f480167f72f52f3fd1d912dfe1fba"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "2b498f31cb62ccd08c50ce10c5e5474cdf2afc11b2c6285b2c6b67d629bc9539",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-15/raw/six-bounds-4fa707b1-a695-4ae2-9ee0-118afd00eb7b/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-15/raw/six-bounds-4fa707b1-a695-4ae2-9ee0-118afd00eb7b/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-15/raw/six-bounds-4fa707b1-a695-4ae2-9ee0-118afd00eb7b/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-15/raw/six-bounds-4fa707b1-a695-4ae2-9ee0-118afd00eb7b/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-15/raw/six-bounds-4fa707b1-a695-4ae2-9ee0-118afd00eb7b/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-15/raw/six-bounds-4fa707b1-a695-4ae2-9ee0-118afd00eb7b/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "expandedTermVisitsSaturated": 253,
+        "decisions": 19,
+        "index": 15,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 72,
+        "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+        "sourceSHA": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b"
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-15/process/receipt.json",
+      "receiptSha256": "d910f5fc1879755b4452695525e77deff2e9f5f0f1dcf5d20a9514b98d96d5d5"
+    },
+    {
+      "index": 16,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+          "sourceSHA256": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "-1",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-16/raw/six-bounds-5227729b-b53b-48b1-ae7f-81592a0b8ade/prob_0387-c3c02bf3-5a4f-48ca-8e08-e669975a15b2-source-query.txt": "3d837b4eba28e937fa0223fc636fd8366f1b68105140423dd04579b8cc36b787",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-16/raw/six-bounds-5227729b-b53b-48b1-ae7f-81592a0b8ade/prob_0387-c3c02bf3-5a4f-48ca-8e08-e669975a15b2.smt2": "e079dc135a53d057eadabc6102cd10d4b12f8fe703858f3fa0849dcdc8d7eff3",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-16/raw/six-bounds-5227729b-b53b-48b1-ae7f-81592a0b8ade/prob_0387-c3c02bf3-5a4f-48ca-8e08-e669975a15b2.model": "1d76fc2e77145322b0b547940dd76aff57c56c5b36884529fe065ecfa01f7069",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-16/raw/six-bounds-5227729b-b53b-48b1-ae7f-81592a0b8ade/prob_0387-c3c02bf3-5a4f-48ca-8e08-e669975a15b2-input.json": "4e89bd14a74e6d839e4118abebbfa1778361bca5f4381cc81f6d7ba80e1dfd4d",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-16/raw/six-bounds-5227729b-b53b-48b1-ae7f-81592a0b8ade/prob_0387-c3c02bf3-5a4f-48ca-8e08-e669975a15b2-domain-post.json": "6ae59c498c41cc85019f5af364e78ca87d30a9e2572ed6aa400bef2b8c2b6617",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-16/raw/six-bounds-5227729b-b53b-48b1-ae7f-81592a0b8ade/prob_0387-c3c02bf3-5a4f-48ca-8e08-e669975a15b2-wrong.smt2": "cd9b51a2715b888373211ac7b7b59ae9a874555c4129970d50fc9f34708b8702"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "9ab5456a8264514bcb013c0edc69a70c14266b9e460ac57f777b93a2b6f0d940",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-16/raw/six-bounds-5227729b-b53b-48b1-ae7f-81592a0b8ade/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-16/raw/six-bounds-5227729b-b53b-48b1-ae7f-81592a0b8ade/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-16/raw/six-bounds-5227729b-b53b-48b1-ae7f-81592a0b8ade/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-16/raw/six-bounds-5227729b-b53b-48b1-ae7f-81592a0b8ade/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-16/raw/six-bounds-5227729b-b53b-48b1-ae7f-81592a0b8ade/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-16/raw/six-bounds-5227729b-b53b-48b1-ae7f-81592a0b8ade/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "uniqueTermObjects": 1864,
+        "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+        "sourceSHA": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "expandedTermVisitsSaturated": 22039925625,
+        "decisions": 231,
+        "index": 16,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER"
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-16/process/receipt.json",
+      "receiptSha256": "60e3f536674db1e25479dc602b5f5a188be3dc3a111c8337b9ebfb3e260c83b3"
+    },
+    {
+      "index": 17,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+          "sourceSHA256": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "null",
+          "independentJavaException": "java.lang.NullPointerException",
+          "negativeNormalOutcomeAssertion": "NOT_APPLICABLE_EXCEPTION_WITNESS",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-17/raw/six-bounds-7fe16d23-c887-49e9-9e2d-11a489ed92bc/prob_0387-3410fe8d-7ee2-4f0d-b9b8-a146ee6d75a8-source-query.txt": "5dcb1c4aed87c94ead9c293f872e691b4b6ce522c7681e1b527cf6fe732479ab",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-17/raw/six-bounds-7fe16d23-c887-49e9-9e2d-11a489ed92bc/prob_0387-3410fe8d-7ee2-4f0d-b9b8-a146ee6d75a8.smt2": "8c4fe939cb794fe9da2b776bbad52fa9ab7dc652d36f65846331ba8f2d975e83",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-17/raw/six-bounds-7fe16d23-c887-49e9-9e2d-11a489ed92bc/prob_0387-3410fe8d-7ee2-4f0d-b9b8-a146ee6d75a8.model": "32b4822a9efe4a6d13f8d0dd15d4c5555917a40f11eefffa555f9666d11d9634",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-17/raw/six-bounds-7fe16d23-c887-49e9-9e2d-11a489ed92bc/prob_0387-3410fe8d-7ee2-4f0d-b9b8-a146ee6d75a8-input.json": "d34db5b4c0ae42e1735716f2101810a43a4c1deb9bf209b69e8cff933f0ece64",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-17/raw/six-bounds-7fe16d23-c887-49e9-9e2d-11a489ed92bc/prob_0387-3410fe8d-7ee2-4f0d-b9b8-a146ee6d75a8-domain-post.json": "d34db5b4c0ae42e1735716f2101810a43a4c1deb9bf209b69e8cff933f0ece64"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "9a8e82bbbbae6aea6e0ffd75c769dacba3855d705a1eec5437bde1f101fe1483",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-17/raw/six-bounds-7fe16d23-c887-49e9-9e2d-11a489ed92bc/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-17/raw/six-bounds-7fe16d23-c887-49e9-9e2d-11a489ed92bc/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-17/raw/six-bounds-7fe16d23-c887-49e9-9e2d-11a489ed92bc/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-17/raw/six-bounds-7fe16d23-c887-49e9-9e2d-11a489ed92bc/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-17/raw/six-bounds-7fe16d23-c887-49e9-9e2d-11a489ed92bc/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-17/raw/six-bounds-7fe16d23-c887-49e9-9e2d-11a489ed92bc/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "index": 17,
+        "decisions": 3,
+        "expandedTermVisitsSaturated": 18,
+        "sourceSHA": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+        "uniqueTermObjects": 16,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER"
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-17/process/receipt.json",
+      "receiptSha256": "5dbf132d068504011e390fd133057825a6bcd59ad19836c1a775337eff52ad39"
+    },
+    {
+      "index": 18,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+          "sourceSHA256": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "null",
+          "independentJavaException": "java.lang.ArrayIndexOutOfBoundsException",
+          "negativeNormalOutcomeAssertion": "NOT_APPLICABLE_EXCEPTION_WITNESS",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-18/raw/six-bounds-dd61399f-1e1c-4df4-bde5-78dcf1ac606c/prob_0387-00529e21-6c5c-4908-9490-ee2a85ba9aff-source-query.txt": "00371efdb1f8eaa33b8eca5f0521bc712d31a57f9793364ca0c36109f2856b2c",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-18/raw/six-bounds-dd61399f-1e1c-4df4-bde5-78dcf1ac606c/prob_0387-00529e21-6c5c-4908-9490-ee2a85ba9aff.smt2": "cc9c57d49aa116a32a2bab75d17ae02cd9e1d021d66b575ed96ccdee7536667b",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-18/raw/six-bounds-dd61399f-1e1c-4df4-bde5-78dcf1ac606c/prob_0387-00529e21-6c5c-4908-9490-ee2a85ba9aff.model": "b8df614b74885419db0cbc7a2ae3726241bcb466cf8aba9fa3d01c6af4b93173",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-18/raw/six-bounds-dd61399f-1e1c-4df4-bde5-78dcf1ac606c/prob_0387-00529e21-6c5c-4908-9490-ee2a85ba9aff-input.json": "4832bcfcd5fb02bdab997a62c9c8d2200bd61556917a42f41da7a1e8aa538220",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-18/raw/six-bounds-dd61399f-1e1c-4df4-bde5-78dcf1ac606c/prob_0387-00529e21-6c5c-4908-9490-ee2a85ba9aff-domain-post.json": "4832bcfcd5fb02bdab997a62c9c8d2200bd61556917a42f41da7a1e8aa538220"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "1361e5cee4ceb1226ef76510da7dd533fec89595f4fe96e44d26f0c5bac40260",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-18/raw/six-bounds-dd61399f-1e1c-4df4-bde5-78dcf1ac606c/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-18/raw/six-bounds-dd61399f-1e1c-4df4-bde5-78dcf1ac606c/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-18/raw/six-bounds-dd61399f-1e1c-4df4-bde5-78dcf1ac606c/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-18/raw/six-bounds-dd61399f-1e1c-4df4-bde5-78dcf1ac606c/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-18/raw/six-bounds-dd61399f-1e1c-4df4-bde5-78dcf1ac606c/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-18/raw/six-bounds-dd61399f-1e1c-4df4-bde5-78dcf1ac606c/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "sourceSHA": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "bindingId": "Lprob_0387;.firstUniqChar(Ljava/lang/String;)I",
+        "uniqueTermObjects": 41,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 18,
+        "decisions": 9,
+        "expandedTermVisitsSaturated": 80
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-18/process/receipt.json",
+      "receiptSha256": "d08429781ca5dc2960cf0df78d58c9df44555cad161e6c95997b638059ee4f5d"
+    },
+    {
+      "index": 19,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+          "sourceSHA256": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "a",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-19/raw/six-bounds-282cd722-7c9e-4b7a-a540-bac88181b0cc/prob_0389-cb144efb-d7b5-4f58-81cb-739bdd50ee9b-source-query.txt": "03a0bdbf5f2eb8fa8375a66f847df73fa887e933ef99f1c2ab46378a73a23390",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-19/raw/six-bounds-282cd722-7c9e-4b7a-a540-bac88181b0cc/prob_0389-cb144efb-d7b5-4f58-81cb-739bdd50ee9b.smt2": "e3ed010096312c088c58953f95ee82a7e669f22b50c4565efcdf157ace940b12",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-19/raw/six-bounds-282cd722-7c9e-4b7a-a540-bac88181b0cc/prob_0389-cb144efb-d7b5-4f58-81cb-739bdd50ee9b.model": "a317af81c47638c3bd66edd5e5c5f562498cea9f732323020aa0fda63127c28a",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-19/raw/six-bounds-282cd722-7c9e-4b7a-a540-bac88181b0cc/prob_0389-cb144efb-d7b5-4f58-81cb-739bdd50ee9b-input.json": "f5fbf6a2ed253549f8ff0dea9a25cc86b03b74add0f6f54214ac1f5b460277f3",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-19/raw/six-bounds-282cd722-7c9e-4b7a-a540-bac88181b0cc/prob_0389-cb144efb-d7b5-4f58-81cb-739bdd50ee9b-domain-post.json": "6196edc997078af90cb262e76e743cb0cfbeba99d33ffc34bb111357706f41ca",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-19/raw/six-bounds-282cd722-7c9e-4b7a-a540-bac88181b0cc/prob_0389-cb144efb-d7b5-4f58-81cb-739bdd50ee9b-wrong.smt2": "65a90edfd1441d4b2bfcc2385efa381a73ce6f0609a2df2d8bda98a6d4c77952"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "fa59dc602df93bee22998b9667cfa56ce1e867bf7eaea5227041224077ae9eef",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-19/raw/six-bounds-282cd722-7c9e-4b7a-a540-bac88181b0cc/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-19/raw/six-bounds-282cd722-7c9e-4b7a-a540-bac88181b0cc/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-19/raw/six-bounds-282cd722-7c9e-4b7a-a540-bac88181b0cc/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-19/raw/six-bounds-282cd722-7c9e-4b7a-a540-bac88181b0cc/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-19/raw/six-bounds-282cd722-7c9e-4b7a-a540-bac88181b0cc/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-19/raw/six-bounds-282cd722-7c9e-4b7a-a540-bac88181b0cc/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "expandedTermVisitsSaturated": 170,
+        "sourceSHA": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+        "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+        "uniqueTermObjects": 72,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 19,
+        "decisions": 14
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-19/process/receipt.json",
+      "receiptSha256": "742307d79cad681781ed22e218aade8ac805250c65b28c84b8b9d126ee19c9d3"
+    },
+    {
+      "index": 20,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+          "sourceSHA256": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "null",
+          "independentJavaException": "java.lang.StringIndexOutOfBoundsException",
+          "negativeNormalOutcomeAssertion": "NOT_APPLICABLE_EXCEPTION_WITNESS",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-20/raw/six-bounds-d22708f4-fbfd-4a3b-9beb-632682ad5d25/prob_0389-87fb0caa-2fda-44c4-b78d-3ec5662a42a9-source-query.txt": "b929b9857198720ad4eb47493f53c60962cbb6e6345d0b05a97a547ea85d0882",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-20/raw/six-bounds-d22708f4-fbfd-4a3b-9beb-632682ad5d25/prob_0389-87fb0caa-2fda-44c4-b78d-3ec5662a42a9.smt2": "1b4e3557bdab6519eb9a63ec6198dde75982177500c2ea561434bc19eb6f0d09",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-20/raw/six-bounds-d22708f4-fbfd-4a3b-9beb-632682ad5d25/prob_0389-87fb0caa-2fda-44c4-b78d-3ec5662a42a9.model": "aa4b516abce74e98fc1b82c981be7d96936547161a7c26f3d071128194494aed",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-20/raw/six-bounds-d22708f4-fbfd-4a3b-9beb-632682ad5d25/prob_0389-87fb0caa-2fda-44c4-b78d-3ec5662a42a9-input.json": "5e5371173f9b41f932a02e32a46755c56cb090cbdf37d27247636d09114fbda5",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-20/raw/six-bounds-d22708f4-fbfd-4a3b-9beb-632682ad5d25/prob_0389-87fb0caa-2fda-44c4-b78d-3ec5662a42a9-domain-post.json": "5e5371173f9b41f932a02e32a46755c56cb090cbdf37d27247636d09114fbda5"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "acb02c08b9f097e4bb57baadd382db449d11a1ea1bdc11dd6212a985a731b50d",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-20/raw/six-bounds-d22708f4-fbfd-4a3b-9beb-632682ad5d25/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-20/raw/six-bounds-d22708f4-fbfd-4a3b-9beb-632682ad5d25/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-20/raw/six-bounds-d22708f4-fbfd-4a3b-9beb-632682ad5d25/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-20/raw/six-bounds-d22708f4-fbfd-4a3b-9beb-632682ad5d25/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-20/raw/six-bounds-d22708f4-fbfd-4a3b-9beb-632682ad5d25/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-20/raw/six-bounds-d22708f4-fbfd-4a3b-9beb-632682ad5d25/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 2309,
+        "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+        "sourceSHA": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+        "expandedTermVisitsSaturated": 38913421684417510,
+        "decisions": 232,
+        "index": 20
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-20/process/receipt.json",
+      "receiptSha256": "d7c925128666a5d93c7d610f4a8f78653492713afa7989969418dc14083fde96"
+    },
+    {
+      "index": 21,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+          "sourceSHA256": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "null",
+          "independentJavaException": "java.lang.StringIndexOutOfBoundsException",
+          "negativeNormalOutcomeAssertion": "NOT_APPLICABLE_EXCEPTION_WITNESS",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-21/raw/six-bounds-b791a11d-e60d-44f0-ada9-da59bbec0310/prob_0389-31e14acf-fa07-426b-85f2-77b9ef920da2-source-query.txt": "b929b9857198720ad4eb47493f53c60962cbb6e6345d0b05a97a547ea85d0882",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-21/raw/six-bounds-b791a11d-e60d-44f0-ada9-da59bbec0310/prob_0389-31e14acf-fa07-426b-85f2-77b9ef920da2.smt2": "8feddd2d5f7f93d502cd7a24839a4ff08289c29eb4ca6a210ea1dcaf2377e19b",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-21/raw/six-bounds-b791a11d-e60d-44f0-ada9-da59bbec0310/prob_0389-31e14acf-fa07-426b-85f2-77b9ef920da2.model": "3f6a0e5db780834f5b6d23678db33f47826623233ae36e7a3592ed70b98fe0b3",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-21/raw/six-bounds-b791a11d-e60d-44f0-ada9-da59bbec0310/prob_0389-31e14acf-fa07-426b-85f2-77b9ef920da2-input.json": "776abca05619084a9f56fc7241e4ac2f1e6697127f823dc9483afe5bcb1bfa5d",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-21/raw/six-bounds-b791a11d-e60d-44f0-ada9-da59bbec0310/prob_0389-31e14acf-fa07-426b-85f2-77b9ef920da2-domain-post.json": "776abca05619084a9f56fc7241e4ac2f1e6697127f823dc9483afe5bcb1bfa5d"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "5f5b1147bb571bd9dca9195d18fb864917841dd0c882cd901875cafaa50fb9af",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-21/raw/six-bounds-b791a11d-e60d-44f0-ada9-da59bbec0310/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-21/raw/six-bounds-b791a11d-e60d-44f0-ada9-da59bbec0310/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-21/raw/six-bounds-b791a11d-e60d-44f0-ada9-da59bbec0310/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-21/raw/six-bounds-b791a11d-e60d-44f0-ada9-da59bbec0310/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-21/raw/six-bounds-b791a11d-e60d-44f0-ada9-da59bbec0310/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-21/raw/six-bounds-b791a11d-e60d-44f0-ada9-da59bbec0310/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "index": 21,
+        "decisions": 8,
+        "expandedTermVisitsSaturated": 70,
+        "sourceSHA": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+        "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+        "uniqueTermObjects": 51,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER"
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-21/process/receipt.json",
+      "receiptSha256": "2d42733c7fc4d345450a3d6de3d86b84bc0f6d713e353168153053adae2fbea2"
+    },
+    {
+      "index": 22,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+          "sourceSHA256": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "null",
+          "independentJavaException": "java.lang.NullPointerException",
+          "negativeNormalOutcomeAssertion": "NOT_APPLICABLE_EXCEPTION_WITNESS",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-22/raw/six-bounds-4db5120d-3890-4f17-b7b4-caec230672e8/prob_0389-852a2c4e-0a6c-479e-9864-1755c273bccd-source-query.txt": "b93fdea16882b2b60b5ee0925906faaae85358e622cde33a303228c4792d46ae",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-22/raw/six-bounds-4db5120d-3890-4f17-b7b4-caec230672e8/prob_0389-852a2c4e-0a6c-479e-9864-1755c273bccd.smt2": "0a85a40af66b6004f7108a166968c44908f66d8046e96cae2cdbf9a1da7ca45d",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-22/raw/six-bounds-4db5120d-3890-4f17-b7b4-caec230672e8/prob_0389-852a2c4e-0a6c-479e-9864-1755c273bccd.model": "b2028b18e73fd6f53c4ef4553dd74730dba1e8da28e9a484a2e38b429ab109f4",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-22/raw/six-bounds-4db5120d-3890-4f17-b7b4-caec230672e8/prob_0389-852a2c4e-0a6c-479e-9864-1755c273bccd-input.json": "1703ed0cc0ac570be0c6ca43262215c1173db57f2df5f1e76045eaf0c21ef3af",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-22/raw/six-bounds-4db5120d-3890-4f17-b7b4-caec230672e8/prob_0389-852a2c4e-0a6c-479e-9864-1755c273bccd-domain-post.json": "1703ed0cc0ac570be0c6ca43262215c1173db57f2df5f1e76045eaf0c21ef3af"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "20420be42838fbed6eb523c19dcb8cceeced8ba2d35868bae1f817e19ee40629",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-22/raw/six-bounds-4db5120d-3890-4f17-b7b4-caec230672e8/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-22/raw/six-bounds-4db5120d-3890-4f17-b7b4-caec230672e8/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-22/raw/six-bounds-4db5120d-3890-4f17-b7b4-caec230672e8/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-22/raw/six-bounds-4db5120d-3890-4f17-b7b4-caec230672e8/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-22/raw/six-bounds-4db5120d-3890-4f17-b7b4-caec230672e8/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-22/raw/six-bounds-4db5120d-3890-4f17-b7b4-caec230672e8/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+        "sourceSHA": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+        "expandedTermVisitsSaturated": 18,
+        "decisions": 3,
+        "index": 22,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 16
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-22/process/receipt.json",
+      "receiptSha256": "8927b4ca28076114113a85d2525364680f84cfe14b3593d7c03a4dbaf52fe705"
+    },
+    {
+      "index": 23,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+          "sourceSHA256": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "null",
+          "independentJavaException": "java.lang.ArrayIndexOutOfBoundsException",
+          "negativeNormalOutcomeAssertion": "NOT_APPLICABLE_EXCEPTION_WITNESS",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-23/raw/six-bounds-748ba9ea-79c8-4639-9bb3-826c116c6344/prob_0389-8b2eee3b-31e2-49fb-a9cc-4b68049e695d-source-query.txt": "2fbafc73c878e1f89bdee969f07f3325a671bd6bb16139d977daed28dd8e544a",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-23/raw/six-bounds-748ba9ea-79c8-4639-9bb3-826c116c6344/prob_0389-8b2eee3b-31e2-49fb-a9cc-4b68049e695d.smt2": "49e7c661a0aef28ecaf983d6d37c9c145f16f7bdd9c7b4ccc3918c6cf6ef4883",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-23/raw/six-bounds-748ba9ea-79c8-4639-9bb3-826c116c6344/prob_0389-8b2eee3b-31e2-49fb-a9cc-4b68049e695d.model": "859c1d4c323c24c0e0f513a94662170a66c10a3b2994b398be09a93514cc90a1",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-23/raw/six-bounds-748ba9ea-79c8-4639-9bb3-826c116c6344/prob_0389-8b2eee3b-31e2-49fb-a9cc-4b68049e695d-input.json": "63a33dd9b4ca6429785b02c8e90f22431b2c4e0fabed170d7f0fb4f79b6b3348",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-23/raw/six-bounds-748ba9ea-79c8-4639-9bb3-826c116c6344/prob_0389-8b2eee3b-31e2-49fb-a9cc-4b68049e695d-domain-post.json": "63a33dd9b4ca6429785b02c8e90f22431b2c4e0fabed170d7f0fb4f79b6b3348"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "38c76e0cb2bf5303443aa89ab0da5aafcf223c00e091f8310453902c63c091a3",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-23/raw/six-bounds-748ba9ea-79c8-4639-9bb3-826c116c6344/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-23/raw/six-bounds-748ba9ea-79c8-4639-9bb3-826c116c6344/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-23/raw/six-bounds-748ba9ea-79c8-4639-9bb3-826c116c6344/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-23/raw/six-bounds-748ba9ea-79c8-4639-9bb3-826c116c6344/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-23/raw/six-bounds-748ba9ea-79c8-4639-9bb3-826c116c6344/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-23/raw/six-bounds-748ba9ea-79c8-4639-9bb3-826c116c6344/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "decisions": 10,
+        "expandedTermVisitsSaturated": 108,
+        "sourceSHA": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+        "bindingId": "Lprob_0389;.findTheDifference(Ljava/lang/String;Ljava/lang/String;)C",
+        "uniqueTermObjects": 61,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 23
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-23/process/receipt.json",
+      "receiptSha256": "3e2fdf852f84b84c0952c672f1cf5142efaf82dd5d11c837be444996266d951c"
+    },
+    {
+      "index": 24,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+          "sourceSHA256": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "2",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-24/raw/six-bounds-12d818aa-1ca5-464a-a536-fc4c7624b41a/prob_0424-89709245-5922-446a-b887-00679818349e-source-query.txt": "f1c0766525cfebe09edbc4962d89021d816e8415ef0ee6b5c83dc59000fa839b",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-24/raw/six-bounds-12d818aa-1ca5-464a-a536-fc4c7624b41a/prob_0424-89709245-5922-446a-b887-00679818349e.smt2": "89e6c3ff61886d884f1539fae228b68928b0af72df2a14fd3a51c2619da3dd29",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-24/raw/six-bounds-12d818aa-1ca5-464a-a536-fc4c7624b41a/prob_0424-89709245-5922-446a-b887-00679818349e.model": "70b4253e301420506718f13b947c88ad926eabda1d705046c2e61a743dbf230d",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-24/raw/six-bounds-12d818aa-1ca5-464a-a536-fc4c7624b41a/prob_0424-89709245-5922-446a-b887-00679818349e-input.json": "41fb9b0f3adc33ef645da3a1e7bd4afaacd6810e82a1b447361b95fc3603222b",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-24/raw/six-bounds-12d818aa-1ca5-464a-a536-fc4c7624b41a/prob_0424-89709245-5922-446a-b887-00679818349e-domain-post.json": "71f70eb2eeafb5817cc73869029a21b6e381a030cd7d48c282ee0889bf5f73b6",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-24/raw/six-bounds-12d818aa-1ca5-464a-a536-fc4c7624b41a/prob_0424-89709245-5922-446a-b887-00679818349e-wrong.smt2": "f82ba3c4dea9c48acff227f9cbb943577f972463da4afb6ddd8e873895901294"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "f29d4e27e3ab92b43c9e36c46d40c54a9cba485ac93754b7651c571fef936600",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-24/raw/six-bounds-12d818aa-1ca5-464a-a536-fc4c7624b41a/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-24/raw/six-bounds-12d818aa-1ca5-464a-a536-fc4c7624b41a/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-24/raw/six-bounds-12d818aa-1ca5-464a-a536-fc4c7624b41a/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-24/raw/six-bounds-12d818aa-1ca5-464a-a536-fc4c7624b41a/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-24/raw/six-bounds-12d818aa-1ca5-464a-a536-fc4c7624b41a/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-24/raw/six-bounds-12d818aa-1ca5-464a-a536-fc4c7624b41a/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "expandedTermVisitsSaturated": 601,
+        "sourceSHA": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+        "uniqueTermObjects": 94,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 24,
+        "decisions": 21
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-24/process/receipt.json",
+      "receiptSha256": "9ca01e37995fc85eae18dee517107388f48634e14b371e0ef2816715ad931955"
+    },
+    {
+      "index": 25,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+          "sourceSHA256": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "16",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-25/raw/six-bounds-c3f888a0-8a13-4570-b1bc-74a4399967e6/prob_0424-d5c8696b-0cc5-49b3-a3a9-90900e6dd595-source-query.txt": "c9c17dfcdf2ece564351efcd929659ec47ac47324b9fc3cf87d9e267f7be5928",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-25/raw/six-bounds-c3f888a0-8a13-4570-b1bc-74a4399967e6/prob_0424-d5c8696b-0cc5-49b3-a3a9-90900e6dd595.smt2": "5dadbaf96740d923c9ed646ef6edfd10ff6da4a410be9fcde603fa9e36973c03",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-25/raw/six-bounds-c3f888a0-8a13-4570-b1bc-74a4399967e6/prob_0424-d5c8696b-0cc5-49b3-a3a9-90900e6dd595.model": "e198a84feebdc581d23ebc51e73b41b87148a06137446017617c786077e22d24",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-25/raw/six-bounds-c3f888a0-8a13-4570-b1bc-74a4399967e6/prob_0424-d5c8696b-0cc5-49b3-a3a9-90900e6dd595-input.json": "b114bdd930a2df4f89378dea09b6ee1f79f6f7c63b6c3bea700f78063da9d5ea",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-25/raw/six-bounds-c3f888a0-8a13-4570-b1bc-74a4399967e6/prob_0424-d5c8696b-0cc5-49b3-a3a9-90900e6dd595-domain-post.json": "2c6a5912225f02be824223e0fdc862c93d858dcffbc0286fc301dc0dbdcb36da",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-25/raw/six-bounds-c3f888a0-8a13-4570-b1bc-74a4399967e6/prob_0424-d5c8696b-0cc5-49b3-a3a9-90900e6dd595-wrong.smt2": "523b1da6940badbf5f2dfa623441d2d3a54dde522bc8785d31363202feacae62"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "ed3d7741d4d33b6e23a86d5ad1d5ded274304cf24cd1e6b4324c703b1399c355",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-25/raw/six-bounds-c3f888a0-8a13-4570-b1bc-74a4399967e6/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-25/raw/six-bounds-c3f888a0-8a13-4570-b1bc-74a4399967e6/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-25/raw/six-bounds-c3f888a0-8a13-4570-b1bc-74a4399967e6/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-25/raw/six-bounds-c3f888a0-8a13-4570-b1bc-74a4399967e6/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-25/raw/six-bounds-c3f888a0-8a13-4570-b1bc-74a4399967e6/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-25/raw/six-bounds-c3f888a0-8a13-4570-b1bc-74a4399967e6/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 25,
+        "decisions": 133,
+        "expandedTermVisitsSaturated": 4123837865,
+        "sourceSHA": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+        "uniqueTermObjects": 871
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-25/process/receipt.json",
+      "receiptSha256": "e4f6f99513bba70779b197a0c316f4f688536f6b40d0f96a6d0e078c50a05da8"
+    },
+    {
+      "index": 26,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+          "sourceSHA256": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "0",
+          "independentJavaException": "",
+          "negativeNormalOutcomeAssertion": "UNSAT_ASSERTION_PASSED_IN_RECORDED_PROCESS;NOT_INDEPENDENT_PROOF",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-26/raw/six-bounds-d328d894-6c42-4715-b9f6-c9462d9a6074/prob_0424-c8c88247-e9a4-475d-b26c-66c0a919c1d0-source-query.txt": "9498b434539aac840971790a4b93c778b59cb4fb2fadcd1a68d1639d0c5f699e",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-26/raw/six-bounds-d328d894-6c42-4715-b9f6-c9462d9a6074/prob_0424-c8c88247-e9a4-475d-b26c-66c0a919c1d0.smt2": "088996fd0adc496294a9ae9d47699e1c459bbe6d0e0bea342521cef7205d3da8",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-26/raw/six-bounds-d328d894-6c42-4715-b9f6-c9462d9a6074/prob_0424-c8c88247-e9a4-475d-b26c-66c0a919c1d0.model": "dd753b37d122d72b54f2134e15d0929bdf4f7cbbe65583615a9d51e3b42ceea2",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-26/raw/six-bounds-d328d894-6c42-4715-b9f6-c9462d9a6074/prob_0424-c8c88247-e9a4-475d-b26c-66c0a919c1d0-input.json": "57228e202a2ed81d9819679190edaf8f9c5832ab7c7494c3b6233734f8e48eb9",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-26/raw/six-bounds-d328d894-6c42-4715-b9f6-c9462d9a6074/prob_0424-c8c88247-e9a4-475d-b26c-66c0a919c1d0-domain-post.json": "7ec0703c41811593750cb40607c1b93e9f2edb8f907b8dcf803ca9a29beeeb4c",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-26/raw/six-bounds-d328d894-6c42-4715-b9f6-c9462d9a6074/prob_0424-c8c88247-e9a4-475d-b26c-66c0a919c1d0-wrong.smt2": "6e1a81afa09a4aca4234f242562cf227e8948e9e96314c040f1ae6cf53dc8cf3"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "0dc2c2ec477596cee200a2a81e0e35f3b8d1cd4d2c8217c609b0a79a465cf129",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-26/raw/six-bounds-d328d894-6c42-4715-b9f6-c9462d9a6074/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-26/raw/six-bounds-d328d894-6c42-4715-b9f6-c9462d9a6074/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-26/raw/six-bounds-d328d894-6c42-4715-b9f6-c9462d9a6074/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-26/raw/six-bounds-d328d894-6c42-4715-b9f6-c9462d9a6074/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-26/raw/six-bounds-d328d894-6c42-4715-b9f6-c9462d9a6074/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-26/raw/six-bounds-d328d894-6c42-4715-b9f6-c9462d9a6074/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "sourceSHA": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "expandedTermVisitsSaturated": 18166215778988249,
+        "decisions": 197,
+        "index": 26,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "uniqueTermObjects": 2189,
+        "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I"
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-26/process/receipt.json",
+      "receiptSha256": "6cb2b8d0ef6d8e5c8d40dbf19e8c210ad8f7294a1b1c26bc7e8be0c1cf7be126"
+    },
+    {
+      "index": 27,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+          "sourceSHA256": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "null",
+          "independentJavaException": "java.lang.NullPointerException",
+          "negativeNormalOutcomeAssertion": "NOT_APPLICABLE_EXCEPTION_WITNESS",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-27/raw/six-bounds-8a60909c-934c-4e14-8185-6c3a45880583/prob_0424-d6b2f6a7-f019-4cf6-a790-30bf8e23da25-source-query.txt": "96179a58bcaaba1df60ebdebf60c3f67029760bc3c4bfdd0788e2c350bf62b35",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-27/raw/six-bounds-8a60909c-934c-4e14-8185-6c3a45880583/prob_0424-d6b2f6a7-f019-4cf6-a790-30bf8e23da25.smt2": "8bf73f246cfe5187077a05bb9659ccd15ff19be0a8929d20ae5ae0f8a274ef07",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-27/raw/six-bounds-8a60909c-934c-4e14-8185-6c3a45880583/prob_0424-d6b2f6a7-f019-4cf6-a790-30bf8e23da25.model": "345c912fec11689d70c9b33070351564ea4c1dd50d77b5cd8d7c100062dea4e3",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-27/raw/six-bounds-8a60909c-934c-4e14-8185-6c3a45880583/prob_0424-d6b2f6a7-f019-4cf6-a790-30bf8e23da25-input.json": "789cf5e1a0e92cef3dd18c5fedb94215bc903dbb8b015a43107f5058050849ea",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-27/raw/six-bounds-8a60909c-934c-4e14-8185-6c3a45880583/prob_0424-d6b2f6a7-f019-4cf6-a790-30bf8e23da25-domain-post.json": "789cf5e1a0e92cef3dd18c5fedb94215bc903dbb8b015a43107f5058050849ea"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "2fcf36e5108ea406650f3cc3e08e3e263c50dd44e3c6ca9fe641684a312423f0",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-27/raw/six-bounds-8a60909c-934c-4e14-8185-6c3a45880583/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-27/raw/six-bounds-8a60909c-934c-4e14-8185-6c3a45880583/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-27/raw/six-bounds-8a60909c-934c-4e14-8185-6c3a45880583/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-27/raw/six-bounds-8a60909c-934c-4e14-8185-6c3a45880583/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-27/raw/six-bounds-8a60909c-934c-4e14-8185-6c3a45880583/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-27/raw/six-bounds-8a60909c-934c-4e14-8185-6c3a45880583/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "decisions": 3,
+        "expandedTermVisitsSaturated": 18,
+        "sourceSHA": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+        "uniqueTermObjects": 16,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 27
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-27/process/receipt.json",
+      "receiptSha256": "f84f4d605f216afcfa98e0d20b8fda7454ac042a7e925e11a6fb62b3f7a3c655"
+    },
+    {
+      "index": 28,
+      "verdict": "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS",
+      "queryLinks": [
+        {
+          "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I",
+          "sourceSHA256": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+          "solverStatus": "SAT",
+          "independentJavaOutcome": "null",
+          "independentJavaException": "java.lang.ArrayIndexOutOfBoundsException",
+          "negativeNormalOutcomeAssertion": "NOT_APPLICABLE_EXCEPTION_WITNESS",
+          "artifacts": {
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-28/raw/six-bounds-80032477-8636-4ccb-839f-6768880d9f38/prob_0424-dfc338a2-d28f-4684-b59a-c63fe029324e-source-query.txt": "83b1e11741009e81ed37d6958c3b766d0a35d6ba2c97705971d49ebe326ac6e6",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-28/raw/six-bounds-80032477-8636-4ccb-839f-6768880d9f38/prob_0424-dfc338a2-d28f-4684-b59a-c63fe029324e.smt2": "9d902dc0c5010a744d546f3966c6b264454f05ab40f7792528e2d8897eb6c5c9",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-28/raw/six-bounds-80032477-8636-4ccb-839f-6768880d9f38/prob_0424-dfc338a2-d28f-4684-b59a-c63fe029324e.model": "dd25f7033bc7e52902b613868a8a6fa272905911dd26068846232fb01fb6e4e1",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-28/raw/six-bounds-80032477-8636-4ccb-839f-6768880d9f38/prob_0424-dfc338a2-d28f-4684-b59a-c63fe029324e-input.json": "e567843fdedd7a21e0933c258c2f559d940ece38eb582748d87b685a258cbfc3",
+            "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-28/raw/six-bounds-80032477-8636-4ccb-839f-6768880d9f38/prob_0424-dfc338a2-d28f-4684-b59a-c63fe029324e-domain-post.json": "e567843fdedd7a21e0933c258c2f559d940ece38eb582748d87b685a258cbfc3"
+          }
+        }
+      ],
+      "missingQueryProof": false,
+      "unchangedJavaSourceCopies": {
+        "prob_0387.java": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+        "prob_0383.java": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+        "prob_0424.java": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "prob_0003.java": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+        "prob_0242.java": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+        "prob_0389.java": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a"
+      },
+      "oracleCommandHash": "ef50ed4e2259ca54ed90598f48e739a9b75618129272326b323b7fac765f1d77",
+      "oracleClassHashes": {
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-28/raw/six-bounds-80032477-8636-4ccb-839f-6768880d9f38/oracle-classes/prob_0242.class": "b78e5ebd98aa2532a9a88fdde6a5398166aa2e6b3a4cd08570cf3ce05ac15322",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-28/raw/six-bounds-80032477-8636-4ccb-839f-6768880d9f38/oracle-classes/prob_0383.class": "eeed2b3c52b1958dfcc33a26998a57dbe792d9065c9a7c11848677aa51d9508c",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-28/raw/six-bounds-80032477-8636-4ccb-839f-6768880d9f38/oracle-classes/prob_0387.class": "af6848b7b908b3f4e365cc94d9b386f3d7225a1ceb49c2113300014afc889b7f",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-28/raw/six-bounds-80032477-8636-4ccb-839f-6768880d9f38/oracle-classes/prob_0003.class": "a55431fa09a87f1cfd0131fbbfc9c2a502eac5df5431081d5f25d881796b6688",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-28/raw/six-bounds-80032477-8636-4ccb-839f-6768880d9f38/oracle-classes/prob_0389.class": "f493157b61c57562b2b5ce0a2964b867558c42c04323fa580c79e7d4a94ee1f3",
+        "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-28/raw/six-bounds-80032477-8636-4ccb-839f-6768880d9f38/oracle-classes/prob_0424.class": "5a3fc9d288d776a87d4563405a2305902339061522e2daf09b7b8284217f7a4e"
+      },
+      "queryShape": {
+        "uniqueTermObjects": 41,
+        "measurement": "IDENTITY_DAG_COUNTS;DECISION_CONSTRAINTS_ONLY;NOT_SOLVER_VISIT_COUNTER",
+        "index": 28,
+        "decisions": 9,
+        "expandedTermVisitsSaturated": 80,
+        "sourceSHA": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+        "bindingId": "Lprob_0424;.characterReplacement(Ljava/lang/String;I)I"
+      },
+      "receiptPath": "acceptance/runs/m3-nl-bounds-20261005-01/six-query-cases-encoding/case-28/process/receipt.json",
+      "receiptSha256": "ec4ff6312f747073535b9f15a411811315f1bcad065c599a2ff00cd340b6a7bb"
+    }
+  ],
+  "counts": {
+    "JAVA_SOURCE_PINNED_SAT_DECODE_AND_NEGATIVE_PASS": 29
+  },
+  "helperSourceHashes": {
+    "acceptance/runs/m3-nl-bounds-20261005-01/SixSourceQueryWitnessTest.java": "ddad02374b214d76e1fcff77d243bac723d6155ce2ffae528ed510c77350b064",
+    "acceptance/runs/m3-nl-bounds-20261005-01/SixQueryCaseRunnerV2.java": "1ea0723cbb66efab95ba51c8e43b0af9e3acc9c08e3f9736e75f9dc158461ef1",
+    "acceptance/runs/m3-nl-bounds-20261005-01/six_query_cases_encoding.py": "0ddc8c8a761f589ca06485e8e9911f8e6d512c5367f73c23bc0f763f1bc1b7c0"
+  },
+  "policy": "READ_ONLY_WITNESS_SOURCE_JAVA_QUERY_HASH_LINKAGE;29_SEMANTIC_SAT_WITNESSES;4_MEASURED_WALL_EXCEEDANCES_PARTIAL;NO_GENERATED_COVERAGE_OR_ALL_PATH_EQUIVALENCE_CLAIM"
+}

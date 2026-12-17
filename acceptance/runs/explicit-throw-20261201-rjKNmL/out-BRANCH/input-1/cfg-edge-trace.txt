@@ -1,0 +1,4 @@
+src/main/java/Guard.java:13/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/Guard.java:14/cfg/BRANCH/if/edge/TRUE/0
+src/main/java/Guard.java:14/decision-outcome-true/0/cfg/BRANCH/outcome-true/edge/NORMAL/0
+src/main/java/Guard.java:18/cfg/BRANCH/throw/edge/THROW/0

@@ -1,0 +1,43 @@
+{
+  "status": "VIOLATION",
+  "count": 2118566,
+  "durationSeconds": 619.5115137090033,
+  "added": [],
+  "removed": [
+    "original-tool/core-engine/cfg/target/classes/core/symbolicExecution/SymbolicExecutionRewrite$1.class",
+    "original-tool/core-engine/cfg/target/classes/core/symbolicExecution/SymbolicExecutionRewrite$2.class"
+  ],
+  "changed": [
+    "acceptance/runs/m2-casts-red/build/target/classes/jcat/solver/Z3Solver.class",
+    "original-tool/core-engine/cfg/target/classes/core/Z3Vars/Z3VariableWrapper.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Array/ArrayAccessNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/AssignmentNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Method/CharacterMethodNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Method/IntegerMethodNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Method/MathMethodNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Method/MethodInvocationNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Method/StringBuilderMethodAdapter.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Method/StringMethodNode$CharPredicateZ3.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/Method/StringMethodNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/OperationExpression/CastExpressionNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/OperationExpression/InfixExpressionNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/OperationExpression/OperationExpressionNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/OperationExpression/ParenthesizedExpressionNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/OperationExpression/PostfixExpressionNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Expression/OperationExpression/PrefixExpressionNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/Type/AnnotatableType/SimpleTypeNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/ast/VariableDeclaration/VariableDeclarationFragmentNode.class",
+    "original-tool/core-engine/cfg/target/classes/core/symbolicExecution/ReflectionStubHelper.class",
+    "original-tool/core-engine/cfg/target/classes/core/symbolicExecution/SymbolicExecution.class",
+    "original-tool/core-engine/cfg/target/classes/core/symbolicExecution/SymbolicExecutionRewrite$ArrayParameterAccessVisitor.class",
+    "original-tool/core-engine/cfg/target/classes/core/symbolicExecution/SymbolicExecutionRewrite$MockInfo.class",
+    "original-tool/core-engine/cfg/target/classes/core/symbolicExecution/SymbolicExecutionRewrite.class",
+    "original-tool/core-engine/cfg/target/classes/core/testGeneration/ConcolicTestGeneration/ConcolicTesting.class",
+    "original-tool/core-engine/cfg/target/classes/core/testGeneration/NTDTestGeneration/NTDPairwiseTesting/GetParameterList.class",
+    "original-tool/core-engine/cfg/target/classes/core/testGeneration/NTDTestGeneration/NTDPairwiseTesting/NTDPairwiseTesting.class",
+    "original-tool/core-engine/cfg/target/classes/core/testGeneration/NTDTestGeneration/NTDTesting.class",
+    "original-tool/core-engine/cfg/target/classes/core/variable/PrimitiveTypeVariable.class",
+    "original-tool/core-engine/cfg/target/classes/core/variable/SimpleTypeVariable.class",
+    "original-tool/core-engine/cfg/target/classes/core/variable/Variable.class"
+  ]
+}

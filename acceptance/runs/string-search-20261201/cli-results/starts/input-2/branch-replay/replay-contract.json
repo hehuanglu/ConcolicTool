@@ -1,0 +1,1 @@
+{"schema":"jcat-replay-observation","schemaVersion":3,"returnType":"boolean","outcomeKind":"VALUE","exception":"","uncheckedAliasRoots":[],"roots":{"$outcome":{"type":"boolean","kind":"PRIMITIVE","bits":"1"},"LSearchCli;.starts(Ljava/lang/String;)Z#text#0#0":{"type":"java.lang.String","kind":"REFERENCE","alias":"LSearchCli;.starts(Ljava/lang/String;)Z#text#0#0","units":[97]}}}

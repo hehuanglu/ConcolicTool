@@ -1,0 +1,4 @@
+haystack:java.lang.String/REFERENCE=1
+needle:java.lang.String/REFERENCE=0
+returnType=int
+outcome=java.lang.NullPointerException

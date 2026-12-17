@@ -1,0 +1,4 @@
+src/main/java/ConditionConsumers.java:23/boolean-value/0=true
+src/main/java/ConditionConsumers.java:20/boolean-value/0=true
+src/main/java/ConditionConsumers.java:34/boolean-value/0=true
+src/main/java/ConditionConsumers.java:31/boolean-value/0=true

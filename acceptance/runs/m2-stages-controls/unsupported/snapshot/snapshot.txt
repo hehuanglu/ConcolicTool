@@ -1,4 +1,0 @@
-1559064e8062e1fc8d3769e5ee02070b27aef8c774d5bc070ba113a8b0934ae7
-java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
-root:src/main/java
-src/main/java/StageControl.java:a26f67c544ce4e7acb8bd16bec969ab008e7cb4854e65d9eab12faa5c6b59f0b

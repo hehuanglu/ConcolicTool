@@ -1,0 +1,47 @@
+src/main/java/ChainedLabels.java:253/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/ChainedLabels.java:256/cfg/BRANCH/eval
+src/main/java/ChainedLabels.java:256
+src/main/java/ChainedLabels.java:258
+src/main/java/ChainedLabels.java:262/expression-value/2/cfg/BRANCH/eval
+src/main/java/ChainedLabels.java:265/ternary-condition-value/0
+src/main/java/ChainedLabels.java:266
+src/main/java/ChainedLabels.java:267
+src/main/java/ChainedLabels.java:268
+src/main/java/ChainedLabels.java:265/cfg/BRANCH/ternary-condition
+src/main/java/ChainedLabels.java:265/ternary-condition-value/0
+src/main/java/ChainedLabels.java:262/expression-value/0/cfg/BRANCH/eval
+src/main/java/ChainedLabels.java:262
+src/main/java/ChainedLabels.java:269
+src/main/java/ChainedLabels.java:271/cfg/BRANCH/eval
+src/main/java/ChainedLabels.java:271
+src/main/java/ChainedLabels.java:273
+src/main/java/ChainedLabels.java:274
+src/main/java/ChainedLabels.java:275
+src/main/java/ChainedLabels.java:259/cfg/BRANCH/for
+src/main/java/ChainedLabels.java:276
+src/main/java/ChainedLabels.java:277
+src/main/java/ChainedLabels.java:278
+src/main/java/ChainedLabels.java:285/cfg/BRANCH/eval
+src/main/java/ChainedLabels.java:286
+src/main/java/ChainedLabels.java:288
+src/main/java/ChainedLabels.java:279/cfg/BRANCH/eval
+src/main/java/ChainedLabels.java:279
+src/main/java/ChainedLabels.java:281/cfg/BRANCH/eval
+src/main/java/ChainedLabels.java:281
+src/main/java/ChainedLabels.java:283
+src/main/java/ChainedLabels.java:259/for.back/0/cfg/BRANCH/back
+src/main/java/ChainedLabels.java:259/cfg/BRANCH/for
+src/main/java/ChainedLabels.java:276
+src/main/java/ChainedLabels.java:277
+src/main/java/ChainedLabels.java:278
+src/main/java/ChainedLabels.java:289/cfg/BRANCH/return
+src/main/java/ChainedLabels.java:290
+src/main/java/ChainedLabels.java:253/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/ChainedLabels.java:266/boolean-value/0=true:(BOOL > [(INT32 var:LChainedLabels;.initializerOrder(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ChainedLabels.java:265/ternary-condition-value/0/boolean-value/0=true:(BOOL > [(INT32 var:LChainedLabels;.initializerOrder(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ChainedLabels.java:265/ternary-condition-value/0/boolean-value/0=true:(BOOL > [(INT32 var:LChainedLabels;.initializerOrder(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ChainedLabels.java:265=true:(BOOL > [(INT32 var:LChainedLabels;.initializerOrder(I)I#x#0#0), (INT32 const:0)])
+src/main/java/ChainedLabels.java:276/boolean-value/0=true:(BOOL < [(INT32 const:1), (INT32 const:2)])
+src/main/java/ChainedLabels.java:259=true:(BOOL < [(INT32 const:1), (INT32 const:2)])
+src/main/java/ChainedLabels.java:276/boolean-value/0=false:(BOOL < [(INT32 + [(INT32 const:1), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/ChainedLabels.java:259=false:(BOOL < [(INT32 + [(INT32 const:1), (INT32 const:1)]), (INT32 const:2)])

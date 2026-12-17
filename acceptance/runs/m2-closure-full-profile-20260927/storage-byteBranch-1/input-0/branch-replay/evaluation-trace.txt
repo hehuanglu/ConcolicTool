@@ -1,0 +1,4 @@
+BOOLEAN_VALUE	src/main/java/NarrowStorage.java:38/boolean-value/0=false
+CONTROL	src/main/java/NarrowStorage.java:37=false
+BOOLEAN_VALUE	src/main/java/NarrowStorage.java:45/boolean-value/0=false
+CONTROL	src/main/java/NarrowStorage.java:44=false

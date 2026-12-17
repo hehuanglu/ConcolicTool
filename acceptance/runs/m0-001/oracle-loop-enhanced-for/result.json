@@ -1,8 +1,0 @@
-{
-  "caseId": "loop-enhanced-for",
-  "oracleSha256": "cdc8145b63bb09f777f3d845b9b49877d379ed361a4303f5220f5ee42c7cba28",
-  "runnerSha256": "d4b3e61d750c2d1c04aceabf6dd645090655eb6cd0a7c39d310e978d000c3089",
-  "candidatePass": true,
-  "reviewStatus": "PENDING_USER_REVIEW",
-  "coverageStatus": "NOT_MEASURED"
-}

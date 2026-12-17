@@ -1,0 +1,8 @@
+(define-fun |LLinearSearch;.search([II)I/reference-pool/1/element/0| () (_ BitVec 32)
+  #xffffffff)
+(define-fun |LLinearSearch;.search([II)I/reference-pool/1/length| () (_ BitVec 32)
+  #x00000001)
+(define-fun |LLinearSearch;.search([II)I#x#0#1| () (_ BitVec 32)
+  #x00000000)
+(define-fun |LLinearSearch;.search([II)I#arr#0#0| () (_ BitVec 32)
+  #x00000001)

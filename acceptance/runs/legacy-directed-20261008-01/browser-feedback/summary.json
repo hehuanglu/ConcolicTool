@@ -1,0 +1,43 @@
+{
+  "scope": "ACTUAL_CUA_BROWSER_SELECTION_RUN_AND_VISIBLE_RESULT_THEN_PRODUCER_JOIN;NOT_BENCHMARK",
+  "rows": [
+    {
+      "algorithm": "prefix-negation",
+      "jobPath": "acceptance/runs/legacy-directed-20261008-01/browser-feedback/server/upload-cfa51018aec845efb51689615cb4ca86/run-b10d57b68b244aa8a7c25ec86d61dee1/job.json",
+      "actualRequest": {
+        "id": "b10d57b68b244aa8a7c25ec86d61dee1",
+        "status": "QUEUED",
+        "outputPath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/legacy-directed-20261008-01/browser-feedback/server/upload-cfa51018aec845efb51689615cb4ca86/run-b10d57b68b244aa8a7c25ec86d61dee1/report",
+        "uploadId": "cfa51018aec845efb51689615cb4ca86",
+        "method": "demo.Calculator#classify(IZ)I",
+        "coverage": "MCDC",
+        "exploration": "prefix-negation"
+      },
+      "producerConfigSha256": "62a9d56309335e7f546ebab0efe6a43939df4406dc0f25a1477efad100222ee3",
+      "verifiedTests": 4,
+      "status": "DONE"
+    },
+    {
+      "algorithm": "legacy-coverage-directed",
+      "jobPath": "acceptance/runs/legacy-directed-20261008-01/browser-feedback/server/upload-cfa51018aec845efb51689615cb4ca86/run-f33d9dd7ba0f4b3a9b56f67cfbfa57e9/job.json",
+      "actualRequest": {
+        "id": "f33d9dd7ba0f4b3a9b56f67cfbfa57e9",
+        "status": "QUEUED",
+        "outputPath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/legacy-directed-20261008-01/browser-feedback/server/upload-cfa51018aec845efb51689615cb4ca86/run-f33d9dd7ba0f4b3a9b56f67cfbfa57e9/report",
+        "uploadId": "cfa51018aec845efb51689615cb4ca86",
+        "method": "demo.Calculator#classify(IZ)I",
+        "coverage": "MCDC",
+        "exploration": "legacy-coverage-directed"
+      },
+      "producerConfigSha256": "e773dbcae4f0fd1c3cbe6559ea74cde7f376b02dbb74df80258aff5bdbc3bf4e",
+      "verifiedTests": 3,
+      "status": "DONE"
+    }
+  ],
+  "screenshots": [
+    "prefix-ui.jpg",
+    "directed-ui.jpg"
+  ],
+  "uiStates": "observed-ui-states.json",
+  "producerValidation": "../frontend-final-bundles.json"
+}

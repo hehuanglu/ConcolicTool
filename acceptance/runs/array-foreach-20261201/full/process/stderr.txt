@@ -1,0 +1,2 @@
+DGN-1 output-create diagnostic: /tmp/jcat-array-foreach.hxiVhP/full-checkpoints/diagnostic-01878e6f-aed2-4152-b97a-aaf7667557fc/run.diagnostic-77b77fb4-6fab-48a6-8c4d-a8af09574af5
+DGN-1 output-create diagnostic: /var/folders/75/6_tyjkx53z18r176lxlb7xv80000gn/T/junit994612656318253738/junit8874033098840907120/run.diagnostic-3a49bd82-d55f-42eb-9930-f606ffb2103f

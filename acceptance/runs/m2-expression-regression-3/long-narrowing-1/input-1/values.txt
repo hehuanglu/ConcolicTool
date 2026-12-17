@@ -1,3 +1,0 @@
-x:long/INT64=4294967295
-returnType=int
-outcome=-1

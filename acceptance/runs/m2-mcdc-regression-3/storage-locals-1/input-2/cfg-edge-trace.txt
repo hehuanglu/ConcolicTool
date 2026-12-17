@@ -1,5 +1,0 @@
-src/main/java/NarrowStorage.java:88/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
-src/main/java/NarrowStorage.java:91/cfg/BRANCH/eval/edge/NORMAL/0
-src/main/java/NarrowStorage.java:98/cfg/BRANCH/eval/edge/NORMAL/0
-src/main/java/NarrowStorage.java:102/cfg/BRANCH/eval/edge/NORMAL/0
-src/main/java/NarrowStorage.java:109/cfg/BRANCH/return/edge/RETURN/0

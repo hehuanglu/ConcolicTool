@@ -1,0 +1,14 @@
+{
+  "id": "43530901f3b84c66a5dd95d253704489",
+  "filename": "PalindromeNumber.java",
+  "sha256": "3f46b6de78386db40bc5288e8f88da323c6213a64f7e77ee0556b4f6458ee668",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-bpp7scnm/upload-43530901f3b84c66a5dd95d253704489/upload/PalindromeNumber.java",
+  "methods": [
+    {
+      "signature": "PalindromeNumber.PalindromeNumber#PalindromeNumber(I)Z",
+      "label": "PalindromeNumber.PalindromeNumber.PalindromeNumber(int) → boolean",
+      "limitation": ""
+    }
+  ],
+  "diagnostics": []
+}

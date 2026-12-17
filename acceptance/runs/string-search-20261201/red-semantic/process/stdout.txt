@@ -1,0 +1,72 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< org.jcat:finaltool >-------------------------
+[INFO] Building finaltool 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finaltool ---
+[INFO] skip non existing resourceDirectory /tmp/jcat-string-search.88io7O/red-semantic-build/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finaltool ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 53 source files with javac [debug release 11] to target/classes
+[INFO] /tmp/jcat-string-search.88io7O/red-semantic-build/src/main/java/jcat/frontend/JdtFrontend.java: Some input files use or override a deprecated API.
+[INFO] /tmp/jcat-string-search.88io7O/red-semantic-build/src/main/java/jcat/frontend/JdtFrontend.java: Recompile with -Xlint:deprecation for details.
+[INFO] /tmp/jcat-string-search.88io7O/red-semantic-build/src/main/java/jcat/solver/Z3Solver.java: /tmp/jcat-string-search.88io7O/red-semantic-build/src/main/java/jcat/solver/Z3Solver.java uses unchecked or unsafe operations.
+[INFO] /tmp/jcat-string-search.88io7O/red-semantic-build/src/main/java/jcat/solver/Z3Solver.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ finaltool ---
+[INFO] skip non existing resourceDirectory /tmp/jcat-string-search.88io7O/red-semantic-build/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ finaltool ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 58 source files with javac [debug release 11] to target/test-classes
+[INFO] /tmp/jcat-string-search.88io7O/red-semantic-build/src/test/java/jcat/domain/ValueGraphCodecTest.java: /tmp/jcat-string-search.88io7O/red-semantic-build/src/test/java/jcat/domain/ValueGraphCodecTest.java uses unchecked or unsafe operations.
+[INFO] /tmp/jcat-string-search.88io7O/red-semantic-build/src/test/java/jcat/domain/ValueGraphCodecTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ finaltool ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running jcat.domain.StringSearchTest
+[ERROR] Tests run: 3, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 1.118 s <<< FAILURE! - in jcat.domain.StringSearchTest
+[ERROR] concreteResultsAndExceptionsReplayInJava(jcat.domain.StringSearchTest)  Time elapsed: 0.021 s  <<< ERROR!
+java.lang.IllegalArgumentException: UNSUPPORTED_LIBRARY_SIGNATURE: java.lang.String#contains(Ljava/lang/CharSequence;)Z
+	at jcat.domain.StringSearchTest.method(StringSearchTest.java:111)
+	at jcat.domain.StringSearchTest.check(StringSearchTest.java:126)
+	at jcat.domain.StringSearchTest.concreteResultsAndExceptionsReplayInJava(StringSearchTest.java:61)
+
+[ERROR] solverRejectsIncorrectSearchResults(jcat.domain.StringSearchTest)  Time elapsed: 0.39 s  <<< ERROR!
+java.lang.IllegalArgumentException: UNSUPPORTED_LIBRARY_SIGNATURE: java.lang.String#contains(Ljava/lang/CharSequence;)Z
+	at jcat.domain.StringSearchTest.method(StringSearchTest.java:111)
+	at jcat.domain.StringSearchTest.assertSymbolic(StringSearchTest.java:136)
+	at jcat.domain.StringSearchTest.solverRejectsIncorrectSearchResults(StringSearchTest.java:82)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR]   StringSearchTest.concreteResultsAndExceptionsReplayInJava:61->check:126->method:111 » IllegalArgument
+[ERROR]   StringSearchTest.solverRejectsIncorrectSearchResults:82->assertSymbolic:136->method:111 » IllegalArgument
+[INFO] 
+[ERROR] Tests run: 3, Failures: 0, Errors: 2, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.317 s
+[INFO] Finished at: 2026-12-01T15:58:36+07:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.22.2:test (default-test) on project finaltool: There are test failures.
+[ERROR] 
+[ERROR] Please refer to /tmp/jcat-string-search.88io7O/red-semantic-build/target/surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

@@ -1,0 +1,4 @@
+16ba4b771fb9f0b201c676c4abbd80b46b2222b82ab5cd3b73c5c471d29596a2
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:src/main/java
+src/main/java/demo/Calculator.java:10c52935d8c8a0628d4cdf05a40770e35bd821e36bb8ebf02ab5620574a71a75

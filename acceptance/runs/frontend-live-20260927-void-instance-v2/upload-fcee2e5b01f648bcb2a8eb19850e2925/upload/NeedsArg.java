@@ -1,0 +1,1 @@
+public class NeedsArg { NeedsArg(int x){} int f(int x){return x;} }

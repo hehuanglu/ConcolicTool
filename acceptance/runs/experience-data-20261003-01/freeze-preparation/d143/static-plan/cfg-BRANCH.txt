@@ -1,0 +1,53 @@
+coverage=BRANCH
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=String.LeetCode/java/prob_0856.java:11/cfg-entry/0/cfg/BRANCH/entry
+exit=String.LeetCode/java/prob_0856.java:11/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=String.LeetCode/java/prob_0856.java:11/cfg-throw/0/cfg/BRANCH/throw
+NODE	String.LeetCode/java/prob_0856.java:11/cfg-entry/0/cfg/BRANCH/entry	ENTRY	String.LeetCode/java/prob_0856.java	62	326	String.LeetCode/java/prob_0856.java:11	cfg-entry
+EDGE	String.LeetCode/java/prob_0856.java:11/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	String.LeetCode/java/prob_0856.java:11/cfg-entry/0/cfg/BRANCH/entry	String.LeetCode/java/prob_0856.java:14/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:11/cfg-exit/0/cfg/BRANCH/exit	EXIT	String.LeetCode/java/prob_0856.java	62	326	String.LeetCode/java/prob_0856.java:11	cfg-exit
+NODE	String.LeetCode/java/prob_0856.java:11/cfg-throw/0/cfg/BRANCH/throw	THROW	String.LeetCode/java/prob_0856.java	62	326	String.LeetCode/java/prob_0856.java:11	cfg-throw
+NODE	String.LeetCode/java/prob_0856.java:14/cfg/BRANCH/eval	EVAL	String.LeetCode/java/prob_0856.java	76	7	String.LeetCode/java/prob_0856.java:14	source
+EDGE	String.LeetCode/java/prob_0856.java:14/cfg/BRANCH/eval/edge/NORMAL/0	String.LeetCode/java/prob_0856.java:14/cfg/BRANCH/eval	String.LeetCode/java/prob_0856.java:17/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:17/cfg/BRANCH/eval	EVAL	String.LeetCode/java/prob_0856.java	85	5	String.LeetCode/java/prob_0856.java:17	source
+EDGE	String.LeetCode/java/prob_0856.java:17/cfg/BRANCH/eval/edge/NORMAL/0	String.LeetCode/java/prob_0856.java:17/cfg/BRANCH/eval	String.LeetCode/java/prob_0856.java:23/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:20/cfg/BRANCH/for	LOOP	String.LeetCode/java/prob_0856.java	100	262	String.LeetCode/java/prob_0856.java:20	source
+DECISION_SITE	String.LeetCode/java/prob_0856.java:20/cfg/BRANCH/for	String.LeetCode/java/prob_0856.java:20
+EDGE	String.LeetCode/java/prob_0856.java:20/cfg/BRANCH/for/edge/TRUE/0	String.LeetCode/java/prob_0856.java:20/cfg/BRANCH/for	String.LeetCode/java/prob_0856.java:34/cfg/BRANCH/if	TRUE	null	goal=true	decisionOutcome=true
+EDGE	String.LeetCode/java/prob_0856.java:20/cfg/BRANCH/for/edge/FALSE/1	String.LeetCode/java/prob_0856.java:20/cfg/BRANCH/for	String.LeetCode/java/prob_0856.java:65/cfg/BRANCH/return	FALSE	null	goal=true	decisionOutcome=false
+EDGE	String.LeetCode/java/prob_0856.java:20/cfg/BRANCH/for/edge/THROW/2	String.LeetCode/java/prob_0856.java:20/cfg/BRANCH/for	String.LeetCode/java/prob_0856.java:11/cfg-throw/0/cfg/BRANCH/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:20/for.back/0/cfg/BRANCH/back	JUMP	String.LeetCode/java/prob_0856.java	100	262	String.LeetCode/java/prob_0856.java:20	for.back
+EDGE	String.LeetCode/java/prob_0856.java:20/for.back/0/cfg/BRANCH/back/edge/BACK/0	String.LeetCode/java/prob_0856.java:20/for.back/0/cfg/BRANCH/back	String.LeetCode/java/prob_0856.java:20/cfg/BRANCH/for	BACK	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:23/cfg/BRANCH/eval	EVAL	String.LeetCode/java/prob_0856.java	109	5	String.LeetCode/java/prob_0856.java:23	source
+EDGE	String.LeetCode/java/prob_0856.java:23/cfg/BRANCH/eval/edge/NORMAL/0	String.LeetCode/java/prob_0856.java:23/cfg/BRANCH/eval	String.LeetCode/java/prob_0856.java:20/cfg/BRANCH/for	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:31/cfg/BRANCH/eval	EVAL	String.LeetCode/java/prob_0856.java	132	3	String.LeetCode/java/prob_0856.java:31	source
+EDGE	String.LeetCode/java/prob_0856.java:31/cfg/BRANCH/eval/edge/NORMAL/0	String.LeetCode/java/prob_0856.java:31/cfg/BRANCH/eval	String.LeetCode/java/prob_0856.java:20/for.back/0/cfg/BRANCH/back	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:34/cfg/BRANCH/if	DECISION	String.LeetCode/java/prob_0856.java	151	201	String.LeetCode/java/prob_0856.java:34	source
+DECISION_SITE	String.LeetCode/java/prob_0856.java:34/cfg/BRANCH/if	String.LeetCode/java/prob_0856.java:34
+EDGE	String.LeetCode/java/prob_0856.java:34/cfg/BRANCH/if/edge/TRUE/0	String.LeetCode/java/prob_0856.java:34/cfg/BRANCH/if	String.LeetCode/java/prob_0856.java:34/decision-outcome-true/0/cfg/BRANCH/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	String.LeetCode/java/prob_0856.java:34/cfg/BRANCH/if/edge/FALSE/1	String.LeetCode/java/prob_0856.java:34/cfg/BRANCH/if	String.LeetCode/java/prob_0856.java:34/decision-outcome-false/0/cfg/BRANCH/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+EDGE	String.LeetCode/java/prob_0856.java:34/cfg/BRANCH/if/edge/THROW/2	String.LeetCode/java/prob_0856.java:34/cfg/BRANCH/if	String.LeetCode/java/prob_0856.java:11/cfg-throw/0/cfg/BRANCH/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:34/decision-outcome-false/0/cfg/BRANCH/outcome-false	JUMP	String.LeetCode/java/prob_0856.java	151	201	String.LeetCode/java/prob_0856.java:34	decision-outcome-false
+EDGE	String.LeetCode/java/prob_0856.java:34/decision-outcome-false/0/cfg/BRANCH/outcome-false/edge/NORMAL/0	String.LeetCode/java/prob_0856.java:34/decision-outcome-false/0/cfg/BRANCH/outcome-false	String.LeetCode/java/prob_0856.java:46/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:34/decision-outcome-true/0/cfg/BRANCH/outcome-true	JUMP	String.LeetCode/java/prob_0856.java	151	201	String.LeetCode/java/prob_0856.java:34	decision-outcome-true
+EDGE	String.LeetCode/java/prob_0856.java:34/decision-outcome-true/0/cfg/BRANCH/outcome-true/edge/NORMAL/0	String.LeetCode/java/prob_0856.java:34/decision-outcome-true/0/cfg/BRANCH/outcome-true	String.LeetCode/java/prob_0856.java:42/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:42/cfg/BRANCH/eval	EVAL	String.LeetCode/java/prob_0856.java	193	4	String.LeetCode/java/prob_0856.java:42	source
+EDGE	String.LeetCode/java/prob_0856.java:42/cfg/BRANCH/eval/edge/NORMAL/0	String.LeetCode/java/prob_0856.java:42/cfg/BRANCH/eval	String.LeetCode/java/prob_0856.java:31/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:46/cfg/BRANCH/eval	EVAL	String.LeetCode/java/prob_0856.java	235	4	String.LeetCode/java/prob_0856.java:46	source
+EDGE	String.LeetCode/java/prob_0856.java:46/cfg/BRANCH/eval/edge/NORMAL/0	String.LeetCode/java/prob_0856.java:46/cfg/BRANCH/eval	String.LeetCode/java/prob_0856.java:49/cfg/BRANCH/if	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:49/cfg/BRANCH/if	DECISION	String.LeetCode/java/prob_0856.java	256	82	String.LeetCode/java/prob_0856.java:49	source
+DECISION_SITE	String.LeetCode/java/prob_0856.java:49/cfg/BRANCH/if	String.LeetCode/java/prob_0856.java:49
+EDGE	String.LeetCode/java/prob_0856.java:49/cfg/BRANCH/if/edge/TRUE/0	String.LeetCode/java/prob_0856.java:49/cfg/BRANCH/if	String.LeetCode/java/prob_0856.java:49/decision-outcome-true/0/cfg/BRANCH/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	String.LeetCode/java/prob_0856.java:49/cfg/BRANCH/if/edge/FALSE/1	String.LeetCode/java/prob_0856.java:49/cfg/BRANCH/if	String.LeetCode/java/prob_0856.java:49/decision-outcome-false/0/cfg/BRANCH/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+EDGE	String.LeetCode/java/prob_0856.java:49/cfg/BRANCH/if/edge/THROW/2	String.LeetCode/java/prob_0856.java:49/cfg/BRANCH/if	String.LeetCode/java/prob_0856.java:11/cfg-throw/0/cfg/BRANCH/throw	THROW	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:49/decision-outcome-false/0/cfg/BRANCH/outcome-false	JUMP	String.LeetCode/java/prob_0856.java	256	82	String.LeetCode/java/prob_0856.java:49	decision-outcome-false
+EDGE	String.LeetCode/java/prob_0856.java:49/decision-outcome-false/0/cfg/BRANCH/outcome-false/edge/NORMAL/0	String.LeetCode/java/prob_0856.java:49/decision-outcome-false/0/cfg/BRANCH/outcome-false	String.LeetCode/java/prob_0856.java:31/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:49/decision-outcome-true/0/cfg/BRANCH/outcome-true	JUMP	String.LeetCode/java/prob_0856.java	256	82	String.LeetCode/java/prob_0856.java:49	decision-outcome-true
+EDGE	String.LeetCode/java/prob_0856.java:49/decision-outcome-true/0/cfg/BRANCH/outcome-true/edge/NORMAL/0	String.LeetCode/java/prob_0856.java:49/decision-outcome-true/0/cfg/BRANCH/outcome-true	String.LeetCode/java/prob_0856.java:59/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:59/cfg/BRANCH/eval	EVAL	String.LeetCode/java/prob_0856.java	306	14	String.LeetCode/java/prob_0856.java:59	source
+EDGE	String.LeetCode/java/prob_0856.java:59/cfg/BRANCH/eval/edge/NORMAL/0	String.LeetCode/java/prob_0856.java:59/cfg/BRANCH/eval	String.LeetCode/java/prob_0856.java:31/cfg/BRANCH/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	String.LeetCode/java/prob_0856.java:65/cfg/BRANCH/return	RETURN	String.LeetCode/java/prob_0856.java	371	11	String.LeetCode/java/prob_0856.java:65	source
+EDGE	String.LeetCode/java/prob_0856.java:65/cfg/BRANCH/return/edge/RETURN/0	String.LeetCode/java/prob_0856.java:65/cfg/BRANCH/return	String.LeetCode/java/prob_0856.java:11/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	String.LeetCode/java/prob_0856.java:20/loop-decision	String.LeetCode/java/prob_0856.java:34/cfg/BRANCH/if	String.LeetCode/java/prob_0856.java:65/cfg/BRANCH/return	String.LeetCode/java/prob_0856.java:20/cfg/BRANCH/for
+DECISION_GROUP	String.LeetCode/java/prob_0856.java:34/decision	String.LeetCode/java/prob_0856.java:34/decision-outcome-true/0/cfg/BRANCH/outcome-true	String.LeetCode/java/prob_0856.java:34/decision-outcome-false/0/cfg/BRANCH/outcome-false	String.LeetCode/java/prob_0856.java:34/cfg/BRANCH/if
+DECISION_GROUP	String.LeetCode/java/prob_0856.java:49/decision	String.LeetCode/java/prob_0856.java:49/decision-outcome-true/0/cfg/BRANCH/outcome-true	String.LeetCode/java/prob_0856.java:49/decision-outcome-false/0/cfg/BRANCH/outcome-false	String.LeetCode/java/prob_0856.java:49/cfg/BRANCH/if

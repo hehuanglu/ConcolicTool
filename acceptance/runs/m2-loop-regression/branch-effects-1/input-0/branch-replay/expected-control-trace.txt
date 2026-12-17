@@ -1,3 +1,0 @@
-src/main/java/BranchControls.java:21/short-circuit/1=false
-src/main/java/BranchControls.java:20/short-circuit/1=false
-src/main/java/BranchControls.java:19=false

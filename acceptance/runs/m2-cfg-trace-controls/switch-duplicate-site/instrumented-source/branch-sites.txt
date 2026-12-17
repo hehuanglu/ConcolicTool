@@ -1,6 +1,0 @@
-scope=if,ternary,short-circuit,switch-selector;coverage=BRANCH;constant-controls-excluded;not-full-coverage
-src/main/java/CfgControls.java:18	src/main/java/CfgControls.java	179	1
-SWITCH_ALTERNATIVE	src/main/java/CfgControls.java:18/switch-case/0
-SWITCH_ALTERNATIVE	src/main/java/CfgControls.java:18/switch-case/1
-SWITCH_ALTERNATIVE	src/main/java/CfgControls.java:18/switch-case/2
-SWITCH_ALTERNATIVE	src/main/java/CfgControls.java:18/switch-case/0

@@ -1,3 +1,0 @@
-exit=0
-finished=true
-elapsedNanos=62807583

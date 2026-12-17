@@ -1,0 +1,1 @@
+{"schemaVersion":1,"roots":{"$outcome":{"type":"boolean","kind":"PRIMITIVE","bits":"0"},"LSearchCli;.startsAt(Ljava/lang/String;I)Z#offset#0#1":{"type":"int","kind":"PRIMITIVE","bits":"-1"},"LSearchCli;.startsAt(Ljava/lang/String;I)Z#text#0#0":{"type":"java.lang.String","kind":"REFERENCE","id":"pool:1"}},"nodes":{"pool:1":{"type":"java.lang.String","units":[]}}}

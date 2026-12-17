@@ -1,0 +1,2 @@
+src/main/java/CfgControls.java:199/mcdc-condition/0
+src/main/java/CfgControls.java:202/mcdc-condition/0

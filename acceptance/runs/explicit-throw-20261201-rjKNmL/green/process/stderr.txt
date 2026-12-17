@@ -1,0 +1,1 @@
+DGN-1 output-create diagnostic: /var/folders/75/6_tyjkx53z18r176lxlb7xv80000gn/T/junit9426010394479177878/junit3202330279845512135/run.diagnostic-23bafb69-ce79-4028-9086-cd138fcc47ba

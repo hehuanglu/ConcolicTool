@@ -1,0 +1,5 @@
+BOOLEAN_VALUE	src/main/java/BoundedQueue.java:51/boolean-value/0=false
+CONTROL	src/main/java/BoundedQueue.java:50=false
+BOOLEAN_VALUE	src/main/java/BoundedQueue.java:75/boolean-value/0=false
+CONTROL	src/main/java/BoundedQueue.java:74=false
+ARITHMETIC	src/main/java/BoundedQueue.java:71/operator/1/divisor-nonzero/0=false

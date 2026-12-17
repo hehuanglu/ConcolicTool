@@ -1,0 +1,16 @@
+src/main/java/NestedEvaluationOrder.java:12/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/NestedEvaluationOrder.java:13/expression-value/2/cfg/BRANCH/eval
+src/main/java/NestedEvaluationOrder.java:17/ternary-condition-value/0
+src/main/java/NestedEvaluationOrder.java:18
+src/main/java/NestedEvaluationOrder.java:19
+src/main/java/NestedEvaluationOrder.java:20
+src/main/java/NestedEvaluationOrder.java:17/cfg/BRANCH/ternary-condition
+src/main/java/NestedEvaluationOrder.java:17/ternary-condition-value/0
+src/main/java/NestedEvaluationOrder.java:13/expression-value/0/cfg/BRANCH/return
+src/main/java/NestedEvaluationOrder.java:14
+src/main/java/NestedEvaluationOrder.java:21
+src/main/java/NestedEvaluationOrder.java:12/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/NestedEvaluationOrder.java:18/boolean-value/0=true:(BOOL > [(INT32 var:LNestedEvaluationOrder;.returnedAssignment(I)I#x#0#0), (INT32 const:0)])
+src/main/java/NestedEvaluationOrder.java:17/ternary-condition-value/0/boolean-value/0=true:(BOOL > [(INT32 var:LNestedEvaluationOrder;.returnedAssignment(I)I#x#0#0), (INT32 const:0)])
+src/main/java/NestedEvaluationOrder.java:17/ternary-condition-value/0/boolean-value/0=true:(BOOL > [(INT32 var:LNestedEvaluationOrder;.returnedAssignment(I)I#x#0#0), (INT32 const:0)])
+src/main/java/NestedEvaluationOrder.java:17=true:(BOOL > [(INT32 var:LNestedEvaluationOrder;.returnedAssignment(I)I#x#0#0), (INT32 const:0)])

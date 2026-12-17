@@ -1,0 +1,425 @@
+{
+  "status": "11_REVIEWED_ALL_RETAINED_IN_SCOPE_WITH_IMPLEMENTATION_GAPS",
+  "summary": {
+    "IN_SCOPE": 63,
+    "OUT_OF_SCOPE_OTHER": 102,
+    "NON_ENTRY": 101,
+    "OUT_OF_SCOPE_LIST": 6
+  },
+  "rows": [
+    {
+      "declarationId": "Array.LeetCode/java/ApplyOperationstoanArray.java:38",
+      "stableId": "ed7f30b6178f38d98748468fa8263525555a65681c60ceda8e2e7f9aaf6b0d35",
+      "context": "INTEGRAL_ARRAY_ELEMENT_COMPOUND_INCREMENT",
+      "scopeDecision": "IN_SCOPE",
+      "implementation": "MISSING",
+      "compileReceipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/ed7f30b6178f38d98748468fa8263525555a65681c60ceda8e2e7f9aaf6b0d35/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/ed7f30b6178f38d98748468fa8263525555a65681c60ceda8e2e7f9aaf6b0d35/project/src/ApplyOperationstoanArray.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+        "startedEpoch": 1791119218.495769,
+        "durationSeconds": 1.629760980606079,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceSha256": "db36c95f547ad15a9cc8e619ea6255f478839c2b3b897c2e19290500e3c7a924",
+      "authority": {
+        "kind": "DELEGATED_TECHNICAL_REVIEW",
+        "delegation": {
+          "ledger": "FINAL_APPROVAL.md",
+          "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+          "timestamp": "2026-09-27T18:39:13.839Z",
+          "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a"
+        },
+        "reviewer": "assistant",
+        "reviewRevision": "m3-nl-context-review-v2",
+        "userReviewedEachOracle": false
+      }
+    },
+    {
+      "declarationId": "Array.TheAlgorithms/java/CatalanNumber.java:410",
+      "stableId": "cb867b0650bbb61fab0a75d1c1efec89c5bfd335476fee4af0592828ed1382dd",
+      "context": "INTEGRAL_ARRAY_ELEMENT_COMPOUND_INCREMENT",
+      "scopeDecision": "IN_SCOPE",
+      "implementation": "MISSING",
+      "compileReceipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/cb867b0650bbb61fab0a75d1c1efec89c5bfd335476fee4af0592828ed1382dd/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/cb867b0650bbb61fab0a75d1c1efec89c5bfd335476fee4af0592828ed1382dd/project/src/CatalanNumber.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+        "startedEpoch": 1791119220.134657,
+        "durationSeconds": 1.7814280986785889,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceSha256": "15f84a30056fbb8186e2b5b9dbfc2e355f5f6527e5dd04c0bc58b1c8d2cdbdfc",
+      "authority": {
+        "kind": "DELEGATED_TECHNICAL_REVIEW",
+        "delegation": {
+          "ledger": "FINAL_APPROVAL.md",
+          "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+          "timestamp": "2026-09-27T18:39:13.839Z",
+          "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a"
+        },
+        "reviewer": "assistant",
+        "reviewRevision": "m3-nl-context-review-v2",
+        "userReviewedEachOracle": false
+      }
+    },
+    {
+      "declarationId": "String.GeeksForGeeks/java/AlternativelyMergeTwoStrings.java:48",
+      "stableId": "02b4d401bb0410f8b021670d3110cc270f75e9afa75f7970a882118641ba9ece",
+      "context": "STRING_CONCAT_PLUS_ASSIGN",
+      "scopeDecision": "IN_SCOPE",
+      "implementation": "MISSING",
+      "compileReceipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/02b4d401bb0410f8b021670d3110cc270f75e9afa75f7970a882118641ba9ece/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/02b4d401bb0410f8b021670d3110cc270f75e9afa75f7970a882118641ba9ece/project/src/AlternativelyMergeTwoStrings.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+        "startedEpoch": 1791119221.919199,
+        "durationSeconds": 1.5163938999176025,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceSha256": "8424b3fece475b30a7d61f67cb7aad17aec4e77a8ac9dd0969a1393b6836e9e0",
+      "authority": {
+        "kind": "DELEGATED_TECHNICAL_REVIEW",
+        "delegation": {
+          "ledger": "FINAL_APPROVAL.md",
+          "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+          "timestamp": "2026-09-27T18:39:13.839Z",
+          "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a"
+        },
+        "reviewer": "assistant",
+        "reviewRevision": "m3-nl-context-review-v2",
+        "userReviewedEachOracle": false
+      }
+    },
+    {
+      "declarationId": "String.LeetCode/java/prob_0003.java:22",
+      "stableId": "48bc5a45765cd854191154c8e80552857e55c1549fc86bb8e19c424c792e0ad8",
+      "context": "INTEGRAL_ARRAY_ELEMENT_COMPOUND_INCREMENT",
+      "scopeDecision": "IN_SCOPE",
+      "implementation": "MISSING",
+      "compileReceipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/48bc5a45765cd854191154c8e80552857e55c1549fc86bb8e19c424c792e0ad8/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/48bc5a45765cd854191154c8e80552857e55c1549fc86bb8e19c424c792e0ad8/project/src/prob_0003.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+        "startedEpoch": 1791119223.438516,
+        "durationSeconds": 1.3037619590759277,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceSha256": "7e7c7043eb96191900074120cc61f428be1f78d938063a9545d7e15bdc084e78",
+      "authority": {
+        "kind": "DELEGATED_TECHNICAL_REVIEW",
+        "delegation": {
+          "ledger": "FINAL_APPROVAL.md",
+          "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+          "timestamp": "2026-09-27T18:39:13.839Z",
+          "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a"
+        },
+        "reviewer": "assistant",
+        "reviewRevision": "m3-nl-context-review-v2",
+        "userReviewedEachOracle": false
+      }
+    },
+    {
+      "declarationId": "String.LeetCode/java/prob_0242.java:22",
+      "stableId": "a166185df4a362e132091fbf68591ac55190570cd72c3c86afa030fe68318e03",
+      "context": "INTEGRAL_ARRAY_ELEMENT_COMPOUND_INCREMENT",
+      "scopeDecision": "IN_SCOPE",
+      "implementation": "MISSING",
+      "compileReceipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/a166185df4a362e132091fbf68591ac55190570cd72c3c86afa030fe68318e03/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/a166185df4a362e132091fbf68591ac55190570cd72c3c86afa030fe68318e03/project/src/prob_0242.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+        "startedEpoch": 1791119224.746078,
+        "durationSeconds": 2.0858659744262695,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceSha256": "23e965e08f1669416fb464e59541ecafeae5a7e256208e0c6b98c53f6a6e23ca",
+      "authority": {
+        "kind": "DELEGATED_TECHNICAL_REVIEW",
+        "delegation": {
+          "ledger": "FINAL_APPROVAL.md",
+          "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+          "timestamp": "2026-09-27T18:39:13.839Z",
+          "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a"
+        },
+        "reviewer": "assistant",
+        "reviewRevision": "m3-nl-context-review-v2",
+        "userReviewedEachOracle": false
+      }
+    },
+    {
+      "declarationId": "String.LeetCode/java/prob_0383.java:22",
+      "stableId": "d66de395e93004c2432177f1a1b063b027a5e6b0f6e6a0b4ce640b38bfd98565",
+      "context": "INTEGRAL_ARRAY_ELEMENT_COMPOUND_INCREMENT",
+      "scopeDecision": "IN_SCOPE",
+      "implementation": "MISSING",
+      "compileReceipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/d66de395e93004c2432177f1a1b063b027a5e6b0f6e6a0b4ce640b38bfd98565/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/d66de395e93004c2432177f1a1b063b027a5e6b0f6e6a0b4ce640b38bfd98565/project/src/prob_0383.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+        "startedEpoch": 1791119226.848634,
+        "durationSeconds": 1.156919002532959,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceSha256": "07f5ee5d4cf8d9f0fc6269243ff9c7143e0ec1cef0be6a9619c1b347304cb936",
+      "authority": {
+        "kind": "DELEGATED_TECHNICAL_REVIEW",
+        "delegation": {
+          "ledger": "FINAL_APPROVAL.md",
+          "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+          "timestamp": "2026-09-27T18:39:13.839Z",
+          "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a"
+        },
+        "reviewer": "assistant",
+        "reviewRevision": "m3-nl-context-review-v2",
+        "userReviewedEachOracle": false
+      }
+    },
+    {
+      "declarationId": "String.LeetCode/java/prob_0387.java:22",
+      "stableId": "6cbfe212fe3080b7e28c5b9ddca84e894c0e4864a3e5d9da864154877c571644",
+      "context": "INTEGRAL_ARRAY_ELEMENT_COMPOUND_INCREMENT",
+      "scopeDecision": "IN_SCOPE",
+      "implementation": "MISSING",
+      "compileReceipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/6cbfe212fe3080b7e28c5b9ddca84e894c0e4864a3e5d9da864154877c571644/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/6cbfe212fe3080b7e28c5b9ddca84e894c0e4864a3e5d9da864154877c571644/project/src/prob_0387.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+        "startedEpoch": 1791119228.009168,
+        "durationSeconds": 1.729065179824829,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceSha256": "a39847dc5a23b69a4c3e9f88636df304048e27fccdce474486dc8e67776b0f8b",
+      "authority": {
+        "kind": "DELEGATED_TECHNICAL_REVIEW",
+        "delegation": {
+          "ledger": "FINAL_APPROVAL.md",
+          "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+          "timestamp": "2026-09-27T18:39:13.839Z",
+          "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a"
+        },
+        "reviewer": "assistant",
+        "reviewRevision": "m3-nl-context-review-v2",
+        "userReviewedEachOracle": false
+      }
+    },
+    {
+      "declarationId": "String.LeetCode/java/prob_0389.java:22",
+      "stableId": "b1ab52b94f23f7206ef9683b217b89d1061b9a032a53592fb318a47aa16d8773",
+      "context": "INTEGRAL_ARRAY_ELEMENT_COMPOUND_INCREMENT",
+      "scopeDecision": "IN_SCOPE",
+      "implementation": "MISSING",
+      "compileReceipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/b1ab52b94f23f7206ef9683b217b89d1061b9a032a53592fb318a47aa16d8773/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/b1ab52b94f23f7206ef9683b217b89d1061b9a032a53592fb318a47aa16d8773/project/src/prob_0389.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+        "startedEpoch": 1791119229.7509031,
+        "durationSeconds": 1.2857379913330078,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceSha256": "ca74e4a74c00e6fa7ecb5533bb159829da4e772f4aff9a04958f6e3d3e457c6a",
+      "authority": {
+        "kind": "DELEGATED_TECHNICAL_REVIEW",
+        "delegation": {
+          "ledger": "FINAL_APPROVAL.md",
+          "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+          "timestamp": "2026-09-27T18:39:13.839Z",
+          "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a"
+        },
+        "reviewer": "assistant",
+        "reviewRevision": "m3-nl-context-review-v2",
+        "userReviewedEachOracle": false
+      }
+    },
+    {
+      "declarationId": "String.LeetCode/java/prob_0424.java:22",
+      "stableId": "2e22f29e3a700e1bd09c28c6b1adc9e4973e0a4c19237d57bd71c948a8cf4e7d",
+      "context": "INTEGRAL_ARRAY_ELEMENT_COMPOUND_INCREMENT",
+      "scopeDecision": "IN_SCOPE",
+      "implementation": "MISSING",
+      "compileReceipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/2e22f29e3a700e1bd09c28c6b1adc9e4973e0a4c19237d57bd71c948a8cf4e7d/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/2e22f29e3a700e1bd09c28c6b1adc9e4973e0a4c19237d57bd71c948a8cf4e7d/project/src/prob_0424.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+        "startedEpoch": 1791119231.039115,
+        "durationSeconds": 1.713136911392212,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceSha256": "7f3a884ce6dedd4e81dbb11ad0b021b1a389a1470cad51ecb972b4a6bfe5b5e9",
+      "authority": {
+        "kind": "DELEGATED_TECHNICAL_REVIEW",
+        "delegation": {
+          "ledger": "FINAL_APPROVAL.md",
+          "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+          "timestamp": "2026-09-27T18:39:13.839Z",
+          "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a"
+        },
+        "reviewer": "assistant",
+        "reviewRevision": "m3-nl-context-review-v2",
+        "userReviewedEachOracle": false
+      }
+    },
+    {
+      "declarationId": "String.TheAlgorithms/java/com/thealgorithms/strings/StringCompression.java:2000",
+      "stableId": "5b5a8d147c489d74442f19beb8c7da76b63162b25fcdf29414c4ee9e9a87da7c",
+      "context": "STRING_CONCAT_PLUS_ASSIGN",
+      "scopeDecision": "IN_SCOPE",
+      "implementation": "MISSING",
+      "compileReceipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/5b5a8d147c489d74442f19beb8c7da76b63162b25fcdf29414c4ee9e9a87da7c/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/5b5a8d147c489d74442f19beb8c7da76b63162b25fcdf29414c4ee9e9a87da7c/project/src/com/thealgorithms/strings/StringCompression.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+        "startedEpoch": 1791119232.7567701,
+        "durationSeconds": 1.6970269680023193,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceSha256": "16d4d13f6e7e692f1952552fb2df8b70d0280b8a38424484937419a5714be8f9",
+      "authority": {
+        "kind": "DELEGATED_TECHNICAL_REVIEW",
+        "delegation": {
+          "ledger": "FINAL_APPROVAL.md",
+          "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+          "timestamp": "2026-09-27T18:39:13.839Z",
+          "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a"
+        },
+        "reviewer": "assistant",
+        "reviewRevision": "m3-nl-context-review-v2",
+        "userReviewedEachOracle": false
+      }
+    },
+    {
+      "declarationId": "String.TheAlgorithms/java/com/thealgorithms/strings/ZAlgorithm.java:225",
+      "stableId": "b98a0a1b2afcdbddd49e5b2368ddf032497175480cef9a1004185b094a351ae3",
+      "context": "INTEGRAL_ARRAY_ELEMENT_COMPOUND_INCREMENT",
+      "scopeDecision": "IN_SCOPE",
+      "implementation": "MISSING",
+      "compileReceipt": {
+        "command": [
+          "javac",
+          "--release",
+          "11",
+          "-proc:none",
+          "-d",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/b98a0a1b2afcdbddd49e5b2368ddf032497175480cef9a1004185b094a351ae3/classes",
+          "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/b98a0a1b2afcdbddd49e5b2368ddf032497175480cef9a1004185b094a351ae3/project/src/com/thealgorithms/strings/ZAlgorithm.java"
+        ],
+        "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+        "startedEpoch": 1791119234.458318,
+        "durationSeconds": 1.5207271575927734,
+        "exitCode": 0,
+        "timedOut": false,
+        "interrupted": false
+      },
+      "sourceSha256": "d9cce58b190a088fe56d5dc468985b8fc6906ead0393cf75c8d96861f2b88c38",
+      "authority": {
+        "kind": "DELEGATED_TECHNICAL_REVIEW",
+        "delegation": {
+          "ledger": "FINAL_APPROVAL.md",
+          "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+          "timestamp": "2026-09-27T18:39:13.839Z",
+          "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a"
+        },
+        "reviewer": "assistant",
+        "reviewRevision": "m3-nl-context-review-v2",
+        "userReviewedEachOracle": false
+      }
+    }
+  ],
+  "references": {
+    "acceptance/M3_ARRAY_PLAN_20260928.md": "fc4b9e7333a9d9289f60980ff1ecbb27ed54379564f677a7f815bb98e508d853",
+    "acceptance/M3_STRING_SEQUENCE_PLAN_20260928.md": "98a8c7c89bd12102e823adc6706608740d41839c81cf943a5edea1d86ca75697",
+    "references/cache/2026-09-03-v3/jls-15.html": "70e6dc25c8a98ad88cec45ac5c8cb00d9c07fc95b5ac971f6d5c730af6624027",
+    "references/cache/2026-09-03-v3/jls-5.html": "359dca9c48418220d6af77c5564cfa9c1684590ff2b601f42c69d33f55da52cb"
+  },
+  "policy": "NO_BENCHMARK_REMOVAL_NO_NEW_BOUNDS_NO_RUNTIME_CERTIFICATION_NO_USER_APPROVAL_FABRICATION"
+}

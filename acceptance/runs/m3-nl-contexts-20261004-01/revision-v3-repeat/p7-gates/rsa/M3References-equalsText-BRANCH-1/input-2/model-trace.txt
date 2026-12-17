@@ -1,0 +1,9 @@
+src/main/java/M3References.java:287/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/M3References.java:288/cfg/BRANCH/return
+src/main/java/M3References.java:289
+src/main/java/M3References.java:290
+src/main/java/M3References.java:292/conversion/0
+src/main/java/M3References.java:292
+src/main/java/M3References.java:287/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/M3References.java:289/receiver-nonnull/0=true:(BOOL != [(INT32 var:LM3References;.equalsText(Ljava/lang/String;Ljava/lang/String;)Z#a#0#0), (INT32 const:0)])
+src/main/java/M3References.java:289/boolean-value/0=true:(BOOL & [(BOOL != [(INT32 var:LM3References;.equalsText(Ljava/lang/String;Ljava/lang/String;)Z#b#0#1), (INT32 const:0)]), (BOOL == [(STRING_SEQ ite [(BOOL == [(INT32 var:LM3References;.equalsText(Ljava/lang/String;Ljava/lang/String;)Z#a#0#0), (INT32 const:2)]), (STRING_SEQ var:LM3References;.equalsText(Ljava/lang/String;Ljava/lang/String;)Z/reference-pool/2/content), (STRING_SEQ ite [(BOOL == [(INT32 var:LM3References;.equalsText(Ljava/lang/String;Ljava/lang/String;)Z#a#0#0), (INT32 const:1)]), (STRING_SEQ var:LM3References;.equalsText(Ljava/lang/String;Ljava/lang/String;)Z/reference-pool/1/content), (STRING_SEQ seq-literal:)])]), (STRING_SEQ ite [(BOOL == [(INT32 var:LM3References;.equalsText(Ljava/lang/String;Ljava/lang/String;)Z#b#0#1), (INT32 const:2)]), (STRING_SEQ var:LM3References;.equalsText(Ljava/lang/String;Ljava/lang/String;)Z/reference-pool/2/content), (STRING_SEQ ite [(BOOL == [(INT32 var:LM3References;.equalsText(Ljava/lang/String;Ljava/lang/String;)Z#b#0#1), (INT32 const:1)]), (STRING_SEQ var:LM3References;.equalsText(Ljava/lang/String;Ljava/lang/String;)Z/reference-pool/1/content), (STRING_SEQ seq-literal:)])])])])

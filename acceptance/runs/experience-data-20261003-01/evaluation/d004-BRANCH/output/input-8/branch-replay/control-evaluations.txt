@@ -1,0 +1,6 @@
+0	Array.GeeksForGeeks/java/LinearSearch.java:18=true
+1	Array.GeeksForGeeks/java/LinearSearch.java:32=false
+2	Array.GeeksForGeeks/java/LinearSearch.java:18=true
+3	Array.GeeksForGeeks/java/LinearSearch.java:32=false
+4	Array.GeeksForGeeks/java/LinearSearch.java:18=true
+5	Array.GeeksForGeeks/java/LinearSearch.java:32=true

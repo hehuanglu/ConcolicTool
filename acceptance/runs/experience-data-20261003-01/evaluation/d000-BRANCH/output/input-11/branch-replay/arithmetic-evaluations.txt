@@ -1,0 +1,2 @@
+0	Array.GeeksForGeeks/java/BinarySearch.java:40/operator/1/divisor-nonzero/0=true
+1	Array.GeeksForGeeks/java/BinarySearch.java:40/operator/1/divisor-nonzero/0=true

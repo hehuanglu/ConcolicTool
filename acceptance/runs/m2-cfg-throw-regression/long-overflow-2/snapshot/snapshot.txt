@@ -1,4 +1,0 @@
-3aa62b5a156046402ccf852a1ff76b1a79c956ddb504dffa59a7a217c82cf45f
-java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
-root:src/main/java
-src/main/java/LongExpressions.java:918a3bc7e1680dc167498452eb03efa4df714fe694aad689a7d11c61a147baa9

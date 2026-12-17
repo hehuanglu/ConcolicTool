@@ -1,0 +1,4 @@
+a:int[]/REFERENCE=1
+i:int/INT32=6
+returnType=int
+outcome=0

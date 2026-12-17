@@ -1,0 +1,47 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< org.jcat:finaltool >-------------------------
+[INFO] Building finaltool 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finaltool ---
+[INFO] skip non existing resourceDirectory /tmp/jcat-array-foreach.hxiVhP/retry-build/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finaltool ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 53 source files with javac [debug release 11] to target/classes
+[INFO] /tmp/jcat-array-foreach.hxiVhP/retry-build/src/main/java/jcat/frontend/BranchInstrumentation.java: Some input files use or override a deprecated API.
+[INFO] /tmp/jcat-array-foreach.hxiVhP/retry-build/src/main/java/jcat/frontend/BranchInstrumentation.java: Recompile with -Xlint:deprecation for details.
+[INFO] /tmp/jcat-array-foreach.hxiVhP/retry-build/src/main/java/jcat/solver/Z3Solver.java: /tmp/jcat-array-foreach.hxiVhP/retry-build/src/main/java/jcat/solver/Z3Solver.java uses unchecked or unsafe operations.
+[INFO] /tmp/jcat-array-foreach.hxiVhP/retry-build/src/main/java/jcat/solver/Z3Solver.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ finaltool ---
+[INFO] Copying 1 resource from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ finaltool ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 61 source files with javac [debug release 11] to target/test-classes
+[INFO] /tmp/jcat-array-foreach.hxiVhP/retry-build/src/test/java/jcat/domain/ValueGraphCodecTest.java: /tmp/jcat-array-foreach.hxiVhP/retry-build/src/test/java/jcat/domain/ValueGraphCodecTest.java uses unchecked or unsafe operations.
+[INFO] /tmp/jcat-array-foreach.hxiVhP/retry-build/src/test/java/jcat/domain/ValueGraphCodecTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ finaltool ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running jcat.domain.ArithmeticTraceTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 90.514 s - in jcat.domain.ArithmeticTraceTest
+[INFO] Running jcat.domain.NullableStringConversionTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 56.826 s - in jcat.domain.NullableStringConversionTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:54 min
+[INFO] Finished at: 2026-12-01T17:49:33+07:00
+[INFO] ------------------------------------------------------------------------

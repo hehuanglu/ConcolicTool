@@ -1,0 +1,8 @@
+src/main/java/ChainedLabels.java:12/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/ChainedLabels.java:15/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/ChainedLabels.java:18/cfg/BRANCH/label/edge/NORMAL/0
+src/main/java/ChainedLabels.java:20/cfg/BRANCH/label/edge/NORMAL/0
+src/main/java/ChainedLabels.java:23/cfg/BRANCH/if/edge/TRUE/0
+src/main/java/ChainedLabels.java:23/decision-outcome-true/0/cfg/BRANCH/outcome-true/edge/NORMAL/0
+src/main/java/ChainedLabels.java:27/cfg/BRANCH/break/edge/BREAK/0
+src/main/java/ChainedLabels.java:33/cfg/BRANCH/return/edge/RETURN/0

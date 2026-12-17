@@ -1,0 +1,12 @@
+{
+  "jcat-semantic-change": {
+    "installedSha256": "a71feceb883cd26f92a09aa6da966b7ef202a2da0d24f5710bae919f82563a13",
+    "repoSha256": "a71feceb883cd26f92a09aa6da966b7ef202a2da0d24f5710bae919f82563a13",
+    "same": true
+  },
+  "jcat-evidence-validation": {
+    "installedSha256": "66271459accb330d7214287500029712864d2d5516e0c5d5b0053e0dd63ffec8",
+    "repoSha256": "66271459accb330d7214287500029712864d2d5516e0c5d5b0053e0dd63ffec8",
+    "same": true
+  }
+}

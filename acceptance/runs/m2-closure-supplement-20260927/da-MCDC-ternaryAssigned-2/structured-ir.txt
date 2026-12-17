@@ -1,0 +1,18 @@
+STMT src/main/java/DefiniteAssignment.java:72 block
+STMT src/main/java/DefiniteAssignment.java:73 block
+STMT src/main/java/DefiniteAssignment.java:75 declare
+EXPR src/main/java/DefiniteAssignment.java:75 INT32 declare LDefiniteAssignment;.ternaryAssigned(I)I#y 0 storage=int
+STMT src/main/java/DefiniteAssignment.java:77 return
+EXPR src/main/java/DefiniteAssignment.java:78 INT32 ?:  0 storage=int
+EXPR src/main/java/DefiniteAssignment.java:79 BOOL &&  0 storage=boolean
+EXPR src/main/java/DefiniteAssignment.java:80 BOOL >  0 storage=boolean
+EXPR src/main/java/DefiniteAssignment.java:81 INT32 variable LDefiniteAssignment;.ternaryAssigned(I)I#x#0#0 0 storage=int
+EXPR src/main/java/DefiniteAssignment.java:82 INT32 literal  0 storage=int
+EXPR src/main/java/DefiniteAssignment.java:83 BOOL >  0 storage=boolean
+EXPR src/main/java/DefiniteAssignment.java:85 INT32 assign LDefiniteAssignment;.ternaryAssigned(I)I#y 0 storage=int
+EXPR src/main/java/DefiniteAssignment.java:87 INT32 +  0 storage=int
+EXPR src/main/java/DefiniteAssignment.java:88 INT32 variable LDefiniteAssignment;.ternaryAssigned(I)I#x#0#0 0 storage=int
+EXPR src/main/java/DefiniteAssignment.java:89 INT32 literal  1 storage=int
+EXPR src/main/java/DefiniteAssignment.java:90 INT32 literal  1 storage=int
+EXPR src/main/java/DefiniteAssignment.java:91 INT32 variable LDefiniteAssignment;.ternaryAssigned(I)I#y 0 storage=int
+EXPR src/main/java/DefiniteAssignment.java:92 INT32 literal  0 storage=int

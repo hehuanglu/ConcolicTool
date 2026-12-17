@@ -1,0 +1,14 @@
+{
+  "id": "3e81259f9b664f7fb5e628ac9e1d55ef",
+  "filename": "addDigits.java",
+  "sha256": "3a9d7c901035b8a7e4f7f6964aee6bc1104fcf7a6443fe970a8991f9d92d86ee",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-bpp7scnm/upload-3e81259f9b664f7fb5e628ac9e1d55ef/upload/addDigits.java",
+  "methods": [
+    {
+      "signature": "addDigits.addDigits#addDigits(I)I",
+      "label": "addDigits.addDigits.addDigits(int) → int",
+      "limitation": ""
+    }
+  ],
+  "diagnostics": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "f2224c996af048bcbf96099a106b3681",
+  "filename": "Coprimes.java",
+  "sha256": "7cd4e501c1342d90ca3ec0ec5ba98933c4efad65ee99f4698037cd25c85411aa",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-6cn5f2s4/upload-f2224c996af048bcbf96099a106b3681/upload/Coprimes.java",
+  "methods": [
+    {
+      "signature": "mathematics.Coprimes#getNumberOfCoprimes(J)J",
+      "label": "mathematics.Coprimes.getNumberOfCoprimes(long) → long",
+      "limitation": ""
+    }
+  ],
+  "diagnostics": []
+}

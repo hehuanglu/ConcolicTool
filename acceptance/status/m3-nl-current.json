@@ -1,0 +1,825 @@
+{
+  "schemaVersion": 1,
+  "revision": "m3-nl-current-v6-bounds",
+  "authoritativeReport": "acceptance/M3_NL_BOUNDS_CHANGE_20261006.md",
+  "scopeMatrix": "acceptance/runs/m3-nl-p6-p7-20261004-01/context-final/operation-matrix.json",
+  "scopeLedger": "acceptance/runs/m3-nl-p6-p7-20261004-01/context-final/scope-ledger-v3.json",
+  "authority": {
+    "kind": "DELEGATED_TECHNICAL_REVIEW",
+    "delegation": {
+      "ledger": "FINAL_APPROVAL.md",
+      "location": "/Users/hahoangloc/.codex/sessions/2026/09/28/rollout-2026-09-28T01-36-48-01a0e427-cca8-7761-9a2e-afa45ae59476.jsonl:76",
+      "timestamp": "2026-09-27T18:39:13.839Z",
+      "messageId": "msg_01a0e42a-03ae-7230-96c8-ca8f80d1881a"
+    },
+    "reviewer": "assistant",
+    "reviewRevision": "m3-nl-bounds-v1",
+    "userReviewedEachOracle": false,
+    "boundsDelegation": {
+      "timestamp": "2026-10-05T09:39:39.088Z",
+      "location": "/Users/hahoangloc/.codex/sessions/2026/10/05/rollout-2026-10-05T16-39-29-01a10b6e-bcfc-79c0-842f-4592d1d7b4e2.jsonl:12",
+      "messageId": "msg_01a10b6e-e3cf-7443-9873-ef28f39d800c",
+      "quoteSidecar": "acceptance/runs/m3-nl-bounds-20261005-01/authority.json"
+    }
+  },
+  "latestEligibleBuild": {
+    "path": "acceptance/runs/experience-data-20261003-01/final-full-v2",
+    "sourceInventorySha256": "22e0c643b4bdd3657ef889f313299f42902163c747faea88f0ccf6e2907ba06f",
+    "sourceFilesMatched": 83,
+    "savedGateSummary": "acceptance/runs/experience-data-20261003-01/final-gate-eligible-summary.json",
+    "savedGateSummarySha256": "fac12c3ca9c1e0d54d8c219256272f6f812d43cc230445c611aa62369a0e81bd",
+    "interpretation": "Historical frozen eligible build only. Current product source differs; not eligible for current revision.",
+    "verifiedInterval": "P0_P2_BEFORE_P3_P5_SOURCE_CHANGE"
+  },
+  "labels": {
+    "M3_NL_READY": "PENDING",
+    "M3_FULL": "M3_FULL_PENDING_LIST",
+    "DATA_TECHNICALLY_CLEAN": "PENDING",
+    "COVERAGE_TARGET_READY": "PENDING"
+  },
+  "capabilities": [
+    {
+      "type": "primitive",
+      "operation": "M2 integral/boolean/char + recursive CFG",
+      "contexts": "M2 reviewed profiles",
+      "status": "TECHNICAL_GATE_EVIDENCE_SAVED",
+      "validationInterval": "CURRENT_BOUNDS_FULL_UNFILTERED_JUNIT;ALL_CONFIGURED_PROFILES_AND11_CONTEXTS_ATTEMPTED;TECHNICAL_GATE_BLOCKED",
+      "stageEvidence": {
+        "process": "UNFILTERED_JUNIT267_PASS;PROFILE_GATE_SCOPED_PROFILE_GATES_PASS;CONTEXT_CLOSURE_BLOCKED",
+        "solver": "SOURCE_QUERY29_SEMANTIC_PASS4_WALL_EXCEEDANCES_PARTIAL;RAW_PROFILE_STATUS_INVENTORY",
+        "materialization": "PROFILE_RAW_STAGE_INVENTORY",
+        "driver": "COMPLETED_REPLAYS_SEPARATE;RESOURCE_OBSERVATION_DEBT_OPEN",
+        "oracle": "INDEPENDENT_JAVA11_29_SIX_SOURCE_WITNESSES_PASS;GENERAL_ENCODING_AND_SCOPE_CLOSURE_UNPROVED"
+      }
+    },
+    {
+      "type": "reference",
+      "operation": "typed null/alias graph; runtime/source/JSON codec",
+      "contexts": "known input references and scoped derived identity guards",
+      "status": "TECHNICAL_GATE_EVIDENCE_SAVED",
+      "validationInterval": "CURRENT_BOUNDS_FULL_UNFILTERED_JUNIT;ALL_CONFIGURED_PROFILES_AND11_CONTEXTS_ATTEMPTED;TECHNICAL_GATE_BLOCKED",
+      "stageEvidence": {
+        "process": "UNFILTERED_JUNIT267_PASS;PROFILE_GATE_SCOPED_PROFILE_GATES_PASS;CONTEXT_CLOSURE_BLOCKED",
+        "solver": "SOURCE_QUERY29_SEMANTIC_PASS4_WALL_EXCEEDANCES_PARTIAL;RAW_PROFILE_STATUS_INVENTORY",
+        "materialization": "PROFILE_RAW_STAGE_INVENTORY",
+        "driver": "COMPLETED_REPLAYS_SEPARATE;RESOURCE_OBSERVATION_DEBT_OPEN",
+        "oracle": "INDEPENDENT_JAVA11_29_SIX_SOURCE_WITNESSES_PASS;GENERAL_ENCODING_AND_SCOPE_CLOSURE_UNPROVED"
+      }
+    },
+    {
+      "type": "java.lang.String",
+      "signatures": [
+        "length()I",
+        "charAt(I)C",
+        "substring(II)Ljava/lang/String;",
+        "equals(Ljava/lang/Object;)Z",
+        "isEmpty()Z",
+        "substring(I)Ljava/lang/String;"
+      ],
+      "contexts": "UTF-16; nullable input alias; exact invocation; derived identity guarded",
+      "status": "SCOPED_DEFECT_FIXED_FULL_PROFILE_EVIDENCE_SAVED;NO_GENERAL_CONCAT_CLAIM",
+      "validationInterval": "CURRENT_BOUNDS_FULL_UNFILTERED_JUNIT;ALL_CONFIGURED_PROFILES_AND11_CONTEXTS_ATTEMPTED;TECHNICAL_GATE_BLOCKED",
+      "stageEvidence": {
+        "process": "UNFILTERED_JUNIT267_PASS;PROFILE_GATE_SCOPED_PROFILE_GATES_PASS;CONTEXT_CLOSURE_BLOCKED",
+        "solver": "SOURCE_QUERY29_SEMANTIC_PASS4_WALL_EXCEEDANCES_PARTIAL;RAW_PROFILE_STATUS_INVENTORY",
+        "materialization": "PROFILE_RAW_STAGE_INVENTORY",
+        "driver": "COMPLETED_REPLAYS_SEPARATE;RESOURCE_OBSERVATION_DEBT_OPEN",
+        "oracle": "INDEPENDENT_JAVA11_29_SIX_SOURCE_WITNESSES_PASS;GENERAL_ENCODING_AND_SCOPE_CLOSURE_UNPROVED"
+      }
+    },
+    {
+      "type": "byte[]/short[]/char[]/int[]/long[]",
+      "operation": "1D allocation/length/read/simple write/initializer/alias/equality",
+      "contexts": "typed integral promotion; null/bounds exceptions; pre/post-state",
+      "status": "TECHNICAL_GATE_EVIDENCE_SAVED",
+      "validationInterval": "CURRENT_BOUNDS_FULL_UNFILTERED_JUNIT;ALL_CONFIGURED_PROFILES_AND11_CONTEXTS_ATTEMPTED;TECHNICAL_GATE_BLOCKED",
+      "stageEvidence": {
+        "process": "UNFILTERED_JUNIT267_PASS;PROFILE_GATE_SCOPED_PROFILE_GATES_PASS;CONTEXT_CLOSURE_BLOCKED",
+        "solver": "SOURCE_QUERY29_SEMANTIC_PASS4_WALL_EXCEEDANCES_PARTIAL;RAW_PROFILE_STATUS_INVENTORY",
+        "materialization": "PROFILE_RAW_STAGE_INVENTORY",
+        "driver": "COMPLETED_REPLAYS_SEPARATE;RESOURCE_OBSERVATION_DEBT_OPEN",
+        "oracle": "INDEPENDENT_JAVA11_29_SIX_SOURCE_WITNESSES_PASS;GENERAL_ENCODING_AND_SCOPE_CLOSURE_UNPROVED"
+      }
+    },
+    {
+      "type": "integral arrays",
+      "operation": "element compound assignment and prefix/postfix increments",
+      "status": "IMPLEMENTED_FOCUSED_JAVA11_ORACLE_VALIDATED;FULL_CONTEXT_CLOSURE_PARTIAL",
+      "candidate": "All11 contexts retained;29 six-source concrete Java witnesses complete;29/29 source-pinned semantic SAT/decode witnesses complete;4 measured wall exceedances PARTIAL and8 initial cutoffs retained. Full generated-context completion not proved.",
+      "validationInterval": "CURRENT_BOUNDS_FULL_UNFILTERED_JUNIT;ALL_CONFIGURED_PROFILES_AND11_CONTEXTS_ATTEMPTED;TECHNICAL_GATE_BLOCKED",
+      "stageEvidence": {
+        "process": "UNFILTERED_JUNIT267_PASS;PROFILE_GATE_SCOPED_PROFILE_GATES_PASS;CONTEXT_CLOSURE_BLOCKED",
+        "solver": "SOURCE_QUERY29_SEMANTIC_PASS4_WALL_EXCEEDANCES_PARTIAL;RAW_PROFILE_STATUS_INVENTORY",
+        "materialization": "TYPED_GRAPH_CHECKS_RECORDED",
+        "driver": "COMPLETED_REPLAYS_SEPARATE;RESOURCE_OBSERVATION_DEBT_OPEN",
+        "oracle": "INDEPENDENT_JAVA11_29_SIX_SOURCE_WITNESSES_PASS;GENERAL_ENCODING_AND_SCOPE_CLOSURE_UNPROVED"
+      }
+    },
+    {
+      "type": "java.lang.String",
+      "operation": "concatenation / +=",
+      "status": "IMPLEMENTED_FOCUSED_JAVA11_ORACLE_VALIDATED;FULL_CONTEXT_CLOSURE_PARTIAL",
+      "candidate": "All11 contexts retained;29 six-source concrete Java witnesses complete;29/29 source-pinned semantic SAT/decode witnesses complete;4 measured wall exceedances PARTIAL and8 initial cutoffs retained. Full generated-context completion not proved.",
+      "validationInterval": "CURRENT_BOUNDS_FULL_UNFILTERED_JUNIT;ALL_CONFIGURED_PROFILES_AND11_CONTEXTS_ATTEMPTED;TECHNICAL_GATE_BLOCKED",
+      "stageEvidence": {
+        "process": "UNFILTERED_JUNIT267_PASS;PROFILE_GATE_SCOPED_PROFILE_GATES_PASS;CONTEXT_CLOSURE_BLOCKED",
+        "solver": "SOURCE_QUERY29_SEMANTIC_PASS4_WALL_EXCEEDANCES_PARTIAL;RAW_PROFILE_STATUS_INVENTORY",
+        "materialization": "TYPED_GRAPH_CHECKS_RECORDED",
+        "driver": "COMPLETED_REPLAYS_SEPARATE;RESOURCE_OBSERVATION_DEBT_OPEN",
+        "oracle": "INDEPENDENT_JAVA11_29_SIX_SOURCE_WITNESSES_PASS;GENERAL_ENCODING_AND_SCOPE_CLOSURE_UNPROVED"
+      }
+    },
+    {
+      "type": "Integer/Boolean/Character/Math",
+      "signatures": {
+        "java.lang.Integer": [
+          "valueOf(I)Ljava/lang/Integer;",
+          "intValue()I",
+          "byteValue()B",
+          "shortValue()S",
+          "longValue()J",
+          "equals(Ljava/lang/Object;)Z",
+          "compare(II)I"
+        ],
+        "java.lang.Boolean": [
+          "valueOf(Z)Ljava/lang/Boolean;",
+          "booleanValue()Z",
+          "equals(Ljava/lang/Object;)Z",
+          "compare(ZZ)I"
+        ],
+        "java.lang.Character": [
+          "valueOf(C)Ljava/lang/Character;",
+          "charValue()C",
+          "equals(Ljava/lang/Object;)Z",
+          "compare(CC)I"
+        ],
+        "java.lang.Math": [
+          "abs(I)I",
+          "abs(J)J",
+          "min(II)I",
+          "min(JJ)J",
+          "max(II)I",
+          "max(JJ)J",
+          "addExact(II)I",
+          "addExact(JJ)J",
+          "subtractExact(II)I",
+          "subtractExact(JJ)J",
+          "multiplyExact(II)I",
+          "multiplyExact(JJ)J"
+        ]
+      },
+      "contexts": [
+        {
+          "context": "parameters",
+          "decision": "typed wrapper input/null/alias; general Object rejected"
+        },
+        {
+          "context": "local initialization",
+          "decision": "identity-preserving reference or exact primitive boxing"
+        },
+        {
+          "context": "assignment",
+          "decision": "same as initialization; rebinding keeps original caller root"
+        },
+        {
+          "context": "returns",
+          "decision": "input alias or scoped boxing; unproven derived identities guarded"
+        },
+        {
+          "context": "conditional",
+          "decision": "JDT Java11 result type; selected branch converted exactly once"
+        },
+        {
+          "context": "primitive expression",
+          "decision": "unbox before later operands; numeric promotion or Bool"
+        },
+        {
+          "context": "invocation argument",
+          "decision": "resolved parameter conversions in evaluation order"
+        },
+        {
+          "context": "equals Object argument",
+          "decision": "scoped wrapper/String/array/List/null or boxed scoped primitive only"
+        },
+        {
+          "context": "primitive cast",
+          "decision": "unbox then primitive narrowing/widening"
+        },
+        {
+          "context": "wrapper cast",
+          "decision": "explicit UNSUPPORTED"
+        },
+        {
+          "context": "boxed increment/compound",
+          "decision": "explicit UNSUPPORTED"
+        },
+        {
+          "context": "switch wrapper selector",
+          "decision": "explicit UNSUPPORTED"
+        },
+        {
+          "context": "primitive array initializer/write/index/length",
+          "decision": "shared unboxing before primitive carrier conversion; existing array kinds/bounds only"
+        },
+        {
+          "context": "constant narrowing plus Character boxing",
+          "decision": "Java11 assignment context only, validated source; invocation narrowing excluded"
+        }
+      ],
+      "identity": {
+        "input": "fresh constructor materialization per graph ID with supported alias roots",
+        "derived": "Boolean all, Integer -128..127, Character 0..127 cache IDs; outside guard reference equality and escaping identity; payload operations supported"
+      },
+      "status": "TECHNICAL_GATE_EVIDENCE_SAVED",
+      "validationInterval": "CURRENT_BOUNDS_FULL_UNFILTERED_JUNIT;ALL_CONFIGURED_PROFILES_AND11_CONTEXTS_ATTEMPTED;TECHNICAL_GATE_BLOCKED",
+      "stageEvidence": {
+        "process": "UNFILTERED_JUNIT267_PASS;PROFILE_GATE_SCOPED_PROFILE_GATES_PASS;CONTEXT_CLOSURE_BLOCKED",
+        "solver": "SOURCE_QUERY29_SEMANTIC_PASS4_WALL_EXCEEDANCES_PARTIAL;RAW_PROFILE_STATUS_INVENTORY",
+        "materialization": "PROFILE_RAW_STAGE_INVENTORY",
+        "driver": "COMPLETED_REPLAYS_SEPARATE;RESOURCE_OBSERVATION_DEBT_OPEN",
+        "oracle": "INDEPENDENT_JAVA11_29_SIX_SOURCE_WITNESSES_PASS;GENERAL_ENCODING_AND_SCOPE_CLOSURE_UNPROVED"
+      }
+    },
+    {
+      "type": "constants",
+      "operation": "resolved static primitive compile-time constants",
+      "contexts": "type/static-import/implicit qualification; expression qualification guarded",
+      "status": "TECHNICAL_GATE_EVIDENCE_SAVED",
+      "validationInterval": "CURRENT_BOUNDS_FULL_UNFILTERED_JUNIT;ALL_CONFIGURED_PROFILES_AND11_CONTEXTS_ATTEMPTED;TECHNICAL_GATE_BLOCKED",
+      "stageEvidence": {
+        "process": "UNFILTERED_JUNIT267_PASS;PROFILE_GATE_SCOPED_PROFILE_GATES_PASS;CONTEXT_CLOSURE_BLOCKED",
+        "solver": "SOURCE_QUERY29_SEMANTIC_PASS4_WALL_EXCEEDANCES_PARTIAL;RAW_PROFILE_STATUS_INVENTORY",
+        "materialization": "PROFILE_RAW_STAGE_INVENTORY",
+        "driver": "COMPLETED_REPLAYS_SEPARATE;RESOURCE_OBSERVATION_DEBT_OPEN",
+        "oracle": "INDEPENDENT_JAVA11_29_SIX_SOURCE_WITNESSES_PASS;GENERAL_ENCODING_AND_SCOPE_CLOSURE_UNPROVED"
+      }
+    },
+    {
+      "type": "bounds",
+      "operation": "separate generated input/internal integral heap/post-state transport",
+      "contexts": "six exact binding+source-SHA policies",
+      "status": "DELEGATED_CONTRACT_IMPLEMENTED_FULL_JUNIT_PASS;TECHNICAL_GATE_BLOCKED",
+      "contract": "acceptance/runs/m3-nl-bounds-20261005-01/CONTRACT.md",
+      "inputArray": 8,
+      "stringUTF16": 16,
+      "postIntegralArray": 128,
+      "internal": "128/1 for longest;26/1 for other five;source-specific16/17/26 loops;defaults retained"
+    }
+  ],
+  "packages": {
+    "P3": "FULL_UNFILTERED_AND_CONFIGURED_PROFILE_EVIDENCE_SAVED;NO_DATA_CLOSURE",
+    "P4": "PARTIAL;HISTORICAL2028_ASSIGNMENTS1260_JOINS37_MISSING;608_SEEDS_SEPARATE607_VALID;CURRENT_LINKAGE_IN_STAGE_VERDICTS;DGN_PARTIAL",
+    "P5": "SCOPED_FIX_FULL_PROFILE_EVIDENCE;D110_SERIAL_FEEDBACK;RESOURCE_DEBT_OPEN",
+    "P6": "SPLIT_REJECTED;PREPARED_EXTERNAL_PROTOTYPE210_MATCHED10_MISSING_NOT_INTEGRATED;RESOURCE_DEBT_OPEN",
+    "P0_CONTEXTS": "ALL11_RETAINED;SIX_SOURCE_BOUNDS_IMPLEMENTED;29_JAVA_WITNESSES_PASS;29_QUERY_WITNESSES_SEMANTIC_PASS4_WALL_EXCEEDANCES_PARTIAL",
+    "P7": "PROFILE_GATE_SCOPED_PROFILE_GATES_PASS;CONTEXT_RESOURCE_REPEATS_DGN_PRESERVATION_BLOCKED;NO_FREEZE_CAMPAIGN"
+  },
+  "openTasks": [
+    {
+      "id": "NL-CRLF_CHECKER",
+      "package": "P2",
+      "count": 8,
+      "historicalAttempts": [
+        "d000-BRANCH",
+        "d000-MCDC",
+        "d003-BRANCH",
+        "d003-MCDC",
+        "d004-BRANCH",
+        "d004-MCDC",
+        "d005-BRANCH",
+        "d005-MCDC"
+      ],
+      "status": "VERIFIED_CHECKER_REPAIR",
+      "newValidation": "acceptance/runs/m3-nl-p0-p2-20261004-01/crlf-revalidation/summary.json",
+      "historicalStatus": "ERROR_UNCHANGED"
+    },
+    {
+      "id": "NL-SOLVER_UNKNOWN",
+      "package": "P8",
+      "count": 2,
+      "historicalAttempts": [
+        "d040-BRANCH",
+        "d116-BRANCH"
+      ],
+      "status": "OPEN"
+    },
+    {
+      "id": "NL-REPLAY_COMPILE_UNFINISHED",
+      "package": "P6",
+      "count": 17,
+      "historicalAttempts": [
+        "d040-MCDC",
+        "d066-BRANCH",
+        "d066-MCDC",
+        "d100-BRANCH",
+        "d100-MCDC",
+        "d108-BRANCH",
+        "d108-MCDC",
+        "d116-MCDC",
+        "d128-BRANCH",
+        "d128-MCDC",
+        "d140-BRANCH",
+        "d140-MCDC",
+        "d141-BRANCH",
+        "d141-MCDC",
+        "d142-BRANCH",
+        "d142-MCDC",
+        "d146-BRANCH"
+      ],
+      "status": "OPEN"
+    },
+    {
+      "id": "NL-MISSING_TYPED_OBSERVATION",
+      "package": "P3",
+      "count": 2,
+      "historicalAttempts": [
+        "d064-BRANCH",
+        "d064-MCDC"
+      ],
+      "status": "SCOPED_FIX_VALIDATED;HISTORICAL_FAILURE_RETAINED",
+      "newValidation": "acceptance/runs/m3-nl-p3-p5-20261004-01/handoff-final.json"
+    },
+    {
+      "id": "NL-PREFIX_MISMATCH",
+      "package": "P5",
+      "count": 4,
+      "historicalAttempts": [
+        "d110-BRANCH",
+        "d110-MCDC",
+        "d133-BRANCH",
+        "d133-MCDC"
+      ],
+      "status": "SCOPED_PREFIX_FIX_VALIDATED;D110_SERIAL_FEEDBACK;RESIDUAL_RESOURCE_DEBT_OPEN",
+      "newValidation": "acceptance/runs/m3-nl-p6-p7-20261004-01/isolated-d110-repeat-assessment.json"
+    },
+    {
+      "id": "NL-SCOPE-CONTEXTS",
+      "package": "P1/P7",
+      "status": "BOUND_CONTRACT_IMPLEMENTED;GENERATED_QUERY_RESOURCE_COMPLETION_OPEN",
+      "dependsOn": [
+        "source-query equivalence and missing-path proof",
+        "clean full technical gates",
+        "DGN source/model/Java linkage"
+      ]
+    }
+  ],
+  "nextOrder": [
+    "Complete remaining source-query/false-UNSAT/rejected-candidate proof and characterize wall-vs-timeout discrepancies without changing oracle/goals",
+    "Repair missing compile/replay observations and keep every failed attempt; integrate prepared driver only after matched full-job evidence",
+    "Complete remaining actual emitter-specific triples and source/query/false-UNSAT/rejected-candidate proof",
+    "Rerun full exact-build gates after any product change",
+    "Pin manifest/source/goals and evaluate all63 entries/126 modes only when prerequisites pass"
+  ],
+  "noMilestoneAcceptance": true,
+  "authoritySidecar": "acceptance/runs/m3-nl-p0-p2-20261004-01/contract-v3/review-authority-sidecar-v1.json",
+  "authoritySchema": "acceptance/status/m3-review-authority-sidecar-v1.schema.json",
+  "checkerIdentity": {
+    "acceptance/harness/BoundedFailureCapture.java": "9053a37733c6fbbc5fba63e630d1e47eb3dd6540e9e56debecf102cdb9763a90",
+    "acceptance/harness/ExperienceConstantGoalProof.java": "8334c4980bfc6f5b87281e50ce28f947bad09d2e601c8d4e206580fd6434d774",
+    "acceptance/harness/ExperienceFreeze.java": "6bfc8b534425dade16ddf47115a3e4cc814c2c5de72c11ec60a1bfc14645ea8b",
+    "acceptance/harness/ExperienceInventory.java": "33ccf0e84431be0e207c59d9fe35a277fabe65e306224988307c5286f5bc343a",
+    "acceptance/harness/ExperienceJava11Oracle.java": "1f58849e21d9be6622918724bb7e5e781ea956a7fd9efb2f3450eb953ddc6162",
+    "acceptance/harness/ExperienceReceiverAudit.java": "233a474aa4c9e62308b8266fc1dd37c49a8db7cf7355df80e9069bca51227659",
+    "acceptance/harness/FocusedJUnit.java": "5d1b718e59e2a82708e2557afc26c146c2ccfed81d550e5e328cfc19baaa0ee2",
+    "acceptance/harness/GraphCheckpointWitness.java": "34e600fb11820832564ecb29305aeebf1889f32eb4d440e210fe8ddd59982077",
+    "acceptance/harness/NlContextWitness.java": "1cd78c9c66c96e6d9baaf677c1b49520e46c7e8541614ef5fa5b3747bf7eeeca",
+    "acceptance/harness/NlCountedWitness.java": "326ba76c7b9fdc85c022dcf75c4e6d9e2f3d8f34d770ade4d0d10d466efe63d6",
+    "acceptance/harness/ReferenceCheckpointWitness.java": "a5b03fefc8d9baf45c715512a494bc3e809e775c4a6ce90512dfdeec0bff54db",
+    "acceptance/harness/SourceWitness.java": "b545a5238bf92c0c698cf7134d775ca9c115d085cc6049bd17f4391fa8e4033d",
+    "acceptance/harness/WrapperGraphWitness.java": "7844f3f505f36d32c0d9513ac31d77bfc1fb9a24155cfcabff051a8577977501",
+    "acceptance/harness/audit_m2_workflow.py": "9ad3248fdcc65b124179c3b1cb7bc479b3233ec9dccd98a02d1b3463407a6134",
+    "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+    "acceptance/harness/check_cfg_run.py": "815f7022c1de841af06d7a68ea2cfe08cfe056eb0c935fa87a7fb8804a12775a",
+    "acceptance/harness/check_cfg_stage.py": "cab1439a306ab918c4c1a4736b67ddaab593f64e1e54c58f25933cf0f0f596ed",
+    "acceptance/harness/checkpoint_array_baseline.py": "11ff836643d7fbe81513046de28084e29fbf078e645539d9eb1a62b80054fb49",
+    "acceptance/harness/checkpoint_bounded_oracle.py": "b21c4cbfe82f9284d04fbbeeac55ab6476bc4845731a2341f12f59f9877566c2",
+    "acceptance/harness/checkpoint_controls.py": "73382a450846dbe2febdae5a08fb46594573b77981500ab51bc780722e6e12a4",
+    "acceptance/harness/checkpoint_graph_witness.py": "9561b24c4a12460309e6e5adca2f4be831f8bb66217dfa79a292a91ee715cce4",
+    "acceptance/harness/checkpoint_reference_witness.py": "bdfe457b6d371188af745876ae59f38489f7702ae1746b4a2539e6e66cecf791",
+    "acceptance/harness/checkpoint_session.py": "1223a4256bf2a1f6704bb05e8c02da2150db63021e9e2faa02e81eb29f957a87",
+    "acceptance/harness/checkpoint_source_witness.py": "451d422136b3859c3640e4bbcdf98af8e0e43778dd6d06e5b2ba1bb1ce4955b3",
+    "acceptance/harness/checkpoint_validate.py": "60596fe0e0dabd921335560258ce792a7bf1f7036037d52591c207b6e8455929",
+    "acceptance/harness/compare_m3_int_array.py": "9eb7e36f983c20e78069747d41014658a37ab726bcf2ba8105efddc40b211e1b",
+    "acceptance/harness/diagnostic_packet.py": "b07759782e8366de29ab30395be9f08f4670a9944e35d3d10922f89b6779c82c",
+    "acceptance/harness/experience_bounded_gate.py": "ee34d214b204c5d983a821671d17cdbf5ef03821ec0ad5220abef4b65b7ee182",
+    "acceptance/harness/experience_constant_dispositions.py": "3387f7cf23f9bf645170e02c10cd1d6abcb2874fedfe47c59565f3314f2f3b1b",
+    "acceptance/harness/experience_evaluate.py": "086f192722af21610200a2bfdc2ed39fae70a4ada7d6aa8d6e2aafcabcfa8ed8",
+    "acceptance/harness/experience_frontend.py": "c28c63ccdbc69e8ab1f0dabea51c7eec0f476ab2c2bc523b720875383fc8a937",
+    "acceptance/harness/experience_gates.py": "9d2563d6bd8be3483d1fae6171a675dc889582524fe0b91646c925d7de0e5ed8",
+    "acceptance/harness/experience_matrix.py": "6a08f4ab712d5321cf413144f5f60e8069fea0935a19a7d1e807453139607a76",
+    "acceptance/harness/experience_matrix_finalize.py": "fb8c3e5d4ca9b01bde713510ddfe2b3facf4c32d4f8f23e91a06d02483735ab3",
+    "acceptance/harness/experience_new_api_validation.py": "0169b9e7606e0c1508076819a4ccd3c7107c414a260387b81110df92f101a398",
+    "acceptance/harness/experience_receiver_audit.py": "db83de31db4f923cd46fd752e6082b9374b9d24fbf7b78fa5b05d24ab52b388c",
+    "acceptance/harness/experience_report.py": "49c5866ab9a896b79ff0f7e4fb952d4b297c26fa39a9092c29bcc49bd5188b7d",
+    "acceptance/harness/experience_session.py": "6bf264b5d01f8f98f22acff592dd3ee46608995c1ab4eb579a7708a79667d3cd",
+    "acceptance/harness/finalize_cfg.py": "7935fce33b449348e2d3fabf4a81b682ef4f4a5a227d80d84168e5779d6c1feb",
+    "acceptance/harness/goal_witness.py": "ab0be85a1839bd41685fca2042d925727f02c318c5ff396c1676a3ea1ecd2594",
+    "acceptance/harness/m2_bounded_source_oracle.py": "e5cac700ab799a809ba64828a53cfb26f939cae59ed93f52ad6d2596efcb2039",
+    "acceptance/harness/m2_closure_finish.py": "8fa6fae57b608e2af2bd9021f7f92626ec5980d437e8790ae5e1b667c6dd81f4",
+    "acceptance/harness/m2_closure_goldens.py": "d6a915bc60d226bd7714a4c88d26cd167964bd43c779abff43e6e341cd4c9fa8",
+    "acceptance/harness/m2_closure_oracle.py": "9f64a9ee2440dc3113266ac941bdb00bc5d8437dd70699971994b09ccf4dd78f",
+    "acceptance/harness/m2_closure_session.py": "be51132f8c88fec0a9643bfcaaea42015f8ab722d9e9531f8255c6f311afba3f",
+    "acceptance/harness/m2_closure_supplement.py": "790ec6df3f03a60cc6a54cd1eae68a9df2184aaa2b745f4d4f10c315da83ee24",
+    "acceptance/harness/m2_closure_validate.py": "363d2520cb93f576c3c50fbb4f181590e02ab93526436e3ce7c87ad36371a5f3",
+    "acceptance/harness/m2_gap_disposition.py": "603acf8ce57068bfdc1c59ad206a4f879c9348cd531fe3c2dda41ef13abb41ff",
+    "acceptance/harness/m2_repeat_profile.py": "292bb106cf11598406719e845309f0be7e8342f76b9f41883ab08a065fb8f740",
+    "acceptance/harness/m2_reviewed_profile.py": "77b258cea0e0630c98010a625c91490f7faabdfe13bc646f456215573f0256cb",
+    "acceptance/harness/m2_source_witness.py": "52587d5df2f5bdc04672eb9d89307ecc81d743575d5bb8aa71ada902f4473e38",
+    "acceptance/harness/m3_session.py": "7f6e469e216393700a334ae0d78e44ced03365b63ce58e9caeded11262a82f87",
+    "acceptance/harness/nl_assignment_link.py": "3e0239f059fc7f0f33552172831ac46b5168ce2f03f6dfa0c7fc2c72b7fffb26",
+    "acceptance/harness/nl_bounds_contract.py": "a766a59f05db5b8ee45aec262af6e113dd76c895298406b8abf0c9d590aae4e7",
+    "acceptance/harness/nl_context_gate.py": "1a42b972a07da584f7c47621a753106be3655c9676c3e7e8f8f1ad9cbf263d9f",
+    "acceptance/harness/nl_counted_witness.py": "7c9867c4a15c41e97aa50f81dd6a4e81d51c5680268c7900d4a991195b06fad5",
+    "acceptance/harness/nl_detector_controls.py": "7ed901c94a45d3633931e338e95c1f5719c79756f015bb4e8e25dd8b5aa12948",
+    "acceptance/harness/nl_gates.py": "b75b3739cd589a44ffb5a742ee682f21b7ba7027f5a3ba54b06873b7c7f77d53",
+    "acceptance/harness/nl_model_link.py": "788791f7558dc24ad53ce6d9fc62fa4614edacc902e83d8ef8e72a68327aaac1",
+    "acceptance/harness/nl_prefix_link.py": "b852a9aa9e8a7f03fff4e83493dc2221af8f3bffc91854f1dfc060a82b89d75c",
+    "acceptance/harness/nl_saved_java_link.py": "a23a66c047de245503c994cd68283e6b62f1cbc075ae9a45911a05fbaaf39232",
+    "acceptance/harness/nl_seed_link.py": "8c3dde7fb2c3bddbafba7537c2970a4277d1878318229cf14bfe54ddb57aef74",
+    "acceptance/harness/nl_selected.py": "b19048ddd75455c16e924eab48f280d108986e8e172e0a56fce8a0d649d78ff6",
+    "acceptance/harness/nl_session.py": "743440b14fe7c1f360a3ea47ae8ea9d49b4e930ab1fd43385617b6b12bb0da15",
+    "acceptance/harness/nl_smt_check.py": "cf9f0833ab602f2c333e75bc88d7290589bbdaf676f101676d63f4e8a484054b",
+    "acceptance/harness/nl_trace_link.py": "f270183555d98f4a0b7b84b999739a7884b5ea038b0073c71a8a44a866b9c144",
+    "acceptance/harness/package_evidence.py": "3bff83a0e4b79c37d62a68689b351ef753952a83f70b7482a95de97cb2d3107a",
+    "acceptance/harness/run_cfg_controls.py": "81a5aa0a8f30982db5913fe2e98ee6e9f40000ff10d498c757af849009e3cfe8",
+    "acceptance/harness/run_cfg_tests.py": "6af48f01f15fb8e80a0577f7186072f9a78bdd71e01753f72d1844cd0dc797f1",
+    "acceptance/harness/run_checkpoint_profile.py": "e1d2e2bfd9fb60933d630ec48614c1aa11129d379715b1d23afd16607d8c714f",
+    "acceptance/harness/run_checkpoint_regression.py": "78293f326d750b9ce35d28eccb90d22aea805ef41e0853560c15f9606603d506",
+    "acceptance/harness/run_emission_controls.py": "8753001680669cf1edc192a5abe02a4b96c5d83c778bb16ec670a6e0212f6cc2",
+    "acceptance/harness/run_experience_gate.py": "65786a779716af74edfff21c6695861eca95e4b3133331ea63b6b6851bc6bc1c",
+    "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4",
+    "acceptance/harness/run_m1.py": "fa9b590f948c92a270cc2004939b4ca0779a05ad617fade6e85a95ea9fe8d5f5",
+    "acceptance/harness/run_m2.py": "9e977d202862aed8b778f2f67f95020d5e9712340770ac43df96d2bfa69e74e8",
+    "acceptance/harness/run_m2_profile.py": "376cfb91343dda700e08e0e07c68ba5e5777633ca54f7ab2791cc040b70b96e4",
+    "acceptance/harness/run_m3_int_array.py": "ea2efd27c38d43e60691cab4f770c983ed74c47d9093b9a008258f815705fcfc",
+    "acceptance/harness/run_m3_integral_array.py": "6ce064b1f567522f6b62258ade7b279f51c157d2e2e184b82a6a4239341904de",
+    "acceptance/harness/run_m3_string.py": "d9d9d0268c70235d82adc5d433ed2d7f1c9c254d139cc6c965073330efd28fb9",
+    "acceptance/harness/run_nested_order.py": "526279e4be0ed45bd243e046545b6902a7a131a83299ba7a078c9b645a9d84f1",
+    "acceptance/harness/run_stage_controls.py": "69cb784f0b43a627add89f5c35998af72e4d6f34b2d6c40ba1a5df4595216f73",
+    "acceptance/harness/run_wrapper_profile.py": "049275281c1c617056fb9a2daae4e767f1009356a31babc2fb954b06e217d4fc",
+    "acceptance/harness/source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a",
+    "acceptance/harness/summarize_m0.py": "07304c68634bdd970df6e694aeda160bd14017a5d913180eaa3474c60d1ecfb6",
+    "acceptance/harness/summarize_m2.py": "f510c6c98cbedf94f89ee2f719c4e3965012a97c593bb2bc4757ecfd90b1df12",
+    "acceptance/harness/test_a03_profile.py": "0a30ec3e41302ae67d801da4f9321fb93a78ec5cae3e393cdc4e2b1c4f20138d",
+    "acceptance/harness/test_a03_trace_order.py": "959ff9b257cf84c865e08f3ca791b6b1b8dfb08e64e23e86d74a7dd9afc4ad08",
+    "acceptance/harness/test_a03_value_patterns.py": "c1c6a296ea8ea377971d726664b230683dde936b8b5e0d3d5da1ae1fe4bcf4fb",
+    "acceptance/harness/test_bounded_evidence.py": "5b278d899de37ad6abf86c8008668400adb15d1a60804f8b60f7fccca78e5375",
+    "acceptance/harness/test_cfg_evidence.py": "c6fd8e89c8b190d330864d3f216a85cd432aa7240b7961048961c72c2ce202b2",
+    "acceptance/harness/test_change_session.py": "5a97fdf9d2befc5ff049589ff0396275e5dbfc4dec73b3c80a8fd03766d2b839",
+    "acceptance/harness/test_checkpoint_graph_validation.py": "c5b246d3fce995ed220c7035718d056888df6bb23a42112a243202f3013acd91",
+    "acceptance/harness/test_checkpoint_repeat_canonical.py": "165db46e1cb28e31d56e64f56ce5c56dc5e2d2c0dcb79327a4e90631d03b95f6",
+    "acceptance/harness/test_diagnostic_packet.py": "638fb48f9b7e34845e6d10325af69d8b9a378bd03dd4ddab88b663d8b6d37bf3",
+    "acceptance/harness/test_diagnostic_validator.py": "78454d29f711a6304be41c65913d90d66a16f41cf66f9c5da16b447c84f1ab57",
+    "acceptance/harness/test_emission_evidence.py": "2f2ff03eed868bfac69f9f4e985eaa7e8445984dd18673b00b4da108160f3a1b",
+    "acceptance/harness/test_experience_bounded.py": "796cb9cbab05d3db28111687759748839eed55007a88a3aae6e09f027aa63eb2",
+    "acceptance/harness/test_experience_evidence.py": "af73115101ae22d85c5f01f49863bdbd3f70b58a4c2aabb151bf574bc5bccbdf",
+    "acceptance/harness/test_goal_witness.py": "07d1513becba89f31ec80a473359b935db3e0f9a1b3d79e665a0987f69e9b911",
+    "acceptance/harness/test_harness.py": "628a41250281ec8f74eb0999ead22e2b576985296d278d9f7b67ed4a481fd256",
+    "acceptance/harness/test_m2_build_only.py": "06393452f5385c09359bc280d43ca508a335f45a3e9aba31d0ae01901edaf723",
+    "acceptance/harness/test_m2_evaluation_trace.py": "5bef8eab31f17e251046e595b4f7938ff04e184ef26b7b75721fc1894df1aada",
+    "acceptance/harness/test_m2_gap_disposition.py": "629bb0f6e6615ee5f99036f005c50324978d1b8cbd8d04a5081d1c4c3a85df45",
+    "acceptance/harness/test_m2_new_artifact_repeat.py": "82736a0ed277b3f8f551b9131b73461e06c721f4a806141f37cb5e7297eb86fc",
+    "acceptance/harness/test_m2_producer_bundle.py": "27ae1d621232517c7568098e01fb08d4d394c29bd5a673cb9d7e5505cc9dcce5",
+    "acceptance/harness/test_m2_profile_planning.py": "3d8869afd7357b56da353742e29aa6bc1eb9ae1b58dcf23cd681a9e9d14dc108",
+    "acceptance/harness/test_mcdc_evidence.py": "1028b805721eef3993161d6c8dff621af3d468be07a3cd8081267cd5522932d7",
+    "acceptance/harness/test_nl_model_link.py": "e2aaac245871c4293a6d251954f648951ed79c7341a777da0e7714e6e6762f47",
+    "acceptance/harness/test_nl_model_link_scalars.py": "09484676ca2d6531f0b043d8257e86713f38ef47e39213251bf235e538c2fef8",
+    "acceptance/harness/test_nl_prefix_link.py": "2516ec3ff44ff83310d382d5657617e4297f05d410ab979f4c02de405f574a5a",
+    "acceptance/harness/test_nl_saved_java_link.py": "29bb9743480b794bada971629f9306424e5649480736eefb725ad760e5dcd1aa",
+    "acceptance/harness/test_nl_session.py": "66e82add0d86485dd6dea2ab5b06f0efe6be23309eea7451bb47666c9b6ef565",
+    "acceptance/harness/test_nl_smt_check.py": "3409d935a57220ee674e5224ad8a3f42222ec190849481c1d27a6e3b544e50c0",
+    "acceptance/harness/test_producer_reference_exception.py": "646fee350ab60d323cd93c4fbdc20d420df517b74c2f4f6a6d6ed5f3c39e350a",
+    "acceptance/harness/test_replay_contract.py": "766bb8ac2a82bf13d76dcbc0080970755c54289b21bb82ea682a593b4eebbdc9",
+    "acceptance/harness/test_source_spans.py": "add58c2e234e08d0d51e66327cbfd06f97da1fd8effeccb7128cb5d5fe2c9292",
+    "acceptance/harness/test_string_bound_evidence.py": "a1f2f8a289ce8949cb181bcaf718b3efebc69a74821e5dfde7a5159f291c06ab",
+    "acceptance/harness/test_trace_evidence.py": "e79e3bfca02bd8c2ed7a58a51e6064f8589cbcdc7069c41a7a90869cbfa35438",
+    "acceptance/harness/test_wrapper_replay_contract.py": "62f2cc73609ae2dc5c328617160951d54c037893727b75ca2e1278e1e7fa9933",
+    "acceptance/harness/validate_a03_profile.py": "a5a47adfe5742d25d37c46dbc9260d49bed6c8a649ef960600176c8525892e0c",
+    "acceptance/harness/validate_arithmetic_trace.py": "8a485c4d3b59c61244893170f1bd1e83b344492659ea24f945c9da292f050ff2",
+    "acceptance/harness/validate_cfg_run.py": "38157841449aee67f426ffecf28842245a77eba3f67f1da4106670abf8c92bbe",
+    "acceptance/harness/validate_checkpoint_profile.py": "a9dffb4bf9f4845464120d1db5328c20390e5c6a90b4f1f7859f528bdfa7943a",
+    "acceptance/harness/validate_diagnostic.py": "469cc97e47802edb66a6542076f40dc745664a2fae8add1befe7d3b1014a812d",
+    "acceptance/harness/validate_producer_bundle.py": "d7ace4a9e6c6c8b09d35bcd34eb1dfcd3849283c4d2e58a12fab9c3a93254c89",
+    "acceptance/harness/validate_replay_contract.py": "a45d04a106cf2206d090100d850a25264dbec87ea694cf7b345d44af1e909581",
+    "acceptance/harness/validate_stage_reports.py": "1defccc06910b268c6ad01fc93302032f4ef6f7b6ead592e20af998cd5366e89",
+    "acceptance/harness/wrapper_boundaries.py": "8afe9a3b2279c5d9378de5dd29e790e6ba63eef2e0cc47380dd678ccf58785d7",
+    "acceptance/harness/wrapper_graph_witness.py": "628c928f134f91ca66d3fbd34e956481971adf23b8b8d52d56b3a7365a93442d",
+    "acceptance/harness/wrapper_session.py": "533f5f7622e99e0b8724b6853cc58ef347710749acb1caf3c0b0ef29475343de"
+  },
+  "finalCheckerValidation": "acceptance/runs/m3-nl-bounds-20261005-01/checker-regression-final/phase.json",
+  "priorReport": "acceptance/M3_NL_CORRECTNESS_CHANGE_20261005.md",
+  "latestFocusedBuild": {
+    "path": "acceptance/runs/m3-nl-p3-p5-20261004-01/final-focused",
+    "tests": 63,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "sourceMatchesCurrent": false,
+    "fullGateEligible": false,
+    "summary": "acceptance/runs/m3-nl-p3-p5-20261004-01/handoff-summary.json"
+  },
+  "next": "Repair exact measured encoding/replay/detector blockers while retaining all attempts; no freeze/campaign before clean prerequisites.",
+  "integratedCurrentBuild": {
+    "path": "acceptance/runs/m3-nl-bounds-20261005-01/final-full-stable",
+    "sourceInventorySha256": "8292049fcfd4be1b6098a685686cf4e257cfbaf7cadb37b52bdbd3568075ef43",
+    "fullJUnit": {
+      "tests": 267,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "fullJUnitSeconds": 1082.4565513134003,
+    "profileGate": "SCOPED_PROFILE_GATES_PASS",
+    "integratedTechnicalGate": "BLOCKED_CONTEXT_RESOURCE_REPEATS_DGN_AND_HISTORICAL_INTEGRITY",
+    "freezeEligible": false,
+    "interpretation": "Exact current source/build; all configured584 profiles and44 contexts retained. Unfiltered JUnit pass is not technical profile closure."
+  },
+  "continuation": {
+    "handoff": "acceptance/runs/m3-nl-bounds-20261005-01/handoff-final.json",
+    "plan": "acceptance/runs/m3-nl-bounds-20261005-01/PLAN.md",
+    "contract": "acceptance/runs/m3-nl-bounds-20261005-01/CONTRACT.md",
+    "stageVerdicts": "acceptance/runs/m3-nl-bounds-20261005-01/stage-verdicts-final.json",
+    "blockers": [
+      {
+        "id": "PRESERVATION",
+        "status": "HISTORICAL_VIOLATION",
+        "changed": 31,
+        "removed": 2,
+        "originalBytesMissing": 33,
+        "cause": "UNRESOLVED",
+        "evidence": "acceptance/runs/m3-nl-bounds-20261005-01/integrity-final-observed.json"
+      },
+      {
+        "id": "BOUNDS_ALLOCATION_AND_LOOP",
+        "status": "REVIEWED_IMPLEMENTED_WITHIN_DELEGATION",
+        "evidence": "acceptance/runs/m3-nl-bounds-20261005-01/CONTRACT.md"
+      },
+      {
+        "id": "SOURCE_QUERY_ENCODING",
+        "status": "GENERAL_EQUIVALENCE_UNPROVED;29_FOCUSED_SEMANTIC_WITNESSES;4_CONTROL_WALL_EXCEEDANCES_PARTIAL",
+        "evidence": "acceptance/runs/m3-nl-bounds-20261005-01/encoding-control-review.json"
+      },
+      {
+        "id": "REQUIRED_JAVA_OBSERVATIONS",
+        "status": "HISTORICAL_MISSING_RETAINED",
+        "SAT": 37,
+        "seeds": 1,
+        "evidence": "acceptance/runs/m3-nl-bounds-20261005-01/p4-current-generated/summary.json"
+      },
+      {
+        "id": "DGN_1",
+        "status": "PARTIAL",
+        "positiveCandidates": 17,
+        "missingPositive": 27,
+        "evidence": "acceptance/runs/m3-nl-bounds-20261005-01/detector-final-audit.json"
+      },
+      {
+        "id": "FULL_TECHNICAL_GATE",
+        "status": "BLOCKED_CONTEXT_RESOURCE_REPEATS_DGN_AND_HISTORICAL_INTEGRITY",
+        "profileGate": "SCOPED_PROFILE_GATES_PASS",
+        "failedProfileSteps": [],
+        "contextEvidence": "acceptance/runs/m3-nl-bounds-20261005-01/current-context-stage-inventory.json",
+        "evidence": "acceptance/runs/m3-nl-bounds-20261005-01/p7-stable/summary.json"
+      },
+      {
+        "id": "CURRENT_REQUIRED_JAVA_OBSERVATIONS",
+        "status": "MISSING25_SAT_POST_STATE_ARTIFACTS",
+        "currentSATJoins": 1777,
+        "requiredCurrentSATExecutions": 1802,
+        "currentSeedJoins": 628,
+        "evidence": "acceptance/runs/m3-nl-bounds-20261005-01/current-missing-observations.json"
+      }
+    ],
+    "operationalProposal": "acceptance/runs/m3-nl-bounds-20261005-01/OPERATIONAL_ACCEPTANCE.md",
+    "operationalProposalStatus": "NOT_USER_ACCEPTED",
+    "freshSessionPreservation": {
+      "status": "UNCHANGED",
+      "files": 2122509,
+      "evidence": "acceptance/runs/m3-nl-bounds-20261005-01/preservation-final-v2.json",
+      "priorEnvelope": "INPUTS_CHANGED_RETAINED"
+    }
+  },
+  "contextReview": {
+    "path": "acceptance/runs/m3-nl-bounds-20261005-01/current-context-stage-inventory.json",
+    "scopeConsistency": "acceptance/runs/m3-nl-p6-p7-20261004-01/context-final/consistency.json",
+    "decision": "ALL11_RETAINED;SIX_SOURCE_BOUND_CONTRACT_IMPLEMENTED;GENERATED_COMPLETION_UNPROVED",
+    "authority": "acceptance/runs/m3-nl-bounds-20261005-01/authority.json",
+    "implementationEvidence": "acceptance/runs/m3-nl-bounds-20261005-01/stage-verdicts-final.json"
+  },
+  "currentCheckerValidation": {
+    "summary": "acceptance/runs/m3-nl-bounds-20261005-01/p4-current-generated/summary.json",
+    "identity": {
+      "acceptance/harness/BoundedFailureCapture.java": "9053a37733c6fbbc5fba63e630d1e47eb3dd6540e9e56debecf102cdb9763a90",
+      "acceptance/harness/ExperienceConstantGoalProof.java": "8334c4980bfc6f5b87281e50ce28f947bad09d2e601c8d4e206580fd6434d774",
+      "acceptance/harness/ExperienceFreeze.java": "6bfc8b534425dade16ddf47115a3e4cc814c2c5de72c11ec60a1bfc14645ea8b",
+      "acceptance/harness/ExperienceInventory.java": "33ccf0e84431be0e207c59d9fe35a277fabe65e306224988307c5286f5bc343a",
+      "acceptance/harness/ExperienceJava11Oracle.java": "1f58849e21d9be6622918724bb7e5e781ea956a7fd9efb2f3450eb953ddc6162",
+      "acceptance/harness/ExperienceReceiverAudit.java": "233a474aa4c9e62308b8266fc1dd37c49a8db7cf7355df80e9069bca51227659",
+      "acceptance/harness/FocusedJUnit.java": "5d1b718e59e2a82708e2557afc26c146c2ccfed81d550e5e328cfc19baaa0ee2",
+      "acceptance/harness/GraphCheckpointWitness.java": "34e600fb11820832564ecb29305aeebf1889f32eb4d440e210fe8ddd59982077",
+      "acceptance/harness/NlContextWitness.java": "1cd78c9c66c96e6d9baaf677c1b49520e46c7e8541614ef5fa5b3747bf7eeeca",
+      "acceptance/harness/NlCountedWitness.java": "326ba76c7b9fdc85c022dcf75c4e6d9e2f3d8f34d770ade4d0d10d466efe63d6",
+      "acceptance/harness/ReferenceCheckpointWitness.java": "a5b03fefc8d9baf45c715512a494bc3e809e775c4a6ce90512dfdeec0bff54db",
+      "acceptance/harness/SourceWitness.java": "b545a5238bf92c0c698cf7134d775ca9c115d085cc6049bd17f4391fa8e4033d",
+      "acceptance/harness/WrapperGraphWitness.java": "7844f3f505f36d32c0d9513ac31d77bfc1fb9a24155cfcabff051a8577977501",
+      "acceptance/harness/audit_m2_workflow.py": "9ad3248fdcc65b124179c3b1cb7bc479b3233ec9dccd98a02d1b3463407a6134",
+      "acceptance/harness/change_session.py": "7ee409442fd30231ff5798f9374765ee158e331a80adb6c1dcf6d268e3089d8b",
+      "acceptance/harness/check_cfg_run.py": "815f7022c1de841af06d7a68ea2cfe08cfe056eb0c935fa87a7fb8804a12775a",
+      "acceptance/harness/check_cfg_stage.py": "cab1439a306ab918c4c1a4736b67ddaab593f64e1e54c58f25933cf0f0f596ed",
+      "acceptance/harness/checkpoint_array_baseline.py": "11ff836643d7fbe81513046de28084e29fbf078e645539d9eb1a62b80054fb49",
+      "acceptance/harness/checkpoint_bounded_oracle.py": "b21c4cbfe82f9284d04fbbeeac55ab6476bc4845731a2341f12f59f9877566c2",
+      "acceptance/harness/checkpoint_controls.py": "73382a450846dbe2febdae5a08fb46594573b77981500ab51bc780722e6e12a4",
+      "acceptance/harness/checkpoint_graph_witness.py": "9561b24c4a12460309e6e5adca2f4be831f8bb66217dfa79a292a91ee715cce4",
+      "acceptance/harness/checkpoint_reference_witness.py": "bdfe457b6d371188af745876ae59f38489f7702ae1746b4a2539e6e66cecf791",
+      "acceptance/harness/checkpoint_session.py": "1223a4256bf2a1f6704bb05e8c02da2150db63021e9e2faa02e81eb29f957a87",
+      "acceptance/harness/checkpoint_source_witness.py": "451d422136b3859c3640e4bbcdf98af8e0e43778dd6d06e5b2ba1bb1ce4955b3",
+      "acceptance/harness/checkpoint_validate.py": "60596fe0e0dabd921335560258ce792a7bf1f7036037d52591c207b6e8455929",
+      "acceptance/harness/compare_m3_int_array.py": "9eb7e36f983c20e78069747d41014658a37ab726bcf2ba8105efddc40b211e1b",
+      "acceptance/harness/diagnostic_packet.py": "b07759782e8366de29ab30395be9f08f4670a9944e35d3d10922f89b6779c82c",
+      "acceptance/harness/experience_bounded_gate.py": "ee34d214b204c5d983a821671d17cdbf5ef03821ec0ad5220abef4b65b7ee182",
+      "acceptance/harness/experience_constant_dispositions.py": "3387f7cf23f9bf645170e02c10cd1d6abcb2874fedfe47c59565f3314f2f3b1b",
+      "acceptance/harness/experience_evaluate.py": "086f192722af21610200a2bfdc2ed39fae70a4ada7d6aa8d6e2aafcabcfa8ed8",
+      "acceptance/harness/experience_frontend.py": "c28c63ccdbc69e8ab1f0dabea51c7eec0f476ab2c2bc523b720875383fc8a937",
+      "acceptance/harness/experience_gates.py": "9d2563d6bd8be3483d1fae6171a675dc889582524fe0b91646c925d7de0e5ed8",
+      "acceptance/harness/experience_matrix.py": "6a08f4ab712d5321cf413144f5f60e8069fea0935a19a7d1e807453139607a76",
+      "acceptance/harness/experience_matrix_finalize.py": "fb8c3e5d4ca9b01bde713510ddfe2b3facf4c32d4f8f23e91a06d02483735ab3",
+      "acceptance/harness/experience_new_api_validation.py": "0169b9e7606e0c1508076819a4ccd3c7107c414a260387b81110df92f101a398",
+      "acceptance/harness/experience_receiver_audit.py": "db83de31db4f923cd46fd752e6082b9374b9d24fbf7b78fa5b05d24ab52b388c",
+      "acceptance/harness/experience_report.py": "49c5866ab9a896b79ff0f7e4fb952d4b297c26fa39a9092c29bcc49bd5188b7d",
+      "acceptance/harness/experience_session.py": "6bf264b5d01f8f98f22acff592dd3ee46608995c1ab4eb579a7708a79667d3cd",
+      "acceptance/harness/finalize_cfg.py": "7935fce33b449348e2d3fabf4a81b682ef4f4a5a227d80d84168e5779d6c1feb",
+      "acceptance/harness/goal_witness.py": "ab0be85a1839bd41685fca2042d925727f02c318c5ff396c1676a3ea1ecd2594",
+      "acceptance/harness/m2_bounded_source_oracle.py": "e5cac700ab799a809ba64828a53cfb26f939cae59ed93f52ad6d2596efcb2039",
+      "acceptance/harness/m2_closure_finish.py": "8fa6fae57b608e2af2bd9021f7f92626ec5980d437e8790ae5e1b667c6dd81f4",
+      "acceptance/harness/m2_closure_goldens.py": "d6a915bc60d226bd7714a4c88d26cd167964bd43c779abff43e6e341cd4c9fa8",
+      "acceptance/harness/m2_closure_oracle.py": "9f64a9ee2440dc3113266ac941bdb00bc5d8437dd70699971994b09ccf4dd78f",
+      "acceptance/harness/m2_closure_session.py": "be51132f8c88fec0a9643bfcaaea42015f8ab722d9e9531f8255c6f311afba3f",
+      "acceptance/harness/m2_closure_supplement.py": "790ec6df3f03a60cc6a54cd1eae68a9df2184aaa2b745f4d4f10c315da83ee24",
+      "acceptance/harness/m2_closure_validate.py": "363d2520cb93f576c3c50fbb4f181590e02ab93526436e3ce7c87ad36371a5f3",
+      "acceptance/harness/m2_gap_disposition.py": "603acf8ce57068bfdc1c59ad206a4f879c9348cd531fe3c2dda41ef13abb41ff",
+      "acceptance/harness/m2_repeat_profile.py": "292bb106cf11598406719e845309f0be7e8342f76b9f41883ab08a065fb8f740",
+      "acceptance/harness/m2_reviewed_profile.py": "77b258cea0e0630c98010a625c91490f7faabdfe13bc646f456215573f0256cb",
+      "acceptance/harness/m2_source_witness.py": "52587d5df2f5bdc04672eb9d89307ecc81d743575d5bb8aa71ada902f4473e38",
+      "acceptance/harness/m3_session.py": "7f6e469e216393700a334ae0d78e44ced03365b63ce58e9caeded11262a82f87",
+      "acceptance/harness/nl_assignment_link.py": "3e0239f059fc7f0f33552172831ac46b5168ce2f03f6dfa0c7fc2c72b7fffb26",
+      "acceptance/harness/nl_bounds_contract.py": "a766a59f05db5b8ee45aec262af6e113dd76c895298406b8abf0c9d590aae4e7",
+      "acceptance/harness/nl_context_gate.py": "1a42b972a07da584f7c47621a753106be3655c9676c3e7e8f8f1ad9cbf263d9f",
+      "acceptance/harness/nl_counted_witness.py": "7c9867c4a15c41e97aa50f81dd6a4e81d51c5680268c7900d4a991195b06fad5",
+      "acceptance/harness/nl_detector_controls.py": "7ed901c94a45d3633931e338e95c1f5719c79756f015bb4e8e25dd8b5aa12948",
+      "acceptance/harness/nl_gates.py": "b75b3739cd589a44ffb5a742ee682f21b7ba7027f5a3ba54b06873b7c7f77d53",
+      "acceptance/harness/nl_model_link.py": "788791f7558dc24ad53ce6d9fc62fa4614edacc902e83d8ef8e72a68327aaac1",
+      "acceptance/harness/nl_prefix_link.py": "b852a9aa9e8a7f03fff4e83493dc2221af8f3bffc91854f1dfc060a82b89d75c",
+      "acceptance/harness/nl_saved_java_link.py": "a23a66c047de245503c994cd68283e6b62f1cbc075ae9a45911a05fbaaf39232",
+      "acceptance/harness/nl_seed_link.py": "8c3dde7fb2c3bddbafba7537c2970a4277d1878318229cf14bfe54ddb57aef74",
+      "acceptance/harness/nl_selected.py": "b19048ddd75455c16e924eab48f280d108986e8e172e0a56fce8a0d649d78ff6",
+      "acceptance/harness/nl_session.py": "743440b14fe7c1f360a3ea47ae8ea9d49b4e930ab1fd43385617b6b12bb0da15",
+      "acceptance/harness/nl_smt_check.py": "cf9f0833ab602f2c333e75bc88d7290589bbdaf676f101676d63f4e8a484054b",
+      "acceptance/harness/nl_trace_link.py": "f270183555d98f4a0b7b84b999739a7884b5ea038b0073c71a8a44a866b9c144",
+      "acceptance/harness/package_evidence.py": "3bff83a0e4b79c37d62a68689b351ef753952a83f70b7482a95de97cb2d3107a",
+      "acceptance/harness/run_cfg_controls.py": "81a5aa0a8f30982db5913fe2e98ee6e9f40000ff10d498c757af849009e3cfe8",
+      "acceptance/harness/run_cfg_tests.py": "6af48f01f15fb8e80a0577f7186072f9a78bdd71e01753f72d1844cd0dc797f1",
+      "acceptance/harness/run_checkpoint_profile.py": "e1d2e2bfd9fb60933d630ec48614c1aa11129d379715b1d23afd16607d8c714f",
+      "acceptance/harness/run_checkpoint_regression.py": "78293f326d750b9ce35d28eccb90d22aea805ef41e0853560c15f9606603d506",
+      "acceptance/harness/run_emission_controls.py": "8753001680669cf1edc192a5abe02a4b96c5d83c778bb16ec670a6e0212f6cc2",
+      "acceptance/harness/run_experience_gate.py": "65786a779716af74edfff21c6695861eca95e4b3133331ea63b6b6851bc6bc1c",
+      "acceptance/harness/run_m0.py": "dc369f5d6d9416774d90e569777fcb1fe1995d51a9256ca4c7add709d2fbccc4",
+      "acceptance/harness/run_m1.py": "fa9b590f948c92a270cc2004939b4ca0779a05ad617fade6e85a95ea9fe8d5f5",
+      "acceptance/harness/run_m2.py": "9e977d202862aed8b778f2f67f95020d5e9712340770ac43df96d2bfa69e74e8",
+      "acceptance/harness/run_m2_profile.py": "376cfb91343dda700e08e0e07c68ba5e5777633ca54f7ab2791cc040b70b96e4",
+      "acceptance/harness/run_m3_int_array.py": "ea2efd27c38d43e60691cab4f770c983ed74c47d9093b9a008258f815705fcfc",
+      "acceptance/harness/run_m3_integral_array.py": "6ce064b1f567522f6b62258ade7b279f51c157d2e2e184b82a6a4239341904de",
+      "acceptance/harness/run_m3_string.py": "d9d9d0268c70235d82adc5d433ed2d7f1c9c254d139cc6c965073330efd28fb9",
+      "acceptance/harness/run_nested_order.py": "526279e4be0ed45bd243e046545b6902a7a131a83299ba7a078c9b645a9d84f1",
+      "acceptance/harness/run_stage_controls.py": "69cb784f0b43a627add89f5c35998af72e4d6f34b2d6c40ba1a5df4595216f73",
+      "acceptance/harness/run_wrapper_profile.py": "049275281c1c617056fb9a2daae4e767f1009356a31babc2fb954b06e217d4fc",
+      "acceptance/harness/source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a",
+      "acceptance/harness/summarize_m0.py": "07304c68634bdd970df6e694aeda160bd14017a5d913180eaa3474c60d1ecfb6",
+      "acceptance/harness/summarize_m2.py": "f510c6c98cbedf94f89ee2f719c4e3965012a97c593bb2bc4757ecfd90b1df12",
+      "acceptance/harness/test_a03_profile.py": "0a30ec3e41302ae67d801da4f9321fb93a78ec5cae3e393cdc4e2b1c4f20138d",
+      "acceptance/harness/test_a03_trace_order.py": "959ff9b257cf84c865e08f3ca791b6b1b8dfb08e64e23e86d74a7dd9afc4ad08",
+      "acceptance/harness/test_a03_value_patterns.py": "c1c6a296ea8ea377971d726664b230683dde936b8b5e0d3d5da1ae1fe4bcf4fb",
+      "acceptance/harness/test_bounded_evidence.py": "5b278d899de37ad6abf86c8008668400adb15d1a60804f8b60f7fccca78e5375",
+      "acceptance/harness/test_cfg_evidence.py": "c6fd8e89c8b190d330864d3f216a85cd432aa7240b7961048961c72c2ce202b2",
+      "acceptance/harness/test_change_session.py": "5a97fdf9d2befc5ff049589ff0396275e5dbfc4dec73b3c80a8fd03766d2b839",
+      "acceptance/harness/test_checkpoint_graph_validation.py": "c5b246d3fce995ed220c7035718d056888df6bb23a42112a243202f3013acd91",
+      "acceptance/harness/test_checkpoint_repeat_canonical.py": "165db46e1cb28e31d56e64f56ce5c56dc5e2d2c0dcb79327a4e90631d03b95f6",
+      "acceptance/harness/test_diagnostic_packet.py": "638fb48f9b7e34845e6d10325af69d8b9a378bd03dd4ddab88b663d8b6d37bf3",
+      "acceptance/harness/test_diagnostic_validator.py": "78454d29f711a6304be41c65913d90d66a16f41cf66f9c5da16b447c84f1ab57",
+      "acceptance/harness/test_emission_evidence.py": "2f2ff03eed868bfac69f9f4e985eaa7e8445984dd18673b00b4da108160f3a1b",
+      "acceptance/harness/test_experience_bounded.py": "796cb9cbab05d3db28111687759748839eed55007a88a3aae6e09f027aa63eb2",
+      "acceptance/harness/test_experience_evidence.py": "af73115101ae22d85c5f01f49863bdbd3f70b58a4c2aabb151bf574bc5bccbdf",
+      "acceptance/harness/test_goal_witness.py": "07d1513becba89f31ec80a473359b935db3e0f9a1b3d79e665a0987f69e9b911",
+      "acceptance/harness/test_harness.py": "628a41250281ec8f74eb0999ead22e2b576985296d278d9f7b67ed4a481fd256",
+      "acceptance/harness/test_m2_build_only.py": "06393452f5385c09359bc280d43ca508a335f45a3e9aba31d0ae01901edaf723",
+      "acceptance/harness/test_m2_evaluation_trace.py": "5bef8eab31f17e251046e595b4f7938ff04e184ef26b7b75721fc1894df1aada",
+      "acceptance/harness/test_m2_gap_disposition.py": "629bb0f6e6615ee5f99036f005c50324978d1b8cbd8d04a5081d1c4c3a85df45",
+      "acceptance/harness/test_m2_new_artifact_repeat.py": "82736a0ed277b3f8f551b9131b73461e06c721f4a806141f37cb5e7297eb86fc",
+      "acceptance/harness/test_m2_producer_bundle.py": "27ae1d621232517c7568098e01fb08d4d394c29bd5a673cb9d7e5505cc9dcce5",
+      "acceptance/harness/test_m2_profile_planning.py": "3d8869afd7357b56da353742e29aa6bc1eb9ae1b58dcf23cd681a9e9d14dc108",
+      "acceptance/harness/test_mcdc_evidence.py": "1028b805721eef3993161d6c8dff621af3d468be07a3cd8081267cd5522932d7",
+      "acceptance/harness/test_nl_model_link.py": "e2aaac245871c4293a6d251954f648951ed79c7341a777da0e7714e6e6762f47",
+      "acceptance/harness/test_nl_model_link_scalars.py": "09484676ca2d6531f0b043d8257e86713f38ef47e39213251bf235e538c2fef8",
+      "acceptance/harness/test_nl_prefix_link.py": "2516ec3ff44ff83310d382d5657617e4297f05d410ab979f4c02de405f574a5a",
+      "acceptance/harness/test_nl_saved_java_link.py": "29bb9743480b794bada971629f9306424e5649480736eefb725ad760e5dcd1aa",
+      "acceptance/harness/test_nl_session.py": "66e82add0d86485dd6dea2ab5b06f0efe6be23309eea7451bb47666c9b6ef565",
+      "acceptance/harness/test_nl_smt_check.py": "3409d935a57220ee674e5224ad8a3f42222ec190849481c1d27a6e3b544e50c0",
+      "acceptance/harness/test_producer_reference_exception.py": "646fee350ab60d323cd93c4fbdc20d420df517b74c2f4f6a6d6ed5f3c39e350a",
+      "acceptance/harness/test_replay_contract.py": "766bb8ac2a82bf13d76dcbc0080970755c54289b21bb82ea682a593b4eebbdc9",
+      "acceptance/harness/test_source_spans.py": "add58c2e234e08d0d51e66327cbfd06f97da1fd8effeccb7128cb5d5fe2c9292",
+      "acceptance/harness/test_string_bound_evidence.py": "a1f2f8a289ce8949cb181bcaf718b3efebc69a74821e5dfde7a5159f291c06ab",
+      "acceptance/harness/test_trace_evidence.py": "e79e3bfca02bd8c2ed7a58a51e6064f8589cbcdc7069c41a7a90869cbfa35438",
+      "acceptance/harness/test_wrapper_replay_contract.py": "62f2cc73609ae2dc5c328617160951d54c037893727b75ca2e1278e1e7fa9933",
+      "acceptance/harness/validate_a03_profile.py": "a5a47adfe5742d25d37c46dbc9260d49bed6c8a649ef960600176c8525892e0c",
+      "acceptance/harness/validate_arithmetic_trace.py": "8a485c4d3b59c61244893170f1bd1e83b344492659ea24f945c9da292f050ff2",
+      "acceptance/harness/validate_cfg_run.py": "38157841449aee67f426ffecf28842245a77eba3f67f1da4106670abf8c92bbe",
+      "acceptance/harness/validate_checkpoint_profile.py": "a9dffb4bf9f4845464120d1db5328c20390e5c6a90b4f1f7859f528bdfa7943a",
+      "acceptance/harness/validate_diagnostic.py": "469cc97e47802edb66a6542076f40dc745664a2fae8add1befe7d3b1014a812d",
+      "acceptance/harness/validate_producer_bundle.py": "d7ace4a9e6c6c8b09d35bcd34eb1dfcd3849283c4d2e58a12fab9c3a93254c89",
+      "acceptance/harness/validate_replay_contract.py": "a45d04a106cf2206d090100d850a25264dbec87ea694cf7b345d44af1e909581",
+      "acceptance/harness/validate_stage_reports.py": "1defccc06910b268c6ad01fc93302032f4ef6f7b6ead592e20af998cd5366e89",
+      "acceptance/harness/wrapper_boundaries.py": "8afe9a3b2279c5d9378de5dd29e790e6ba63eef2e0cc47380dd678ccf58785d7",
+      "acceptance/harness/wrapper_graph_witness.py": "628c928f134f91ca66d3fbd34e956481971adf23b8b8d52d56b3a7365a93442d",
+      "acceptance/harness/wrapper_session.py": "533f5f7622e99e0b8724b6853cc58ef347710749acb1caf3c0b0ef29475343de"
+    },
+    "tests": [
+      "acceptance/runs/m3-nl-bounds-20261005-01/checker-regression-final/phase.json"
+    ],
+    "scope": "ALL_CURRENT_REQUIRED_PROFILE_AND_CONTEXT_SAT_ASSIGNMENTS_AND_SEPARATE_SEED_JOINS;NOT_GENERAL_JAVA_ENCODING_OR_FALSE_UNSAT_PROOF",
+    "DGN_1": "PARTIAL"
+  },
+  "priorContinuation": {
+    "handoff": "acceptance/runs/m3-nl-contexts-20261004-01/handoff-final.json",
+    "preflight": "acceptance/runs/m3-nl-contexts-20261004-01/p7-preflight.json",
+    "p4Audit": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-detector-audit-final.json"
+  },
+  "priorCurrentCheckerValidation": {
+    "summary": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p7-gates/summary.json",
+    "stringBoundControls": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p7-gates/string-bound-controls/summary.json",
+    "modelLinkage": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p4-final-link-controls/summary.json",
+    "scope": "SCALAR_RAW_TYPED_JOIN_AND_STRING16_PARTIAL_EMISSION;NO_DGN_CLOSURE",
+    "identity": {
+      "acceptance/harness/validate_cfg_run.py": "4083a55a047ef344dd8ca26cfc433bfc1e99fdb3f2a1cfd6e29fbb8e4fd3d98a",
+      "acceptance/harness/validate_stage_reports.py": "5b929b3e057d9238b841f8c4fb5f68a5b53894d51b312e00be92985074c3cf6f",
+      "acceptance/harness/validate_diagnostic.py": "469cc97e47802edb66a6542076f40dc745664a2fae8add1befe7d3b1014a812d",
+      "acceptance/harness/diagnostic_packet.py": "b2723291aa9a8817f8bc2a0c331844e9e94a46f84dde3b6abb00b7438b6f65f5",
+      "acceptance/harness/nl_model_link.py": "7683f4868977e6639f662c73dee380e5e3dfb692eda7a9f91996e2d793b3cbd9",
+      "acceptance/harness/nl_gates.py": "b75b3739cd589a44ffb5a742ee682f21b7ba7027f5a3ba54b06873b7c7f77d53",
+      "acceptance/harness/test_string_bound_evidence.py": "a1f2f8a289ce8949cb181bcaf718b3efebc69a74821e5dfde7a5159f291c06ab",
+      "acceptance/harness/test_nl_model_link.py": "e2aaac245871c4293a6d251954f648951ed79c7341a777da0e7714e6e6762f47"
+    }
+  },
+  "correctnessRevision": {
+    "plan": "acceptance/runs/m3-nl-correctness-20261005-01/PLAN.md",
+    "declarations": 272,
+    "inScope": 63,
+    "requiredMethodModes": 126,
+    "productSourceChanged": false,
+    "freshClosureCompile": "acceptance/runs/m3-nl-correctness-20261005-01/source-closure-compile/summary.json",
+    "boundsDelta": "acceptance/runs/m3-nl-correctness-20261005-01/BOUND_DELTA.md",
+    "boundsDeltaStatus": "CANDIDATE_NOT_APPLIED",
+    "operationalProposal": "acceptance/runs/m3-nl-correctness-20261005-01/OPERATIONAL_ACCEPTANCE.md",
+    "operationalAcceptance": "NOT_USER_ACCEPTED",
+    "stageVerdicts": "acceptance/runs/m3-nl-correctness-20261005-01/stage-verdicts-final.json",
+    "defectFamilies": "acceptance/runs/m3-nl-correctness-20261005-01/defect-families.json",
+    "preservation": "acceptance/runs/m3-nl-correctness-20261005-01/preservation.json",
+    "preservationStatus": "VIOLATION"
+  },
+  "priorContextReview": {
+    "path": "acceptance/runs/m3-nl-p6-p7-20261004-01/context-review/review.json",
+    "scopeConsistency": "acceptance/runs/m3-nl-p6-p7-20261004-01/context-final/consistency.json",
+    "decision": "11_RETAINED_IN_SCOPE_LOWERING_IMPLEMENTED;6_BOUND_LIMITED",
+    "authority": "EXISTING_DELEGATION_NO_NEW_USER_APPROVAL",
+    "implementationEvidence": "acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/context-stage-assessment.json"
+  },
+  "priorCorrectnessCheckerValidation": {
+    "summary": "acceptance/runs/m3-nl-correctness-20261005-01/p4-application-integrated/summary.json",
+    "identity": {
+      "acceptance/harness/nl_smt_check.py": "cf9f0833ab602f2c333e75bc88d7290589bbdaf676f101676d63f4e8a484054b",
+      "acceptance/harness/nl_assignment_link.py": "3e0239f059fc7f0f33552172831ac46b5168ce2f03f6dfa0c7fc2c72b7fffb26",
+      "acceptance/harness/nl_prefix_link.py": "b852a9aa9e8a7f03fff4e83493dc2221af8f3bffc91854f1dfc060a82b89d75c",
+      "acceptance/harness/nl_trace_link.py": "f270183555d98f4a0b7b84b999739a7884b5ea038b0073c71a8a44a866b9c144",
+      "acceptance/harness/nl_saved_java_link.py": "a23a66c047de245503c994cd68283e6b62f1cbc075ae9a45911a05fbaaf39232",
+      "acceptance/harness/nl_model_link.py": "788791f7558dc24ad53ce6d9fc62fa4614edacc902e83d8ef8e72a68327aaac1",
+      "acceptance/harness/diagnostic_packet.py": "b07759782e8366de29ab30395be9f08f4670a9944e35d3d10922f89b6779c82c",
+      "acceptance/harness/source_spans.py": "ab57604b71596cc0c7186aa554ac7d8e9450a9c06c58215721b1884bc71c372a",
+      "acceptance/harness/validate_diagnostic.py": "469cc97e47802edb66a6542076f40dc745664a2fae8add1befe7d3b1014a812d",
+      "acceptance/harness/validate_replay_contract.py": "10eb55b9d0c6679d1b89ed34c5e0e00cc9d1c573ea121691c6e315cbe8d7799a",
+      "acceptance/harness/validate_cfg_run.py": "4083a55a047ef344dd8ca26cfc433bfc1e99fdb3f2a1cfd6e29fbb8e4fd3d98a",
+      "acceptance/harness/test_nl_smt_check.py": "3409d935a57220ee674e5224ad8a3f42222ec190849481c1d27a6e3b544e50c0",
+      "acceptance/harness/test_nl_prefix_link.py": "2516ec3ff44ff83310d382d5657617e4297f05d410ab979f4c02de405f574a5a",
+      "acceptance/harness/test_nl_saved_java_link.py": "29bb9743480b794bada971629f9306424e5649480736eefb725ad760e5dcd1aa",
+      "acceptance/harness/test_nl_model_link_scalars.py": "09484676ca2d6531f0b043d8257e86713f38ef47e39213251bf235e538c2fef8",
+      "acceptance/harness/test_diagnostic_packet.py": "638fb48f9b7e34845e6d10325af69d8b9a378bd03dd4ddab88b663d8b6d37bf3",
+      "acceptance/harness/test_diagnostic_validator.py": "78454d29f711a6304be41c65913d90d66a16f41cf66f9c5da16b447c84f1ab57"
+    },
+    "tests": [
+      "acceptance/runs/m3-nl-correctness-20261005-01/p4-integrated-regression-v2/process/receipt.json",
+      "acceptance/runs/m3-nl-correctness-20261005-01/p4-integrated-heap-neighbors/process/receipt.json",
+      "acceptance/runs/m3-nl-correctness-20261005-01/p4-integrated-diagnostic-regression/process/receipt.json",
+      "acceptance/runs/m3-nl-correctness-20261005-01/p4-integrated-link-controls/process/receipt.json"
+    ],
+    "scope": "SMT_ASSIGNMENT_TYPED_HEAP_SAME_INPUT_JAVA_SOURCE_CFG_SELECTED_TRACE;NO_FALSE_UNSAT_OR_ALL_JAVA_ENCODING_PROOF",
+    "DGN_1": "PARTIAL"
+  },
+  "metadataRevision": "FINAL_CURRENT_OBSERVATIONS_CLARIFIED;PRODUCT_BUILD_UNCHANGED"
+}

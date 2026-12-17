@@ -1,0 +1,6 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java:26/mcdc-condition/0	String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java	423	11
+String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java:40	String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java	607	14
+String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java:46/boolean-value/0	String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java	607	14
+String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java:55/mcdc-condition/0	String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java	646	24
+String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java:55/boolean-value/0	String.TheAlgorithms/java/com/thealgorithms/strings/CharactersSame.java	646	24

@@ -1,0 +1,19 @@
+{
+  "CONTRACTS.md": "a4e3302282590abbeef048d7da0d4d5ee46f381402b54d7fde988f86dc672d0c",
+  "audit_inventory.py": "f893e5797248c388b7ce830d1f2dd1b8d8f0ce30dfbe02cf034903542fbed03d",
+  "README.md": "e89844f4bd028bed5f07e24a6090d112982a0e0260aaabf9ef83a0b28dd557a6",
+  "AUDIT.md": "a02480fb607d456ede405bac8f4739f7f2c321e19531d211a6dd44c0d690d549",
+  "WORK_PACKAGES.md": "0925bf0247689400b7201bd57e40044ccf1408892a28ca849fa597e5bfb7fe1c",
+  "audit/git-status-before.txt": "dd8f8154468c14e21ce1b492d93b42c770b4ecd89e498f8f1081f86c99a8b47b",
+  "audit/summary.json": "7a3fc6da218521e51dfec6fd54ce6421af9836996ef783156ebdb5465e70cb23",
+  "audit/corpus-before.json": "1271b234b885f083b3f4e7455707a594fd36914bd6b35743f8eae6e16e6b8c9d",
+  "audit/input-hashes-before.json": "5d41a69cd208164b800488b07ca11752452de8e7b5752d2708182c44b6d75baa",
+  "audit/domain-boundary.json": "acaa3863ff2b5238fd384fa91027245b987a8ac239359b3c0a6f52c83ee97e06",
+  "audit/skill-copies.json": "9537b5bd82badefe55d2c868f3a2d06ead009458370cb00ffe2443b5a762a2da",
+  "audit/data-before.json": "b6f3cff19c7989aad281820c3ff096ef3764792591f882e582570549d1ab5dba",
+  "audit/spike-before.json": "836a2140dace537b93b632e5102202b464b7bd399fa2c0b4eebfbcb8ef896ef9",
+  "audit/legacy-audit.json": "c3a2adee18e09fb3a50658855dc3d65de3a9b3087190325d9168c63dbd77dc27",
+  "audit/manifest-before.json": "84a5f58ac8fa64c3a85c0103557297521d47e3e211bfefeb52aabacfeb66496e",
+  "audit/verification.json": "28f82094290c4ce07bd7c2b3664f3afd08d50a5d15de768eef581d5d51d00cf1",
+  "audit/declaration-review-ledger.json": "7914afb96c929d79b8e9137c690596911f87a76fc737e240a574554d1c160c8d"
+}

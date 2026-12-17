@@ -1,4 +1,0 @@
-java
--cp
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-loop-regression/branch-nested-1/input-0/classes
-JcatReplay

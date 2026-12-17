@@ -1,1 +1,0 @@
-public class JcatReplay {public static void main(String[] args) {if (NarrowingExpressions.effects(128) != (65537)) throw new AssertionError("REPLAY_MISMATCH");System.out.println("JAVA_REPLAY_PASS");}}

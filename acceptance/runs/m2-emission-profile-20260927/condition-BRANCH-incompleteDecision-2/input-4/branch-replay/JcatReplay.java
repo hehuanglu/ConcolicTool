@@ -1,0 +1,1 @@
+public class JcatReplay {public static void main(String[] args) {if (ConditionConsumers.incompleteDecision(131084) != (9)) throw new AssertionError("REPLAY_MISMATCH");System.out.println("JAVA_REPLAY_PASS");}}

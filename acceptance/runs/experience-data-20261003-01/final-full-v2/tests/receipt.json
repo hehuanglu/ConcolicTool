@@ -1,0 +1,21 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-f",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/final-full-v2/build/pom.xml",
+    "-Dmaven.repo.local=/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/dependency-cache",
+    "-Djcat.corpus=/Users/hahoangloc/Working/ConcolicTool/corpus",
+    "-Djcat.native=/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin",
+    "-Djcat.checkpoint.evidence=/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/final-full-v2/raw-replays",
+    "test",
+    "dependency:build-classpath",
+    "-Dmdep.outputFile=/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/final-full-v2/classpath.txt"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791031607.687979,
+  "durationSeconds": 2043.9580118656158,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

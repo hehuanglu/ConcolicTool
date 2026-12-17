@@ -1,0 +1,6 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+Array.TheAlgorithms/java/KadaneAlgorithm.java:35	Array.TheAlgorithms/java/KadaneAlgorithm.java	1530	12
+Array.TheAlgorithms/java/KadaneAlgorithm.java:41/boolean-value/0	Array.TheAlgorithms/java/KadaneAlgorithm.java	1530	12
+Array.TheAlgorithms/java/KadaneAlgorithm.java:69/mcdc-condition/0	Array.TheAlgorithms/java/KadaneAlgorithm.java	1681	14
+Array.TheAlgorithms/java/KadaneAlgorithm.java:69/boolean-value/0	Array.TheAlgorithms/java/KadaneAlgorithm.java	1681	14
+Array.TheAlgorithms/java/KadaneAlgorithm.java:78/boolean-value/0	Array.TheAlgorithms/java/KadaneAlgorithm.java	1771	22

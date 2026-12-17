@@ -1,0 +1,8 @@
+(declare-fun |LCfgControls;.mcdcPair(I)I#x#0#0| () (_ BitVec 32))
+(assert (bvsgt |LCfgControls;.mcdcPair(I)I#x#0#0| #x00000000))
+(assert (bvsgt |LCfgControls;.mcdcPair(I)I#x#0#0| #x00000000))
+(assert (not (bvslt |LCfgControls;.mcdcPair(I)I#x#0#0| #x0000000a)))
+(assert (not (bvslt |LCfgControls;.mcdcPair(I)I#x#0#0| #x0000000a)))
+(assert (not false))
+(assert (not false))
+(assert (not (not false)))

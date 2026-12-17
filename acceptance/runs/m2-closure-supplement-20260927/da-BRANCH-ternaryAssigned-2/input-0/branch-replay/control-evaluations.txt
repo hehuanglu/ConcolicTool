@@ -1,0 +1,2 @@
+0	src/main/java/DefiniteAssignment.java:79/short-circuit/1=false
+1	src/main/java/DefiniteAssignment.java:78=false

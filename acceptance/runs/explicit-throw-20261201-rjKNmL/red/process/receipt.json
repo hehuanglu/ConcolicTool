@@ -1,0 +1,18 @@
+{
+  "command": [
+    "mvn",
+    "-o",
+    "-Dmaven.repo.local=/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/dependency-cache",
+    "-f",
+    "finaltool/pom.xml",
+    "test",
+    "-Dtest=ExplicitThrowTest",
+    "-Djcat.native=/Users/hahoangloc/Working/ConcolicTool/original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1796123349.501576,
+  "durationSeconds": 12.46841812133789,
+  "exitCode": 1,
+  "timedOut": false,
+  "interrupted": false
+}

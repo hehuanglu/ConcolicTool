@@ -1,0 +1,8 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=NOT_APPLICABLE
+src/main/java/DefiniteAssignment.java:17/cfg/BRANCH/if/edge/TRUE/0	WITNESSED
+src/main/java/DefiniteAssignment.java:17/cfg/BRANCH/if/edge/FALSE/1	WITNESSED
+src/main/java/DefiniteAssignment.java:19/cfg/BRANCH/condition/edge/TRUE/0	WITNESSED
+src/main/java/DefiniteAssignment.java:19/cfg/BRANCH/condition/edge/FALSE/1	WITNESSED
+src/main/java/DefiniteAssignment.java:22/cfg/BRANCH/condition/edge/TRUE/0	WITNESSED
+src/main/java/DefiniteAssignment.java:22/cfg/BRANCH/condition/edge/FALSE/1	WITNESSED

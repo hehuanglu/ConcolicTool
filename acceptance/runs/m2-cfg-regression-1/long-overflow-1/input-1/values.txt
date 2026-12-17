@@ -1,3 +1,0 @@
-x:long/INT64=9223372036854775807
-returnType=boolean
-outcome=1

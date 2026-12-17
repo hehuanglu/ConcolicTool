@@ -1,7 +1,0 @@
-{
-  "check": "snapshot",
-  "verdict": "CAPTURED",
-  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-cfg-throw-validation/m2-mcdc-merged-red-seal.json",
-  "sha256": "1b68748c33bf3ec80bfede5a8fc27f3f2eeb342c40636f248833017770bbe101",
-  "files": 2
-}

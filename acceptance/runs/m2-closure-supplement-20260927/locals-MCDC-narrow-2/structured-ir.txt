@@ -1,0 +1,39 @@
+STMT src/main/java/UninitializedLocals.java:112 block
+STMT src/main/java/UninitializedLocals.java:113 block
+STMT src/main/java/UninitializedLocals.java:115 declare
+EXPR src/main/java/UninitializedLocals.java:115 INT32 declare LUninitializedLocals;.narrow(I)I#b 0 storage=byte
+STMT src/main/java/UninitializedLocals.java:117 block
+STMT src/main/java/UninitializedLocals.java:119 declare
+EXPR src/main/java/UninitializedLocals.java:119 INT32 declare LUninitializedLocals;.narrow(I)I#s 0 storage=short
+STMT src/main/java/UninitializedLocals.java:121 block
+STMT src/main/java/UninitializedLocals.java:123 declare
+EXPR src/main/java/UninitializedLocals.java:123 INT32 declare LUninitializedLocals;.narrow(I)I#c 0 storage=char
+STMT src/main/java/UninitializedLocals.java:125 block
+STMT src/main/java/UninitializedLocals.java:127 declare
+EXPR src/main/java/UninitializedLocals.java:127 BOOL declare LUninitializedLocals;.narrow(I)I#flag 0 storage=boolean
+STMT src/main/java/UninitializedLocals.java:129 eval
+EXPR src/main/java/UninitializedLocals.java:130 INT32 assign LUninitializedLocals;.narrow(I)I#b 0 storage=byte
+EXPR src/main/java/UninitializedLocals.java:132 INT32 cast:byte  0 storage=int
+EXPR src/main/java/UninitializedLocals.java:134 INT32 variable LUninitializedLocals;.narrow(I)I#x#0#0 0 storage=int
+STMT src/main/java/UninitializedLocals.java:135 eval
+EXPR src/main/java/UninitializedLocals.java:136 INT32 assign LUninitializedLocals;.narrow(I)I#s 0 storage=short
+EXPR src/main/java/UninitializedLocals.java:138 INT32 cast:short  0 storage=int
+EXPR src/main/java/UninitializedLocals.java:140 INT32 variable LUninitializedLocals;.narrow(I)I#x#0#0 0 storage=int
+STMT src/main/java/UninitializedLocals.java:141 eval
+EXPR src/main/java/UninitializedLocals.java:142 INT32 assign LUninitializedLocals;.narrow(I)I#c 0 storage=char
+EXPR src/main/java/UninitializedLocals.java:144 INT32 cast:char  0 storage=int
+EXPR src/main/java/UninitializedLocals.java:146 INT32 variable LUninitializedLocals;.narrow(I)I#x#0#0 0 storage=int
+STMT src/main/java/UninitializedLocals.java:147 eval
+EXPR src/main/java/UninitializedLocals.java:148 BOOL assign LUninitializedLocals;.narrow(I)I#flag 0 storage=boolean
+EXPR src/main/java/UninitializedLocals.java:150 BOOL >  0 storage=boolean
+EXPR src/main/java/UninitializedLocals.java:151 INT32 variable LUninitializedLocals;.narrow(I)I#x#0#0 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:152 INT32 literal  0 storage=int
+STMT src/main/java/UninitializedLocals.java:153 return
+EXPR src/main/java/UninitializedLocals.java:154 INT32 +  0 storage=int
+EXPR src/main/java/UninitializedLocals.java:155 INT32 variable LUninitializedLocals;.narrow(I)I#b 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:156 INT32 variable LUninitializedLocals;.narrow(I)I#s 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:157 INT32 variable LUninitializedLocals;.narrow(I)I#c 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:159 INT32 ?:  0 storage=int
+EXPR src/main/java/UninitializedLocals.java:160 BOOL variable LUninitializedLocals;.narrow(I)I#flag 0 storage=boolean
+EXPR src/main/java/UninitializedLocals.java:161 INT32 literal  1 storage=int
+EXPR src/main/java/UninitializedLocals.java:162 INT32 literal  0 storage=int

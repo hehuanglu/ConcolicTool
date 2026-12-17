@@ -1,0 +1,12 @@
+coverage=BRANCH
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/SearchCli.java:46/cfg-entry/0/cfg/BRANCH/entry
+exit=src/main/java/SearchCli.java:46/cfg-exit/0/cfg/BRANCH/exit
+exceptionalExit=src/main/java/SearchCli.java:46/cfg-throw/0/cfg/BRANCH/throw
+NODE	src/main/java/SearchCli.java:46/cfg-entry/0/cfg/BRANCH/entry	ENTRY	src/main/java/SearchCli.java	243	40	src/main/java/SearchCli.java:46	cfg-entry
+EDGE	src/main/java/SearchCli.java:46/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0	src/main/java/SearchCli.java:46/cfg-entry/0/cfg/BRANCH/entry	src/main/java/SearchCli.java:47/cfg/BRANCH/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/SearchCli.java:46/cfg-exit/0/cfg/BRANCH/exit	EXIT	src/main/java/SearchCli.java	243	40	src/main/java/SearchCli.java:46	cfg-exit
+NODE	src/main/java/SearchCli.java:46/cfg-throw/0/cfg/BRANCH/throw	THROW	src/main/java/SearchCli.java	243	40	src/main/java/SearchCli.java:46	cfg-throw
+NODE	src/main/java/SearchCli.java:47/cfg/BRANCH/return	RETURN	src/main/java/SearchCli.java	245	36	src/main/java/SearchCli.java:47	source
+EDGE	src/main/java/SearchCli.java:47/cfg/BRANCH/return/edge/RETURN/0	src/main/java/SearchCli.java:47/cfg/BRANCH/return	src/main/java/SearchCli.java:46/cfg-exit/0/cfg/BRANCH/exit	RETURN	null	goal=false	decisionOutcome=null
+EDGE	src/main/java/SearchCli.java:47/cfg/BRANCH/return/edge/THROW/1	src/main/java/SearchCli.java:47/cfg/BRANCH/return	src/main/java/SearchCli.java:46/cfg-throw/0/cfg/BRANCH/throw	THROW	null	goal=false	decisionOutcome=null

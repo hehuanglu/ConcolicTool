@@ -1,1 +1,0 @@
-class X { String s="org.eclipse.jdt.core"; }

@@ -1,0 +1,588 @@
+{
+  "schema": "jcat-m2-a03-profile",
+  "schemaVersion": 1,
+  "revision": "m2-a03-candidate-v2",
+  "reviewStatus": "CANDIDATE_NOT_APPROVED",
+  "scope": "Expanded source-anchored structural goldens and non-vacuous trace order; not full A03 acceptance",
+  "javaRelease": 11,
+  "loopBound": 3,
+  "mcdcPolicy": "MASKING_SHORT_CIRCUIT",
+  "oracleRevision": "approval-v1 unchanged; structural candidate requires review",
+  "deferred": [
+    "enhanced-for until arrays/List runtime",
+    "heap/calls outside primitive slice",
+    "full infeasibility proof",
+    "native lifecycle",
+    "typed codec/full producer bundle"
+  ],
+  "cases": [
+    {
+      "id": "switch-default-position",
+      "selector": "cfg-*-defaults-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#defaults(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.11"
+      ],
+      "nodes": [
+        {
+          "kind": "SWITCH",
+          "contains": "switch(x)",
+          "outgoing": [
+            "CASE",
+            "CASE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short-circuit-side-effects",
+      "selector": "cfg-*-shortCircuit-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#shortCircuit(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 15.7",
+        "JLS 15.23",
+        "JLS 15.24"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x>0",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        },
+        {
+          "kind": "DECISION",
+          "exact": "++r>0",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        },
+        {
+          "kind": "DECISION",
+          "exact": "++r>1",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x>0",
+        "++r>0",
+        "++r>1"
+      ]
+    },
+    {
+      "id": "while-break-continue",
+      "selector": "cfg-*-whileFlow-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#whileFlow(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.12",
+        "JLS 14.15",
+        "JLS 14.16"
+      ],
+      "nodes": [
+        {
+          "kind": "LOOP",
+          "contains": "while(r<3)",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "CONTINUE",
+          "fromExact": "continue;",
+          "toKind": "LOOP",
+          "toContains": "while(r<3)"
+        },
+        {
+          "edge": "BREAK",
+          "fromExact": "break;",
+          "toKind": "RETURN",
+          "toExact": "return r+x;"
+        }
+      ]
+    },
+    {
+      "id": "do-while",
+      "selector": "cfg-*-doFlow-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#doFlow(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.13"
+      ],
+      "nodes": [
+        {
+          "kind": "DO_LOOP",
+          "contains": "do {r++;} while(r<3);",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "for-continue-update",
+      "selector": "cfg-*-forFlow-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#forFlow(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.14.1",
+        "JLS 14.16"
+      ],
+      "nodes": [
+        {
+          "kind": "LOOP",
+          "contains": "for(;i<3;i++)",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "CONTINUE",
+          "fromExact": "continue;",
+          "toKind": "EVAL",
+          "toExact": "i++"
+        }
+      ]
+    },
+    {
+      "id": "labeled-break",
+      "selector": "cfg-*-labeledBlock-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#labeledBlock(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.7",
+        "JLS 14.15"
+      ],
+      "connections": [
+        {
+          "edge": "BREAK",
+          "fromExact": "break block;",
+          "toKind": "RETURN",
+          "toExact": "return x;"
+        }
+      ]
+    },
+    {
+      "id": "nested-ternary-condition",
+      "selector": "condition-*-ifLeaf-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#ifLeaf(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 15.7",
+        "JLS 15.23",
+        "JLS 15.25"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x>0?++r:--r",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        },
+        {
+          "kind": "DECISION",
+          "exact": "x<2?++r:--r",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x>0",
+        "x<2"
+      ],
+      "traceOrder": [
+        "x>0",
+        "x<2"
+      ],
+      "traceOrderScope": "SINGLE_EVALUATION"
+    },
+    {
+      "id": "nested-switch-selector",
+      "selector": "condition-*-selector-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#selector(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.11",
+        "JLS 15.7",
+        "JLS 15.25"
+      ],
+      "nodes": [
+        {
+          "kind": "SWITCH",
+          "contains": "switch((x>0?++x:--x)+1)",
+          "outgoing": [
+            "CASE",
+            "DEFAULT"
+          ]
+        },
+        {
+          "kind": "DECISION",
+          "exact": "x>0?++x:--x",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "measuredPredicates": [
+        "x>0"
+      ]
+    },
+    {
+      "id": "division-before-condition",
+      "selector": "condition-*-conditionException-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#conditionException(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 15.7",
+        "JLS 15.17.2",
+        "JLS 15.25"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "x>0?1:2",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "minThrowEdges": 2,
+      "measuredPredicates": [
+        "x>0"
+      ]
+    },
+    {
+      "id": "constant-preservation",
+      "selector": "branch-constants-*",
+      "source": "acceptance/fixtures/BranchControls.java",
+      "method": "BranchControls#constants(I)I",
+      "modes": [
+        "BRANCH"
+      ],
+      "rules": [
+        "JLS 5.2",
+        "JLS 15.25",
+        "JLS 15.28"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "exact": "flag?1:2",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        },
+        {
+          "kind": "DECISION",
+          "exact": "if(flag)return b;",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "excludedConstantSites": 2
+    },
+    {
+      "id": "switch-fall-through",
+      "selector": "cfg-*-fallThrough-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#fallThrough(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.11"
+      ],
+      "nodes": [
+        {
+          "kind": "SWITCH",
+          "contains": "switch(x)",
+          "outgoing": [
+            "CASE",
+            "CASE",
+            "DEFAULT"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "NORMAL",
+          "fromExact": "r++;",
+          "toKind": "CASE",
+          "toExact": "case 2:"
+        }
+      ]
+    },
+    {
+      "id": "switch-grouped-labels",
+      "selector": "cfg-*-grouped-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#grouped(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.11"
+      ],
+      "nodes": [
+        {
+          "kind": "SWITCH",
+          "contains": "switch(x++)",
+          "outgoing": [
+            "CASE",
+            "CASE",
+            "DEFAULT"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "NORMAL",
+          "fromExact": "case 1:",
+          "toKind": "CASE",
+          "toExact": "case 2:"
+        },
+        {
+          "edge": "NORMAL",
+          "fromExact": "case 2:",
+          "toKind": "EVAL",
+          "toExact": "r=10;"
+        }
+      ]
+    },
+    {
+      "id": "switch-no-default",
+      "selector": "cfg-*-noDefault-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#noDefault(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.11"
+      ],
+      "nodes": [
+        {
+          "kind": "SWITCH",
+          "contains": "switch(x)",
+          "outgoing": [
+            "CASE",
+            "NO_MATCH"
+          ]
+        }
+      ],
+      "connections": []
+    },
+    {
+      "id": "labeled-continue-outer",
+      "selector": "cfg-*-labeledLoop-*",
+      "source": "acceptance/fixtures/CfgControls.java",
+      "method": "CfgControls#labeledLoop(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.7",
+        "JLS 14.12",
+        "JLS 14.16"
+      ],
+      "nodes": [
+        {
+          "kind": "LOOP",
+          "contains": "while(i<2)",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "CONTINUE",
+          "fromExact": "continue outer;",
+          "toKind": "LOOP",
+          "toContains": "while(i<2)"
+        }
+      ]
+    },
+    {
+      "id": "nested-while-condition",
+      "selector": "condition-*-whileCondition-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#whileCondition(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.12",
+        "JLS 14.16",
+        "JLS 15.25"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "contains": "i<2?++i:0",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "CONTINUE",
+          "fromExact": "continue;",
+          "toKind": "EVAL",
+          "toExact": "(i<2?++i:0)>0"
+        }
+      ],
+      "measuredPredicates": [
+        "i<2"
+      ]
+    },
+    {
+      "id": "nested-do-condition",
+      "selector": "condition-*-doCondition-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#doCondition(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.13",
+        "JLS 14.16",
+        "JLS 15.25"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "contains": "i<2?1:0",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "CONTINUE",
+          "fromExact": "continue;",
+          "toKind": "EVAL",
+          "toExact": "(i<2?1:0)>0"
+        }
+      ],
+      "measuredPredicates": [
+        "i<2"
+      ]
+    },
+    {
+      "id": "nested-for-condition",
+      "selector": "condition-*-forCondition-*",
+      "source": "acceptance/fixtures/ConditionConsumers.java",
+      "method": "ConditionConsumers#forCondition(I)I",
+      "modes": [
+        "BRANCH",
+        "MCDC"
+      ],
+      "rules": [
+        "JLS 14.14.1",
+        "JLS 14.16",
+        "JLS 15.25"
+      ],
+      "nodes": [
+        {
+          "kind": "DECISION",
+          "contains": "i<2?1:0",
+          "outgoing": [
+            "FALSE",
+            "TRUE"
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "edge": "CONTINUE",
+          "fromExact": "continue outer;",
+          "toKind": "EVAL",
+          "toExact": "i++"
+        }
+      ],
+      "measuredPredicates": [
+        "i<2"
+      ]
+    }
+  ],
+  "sourceHashes": {
+    "acceptance/fixtures/CfgControls.java": "49ab6859d439a93826faa6bd770e2d68a8405685eafcd131f0bde1db416ae38c",
+    "acceptance/fixtures/ConditionConsumers.java": "a9f893fc168bcd8a4f610999eaf6ba49e9e68d7a3e9f260158ede4ea972ae9ea",
+    "acceptance/fixtures/BranchControls.java": "32cda74ef161cee585f2697e1c72b70740bbacf6dd149793cf8ee7e1d9d143c6"
+  },
+  "baseOracleSha256": "cdc8145b63bb09f777f3d845b9b49877d379ed361a4303f5220f5ee42c7cba28",
+  "baseApprovalSha256": "60fe4839e8e6dbca9ec812138d392cc85414310bf71a852f2f86c9b168b27d62"
+}

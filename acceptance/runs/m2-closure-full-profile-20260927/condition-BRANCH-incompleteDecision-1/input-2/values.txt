@@ -1,0 +1,3 @@
+x:int/INT32=1073741824
+returnType=int
+outcome=9

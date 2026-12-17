@@ -1,4 +1,0 @@
-java
--cp
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-mcdc-regression-2/cfg-BRANCH-defaults-2/input-3/branch-replay/classes
-JcatReplay

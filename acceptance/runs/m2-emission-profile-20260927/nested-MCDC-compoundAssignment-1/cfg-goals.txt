@@ -1,0 +1,4 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=OBSERVED_WITNESS_REPORT
+src/main/java/NestedEvaluationOrder.java:41/cfg/MCDC/ternary-condition/edge/TRUE/0	WITNESSED
+src/main/java/NestedEvaluationOrder.java:41/cfg/MCDC/ternary-condition/edge/FALSE/1	WITNESSED

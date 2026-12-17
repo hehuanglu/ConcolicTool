@@ -1,0 +1,398 @@
+{
+  "status": "READ_ONLY_AUDIT_NOT_SEMANTIC_CERTIFICATION",
+  "manifest": {
+    "javaFiles": 141,
+    "declarations": 272,
+    "dispositions": {
+      "RUN": 50,
+      "SKIP_HARD": 222
+    }
+  },
+  "reviewCounts": {
+    "ERROR": 33,
+    "OBSERVED_BOUNDED_COVERAGE": 67
+  },
+  "errorBuckets": {
+    "CRLF_CHECKER": {
+      "count": 8,
+      "attemptIds": [
+        "d000-BRANCH",
+        "d000-MCDC",
+        "d003-BRANCH",
+        "d003-MCDC",
+        "d004-BRANCH",
+        "d004-MCDC",
+        "d005-BRANCH",
+        "d005-MCDC"
+      ]
+    },
+    "SOLVER_UNKNOWN": {
+      "count": 2,
+      "attemptIds": [
+        "d040-BRANCH",
+        "d116-BRANCH"
+      ]
+    },
+    "REPLAY_COMPILE_UNFINISHED": {
+      "count": 17,
+      "attemptIds": [
+        "d040-MCDC",
+        "d066-BRANCH",
+        "d066-MCDC",
+        "d100-BRANCH",
+        "d100-MCDC",
+        "d108-BRANCH",
+        "d108-MCDC",
+        "d116-MCDC",
+        "d128-BRANCH",
+        "d128-MCDC",
+        "d140-BRANCH",
+        "d140-MCDC",
+        "d141-BRANCH",
+        "d141-MCDC",
+        "d142-BRANCH",
+        "d142-MCDC",
+        "d146-BRANCH"
+      ]
+    },
+    "MISSING_TYPED_OBSERVATION": {
+      "count": 2,
+      "attemptIds": [
+        "d064-BRANCH",
+        "d064-MCDC"
+      ]
+    },
+    "PREFIX_MISMATCH": {
+      "count": 4,
+      "attemptIds": [
+        "d110-BRANCH",
+        "d110-MCDC",
+        "d133-BRANCH",
+        "d133-MCDC"
+      ]
+    }
+  },
+  "unfinishedCompiles": [
+    {
+      "attemptId": "d040-MCDC",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d040-MCDC/output/input-19/branch-replay/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "225223334"
+    },
+    {
+      "attemptId": "d066-BRANCH",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d066-BRANCH/output/input-27/branch-replay/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "320091708"
+    },
+    {
+      "attemptId": "d066-MCDC",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d066-MCDC/output/input-28/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "225562583"
+    },
+    {
+      "attemptId": "d100-BRANCH",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d100-BRANCH/output/input-32/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "141327333"
+    },
+    {
+      "attemptId": "d100-MCDC",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d100-MCDC/output/input-32/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "208207375"
+    },
+    {
+      "attemptId": "d108-BRANCH",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d108-BRANCH/output/input-30/branch-replay/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "352470542"
+    },
+    {
+      "attemptId": "d108-MCDC",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d108-MCDC/output/input-30/branch-replay/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "340354750"
+    },
+    {
+      "attemptId": "d116-MCDC",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d116-MCDC/output/input-29/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "234839333"
+    },
+    {
+      "attemptId": "d128-BRANCH",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d128-BRANCH/output/input-31/branch-replay/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "431271208"
+    },
+    {
+      "attemptId": "d128-MCDC",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d128-MCDC/output/input-25/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "1230911625"
+    },
+    {
+      "attemptId": "d140-BRANCH",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d140-BRANCH/output/input-27/branch-replay/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "565789084"
+    },
+    {
+      "attemptId": "d140-MCDC",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d140-MCDC/output/input-27/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "442972750"
+    },
+    {
+      "attemptId": "d141-BRANCH",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d141-BRANCH/output/input-27/branch-replay/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "513247416"
+    },
+    {
+      "attemptId": "d141-MCDC",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d141-MCDC/output/input-27/branch-replay/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "385262875"
+    },
+    {
+      "attemptId": "d142-BRANCH",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d142-BRANCH/output/input-31/branch-replay/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "221927292"
+    },
+    {
+      "attemptId": "d142-MCDC",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d142-MCDC/output/input-31/branch-replay/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "143650625"
+    },
+    {
+      "attemptId": "d146-BRANCH",
+      "path": "acceptance/runs/experience-data-20261003-01/evaluation/d146-BRANCH/output/input-27/compile-receipt.txt",
+      "exit": "137",
+      "finished": "false",
+      "elapsedNanos": "502871917"
+    }
+  ],
+  "currentSourceMatchesFinalBuild": true,
+  "sourceFilesCompared": 83,
+  "sourceMismatches": [],
+  "evaluationTiming": {
+    "attempts": 100,
+    "sumAttemptSeconds": 2314.258962869644,
+    "firstStartToLastEndSeconds": 2350.390366077423,
+    "medianAttemptSeconds": 11.27049207687378,
+    "compileReceiptCount": 2035,
+    "sumCompileSeconds": 1559.380470035,
+    "replayReceiptCount": 2018,
+    "sumReplaySeconds": 333.805254458,
+    "policy": "Only unique receipt paths under final evaluation. Compile/replay sums are nested in attempt time; never add them to it. Wall interval includes gaps."
+  },
+  "fullGate": {
+    "schemaVersion": 2,
+    "status": "PASS",
+    "build": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/final-full-v2",
+    "checks": [
+      {
+        "label": "final-boundaries",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/final-boundaries-capture/process/receipt.json",
+        "identityReuse": "EXACT_BUILD_SOURCE_UNCHANGED"
+      },
+      {
+        "label": "m2-regression-v2",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/m2-regression-v2-capture/process/receipt.json"
+      },
+      {
+        "label": "rsa-profile",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/rsa-profile-capture/process/receipt.json"
+      },
+      {
+        "label": "wrapper-profile",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/wrapper-profile-capture/process/receipt.json"
+      },
+      {
+        "label": "new-api-profile",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/new-api-profile-capture/process/receipt.json",
+        "identityReuse": "COMPLETE_32_EXACT_BUILD_JOBS_ALREADY_CAPTURED"
+      },
+      {
+        "label": "matrix-validation",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/matrix-validation-capture/process/receipt.json"
+      },
+      {
+        "label": "supplement-validation",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/supplement-validation-capture/process/receipt.json"
+      },
+      {
+        "label": "rsa-validation",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/rsa-validation-capture/process/receipt.json"
+      },
+      {
+        "label": "wrapper-validation",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/wrapper-validation-capture/process/receipt.json"
+      },
+      {
+        "label": "new-api-validation",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/new-api-validation-capture/process/receipt.json"
+      },
+      {
+        "label": "rsa-controls",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/rsa-controls-capture/process/receipt.json"
+      },
+      {
+        "label": "cfg-controls",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/cfg-controls-capture/process/receipt.json"
+      },
+      {
+        "label": "mcdc-controls",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/mcdc-controls-capture/process/receipt.json"
+      },
+      {
+        "label": "extractor-controls-final",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/extractor-controls-final-capture/process/receipt.json"
+      },
+      {
+        "label": "bounded-extractor-final",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/bounded-extractor-final-capture/process/receipt.json"
+      },
+      {
+        "label": "wrapper-typed-controls",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/wrapper-typed-controls-capture/process/receipt.json"
+      },
+      {
+        "label": "bounded-source",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/bounded-source-capture/process/receipt.json"
+      },
+      {
+        "label": "reference-array-codecs",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/reference-array-codecs-capture/process/receipt.json"
+      },
+      {
+        "label": "wrapper-codecs",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/wrapper-codecs-capture/process/receipt.json"
+      },
+      {
+        "label": "reference-source-witness",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/reference-source-witness-capture/process/receipt.json"
+      },
+      {
+        "label": "m2-source-witness",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/m2-source-witness-capture/process/receipt.json"
+      },
+      {
+        "label": "wrapper-controls-v2",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/wrapper-controls-v2-capture/process/receipt.json"
+      },
+      {
+        "label": "freeze-extractor-controls",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-extractor-controls-capture/process/receipt.json"
+      },
+      {
+        "label": "freeze-bounded-controls",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/freeze-bounded-controls-capture/process/receipt.json"
+      },
+      {
+        "label": "receiver-binding-audit",
+        "exitCode": 0,
+        "captureStatus": "CAPTURED",
+        "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/receiver-binding-audit-capture/process/receipt.json"
+      }
+    ],
+    "fullJUnitReceiptSha256": "9b7ed845244277c91b1437af6a717f456b5bc0b25c87052dca63d4111e7a6008",
+    "sourceInventorySha256": "22e0c643b4bdd3657ef889f313299f42902163c747faea88f0ccf6e2907ba06f",
+    "mandatoryProfiles": {
+      "m2Primitive": 176,
+      "m2Supplements": 84,
+      "referenceStringArray": 154,
+      "wrapperMath": 138,
+      "newApi": 32
+    },
+    "policy": "COMPLETE_EXACT_BUILD_PROFILES_VALIDATORS_REPEATS_AND_CONTROLS;PURE_HARNESS_MANIFEST_ASSEMBLY_AND_SAMPLE_REPAIR_WITH_IDENTITY_REUSE;RAW_FAILED_PHASES_UNCHANGED;NO_MILESTONE_ACCEPTANCE",
+    "priorBlockedSummarySha256": "abdb8b8b8a6b5b134657c252cff27dd383131b9e87e1f1b3752b0e8c557e95e3",
+    "supersededControl": {
+      "label": "wrapper-controls",
+      "exitCode": 1,
+      "captureStatus": "CAPTURED",
+      "receipt": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/wrapper-controls-capture/process/receipt.json"
+    },
+    "reviewHashes": {
+      "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/wrapper-control-sample-review.json": "328cc9060bc4cf7f41c88e9510dcf27bcb916f0b22ebb2ede2b6a3774222cc56",
+      "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/gate-orchestration-repair-review.json": "77ace54272b3688dcee0389a28eb83bc3f3e9b089b9c27718a408e643a54926f",
+      "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/matrix-finalization-schema-review.json": "15785f7d9598200a8589ba4de6e9a7fda776731706113bd9bb66c4d10ba00ae0",
+      "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/experience-data-20261003-01/constant-source-argument-green/summary.json": "33bb3138f25d7328d0e29f8b48fd932cc3eb3a9d0981e6d79295ba37f7ad9cf5"
+    }
+  },
+  "limitations": [
+    "No engine rerun",
+    "No new full semantic validation",
+    "Historical summaries are not current acceptance",
+    "Read-input hashes include inventories, not all files read in depth"
+  ]
+}

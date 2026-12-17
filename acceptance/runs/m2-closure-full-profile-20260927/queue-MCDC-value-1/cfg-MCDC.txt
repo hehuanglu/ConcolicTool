@@ -1,0 +1,44 @@
+coverage=MCDC
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/BoundedQueue.java:12/cfg-entry/0/cfg/MCDC/entry
+exit=src/main/java/BoundedQueue.java:12/cfg-exit/0/cfg/MCDC/exit
+exceptionalExit=src/main/java/BoundedQueue.java:12/cfg-throw/0/cfg/MCDC/throw
+NODE	src/main/java/BoundedQueue.java:12/cfg-entry/0/cfg/MCDC/entry	ENTRY	src/main/java/BoundedQueue.java	143	162	src/main/java/BoundedQueue.java:12	cfg-entry
+EDGE	src/main/java/BoundedQueue.java:12/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0	src/main/java/BoundedQueue.java:12/cfg-entry/0/cfg/MCDC/entry	src/main/java/BoundedQueue.java:14/cfg/MCDC/condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BoundedQueue.java:12/cfg-exit/0/cfg/MCDC/exit	EXIT	src/main/java/BoundedQueue.java	143	162	src/main/java/BoundedQueue.java:12	cfg-exit
+NODE	src/main/java/BoundedQueue.java:12/cfg-throw/0/cfg/MCDC/throw	THROW	src/main/java/BoundedQueue.java	143	162	src/main/java/BoundedQueue.java:12	cfg-throw
+NODE	src/main/java/BoundedQueue.java:13/decision-outcome-false/0/cfg/MCDC/outcome-false	JUMP	src/main/java/BoundedQueue.java	153	99	src/main/java/BoundedQueue.java:13	decision-outcome-false
+EDGE	src/main/java/BoundedQueue.java:13/decision-outcome-false/0/cfg/MCDC/outcome-false/edge/NORMAL/0	src/main/java/BoundedQueue.java:13/decision-outcome-false/0/cfg/MCDC/outcome-false	src/main/java/BoundedQueue.java:34/cfg/MCDC/condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BoundedQueue.java:13/decision-outcome-true/0/cfg/MCDC/outcome-true	JUMP	src/main/java/BoundedQueue.java	153	99	src/main/java/BoundedQueue.java:13	decision-outcome-true
+EDGE	src/main/java/BoundedQueue.java:13/decision-outcome-true/0/cfg/MCDC/outcome-true/edge/NORMAL/0	src/main/java/BoundedQueue.java:13/decision-outcome-true/0/cfg/MCDC/outcome-true	src/main/java/BoundedQueue.java:20/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BoundedQueue.java:14/cfg/MCDC/condition	DECISION	src/main/java/BoundedQueue.java	157	5	src/main/java/BoundedQueue.java:14	source
+DECISION_SITE	src/main/java/BoundedQueue.java:14/cfg/MCDC/condition	src/main/java/BoundedQueue.java:14/mcdc-condition/0
+EDGE	src/main/java/BoundedQueue.java:14/cfg/MCDC/condition/edge/TRUE/0	src/main/java/BoundedQueue.java:14/cfg/MCDC/condition	src/main/java/BoundedQueue.java:13/decision-outcome-true/0/cfg/MCDC/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/BoundedQueue.java:14/cfg/MCDC/condition/edge/FALSE/1	src/main/java/BoundedQueue.java:14/cfg/MCDC/condition	src/main/java/BoundedQueue.java:13/decision-outcome-false/0/cfg/MCDC/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/BoundedQueue.java:20/cfg/MCDC/eval	EVAL	src/main/java/BoundedQueue.java	182	5	src/main/java/BoundedQueue.java:20	source
+EDGE	src/main/java/BoundedQueue.java:20/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/BoundedQueue.java:20/cfg/MCDC/eval	src/main/java/BoundedQueue.java:23/cfg/MCDC/while	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BoundedQueue.java:23/cfg/MCDC/while	LOOP	src/main/java/BoundedQueue.java	201	18	src/main/java/BoundedQueue.java:23	source
+DECISION_SITE	src/main/java/BoundedQueue.java:23/cfg/MCDC/while	src/main/java/BoundedQueue.java:23
+EDGE	src/main/java/BoundedQueue.java:23/cfg/MCDC/while/edge/TRUE/0	src/main/java/BoundedQueue.java:23/cfg/MCDC/while	src/main/java/BoundedQueue.java:27/cfg/MCDC/eval	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/BoundedQueue.java:23/cfg/MCDC/while/edge/FALSE/1	src/main/java/BoundedQueue.java:23/cfg/MCDC/while	src/main/java/BoundedQueue.java:30/cfg/MCDC/return	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/BoundedQueue.java:23/while.back/0/cfg/MCDC/back	JUMP	src/main/java/BoundedQueue.java	201	18	src/main/java/BoundedQueue.java:23	while.back
+EDGE	src/main/java/BoundedQueue.java:23/while.back/0/cfg/MCDC/back/edge/BACK/0	src/main/java/BoundedQueue.java:23/while.back/0/cfg/MCDC/back	src/main/java/BoundedQueue.java:23/cfg/MCDC/while	BACK	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BoundedQueue.java:27/cfg/MCDC/eval	EVAL	src/main/java/BoundedQueue.java	215	4	src/main/java/BoundedQueue.java:27	source
+EDGE	src/main/java/BoundedQueue.java:27/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/BoundedQueue.java:27/cfg/MCDC/eval	src/main/java/BoundedQueue.java:23/while.back/0/cfg/MCDC/back	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BoundedQueue.java:30/cfg/MCDC/return	RETURN	src/main/java/BoundedQueue.java	232	10	src/main/java/BoundedQueue.java:30	source
+EDGE	src/main/java/BoundedQueue.java:30/cfg/MCDC/return/edge/RETURN/0	src/main/java/BoundedQueue.java:30/cfg/MCDC/return	src/main/java/BoundedQueue.java:12/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BoundedQueue.java:33/decision-outcome-false/0/cfg/MCDC/outcome-false	JUMP	src/main/java/BoundedQueue.java	261	20	src/main/java/BoundedQueue.java:33	decision-outcome-false
+EDGE	src/main/java/BoundedQueue.java:33/decision-outcome-false/0/cfg/MCDC/outcome-false/edge/NORMAL/0	src/main/java/BoundedQueue.java:33/decision-outcome-false/0/cfg/MCDC/outcome-false	src/main/java/BoundedQueue.java:39/cfg/MCDC/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BoundedQueue.java:33/decision-outcome-true/0/cfg/MCDC/outcome-true	JUMP	src/main/java/BoundedQueue.java	261	20	src/main/java/BoundedQueue.java:33	decision-outcome-true
+EDGE	src/main/java/BoundedQueue.java:33/decision-outcome-true/0/cfg/MCDC/outcome-true/edge/NORMAL/0	src/main/java/BoundedQueue.java:33/decision-outcome-true/0/cfg/MCDC/outcome-true	src/main/java/BoundedQueue.java:37/cfg/MCDC/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BoundedQueue.java:34/cfg/MCDC/condition	DECISION	src/main/java/BoundedQueue.java	265	5	src/main/java/BoundedQueue.java:34	source
+DECISION_SITE	src/main/java/BoundedQueue.java:34/cfg/MCDC/condition	src/main/java/BoundedQueue.java:34/mcdc-condition/0
+EDGE	src/main/java/BoundedQueue.java:34/cfg/MCDC/condition/edge/TRUE/0	src/main/java/BoundedQueue.java:34/cfg/MCDC/condition	src/main/java/BoundedQueue.java:33/decision-outcome-true/0/cfg/MCDC/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/BoundedQueue.java:34/cfg/MCDC/condition/edge/FALSE/1	src/main/java/BoundedQueue.java:34/cfg/MCDC/condition	src/main/java/BoundedQueue.java:33/decision-outcome-false/0/cfg/MCDC/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/BoundedQueue.java:37/cfg/MCDC/return	RETURN	src/main/java/BoundedQueue.java	272	9	src/main/java/BoundedQueue.java:37	source
+EDGE	src/main/java/BoundedQueue.java:37/cfg/MCDC/return/edge/RETURN/0	src/main/java/BoundedQueue.java:37/cfg/MCDC/return	src/main/java/BoundedQueue.java:12/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/BoundedQueue.java:39/cfg/MCDC/return	RETURN	src/main/java/BoundedQueue.java	290	9	src/main/java/BoundedQueue.java:39	source
+EDGE	src/main/java/BoundedQueue.java:39/cfg/MCDC/return/edge/RETURN/0	src/main/java/BoundedQueue.java:39/cfg/MCDC/return	src/main/java/BoundedQueue.java:12/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/BoundedQueue.java:13/decision	src/main/java/BoundedQueue.java:13/decision-outcome-true/0/cfg/MCDC/outcome-true	src/main/java/BoundedQueue.java:13/decision-outcome-false/0/cfg/MCDC/outcome-false	src/main/java/BoundedQueue.java:14/cfg/MCDC/condition
+DECISION_GROUP	src/main/java/BoundedQueue.java:23/loop-decision	src/main/java/BoundedQueue.java:27/cfg/MCDC/eval	src/main/java/BoundedQueue.java:30/cfg/MCDC/return	src/main/java/BoundedQueue.java:23/cfg/MCDC/while
+DECISION_GROUP	src/main/java/BoundedQueue.java:33/decision	src/main/java/BoundedQueue.java:33/decision-outcome-true/0/cfg/MCDC/outcome-true	src/main/java/BoundedQueue.java:33/decision-outcome-false/0/cfg/MCDC/outcome-false	src/main/java/BoundedQueue.java:34/cfg/MCDC/condition

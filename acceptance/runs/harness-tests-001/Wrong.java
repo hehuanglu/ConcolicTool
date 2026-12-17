@@ -1,1 +1,0 @@
-public class Wrong {public static void main(String[] a) {int x=Integer.MAX_VALUE; if(x+1 != Integer.MAX_VALUE) throw new AssertionError("saturating oracle wrong");}}

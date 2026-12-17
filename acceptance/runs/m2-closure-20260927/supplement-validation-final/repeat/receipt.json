@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/m2_repeat_profile.py",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-supplement-20260927",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m2-closure-20260927/supplement-validation-final/repeat.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1790459979.579129,
+  "durationSeconds": 1.0130000114440918,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

@@ -1,0 +1,28 @@
+coverage=MCDC
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/UninitializedLocals.java:73/cfg-entry/0/cfg/MCDC/entry
+exit=src/main/java/UninitializedLocals.java:73/cfg-exit/0/cfg/MCDC/exit
+exceptionalExit=src/main/java/UninitializedLocals.java:73/cfg-throw/0/cfg/MCDC/throw
+NODE	src/main/java/UninitializedLocals.java:100/cfg/MCDC/return	RETURN	src/main/java/UninitializedLocals.java	266	11	src/main/java/UninitializedLocals.java:100	source
+EDGE	src/main/java/UninitializedLocals.java:100/cfg/MCDC/return/edge/RETURN/0	src/main/java/UninitializedLocals.java:100/cfg/MCDC/return	src/main/java/UninitializedLocals.java:73/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+NODE	src/main/java/UninitializedLocals.java:73/cfg-entry/0/cfg/MCDC/entry	ENTRY	src/main/java/UninitializedLocals.java	224	54	src/main/java/UninitializedLocals.java:73	cfg-entry
+EDGE	src/main/java/UninitializedLocals.java:73/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0	src/main/java/UninitializedLocals.java:73/cfg-entry/0/cfg/MCDC/entry	src/main/java/UninitializedLocals.java:76/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/UninitializedLocals.java:73/cfg-exit/0/cfg/MCDC/exit	EXIT	src/main/java/UninitializedLocals.java	224	54	src/main/java/UninitializedLocals.java:73	cfg-exit
+NODE	src/main/java/UninitializedLocals.java:73/cfg-throw/0/cfg/MCDC/throw	THROW	src/main/java/UninitializedLocals.java	224	54	src/main/java/UninitializedLocals.java:73	cfg-throw
+NODE	src/main/java/UninitializedLocals.java:76/cfg/MCDC/eval	EVAL	src/main/java/UninitializedLocals.java	229	3	src/main/java/UninitializedLocals.java:76	source
+EDGE	src/main/java/UninitializedLocals.java:76/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/UninitializedLocals.java:76/cfg/MCDC/eval	src/main/java/UninitializedLocals.java:82/cfg/MCDC/declare	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/UninitializedLocals.java:79/cfg/MCDC/for	LOOP	src/main/java/UninitializedLocals.java	233	33	src/main/java/UninitializedLocals.java:79	source
+DECISION_SITE	src/main/java/UninitializedLocals.java:79/cfg/MCDC/for	src/main/java/UninitializedLocals.java:79
+EDGE	src/main/java/UninitializedLocals.java:79/cfg/MCDC/for/edge/TRUE/0	src/main/java/UninitializedLocals.java:79/cfg/MCDC/for	src/main/java/UninitializedLocals.java:96/cfg/MCDC/eval	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/UninitializedLocals.java:79/cfg/MCDC/for/edge/FALSE/1	src/main/java/UninitializedLocals.java:79/cfg/MCDC/for	src/main/java/UninitializedLocals.java:100/cfg/MCDC/return	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/UninitializedLocals.java:79/for.back/0/cfg/MCDC/back	JUMP	src/main/java/UninitializedLocals.java	233	33	src/main/java/UninitializedLocals.java:79	for.back
+EDGE	src/main/java/UninitializedLocals.java:79/for.back/0/cfg/MCDC/back/edge/BACK/0	src/main/java/UninitializedLocals.java:79/for.back/0/cfg/MCDC/back	src/main/java/UninitializedLocals.java:79/cfg/MCDC/for	BACK	null	goal=false	decisionOutcome=null
+NODE	src/main/java/UninitializedLocals.java:82/cfg/MCDC/declare	DECLARE	src/main/java/UninitializedLocals.java	241	1	src/main/java/UninitializedLocals.java:82	source
+EDGE	src/main/java/UninitializedLocals.java:82/cfg/MCDC/declare/edge/NORMAL/0	src/main/java/UninitializedLocals.java:82/cfg/MCDC/declare	src/main/java/UninitializedLocals.java:84/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/UninitializedLocals.java:84/cfg/MCDC/eval	EVAL	src/main/java/UninitializedLocals.java	243	3	src/main/java/UninitializedLocals.java:84	source
+EDGE	src/main/java/UninitializedLocals.java:84/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/UninitializedLocals.java:84/cfg/MCDC/eval	src/main/java/UninitializedLocals.java:79/cfg/MCDC/for	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/UninitializedLocals.java:93/cfg/MCDC/eval	EVAL	src/main/java/UninitializedLocals.java	255	3	src/main/java/UninitializedLocals.java:93	source
+EDGE	src/main/java/UninitializedLocals.java:93/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/UninitializedLocals.java:93/cfg/MCDC/eval	src/main/java/UninitializedLocals.java:79/for.back/0/cfg/MCDC/back	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/UninitializedLocals.java:96/cfg/MCDC/eval	EVAL	src/main/java/UninitializedLocals.java	260	5	src/main/java/UninitializedLocals.java:96	source
+EDGE	src/main/java/UninitializedLocals.java:96/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/UninitializedLocals.java:96/cfg/MCDC/eval	src/main/java/UninitializedLocals.java:93/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/UninitializedLocals.java:79/loop-decision	src/main/java/UninitializedLocals.java:96/cfg/MCDC/eval	src/main/java/UninitializedLocals.java:100/cfg/MCDC/return	src/main/java/UninitializedLocals.java:79/cfg/MCDC/for

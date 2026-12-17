@@ -1,0 +1,5 @@
+0	BOOLEAN_VALUE	src/main/java/CfgControls.java:199/boolean-value/0=true
+1	CONTROL	src/main/java/CfgControls.java:198/short-circuit/1=true
+2	BOOLEAN_VALUE	src/main/java/CfgControls.java:202/boolean-value/0=true
+3	CONTROL	src/main/java/CfgControls.java:202/mcdc-condition/0=true
+4	CONTROL	src/main/java/CfgControls.java:197=true

@@ -1,0 +1,5 @@
+370292c72d3f10f0a59492439cbdfc760944646eecda66451c80b2c6f5d72ccc  finaltool/pom.xml
+7cae02802e29e4a523433f629f27a19dd4fb1c9b2ec1255fc46100f623e3841d  acceptance/runs/m2-closure-20260927/dependency-cache/com/microsoft/z3/4.16.0/z3-4.16.0.jar
+752e7241ea570da619daf1fd4e5974c2638f5e83a2c19977ac2aa622bcc139c2  original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3.dylib
+fecc8c48ee6e6ae1fde11b21fad7b50cacebd10ddb1e397d2d57d7dc9643e014  original-tool/processing-service/unitTesting/z3/z3-4.16.0-arm64-osx-15.7.3/bin/libz3java.dylib
+caf4b08950ef438fbf981d3fdc353146aaa2fe1a097069f844c5d04910c9e816  references/cache/2026-09-03-v3/jls-14.html

@@ -1,0 +1,2 @@
+(define-fun |LArrayForEachFixture;.cliMixed(Z)I#exhaust#0#0| () Bool
+  true)

@@ -1,0 +1,101 @@
+{
+  "status": "LINKAGE_CONTROLS_PASS",
+  "checks": [
+    {
+      "label": "raw-decoded-disagreement",
+      "expectedValid": false,
+      "errors": [
+        "SOL-005 unproved model linkage: raw model/typed model disagreement: LSample;.f(I)I#x#0#0"
+      ],
+      "passed": true
+    },
+    {
+      "label": "linked-adjacent-scalar",
+      "expectedValid": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "label": "missing-model",
+      "expectedValid": false,
+      "errors": [
+        "event 1: missing/invalid evidence path",
+        "SOL-005 unproved model linkage: missing raw model",
+        "EVD-005 producer manifest omits artifacts",
+        "EVD-005 missing/invalid producer artifact: query-0/model.txt"
+      ],
+      "passed": true
+    },
+    {
+      "label": "missing-typed-input",
+      "expectedValid": false,
+      "errors": [
+        "SOL-005 unproved model linkage: missing typed model"
+      ],
+      "passed": true
+    },
+    {
+      "label": "wrong-query",
+      "expectedValid": false,
+      "errors": [
+        "SOL-005 unproved concrete prefix mismatch",
+        "SOL-005 unproved model linkage: missing raw model"
+      ],
+      "passed": true
+    },
+    {
+      "label": "malformed-model",
+      "expectedValid": false,
+      "errors": [
+        "SOL-005 unproved model linkage: unbalanced raw model"
+      ],
+      "passed": true
+    },
+    {
+      "label": "decoded-concrete-disagreement",
+      "expectedValid": false,
+      "errors": [
+        "SOL-005 unproved model linkage: typed model/concrete input disagreement: LSample;.f(I)I#x#0#0"
+      ],
+      "passed": true
+    },
+    {
+      "label": "truncated-model",
+      "expectedValid": false,
+      "errors": [
+        "SOL-005 unproved model linkage: empty raw model"
+      ],
+      "passed": true
+    },
+    {
+      "label": "decoded-graph-disagreement",
+      "expectedValid": false,
+      "errors": [
+        "SOL-005 unproved model linkage: typed model/input graph disagreement: LSample;.f(I)I#x#0#0"
+      ],
+      "passed": true
+    },
+    {
+      "label": "missing-input-graph",
+      "expectedValid": false,
+      "errors": [
+        "event 1: missing/invalid evidence path",
+        "SOL-005 unproved model linkage: raw model/typed model disagreement: LSample;.f(I)I#x#0#0",
+        "EVD-005 producer manifest omits artifacts",
+        "EVD-005 missing/invalid producer artifact: prefix-input-graph.json"
+      ],
+      "passed": true
+    },
+    {
+      "label": "missing-input-root",
+      "expectedValid": false,
+      "errors": [
+        "SOL-005 unproved model linkage: typed model/input graph root keys differ"
+      ],
+      "passed": true
+    }
+  ],
+  "source": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-p6-p7-20261004-01/final-full/raw-replays/diagnostic-a5c41ceb-c3c9-4610-bd1a-60719a865c5b/run",
+  "sourcePrefixSha256": "a7f4962bec5791cb95320b1a2d5a2f57bc6b368b3e68071a31153ca78d69795b",
+  "scope": "SCALAR_TYPED_RAW_MODEL_JOIN_ONLY;INJECTED_FAULT_NOT_REAL_SOLVER_DEFECT;NO_DGN_LABEL_UPGRADE"
+}

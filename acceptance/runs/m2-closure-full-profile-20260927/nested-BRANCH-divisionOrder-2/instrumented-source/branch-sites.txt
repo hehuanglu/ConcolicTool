@@ -1,0 +1,5 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/NestedEvaluationOrder.java:85/operator/1/divisor-nonzero/0	src/main/java/NestedEvaluationOrder.java	500	1
+src/main/java/NestedEvaluationOrder.java:85/operator/2/divisor-nonzero/0	src/main/java/NestedEvaluationOrder.java	504	15
+src/main/java/NestedEvaluationOrder.java:89	src/main/java/NestedEvaluationOrder.java	505	5
+src/main/java/NestedEvaluationOrder.java:90/boolean-value/0	src/main/java/NestedEvaluationOrder.java	505	5

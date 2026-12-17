@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: jcat.domain.DefiniteAssignmentTraceTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 35.161 s - in jcat.domain.DefiniteAssignmentTraceTest

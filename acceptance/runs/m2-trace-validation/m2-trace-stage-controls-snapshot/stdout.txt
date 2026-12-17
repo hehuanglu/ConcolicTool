@@ -1,7 +1,0 @@
-{
-  "check": "snapshot",
-  "verdict": "CAPTURED",
-  "output": "/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-trace-stage-controls-seal.json",
-  "sha256": "03d3c8a478c62e7f0b6fc691ff9acfa932def1b268e44fae7d0b9b4975df4de6",
-  "files": 27
-}

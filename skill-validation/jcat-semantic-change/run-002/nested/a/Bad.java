@@ -1,1 +1,0 @@
-class Bad { com.microsoft.z3.Context c; }

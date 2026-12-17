@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-B",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/harness/checkpoint_validate.py",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/legacy-directed-20261008-01/p7-gates/wrapper",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/legacy-directed-20261008-01/p7-gates/wrapper-validation",
+    "/Users/hahoangloc/Working/ConcolicTool/acceptance/profiles/wrapper-math-v1.json"
+  ],
+  "cwd": "/Users/hahoangloc/Working/ConcolicTool",
+  "startedEpoch": 1791443754.285713,
+  "durationSeconds": 14.90027904510498,
+  "exitCode": 0,
+  "timedOut": false,
+  "interrupted": false
+}

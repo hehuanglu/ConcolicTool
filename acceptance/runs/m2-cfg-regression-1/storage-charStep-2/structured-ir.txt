@@ -1,5 +1,0 @@
-STMT src/main/java/NarrowStorage.java:74 block
-STMT src/main/java/NarrowStorage.java:75 eval
-EXPR src/main/java/NarrowStorage.java:76 INT32 post-- LNarrowStorage;.charStep(C)C#x#0#0 0 storage=char
-STMT src/main/java/NarrowStorage.java:78 return
-EXPR src/main/java/NarrowStorage.java:79 INT32 variable LNarrowStorage;.charStep(C)C#x#0#0 0 storage=int

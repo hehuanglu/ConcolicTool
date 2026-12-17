@@ -1,1 +1,0 @@
-public class JcatReplay {public static void main(String[] args) {if (LongExpressions.shift(0L,0) != (0L)) throw new AssertionError("REPLAY_MISMATCH");System.out.println("JAVA_REPLAY_PASS");}}

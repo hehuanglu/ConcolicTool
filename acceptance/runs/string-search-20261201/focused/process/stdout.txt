@@ -1,0 +1,51 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< org.jcat:finaltool >-------------------------
+[INFO] Building finaltool 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finaltool ---
+[INFO] skip non existing resourceDirectory /tmp/jcat-string-search.88io7O/focused-build/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finaltool ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 53 source files with javac [debug release 11] to target/classes
+[INFO] /tmp/jcat-string-search.88io7O/focused-build/src/main/java/jcat/frontend/BranchInstrumentation.java: Some input files use or override a deprecated API.
+[INFO] /tmp/jcat-string-search.88io7O/focused-build/src/main/java/jcat/frontend/BranchInstrumentation.java: Recompile with -Xlint:deprecation for details.
+[INFO] /tmp/jcat-string-search.88io7O/focused-build/src/main/java/jcat/solver/Z3Solver.java: /tmp/jcat-string-search.88io7O/focused-build/src/main/java/jcat/solver/Z3Solver.java uses unchecked or unsafe operations.
+[INFO] /tmp/jcat-string-search.88io7O/focused-build/src/main/java/jcat/solver/Z3Solver.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ finaltool ---
+[INFO] skip non existing resourceDirectory /tmp/jcat-string-search.88io7O/focused-build/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ finaltool ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 58 source files with javac [debug release 11] to target/test-classes
+[INFO] /tmp/jcat-string-search.88io7O/focused-build/src/test/java/jcat/domain/ValueGraphCodecTest.java: /tmp/jcat-string-search.88io7O/focused-build/src/test/java/jcat/domain/ValueGraphCodecTest.java uses unchecked or unsafe operations.
+[INFO] /tmp/jcat-string-search.88io7O/focused-build/src/test/java/jcat/domain/ValueGraphCodecTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ finaltool ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running jcat.domain.StringSearchTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 17.479 s - in jcat.domain.StringSearchTest
+[INFO] Running jcat.domain.LibraryRegistryTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in jcat.domain.LibraryRegistryTest
+[INFO] Running jcat.domain.StringSequenceSliceTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.274 s - in jcat.domain.StringSequenceSliceTest
+[INFO] Running jcat.domain.StringObjectArgumentTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.458 s - in jcat.domain.StringObjectArgumentTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  30.182 s
+[INFO] Finished at: 2026-12-01T16:00:13+07:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,1062 @@
+{
+  "checks": [
+    {
+      "label": "cli-branch-constants-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-branch-constants-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-branch-effects-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-branch-effects-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-branch-nested-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-branch-nested-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-branch-sameOutput-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-branch-sameOutput-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-defaults-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-defaults-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-doFlow-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-doFlow-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-fallThrough-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-fallThrough-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-forFlow-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-forFlow-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-grouped-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-grouped-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-labeledBlock-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-labeledBlock-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-labeledLoop-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-labeledLoop-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-mcdcPair-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-mcdcPair-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-nested-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-nested-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-noDefault-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-noDefault-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-sameOutput-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-sameOutput-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-selectorException-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-selectorException-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-shortCircuit-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-shortCircuit-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-whileFlow-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-BRANCH-whileFlow-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-defaults-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-defaults-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-doFlow-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-doFlow-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-fallThrough-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-fallThrough-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-forFlow-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-forFlow-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-grouped-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-grouped-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-labeledBlock-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-labeledBlock-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-labeledLoop-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-labeledLoop-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-mcdcPair-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-mcdcPair-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-nested-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-nested-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-noDefault-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-noDefault-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-sameOutput-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-sameOutput-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-selectorException-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-selectorException-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-shortCircuit-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-shortCircuit-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-whileFlow-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-cfg-MCDC-whileFlow-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-conditionException-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-conditionException-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-doCondition-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-doCondition-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-forCondition-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-forCondition-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-ifLeaf-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-ifLeaf-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-incompleteDecision-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-incompleteDecision-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-logicalNegation-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-logicalNegation-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-nestedLogical-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-nestedLogical-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-selector-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-selector-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-ternaryCondition-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-ternaryCondition-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-whileCondition-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-BRANCH-whileCondition-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-conditionException-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-conditionException-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-doCondition-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-doCondition-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-forCondition-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-forCondition-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-ifLeaf-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-ifLeaf-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-incompleteDecision-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-incompleteDecision-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-logicalNegation-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-logicalNegation-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-nestedLogical-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-nestedLogical-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-selector-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-selector-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-ternaryCondition-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-ternaryCondition-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-whileCondition-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-condition-MCDC-whileCondition-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-logical-assignment-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-logical-assignment-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-long-conditional-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-long-conditional-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-long-division-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-long-division-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-long-mixed-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-long-mixed-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-long-narrowing-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-long-narrowing-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-long-overflow-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-long-overflow-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-long-shift-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-long-shift-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-narrow-byteBranch-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-narrow-byteBranch-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-narrow-charBranch-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-narrow-charBranch-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-narrow-effects-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-narrow-effects-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-narrow-shortBranch-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-narrow-shortBranch-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-BRANCH-compoundAssignment-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-BRANCH-compoundAssignment-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-BRANCH-divisionOrder-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-BRANCH-divisionOrder-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-BRANCH-narrowing-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-BRANCH-narrowing-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-BRANCH-promotion-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-BRANCH-promotion-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-BRANCH-returnedAssignment-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-BRANCH-returnedAssignment-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-BRANCH-returnedCompound-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-BRANCH-returnedCompound-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-MCDC-compoundAssignment-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-MCDC-compoundAssignment-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-MCDC-divisionOrder-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-MCDC-divisionOrder-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-MCDC-narrowing-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-MCDC-narrowing-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-MCDC-promotion-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-MCDC-promotion-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-MCDC-returnedAssignment-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-MCDC-returnedAssignment-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-MCDC-returnedCompound-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-nested-MCDC-returnedCompound-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-primitive-basic-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-primitive-basic-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-primitive-overflow-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-primitive-overflow-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-queue-BRANCH-exception-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-queue-BRANCH-exception-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-queue-BRANCH-value-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-queue-BRANCH-value-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-queue-MCDC-exception-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-queue-MCDC-exception-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-queue-MCDC-value-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-queue-MCDC-value-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-storage-byteBranch-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-storage-byteBranch-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-storage-byteStep-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-storage-byteStep-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-storage-charStep-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-storage-charStep-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-storage-guarded-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-storage-guarded-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-storage-locals-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-storage-locals-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-storage-shortStep-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-storage-shortStep-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-ternary-return-1",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "label": "cli-ternary-return-2",
+      "exitCode": 0,
+      "timedOut": false,
+      "interrupted": false
+    }
+  ],
+  "harnessSha256": "655f9fed1e7e579d2a3c24581f3440a7ec8fd5e66a03509a133b8dd3dff4b2f2",
+  "fullM2": "INCOMPLETE"
+}

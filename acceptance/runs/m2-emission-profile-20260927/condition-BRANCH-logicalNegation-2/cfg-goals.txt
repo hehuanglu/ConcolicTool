@@ -1,0 +1,10 @@
+scope=CFG-edge-witnesses;not-full-coverage-certificate
+mcdcPairs=NOT_APPLICABLE
+src/main/java/ConditionConsumers.java:277/cfg/BRANCH/if/edge/TRUE/0	WITNESSED
+src/main/java/ConditionConsumers.java:277/cfg/BRANCH/if/edge/FALSE/1	WITNESSED
+src/main/java/ConditionConsumers.java:279/cfg/BRANCH/condition/edge/TRUE/0	WITNESSED
+src/main/java/ConditionConsumers.java:279/cfg/BRANCH/condition/edge/FALSE/1	WITNESSED
+src/main/java/ConditionConsumers.java:285/cfg/BRANCH/condition/edge/TRUE/0	WITNESSED
+src/main/java/ConditionConsumers.java:285/cfg/BRANCH/condition/edge/FALSE/1	NOT_WITNESSED
+src/main/java/ConditionConsumers.java:285/cfg/BRANCH/ternary-condition/edge/TRUE/0	WITNESSED
+src/main/java/ConditionConsumers.java:285/cfg/BRANCH/ternary-condition/edge/FALSE/1	NOT_WITNESSED

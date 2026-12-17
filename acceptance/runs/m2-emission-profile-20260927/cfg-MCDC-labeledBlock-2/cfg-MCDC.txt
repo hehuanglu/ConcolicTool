@@ -1,0 +1,24 @@
+coverage=MCDC
+scope=recursive-primitive-control;while-do-for;labeled-break-continue;loop-bound=3;mcdc-policy=MASKING_SHORT_CIRCUIT_OBSERVED_WITNESSES
+entry=src/main/java/CfgControls.java:439/cfg-entry/0/cfg/MCDC/entry
+exit=src/main/java/CfgControls.java:439/cfg-exit/0/cfg/MCDC/exit
+exceptionalExit=src/main/java/CfgControls.java:439/cfg-throw/0/cfg/MCDC/throw
+NODE	src/main/java/CfgControls.java:439/cfg-entry/0/cfg/MCDC/entry	ENTRY	src/main/java/CfgControls.java	2005	67	src/main/java/CfgControls.java:439	cfg-entry
+EDGE	src/main/java/CfgControls.java:439/cfg-entry/0/cfg/MCDC/entry/edge/NORMAL/0	src/main/java/CfgControls.java:439/cfg-entry/0/cfg/MCDC/entry	src/main/java/CfgControls.java:444/cfg/MCDC/condition	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:439/cfg-exit/0/cfg/MCDC/exit	EXIT	src/main/java/CfgControls.java	2005	67	src/main/java/CfgControls.java:439	cfg-exit
+NODE	src/main/java/CfgControls.java:439/cfg-throw/0/cfg/MCDC/throw	THROW	src/main/java/CfgControls.java	2005	67	src/main/java/CfgControls.java:439	cfg-throw
+NODE	src/main/java/CfgControls.java:443/decision-outcome-false/0/cfg/MCDC/outcome-false	JUMP	src/main/java/CfgControls.java	2023	19	src/main/java/CfgControls.java:443	decision-outcome-false
+EDGE	src/main/java/CfgControls.java:443/decision-outcome-false/0/cfg/MCDC/outcome-false/edge/NORMAL/0	src/main/java/CfgControls.java:443/decision-outcome-false/0/cfg/MCDC/outcome-false	src/main/java/CfgControls.java:449/cfg/MCDC/eval	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:443/decision-outcome-true/0/cfg/MCDC/outcome-true	JUMP	src/main/java/CfgControls.java	2023	19	src/main/java/CfgControls.java:443	decision-outcome-true
+EDGE	src/main/java/CfgControls.java:443/decision-outcome-true/0/cfg/MCDC/outcome-true/edge/NORMAL/0	src/main/java/CfgControls.java:443/decision-outcome-true/0/cfg/MCDC/outcome-true	src/main/java/CfgControls.java:447/cfg/MCDC/break	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:444/cfg/MCDC/condition	DECISION	src/main/java/CfgControls.java	2026	3	src/main/java/CfgControls.java:444	source
+DECISION_SITE	src/main/java/CfgControls.java:444/cfg/MCDC/condition	src/main/java/CfgControls.java:444/mcdc-condition/0
+EDGE	src/main/java/CfgControls.java:444/cfg/MCDC/condition/edge/TRUE/0	src/main/java/CfgControls.java:444/cfg/MCDC/condition	src/main/java/CfgControls.java:443/decision-outcome-true/0/cfg/MCDC/outcome-true	TRUE	null	goal=true	decisionOutcome=true
+EDGE	src/main/java/CfgControls.java:444/cfg/MCDC/condition/edge/FALSE/1	src/main/java/CfgControls.java:444/cfg/MCDC/condition	src/main/java/CfgControls.java:443/decision-outcome-false/0/cfg/MCDC/outcome-false	FALSE	null	goal=true	decisionOutcome=false
+NODE	src/main/java/CfgControls.java:447/cfg/MCDC/break	JUMP	src/main/java/CfgControls.java	2030	12	src/main/java/CfgControls.java:447	source
+EDGE	src/main/java/CfgControls.java:447/cfg/MCDC/break/edge/BREAK/0	src/main/java/CfgControls.java:447/cfg/MCDC/break	src/main/java/CfgControls.java:453/cfg/MCDC/return	BREAK	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:449/cfg/MCDC/eval	EVAL	src/main/java/CfgControls.java	2042	5	src/main/java/CfgControls.java:449	source
+EDGE	src/main/java/CfgControls.java:449/cfg/MCDC/eval/edge/NORMAL/0	src/main/java/CfgControls.java:449/cfg/MCDC/eval	src/main/java/CfgControls.java:453/cfg/MCDC/return	NORMAL	null	goal=false	decisionOutcome=null
+NODE	src/main/java/CfgControls.java:453/cfg/MCDC/return	RETURN	src/main/java/CfgControls.java	2057	9	src/main/java/CfgControls.java:453	source
+EDGE	src/main/java/CfgControls.java:453/cfg/MCDC/return/edge/RETURN/0	src/main/java/CfgControls.java:453/cfg/MCDC/return	src/main/java/CfgControls.java:439/cfg-exit/0/cfg/MCDC/exit	RETURN	null	goal=false	decisionOutcome=null
+DECISION_GROUP	src/main/java/CfgControls.java:443/decision	src/main/java/CfgControls.java:443/decision-outcome-true/0/cfg/MCDC/outcome-true	src/main/java/CfgControls.java:443/decision-outcome-false/0/cfg/MCDC/outcome-false	src/main/java/CfgControls.java:444/cfg/MCDC/condition

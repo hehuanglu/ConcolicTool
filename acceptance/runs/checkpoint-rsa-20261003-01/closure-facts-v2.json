@@ -1,0 +1,143 @@
+{
+  "checkpoint": {
+    "schemaVersion": 1,
+    "profileSha256": "30169af708f806415ded7f0b3736892de4814b4a3dc2e9a1b425ac6fc9e38954",
+    "configurations": 77,
+    "runs": 154,
+    "inputs": 684,
+    "queryStatuses": {
+      "SAT": 770,
+      "UNSAT": 890,
+      "UNKNOWN": 0,
+      "ERROR": 0
+    },
+    "stageCounts": {
+      "process": {
+        "PASS": 154
+      },
+      "solver": {
+        "PASS": 144,
+        "NOT_RUN": 10
+      },
+      "materialization": {
+        "PASS": 154
+      },
+      "driver": {
+        "PASS": 154
+      },
+      "oracle": {
+        "PARTIAL": 154
+      }
+    },
+    "unresolvedGoals": 0,
+    "mandatoryBuildEligible": false,
+    "checkpoint": "PENDING_FULL_JUNIT_GATE",
+    "policy": "RAW_PARTIAL_UNCHANGED;NO_GOAL_REMOVAL;NO_M6_DETERMINISM_CLAIM",
+    "repeatGroups": 77,
+    "repeatedArtifactPairs": 16272,
+    "coverage": {
+      "PASS": 132,
+      "PARTIAL": 22
+    },
+    "boundDispositions": 11
+  },
+  "preservation": {
+    "beforeFiles": 425615,
+    "afterFiles": 425615,
+    "changedOrMissing": {},
+    "added": {},
+    "verdict": "UNCHANGED",
+    "beforeManifestSha256": "108faed65f34e443a4c7da59f9615a05799b872b3161018e8f377f4045f3b738",
+    "afterManifestSha256": "108faed65f34e443a4c7da59f9615a05799b872b3161018e8f377f4045f3b738",
+    "epoch": 1791012395.286861
+  },
+  "fullJunit": {
+    "tests": 210,
+    "failures": 1,
+    "errors": 1,
+    "skipped": 0,
+    "receiptSha256": "c0654b847d342deeb97caf060accaced3eaadefa67313a926dd1fee8bd2bd18d",
+    "eligible": false
+  },
+  "sourceInventorySha256": "239684bca8f7b7f4dcaf70ebb2e11ca8dd45e7a434da90f464389e251240a67c",
+  "allDeclaredInputsSha256": "fbc6ab88f01fa226480fe8d43caee6be23786f93357adb323d1ec161c1530674",
+  "bounds": {
+    "stringUtf16": 16,
+    "arrayLength": 8,
+    "loop": 3,
+    "depth": 3,
+    "paths": 100,
+    "queryMillis": 5000,
+    "jobMillis": 60000,
+    "seed": 0
+  },
+  "matrix": {
+    "runs": 176,
+    "inputs": 446,
+    "queries": {
+      "SAT": 404,
+      "UNSAT": 1654,
+      "UNKNOWN": 0,
+      "ERROR": 0
+    },
+    "stages": {
+      "process": {
+        "PASS": 176
+      },
+      "solver": {
+        "PASS": 166,
+        "NOT_RUN": 10
+      },
+      "materialization": {
+        "PASS": 176
+      },
+      "driver": {
+        "PASS": 176
+      },
+      "oracle": {
+        "PARTIAL": 176
+      }
+    },
+    "repeatGroups": 88,
+    "repeatedArtifactPairs": 9374,
+    "goalDispositions": {
+      "SOURCE_ARGUMENT_REVIEWED_UNDER_DELEGATION": 35,
+      "SEPARATE_SOURCE_INPUT_WITNESS": 12,
+      "BOUNDED_COMPLETION_NOT_CLAIMED": 16
+    }
+  },
+  "supplement": {
+    "runs": 84,
+    "inputs": 164,
+    "queries": {
+      "SAT": 144,
+      "UNSAT": 650,
+      "UNKNOWN": 0,
+      "ERROR": 0
+    },
+    "stages": {
+      "process": {
+        "PASS": 84
+      },
+      "solver": {
+        "NOT_RUN": 8,
+        "PASS": 76
+      },
+      "materialization": {
+        "PASS": 84
+      },
+      "driver": {
+        "PASS": 84
+      },
+      "oracle": {
+        "PARTIAL": 84
+      }
+    },
+    "repeatGroups": 42,
+    "repeatedArtifactPairs": 3795,
+    "goalDispositions": {
+      "SOURCE_ARGUMENT_REVIEWED_UNDER_DELEGATION": 6,
+      "SEPARATE_SOURCE_INPUT_WITNESS": 9
+    }
+  }
+}

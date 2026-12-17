@@ -1,0 +1,24 @@
+{
+  "id": "1d829b5c61264eb38bd0247fe1876b3f",
+  "filename": "Distance.java",
+  "sha256": "31886dee97c23582421f87c6f057a4b1407cd8fbf5baaaee19cde15ea91f864f",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-6cn5f2s4/upload-1d829b5c61264eb38bd0247fe1876b3f/upload/Distance.java",
+  "methods": [
+    {
+      "signature": "mathematics.Distance#chebyshevDistance([J[J)J",
+      "label": "mathematics.Distance.chebyshevDistance(long[], long[]) → long",
+      "limitation": "UNSUPPORTED_OBJECT_NULL: long[]; reference execution deferred"
+    },
+    {
+      "signature": "mathematics.Distance#euclideanDistance(DDDD)D",
+      "label": "mathematics.Distance.euclideanDistance(double, double, double, double) → double",
+      "limitation": "UNSUPPORTED_M2_TYPE: double"
+    },
+    {
+      "signature": "mathematics.Distance#squaredDistance(DDDD)D",
+      "label": "mathematics.Distance.squaredDistance(double, double, double, double) → double",
+      "limitation": "UNSUPPORTED_M2_TYPE: double"
+    }
+  ],
+  "diagnostics": []
+}

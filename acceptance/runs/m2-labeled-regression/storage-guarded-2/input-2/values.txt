@@ -1,4 +1,0 @@
-x:short/INT32=-32768
-c:char/INT32=65535
-returnType=char
-outcome=0

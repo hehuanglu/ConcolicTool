@@ -1,0 +1,8 @@
+0	BOOLEAN_VALUE	src/main/java/BranchControls.java:102/boolean-value/0=false
+1	CONTROL	src/main/java/BranchControls.java:101/short-circuit/1=false
+2	BOOLEAN_VALUE	src/main/java/BranchControls.java:105/boolean-value/0=true
+3	CONTROL	src/main/java/BranchControls.java:105/mcdc-condition/0=true
+4	CONTROL	src/main/java/BranchControls.java:100/short-circuit/1=true
+5	CONTROL	src/main/java/BranchControls.java:98=true
+6	BOOLEAN_VALUE	src/main/java/BranchControls.java:115/boolean-value/0=false
+7	CONTROL	src/main/java/BranchControls.java:114=false

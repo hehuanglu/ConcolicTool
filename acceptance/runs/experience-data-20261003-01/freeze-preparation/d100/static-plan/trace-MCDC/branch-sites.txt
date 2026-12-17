@@ -1,0 +1,12 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=MCDC;constant-controls-excluded;not-full-coverage
+String.GeeksForGeeks/java/KthNonRepeatingCharacter.java:27	String.GeeksForGeeks/java/KthNonRepeatingCharacter.java	331	16
+String.GeeksForGeeks/java/KthNonRepeatingCharacter.java:33/boolean-value/0	String.GeeksForGeeks/java/KthNonRepeatingCharacter.java	331	16
+String.GeeksForGeeks/java/KthNonRepeatingCharacter.java:46	String.GeeksForGeeks/java/KthNonRepeatingCharacter.java	616	16
+String.GeeksForGeeks/java/KthNonRepeatingCharacter.java:54/boolean-value/0	String.GeeksForGeeks/java/KthNonRepeatingCharacter.java	616	16
+String.GeeksForGeeks/java/KthNonRepeatingCharacter.java:63/mcdc-condition/0	String.GeeksForGeeks/java/KthNonRepeatingCharacter.java	661	30
+String.GeeksForGeeks/java/KthNonRepeatingCharacter.java:63/boolean-value/0	String.GeeksForGeeks/java/KthNonRepeatingCharacter.java	661	30
+String.GeeksForGeeks/java/KthNonRepeatingCharacter.java:74/boolean-value/0	String.GeeksForGeeks/java/KthNonRepeatingCharacter.java	867	16
+String.GeeksForGeeks/java/KthNonRepeatingCharacter.java:80/mcdc-condition/0	String.GeeksForGeeks/java/KthNonRepeatingCharacter.java	1097	9
+String.GeeksForGeeks/java/KthNonRepeatingCharacter.java:80/boolean-value/0	String.GeeksForGeeks/java/KthNonRepeatingCharacter.java	1097	9
+String.GeeksForGeeks/java/KthNonRepeatingCharacter.java:86/mcdc-condition/0	String.GeeksForGeeks/java/KthNonRepeatingCharacter.java	1330	10
+String.GeeksForGeeks/java/KthNonRepeatingCharacter.java:86/boolean-value/0	String.GeeksForGeeks/java/KthNonRepeatingCharacter.java	1330	10

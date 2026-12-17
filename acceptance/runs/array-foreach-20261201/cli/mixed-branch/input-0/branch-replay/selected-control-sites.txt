@@ -1,0 +1,3 @@
+src/main/java/ArrayForEachFixture.java:1102
+src/main/java/ArrayForEachFixture.java:1103/short-circuit/1
+src/main/java/ArrayForEachFixture.java:1106/mcdc-condition/0

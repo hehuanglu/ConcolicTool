@@ -1,5 +1,0 @@
-STMT src/main/java/LongExpressions.java:61 block
-STMT src/main/java/LongExpressions.java:62 return
-EXPR src/main/java/LongExpressions.java:63 INT64 >>>  0 storage=long
-EXPR src/main/java/LongExpressions.java:64 INT64 variable LLongExpressions;.shift(JI)J#x#0#0 0 storage=long
-EXPR src/main/java/LongExpressions.java:65 INT32 variable LLongExpressions;.shift(JI)J#distance#0#1 0 storage=int

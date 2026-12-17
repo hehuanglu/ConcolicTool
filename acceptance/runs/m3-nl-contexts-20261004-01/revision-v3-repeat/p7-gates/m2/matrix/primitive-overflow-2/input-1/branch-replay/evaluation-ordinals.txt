@@ -1,0 +1,2 @@
+0	BOOLEAN_VALUE	src/main/java/PrimitiveOverflow.java:22/boolean-value/0=true
+1	CONTROL	src/main/java/PrimitiveOverflow.java:21=true

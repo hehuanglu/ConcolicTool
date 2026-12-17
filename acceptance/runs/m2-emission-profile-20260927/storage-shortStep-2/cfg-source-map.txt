@@ -1,0 +1,9 @@
+src/main/java/NarrowStorage.java:59	src/main/java/NarrowStorage.java:59	source	ccbbe5799ee1cd5ec19b5080114b9f923132c8c1989b22c4d522bcbf277066e0	src/main/java/NarrowStorage.java	414	21
+src/main/java/NarrowStorage.java:59/cfg-entry/0	src/main/java/NarrowStorage.java:59	cfg-entry	ccbbe5799ee1cd5ec19b5080114b9f923132c8c1989b22c4d522bcbf277066e0	src/main/java/NarrowStorage.java	414	21
+src/main/java/NarrowStorage.java:59/cfg-exit/0	src/main/java/NarrowStorage.java:59	cfg-exit	ccbbe5799ee1cd5ec19b5080114b9f923132c8c1989b22c4d522bcbf277066e0	src/main/java/NarrowStorage.java	414	21
+src/main/java/NarrowStorage.java:59/cfg-throw/0	src/main/java/NarrowStorage.java:59	cfg-throw	ccbbe5799ee1cd5ec19b5080114b9f923132c8c1989b22c4d522bcbf277066e0	src/main/java/NarrowStorage.java	414	21
+src/main/java/NarrowStorage.java:60	src/main/java/NarrowStorage.java:60	source	ccbbe5799ee1cd5ec19b5080114b9f923132c8c1989b22c4d522bcbf277066e0	src/main/java/NarrowStorage.java	416	7
+src/main/java/NarrowStorage.java:61	src/main/java/NarrowStorage.java:61	source	ccbbe5799ee1cd5ec19b5080114b9f923132c8c1989b22c4d522bcbf277066e0	src/main/java/NarrowStorage.java	416	6
+src/main/java/NarrowStorage.java:63	src/main/java/NarrowStorage.java:63	source	ccbbe5799ee1cd5ec19b5080114b9f923132c8c1989b22c4d522bcbf277066e0	src/main/java/NarrowStorage.java	421	1
+src/main/java/NarrowStorage.java:64	src/main/java/NarrowStorage.java:64	source	ccbbe5799ee1cd5ec19b5080114b9f923132c8c1989b22c4d522bcbf277066e0	src/main/java/NarrowStorage.java	424	9
+src/main/java/NarrowStorage.java:65	src/main/java/NarrowStorage.java:65	source	ccbbe5799ee1cd5ec19b5080114b9f923132c8c1989b22c4d522bcbf277066e0	src/main/java/NarrowStorage.java	431	1

@@ -1,1 +1,0 @@
-REPLAYS=5 PARTIAL=false

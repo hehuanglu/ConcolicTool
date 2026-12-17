@@ -1,0 +1,2 @@
+DGN-1 output-create diagnostic: /tmp/jcat-string-search.88io7O/full-checkpoint/diagnostic-4edf957f-9221-4a99-8c2d-9775359222de/run.diagnostic-18264551-7269-420d-99e5-adef50d1a8dc
+DGN-1 output-create diagnostic: /var/folders/75/6_tyjkx53z18r176lxlb7xv80000gn/T/junit11264735754139828735/junit14062509608547939196/run.diagnostic-45388239-4bbf-4b60-875c-17b07905e4fb

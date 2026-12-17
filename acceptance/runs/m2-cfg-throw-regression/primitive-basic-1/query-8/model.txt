@@ -1,4 +1,0 @@
-(define-fun |LPrimitiveBasic;.classify(IZ)I#x#0#0| () (_ BitVec 32)
-  #x0000000a)
-(define-fun |LPrimitiveBasic;.classify(IZ)I#enabled#0#1| () Bool
-  true)

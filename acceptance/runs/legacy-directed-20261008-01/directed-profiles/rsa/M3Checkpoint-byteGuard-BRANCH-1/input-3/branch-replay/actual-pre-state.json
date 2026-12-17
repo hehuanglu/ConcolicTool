@@ -1,0 +1,1 @@
+{"schema":"jcat-replay-observation","schemaVersion":2,"exception":"","uncheckedAliasRoots":[],"roots":{"LM3Checkpoint;.byteGuard([BI)Z#a#0#0":{"type":"byte[]","kind":"REFERENCE","alias":"LM3Checkpoint;.byteGuard([BI)Z#a#0#0","elements":["0"]},"LM3Checkpoint;.byteGuard([BI)Z#i#0#1":{"type":"int","kind":"PRIMITIVE","bits":"0"}}}

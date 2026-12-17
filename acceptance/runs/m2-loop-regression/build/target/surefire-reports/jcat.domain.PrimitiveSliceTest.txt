@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: jcat.domain.PrimitiveSliceTest
--------------------------------------------------------------------------------
-Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 27.021 s - in jcat.domain.PrimitiveSliceTest

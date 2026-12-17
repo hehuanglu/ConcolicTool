@@ -1,0 +1,1 @@
+{"schema":"jcat-replay-observation","schemaVersion":3,"returnType":"int","outcomeKind":"TARGET_EXCEPTION","exception":"java.lang.NullPointerException","uncheckedAliasRoots":[],"roots":{"LM3References;.array([II)I#a#0#0":{"type":"int[]","kind":"NULL"},"LM3References;.array([II)I#i#0#1":{"type":"int","kind":"PRIMITIVE","bits":"0"}}}

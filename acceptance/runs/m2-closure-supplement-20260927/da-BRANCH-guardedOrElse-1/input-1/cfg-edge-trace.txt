@@ -1,0 +1,7 @@
+src/main/java/DefiniteAssignment.java:42/cfg-entry/0/cfg/BRANCH/entry/edge/NORMAL/0
+src/main/java/DefiniteAssignment.java:45/cfg/BRANCH/declare/edge/NORMAL/0
+src/main/java/DefiniteAssignment.java:49/cfg/BRANCH/condition/edge/TRUE/0
+src/main/java/DefiniteAssignment.java:48/expression-logical-true/0/cfg/BRANCH/eval/edge/NORMAL/0
+src/main/java/DefiniteAssignment.java:47/cfg/BRANCH/if/edge/TRUE/0
+src/main/java/DefiniteAssignment.java:47/decision-outcome-true/0/cfg/BRANCH/outcome-true/edge/NORMAL/0
+src/main/java/DefiniteAssignment.java:60/cfg/BRANCH/return/edge/RETURN/0

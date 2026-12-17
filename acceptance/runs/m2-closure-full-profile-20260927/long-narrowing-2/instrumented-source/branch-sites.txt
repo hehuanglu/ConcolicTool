@@ -1,0 +1,3 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/LongExpressions.java:83	src/main/java/LongExpressions.java	456	5
+src/main/java/LongExpressions.java:84/boolean-value/0	src/main/java/LongExpressions.java	456	5

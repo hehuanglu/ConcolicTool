@@ -1,0 +1,13 @@
+{"elapsedNanos":30848792,"event":"INPUT_START","input":0,"producerQuery":-1}
+{"elapsedNanos":4348653833,"event":"VERIFIED","input":0,"newGoals":0,"producerQuery":-1,"witnessedEdges":0,"witnessedPairs":0}
+{"elapsedNanos":4374728792,"event":"QUERY","query":0,"status":"SAT"}
+{"elapsedNanos":4378005875,"event":"INPUT_START","input":1,"producerQuery":0}
+{"elapsedNanos":8496561042,"event":"VERIFIED","input":1,"newGoals":0,"producerQuery":0,"witnessedEdges":0,"witnessedPairs":0}
+{"elapsedNanos":8501549875,"event":"QUERY","query":1,"status":"SAT"}
+{"elapsedNanos":8504739625,"event":"QUERY","query":2,"status":"UNSAT"}
+{"elapsedNanos":8536274708,"event":"QUERY","query":3,"status":"SAT"}
+{"elapsedNanos":8538208833,"event":"INPUT_START","input":2,"producerQuery":3}
+{"elapsedNanos":12414625250,"event":"VERIFIED","input":2,"newGoals":0,"producerQuery":3,"witnessedEdges":0,"witnessedPairs":0}
+{"elapsedNanos":12742923292,"event":"QUERY","query":4,"status":"SAT"}
+{"elapsedNanos":12745508292,"event":"INPUT_START","input":3,"producerQuery":4}
+{"elapsedNanos":16810968167,"event":"VERIFIED","input":3,"newGoals":0,"producerQuery":4,"witnessedEdges":0,"witnessedPairs":0}

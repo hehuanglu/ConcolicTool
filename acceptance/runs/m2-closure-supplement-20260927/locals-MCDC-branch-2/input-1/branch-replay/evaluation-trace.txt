@@ -1,0 +1,2 @@
+BOOLEAN_VALUE	src/main/java/UninitializedLocals.java:18/boolean-value/0=true
+CONTROL	src/main/java/UninitializedLocals.java:18/mcdc-condition/0=true

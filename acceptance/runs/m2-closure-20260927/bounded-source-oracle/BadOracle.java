@@ -1,0 +1,1 @@
+public class BadOracle {public static void main(String[] args){if(BoundedQueue.value(-1)!=0)throw new AssertionError("wrong oracle rejected");}}

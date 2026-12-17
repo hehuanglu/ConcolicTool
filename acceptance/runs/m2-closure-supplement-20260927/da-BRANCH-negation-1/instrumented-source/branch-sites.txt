@@ -1,0 +1,6 @@
+scope=if,ternary,short-circuit,switch-selector,while,do,for,boolean-atoms,assignments,divisors;coverage=BRANCH;constant-controls-excluded;not-full-coverage
+src/main/java/DefiniteAssignment.java:106	src/main/java/DefiniteAssignment.java	345	19
+src/main/java/DefiniteAssignment.java:109/short-circuit/1	src/main/java/DefiniteAssignment.java	347	3
+src/main/java/DefiniteAssignment.java:113/mcdc-condition/0	src/main/java/DefiniteAssignment.java	354	9
+src/main/java/DefiniteAssignment.java:110/boolean-value/0	src/main/java/DefiniteAssignment.java	347	3
+src/main/java/DefiniteAssignment.java:113/boolean-value/0	src/main/java/DefiniteAssignment.java	354	9

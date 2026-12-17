@@ -1,0 +1,14 @@
+{
+  "id": "c31896acae924b27bfbc493d727e8a49",
+  "filename": "KadaneAlgorithm.java",
+  "sha256": "bdf119350754778240aa58b47302fbe4266440acc9a2550fe91b5ca40e20bb80",
+  "sourcePath": "/Users/hahoangloc/Working/ConcolicTool/acceptance/runs/frontend-session-7jksoixk/upload-c31896acae924b27bfbc493d727e8a49/upload/KadaneAlgorithm.java",
+  "methods": [
+    {
+      "signature": "KadaneAlgorithm#maxSum([II)Z",
+      "label": "KadaneAlgorithm.maxSum(int[], int) → boolean",
+      "limitation": "UNSUPPORTED_LIBRARY_SIGNATURE: java.lang.Math#max(II)I"
+    }
+  ],
+  "diagnostics": []
+}

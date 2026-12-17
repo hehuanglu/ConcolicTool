@@ -1,0 +1,9 @@
+0	BOOLEAN_VALUE	Array.GeeksForGeeks/java/BinarySearch.java:30/boolean-value/0=true
+1	CONTROL	Array.GeeksForGeeks/java/BinarySearch.java:29=true
+2	ARITHMETIC	Array.GeeksForGeeks/java/BinarySearch.java:40/operator/1/divisor-nonzero/0=true
+3	BOOLEAN_VALUE	Array.GeeksForGeeks/java/BinarySearch.java:47/boolean-value/0=false
+4	CONTROL	Array.GeeksForGeeks/java/BinarySearch.java:47/mcdc-condition/0=false
+5	BOOLEAN_VALUE	Array.GeeksForGeeks/java/BinarySearch.java:55/boolean-value/0=true
+6	CONTROL	Array.GeeksForGeeks/java/BinarySearch.java:55/mcdc-condition/0=true
+7	BOOLEAN_VALUE	Array.GeeksForGeeks/java/BinarySearch.java:30/boolean-value/0=false
+8	CONTROL	Array.GeeksForGeeks/java/BinarySearch.java:29=false

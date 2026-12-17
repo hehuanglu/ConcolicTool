@@ -1,0 +1,6 @@
+(declare-fun |Ldemo/Calculator;.classify(IZ)I#enabled#0#1| () Bool)
+(declare-fun |Ldemo/Calculator;.classify(IZ)I#value#0#0| () (_ BitVec 32))
+(assert |Ldemo/Calculator;.classify(IZ)I#enabled#0#1|)
+(assert (not (not |Ldemo/Calculator;.classify(IZ)I#enabled#0#1|)))
+(assert (not (not |Ldemo/Calculator;.classify(IZ)I#enabled#0#1|)))
+(assert (not (not (bvsgt |Ldemo/Calculator;.classify(IZ)I#value#0#0| #x0000000a))))

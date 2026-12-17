@@ -1,0 +1,46 @@
+src/main/java/UninitializedLocals.java:73/cfg-entry/0/cfg/BRANCH/entry
+src/main/java/UninitializedLocals.java:76/cfg/BRANCH/eval
+src/main/java/UninitializedLocals.java:76
+src/main/java/UninitializedLocals.java:78
+src/main/java/UninitializedLocals.java:82/cfg/BRANCH/declare
+src/main/java/UninitializedLocals.java:84/cfg/BRANCH/eval
+src/main/java/UninitializedLocals.java:84
+src/main/java/UninitializedLocals.java:86
+src/main/java/UninitializedLocals.java:79/cfg/BRANCH/for
+src/main/java/UninitializedLocals.java:87
+src/main/java/UninitializedLocals.java:89
+src/main/java/UninitializedLocals.java:91
+src/main/java/UninitializedLocals.java:92
+src/main/java/UninitializedLocals.java:96/cfg/BRANCH/eval
+src/main/java/UninitializedLocals.java:97
+src/main/java/UninitializedLocals.java:99
+src/main/java/UninitializedLocals.java:93/cfg/BRANCH/eval
+src/main/java/UninitializedLocals.java:93
+src/main/java/UninitializedLocals.java:79/for.back/0/cfg/BRANCH/back
+src/main/java/UninitializedLocals.java:79/cfg/BRANCH/for
+src/main/java/UninitializedLocals.java:87
+src/main/java/UninitializedLocals.java:89
+src/main/java/UninitializedLocals.java:91
+src/main/java/UninitializedLocals.java:92
+src/main/java/UninitializedLocals.java:96/cfg/BRANCH/eval
+src/main/java/UninitializedLocals.java:97
+src/main/java/UninitializedLocals.java:99
+src/main/java/UninitializedLocals.java:93/cfg/BRANCH/eval
+src/main/java/UninitializedLocals.java:93
+src/main/java/UninitializedLocals.java:79/for.back/0/cfg/BRANCH/back
+src/main/java/UninitializedLocals.java:79/cfg/BRANCH/for
+src/main/java/UninitializedLocals.java:87
+src/main/java/UninitializedLocals.java:89
+src/main/java/UninitializedLocals.java:91
+src/main/java/UninitializedLocals.java:92
+src/main/java/UninitializedLocals.java:100/cfg/BRANCH/return
+src/main/java/UninitializedLocals.java:101
+src/main/java/UninitializedLocals.java:102
+src/main/java/UninitializedLocals.java:103
+src/main/java/UninitializedLocals.java:73/cfg-exit/0/cfg/BRANCH/exit
+src/main/java/UninitializedLocals.java:87/boolean-value/0=true:(BOOL < [(INT32 const:0), (INT32 const:2)])
+src/main/java/UninitializedLocals.java:79=true:(BOOL < [(INT32 const:0), (INT32 const:2)])
+src/main/java/UninitializedLocals.java:87/boolean-value/0=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/UninitializedLocals.java:79=true:(BOOL < [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/UninitializedLocals.java:87/boolean-value/0=false:(BOOL < [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:2)])
+src/main/java/UninitializedLocals.java:79=false:(BOOL < [(INT32 + [(INT32 + [(INT32 const:0), (INT32 const:1)]), (INT32 const:1)]), (INT32 const:2)])

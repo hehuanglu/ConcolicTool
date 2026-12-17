@@ -1,8 +1,0 @@
-javac
---release
-11
--proc:none
--d
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression/cfg-MCDC-fallThrough-2/input-4/classes
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression/cfg-MCDC-fallThrough-2/snapshot/src/main/java/CfgControls.java
-/Users/hahoangloc/Working/JCAT/acceptance/runs/m2-expression-regression/cfg-MCDC-fallThrough-2/input-4/JcatReplay.java

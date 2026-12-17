@@ -1,0 +1,10 @@
+jcat.driver.JavaReplay$ProcessFailure: JAVA_COMPILE_FAILED: TIMEOUT: /Users/hahoangloc/Working/ConcolicTool/acceptance/runs/m3-nl-contexts-20261004-01/revision-v3-repeat/p7-gates/m2/matrix/primitive-overflow-2/input-2/branch-replay
+	at jcat.driver.JavaReplay.command(JavaReplay.java:178)
+	at jcat.driver.JavaReplay.verify(JavaReplay.java:116)
+	at jcat.driver.JavaBranchReplay.verify(JavaBranchReplay.java:37)
+	at jcat.cli.PrimitiveCheck.lambda$execute$4(PrimitiveCheck.java:203)
+	at jcat.domain.ConcolicExplorer.explore(ConcolicExplorer.java:79)
+	at jcat.cli.PrimitiveCheck.execute(PrimitiveCheck.java:194)
+	at jcat.cli.PrimitiveCheck.run(PrimitiveCheck.java:55)
+	at jcat.cli.PrimitiveCheck.run(PrimitiveCheck.java:34)
+	at jcat.cli.PrimitiveCheck.main(PrimitiveCheck.java:31)

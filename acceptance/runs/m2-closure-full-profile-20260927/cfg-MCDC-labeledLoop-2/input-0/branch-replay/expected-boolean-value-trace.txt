@@ -1,0 +1,7 @@
+src/main/java/CfgControls.java:393/boolean-value/0=true
+src/main/java/CfgControls.java:406/boolean-value/0=true
+src/main/java/CfgControls.java:414/boolean-value/0=true
+src/main/java/CfgControls.java:393/boolean-value/0=true
+src/main/java/CfgControls.java:406/boolean-value/0=true
+src/main/java/CfgControls.java:414/boolean-value/0=true
+src/main/java/CfgControls.java:393/boolean-value/0=false

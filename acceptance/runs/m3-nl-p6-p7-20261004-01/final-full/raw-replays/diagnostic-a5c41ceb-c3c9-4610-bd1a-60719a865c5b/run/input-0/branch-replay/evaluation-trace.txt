@@ -1,0 +1,2 @@
+BOOLEAN_VALUE	src/main/java/Sample.java:15/boolean-value/0=false
+CONTROL	src/main/java/Sample.java:14=false

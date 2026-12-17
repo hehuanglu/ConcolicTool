@@ -1,0 +1,16 @@
+STMT src/main/java/UninitializedLocals.java:12 block
+STMT src/main/java/UninitializedLocals.java:13 block
+STMT src/main/java/UninitializedLocals.java:15 declare
+EXPR src/main/java/UninitializedLocals.java:15 INT32 declare LUninitializedLocals;.branch(I)I#y 0 storage=int
+STMT src/main/java/UninitializedLocals.java:17 if
+EXPR src/main/java/UninitializedLocals.java:18 BOOL >  0 storage=boolean
+EXPR src/main/java/UninitializedLocals.java:19 INT32 variable LUninitializedLocals;.branch(I)I#x#0#0 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:20 INT32 literal  0 storage=int
+STMT src/main/java/UninitializedLocals.java:21 eval
+EXPR src/main/java/UninitializedLocals.java:22 INT32 assign LUninitializedLocals;.branch(I)I#y 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:24 INT32 literal  7 storage=int
+STMT src/main/java/UninitializedLocals.java:25 eval
+EXPR src/main/java/UninitializedLocals.java:26 INT32 assign LUninitializedLocals;.branch(I)I#y 0 storage=int
+EXPR src/main/java/UninitializedLocals.java:28 INT32 literal  9 storage=int
+STMT src/main/java/UninitializedLocals.java:29 return
+EXPR src/main/java/UninitializedLocals.java:30 INT32 variable LUninitializedLocals;.branch(I)I#y 0 storage=int

@@ -1,0 +1,2 @@
+src/main/java/BoundedQueue.java:14/mcdc-condition/0=false
+src/main/java/BoundedQueue.java:34/mcdc-condition/0=false

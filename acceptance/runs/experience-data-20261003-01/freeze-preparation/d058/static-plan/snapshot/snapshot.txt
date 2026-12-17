@@ -1,0 +1,4 @@
+c8814ef73cf6bb6069f79fedcbed3ee00e0091db3b324719fd90ba54adbb508b
+java11;UTF-8;JDT3.33.0;Oracle Corporation;11.0.27
+root:Array.TheAlgorithms/java
+Array.TheAlgorithms/java/MaximumSumOfNonAdjacentElements.java:1f84a00a9442f6b9b26e49146a2d2d1e00eb103431a6f0bb65d3f05e25607407
